@@ -2,22 +2,22 @@
   "schemaVersion": 1,
   "source": "https://www.bocm.es/listado-de-boletines",
   "province": "Madrid",
-  "lastCheckedUTC": "2026-11-28T06:55:50.840284+00:00",
+  "lastCheckedUTC": "2026-11-28T17:24:32.575013+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "285",
-    "pagesVisited": 25,
-    "announcementsRead": 1780,
+    "bulletin": "286",
+    "pagesVisited": 26,
+    "announcementsRead": 1800,
     "opportunities": 278
   },
   "historyCoverage": {
     "complete": true,
     "rangeStart": "2026-10-30",
     "rangeEnd": "2026-11-28",
-    "issuesRead": 25,
-    "pagesVisited": 25,
-    "announcementsRead": 1780,
+    "issuesRead": 26,
+    "pagesVisited": 26,
+    "announcementsRead": 1800,
     "opportunities": 278,
     "bulletins": [
       "261",
@@ -44,7 +44,8 @@
       "282",
       "283",
       "284",
-      "285"
+      "285",
+      "286"
     ],
     "publicationDates": [
       "2026-10-30",
@@ -71,14 +72,14 @@
       "2026-11-24",
       "2026-11-25",
       "2026-11-26",
-      "2026-11-27"
+      "2026-11-27",
+      "2026-11-28"
     ],
     "nonPublicationDates": [
       "2026-11-01",
       "2026-11-08",
       "2026-11-15",
-      "2026-11-22",
-      "2026-11-28"
+      "2026-11-22"
     ],
     "editionPDFs": [
       "https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/10/30/26100.PDF",
@@ -105,9 +106,11 @@
       "https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/11/24/28200.PDF",
       "https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/11/25/28300.PDF",
       "https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/11/26/28400.PDF",
-      "https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/11/27/28500.PDF"
+      "https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/11/27/28500.PDF",
+      "https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/11/28/28600.PDF"
     ],
     "parseMethods": [
+      "xml",
       "xml",
       "xml",
       "xml",
