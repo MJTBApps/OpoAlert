@@ -1,0 +1,26 @@
+include:
+  - project.yml
+name: OpoAlertMetaInstallTest
+packages:
+  Facebook:
+    url: https://github.com/meta/facebook-ios-sdk.git
+    exactVersion: 19.0.1
+targets:
+  OpoAlert:
+    dependencies:
+      - package: Facebook
+        product: FacebookCore
+    settings:
+      configs:
+        Debug:
+          SWIFT_ACTIVE_COMPILATION_CONDITIONS: "$(inherited) DEBUG OPOALERT_META_INSTALL_TEST"
+    info:
+      path: build/meta-install-test/Info.plist
+      properties:
+        FacebookAppID: "1290419629945741"
+        FacebookClientToken: "$(OPOALERT_META_CLIENT_TOKEN)"
+        FacebookAutoInitEnabled: false
+        FacebookAutoLogAppEventsEnabled: false
+        FacebookAdvertiserIDCollectionEnabled: false
+        FBSDKAutoLogMetaDataEnabled: false
+        FBSDKAutoLogProductImprovementEnabled: false

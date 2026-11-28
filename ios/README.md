@@ -69,3 +69,23 @@ swiftc -I /tmp/opoalert-ios -L /tmp/opoalert-ios -lOpoAlertCore -o /tmp/opoalert
    certificado y una clave de App Store Connect guardados como *secrets*; nunca
    en el repositorio, que es público).
 3. Ficha del App Store: privacidad («no se recogen datos»), capturas y descripción.
+
+## Prueba interna de instalaciones de Meta
+
+Usa un dispositivo de pruebas y el **Client Token** de OpoAlert en Meta
+for Developers. Configúralo localmente como `OPOALERT_META_CLIENT_TOKEN`.
+
+- Desde la raíz del repo, compila Android con
+  `sh gradlew -PopoalertMetaInstallTest=true :app:assemblePlayMetaInstallTest`.
+- Para iPhone, ejecuta `xcodegen generate --spec project-meta-install-test.yml`
+  desde `ios/`. Abre `OpoAlertMetaInstallTest.xcodeproj`, configura la firma de
+  desarrollo y añade `OPOALERT_META_CLIENT_TOKEN` a los ajustes de compilación
+  de Debug antes de ejecutar en el iPhone.
+
+Estas compilaciones conservan el identificador de tienda. Usa un móvil de
+pruebas o un simulador para evitar sustituir una instalación con datos.
+
+Abre la versión interna con **Test Events** abierto para OpoAlert en Meta.
+Comprueba también el historial del origen: Meta puede mostrar la activación
+de la app por separado de la instalación. Esta prueba no atribuye una
+instalación a un anuncio real.

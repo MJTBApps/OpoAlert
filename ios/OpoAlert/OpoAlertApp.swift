@@ -2,6 +2,10 @@ import OpoAlertCore
 import SwiftUI
 import UserNotifications
 
+#if DEBUG && OPOALERT_META_INSTALL_TEST
+import FacebookCore
+#endif
+
 @main
 struct OpoAlertApp: App {
     @UIApplicationDelegateAdaptor(AppDelegate.self) private var delegate
@@ -41,6 +45,9 @@ struct OpoAlertApp: App {
 
 final class AppDelegate: NSObject, UIApplicationDelegate, UNUserNotificationCenterDelegate {
     private weak var model: AppModel?
+#if DEBUG && OPOALERT_META_INSTALL_TEST
+    private var metaInstallTestStarted = false
+#endif
     /// Aviso tocado con la app cerrada: llega antes que la pantalla y se aplica al aparecer.
     private var pending: (() -> Void)?
 
@@ -48,6 +55,9 @@ final class AppDelegate: NSObject, UIApplicationDelegate, UNUserNotificationCent
         self.model = model
         pending?()
         pending = nil
+#if DEBUG && OPOALERT_META_INSTALL_TEST
+        startMetaInstallTest()
+#endif
     }
 
     func application(_ application: UIApplication,
@@ -57,6 +67,20 @@ final class AppDelegate: NSObject, UIApplicationDelegate, UNUserNotificationCent
         Push.start(application)
         return true
     }
+
+#if DEBUG && OPOALERT_META_INSTALL_TEST
+    @MainActor private func startMetaInstallTest() {
+        guard !metaInstallTestStarted,
+              let token = Bundle.main.object(forInfoDictionaryKey: "FacebookClientToken") as? String,
+              !token.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty,
+              !token.hasPrefix("$(") else { return }
+
+        metaInstallTestStarted = true
+        _ = ApplicationDelegate.shared.application(UIApplication.shared, didFinishLaunchingWithOptions: nil)
+        AppEvents.shared.activateApp()
+        AppEvents.shared.flush()
+    }
+#endif
 
     func application(_ application: UIApplication, didRegisterForRemoteNotificationsWithDeviceToken deviceToken: Data) {
         Push.didRegister(deviceToken: deviceToken)

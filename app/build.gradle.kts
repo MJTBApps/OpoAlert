@@ -31,6 +31,13 @@ val testBanner = "ca-app-pub-3940256099942544/9214589741"
 val testOpenAd = "ca-app-pub-3940256099942544/9257395921"
 val testInterstitial = "ca-app-pub-3940256099942544/1033173712"
 
+// El SDK de Meta se incluye únicamente en una compilación interna explícita.
+val metaInstallTest = providers.gradleProperty("opoalertMetaInstallTest").orNull == "true"
+val metaClientToken = providers.environmentVariable("OPOALERT_META_CLIENT_TOKEN").orNull?.trim().orEmpty()
+if (metaInstallTest) {
+    check(metaClientToken.isNotEmpty()) { "Falta OPOALERT_META_CLIENT_TOKEN para la prueba de instalaciones de Meta" }
+}
+
 android {
     namespace = "es.opoalert.app"
     compileSdk = 36
@@ -113,6 +120,13 @@ android {
         debug {
             signingConfigs.findByName("opoalert")?.let { signingConfig = it }
         }
+        if (metaInstallTest) {
+            create("metaInstallTest") {
+                initWith(getByName("debug"))
+                matchingFallbacks += "debug"
+                resValue("string", "opoalert_meta_client_token", metaClientToken)
+            }
+        }
         release {
             isMinifyEnabled = false
             signingConfigs.findByName("play")?.let { signingConfig = it }
@@ -128,7 +142,18 @@ android {
     }
 }
 
+if (metaInstallTest) {
+    androidComponents {
+        beforeVariants(selector().withBuildType("metaInstallTest").withFlavor("canal" to "web")) {
+            it.enable = false
+        }
+    }
+}
+
 dependencies {
+    if (metaInstallTest) {
+        add("metaInstallTestImplementation", "com.facebook.android:facebook-core:19.0.0")
+    }
     implementation("org.jsoup:jsoup:1.18.3")
     implementation("androidx.work:work-runtime-ktx:2.9.1")
     implementation("androidx.core:core-ktx:1.15.0")
