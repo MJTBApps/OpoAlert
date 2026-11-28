@@ -11,6 +11,8 @@ targets:
       - package: Facebook
         product: FacebookCore
     settings:
+      base:
+        SKIP_INSTALL: "YES"
       configs:
         Debug:
           SWIFT_ACTIVE_COMPILATION_CONDITIONS: "$(inherited) DEBUG OPOALERT_META_INSTALL_TEST"
@@ -19,7 +21,6 @@ targets:
       properties:
         FacebookAppID: "1290419629945741"
         FacebookClientToken: "$(OPOALERT_META_CLIENT_TOKEN)"
-        FacebookAutoInitEnabled: false
         FacebookAutoLogAppEventsEnabled: false
         FacebookAdvertiserIDCollectionEnabled: false
         FBSDKAutoLogMetaDataEnabled: false
