@@ -2,25 +2,24 @@
   "schemaVersion": 1,
   "source": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI",
   "province": "Zaragoza",
-  "lastCheckedUTC": "2026-11-28T22:31:39.258717+00:00",
+  "lastCheckedUTC": "2026-11-29T15:31:58.269996+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
     "bulletin": "275",
     "pagesVisited": 2,
-    "announcementsRead": 847,
-    "opportunities": 89
+    "announcementsRead": 792,
+    "opportunities": 85
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-10-30",
-    "rangeEnd": "2026-11-28",
-    "issuesRead": 25,
+    "rangeStart": "2026-10-31",
+    "rangeEnd": "2026-11-29",
+    "issuesRead": 24,
     "pagesVisited": 2,
-    "announcementsRead": 847,
-    "opportunities": 89,
+    "announcementsRead": 792,
+    "opportunities": 85,
     "bulletins": [
-      "251",
       "252",
       "253",
       "254",
@@ -47,7 +46,6 @@
       "275"
     ],
     "publicationDates": [
-      "2026-10-30",
       "2026-10-31",
       "2026-11-03",
       "2026-11-04",
@@ -74,7 +72,6 @@
       "2026-11-28"
     ],
     "issuePublicationDates": [
-      "2026-10-30",
       "2026-10-31",
       "2026-11-03",
       "2026-11-04",
@@ -105,19 +102,20 @@
       "2026-11-02",
       "2026-11-08",
       "2026-11-15",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
     ],
     "sectionsRead": {
-      "SECCIÓN SEGUNDA": 4,
-      "SECCIÓN TERCERA": 35,
-      "SECCIÓN QUINTA": 114,
-      "SECCIÓN SEXTA": 665,
-      "PARTE NO OFICIAL": 20,
+      "SECCIÓN QUINTA": 109,
+      "SECCIÓN SEXTA": 622,
+      "SECCIÓN TERCERA": 32,
       "SECCIÓN SEPTIMA": 1,
+      "PARTE NO OFICIAL": 18,
       "ELECCIONES A CORTES GENERALES DEL 29 DE NOVIEMBRE DE 2026": 3,
+      "SECCIÓN SEGUNDA": 2,
       "ELECCIONES A CORTES GENERALES DE 29 DE NOVIEMBRE DE 2026": 5
     },
-    "documentsVerified": 112
+    "documentsVerified": 107
   },
   "notices": [
     {
@@ -969,46 +967,6 @@
       "bulletin": "252",
       "type": "Plaza / oposición",
       "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1472898490202"
-    },
-    {
-      "id": "ZA-000344750",
-      "province": "Zaragoza",
-      "title": "ANUNCIO relativo a la aprobación definitiva del presupuesto general para el",
-      "entity": "AYUNTAMIENTO DE EMBID DE ARIZA",
-      "date": "30/10/2026",
-      "bulletin": "251",
-      "type": "Plaza / oposición",
-      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1472780190808"
-    },
-    {
-      "id": "ZA-000344736",
-      "province": "Zaragoza",
-      "title": "Aprobado inicialmente en sesión ordinaria de Pleno de este Ayuntamiento, de fecha 26 de octubre de 2026, el presupuesto general, bases de ejecución y la plantilla de personal funcionario, laboral y eventual…",
-      "entity": "AYUNTAMIENTO DE ALCONCHEL DE ARIZA",
-      "date": "30/10/2026",
-      "bulletin": "251",
-      "type": "Plaza / oposición",
-      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1472766050505"
-    },
-    {
-      "id": "ZA-000344729",
-      "province": "Zaragoza",
-      "title": "Anuncio relativo a señalamiento de fecha, lugar y hora de realización del primer ejercicio del proceso selectivo convocado para la provisión, por el turno de promoción interna y sistema selectivo de concurso-oposición, de una plaza de ingeniero/a industrial.",
-      "entity": "EXCMO. AYUNTAMIENTO DE ZARAGOZA. ÁREA DE PARTICIPACIÓN CIUDADANA Y RÉGIMEN INTERIOR. OFICINA DE RECURSOS HUMANOS",
-      "date": "30/10/2026",
-      "bulletin": "251",
-      "type": "Plaza / oposición",
-      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1472759980303"
-    },
-    {
-      "id": "ZA-000344725",
-      "province": "Zaragoza",
-      "title": "Anuncio relativo a la aprobación de las bases específicas que han de regir el proceso selectivo para la cobertura, por oposición en turno libre, de una plaza de oficial 1.º Almacén.",
-      "entity": "EXCMA. DIPUTACIÓN PROVINCIAL DE ZARAGOZA. ÁREA DE PRESIDENCIA",
-      "date": "30/10/2026",
-      "bulletin": "251",
-      "type": "Plaza / oposición",
-      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1472755940202"
     }
   ]
 }
