@@ -1,14 +1,7 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-11-28T22:29:49+00:00",
+ "updatedUTC": "2026-11-29T15:35:13+00:00",
  "items": {
-  "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5101": {
-   "days": 10,
-   "kind": "hábiles",
-   "text": "El plazo de presentación de solicitudes será de diez días hábiles computados desde el siguiente a la publicación de las presentes bases en el Boletín Oficial de la Provincia de Cáceres.",
-   "page": 5,
-   "hasta": "2026-11-13"
-  },
   "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5201": {
    "days": 45,
    "kind": "naturales",
@@ -95,7 +88,6 @@
  ],
  "tries": {},
  "sedes": {
-  "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5101": "https://valdecanasdetajo.sedelectronica.es/",
   "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5182": "https://aytonavalmoral.sedelectronica.es/",
   "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5184": "https://aytonavalmoral.sedelectronica.es/",
   "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5185": "https://aytonavalmoral.sedelectronica.es/",
@@ -114,10 +106,6 @@
   "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5564": "https://miajadas.sedelectronica.es/"
  },
  "sedeRaw": {
-  "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5101": [
-   "https://valdecanasdetajo.sedelectronica.es/",
-   "https://sede.inap.gob.es/"
-  ],
   "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5182": [
    "https://aytonavalmoral.sedelectronica.es/"
   ],

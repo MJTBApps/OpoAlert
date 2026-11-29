@@ -1,25 +1,7 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-11-28T22:29:49+00:00",
+ "updatedUTC": "2026-11-29T15:35:13+00:00",
  "items": {
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13435&lang=es": {
-   "days": 10,
-   "kind": "hábiles",
-   "text": "Las personas interesadas dispondrán de un plazo de presentación de diez días hábiles, contados a partir del siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial del Estado.",
-   "page": 5
-  },
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13115&lang=es": {
-   "days": 10,
-   "kind": "hábiles",
-   "text": "Tercero.- Establecer que el plazo para la presentación de instancias será de 10 días hábiles contados a partir del siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial del Estado (BOE).",
-   "page": 1
-  },
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13108&lang=es": {
-   "days": 20,
-   "kind": "hábiles",
-   "text": "El plazo de presentación de solicitudes para participar en el proceso selectivo será de 20 días hábiles, contados a partir del día siguiente al de la publicación del anuncio de la convocatoria en el Boletín Oficial del Estado.",
-   "page": 1
-  },
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13142&lang=es": {
    "days": 10,
    "kind": "hábiles",
@@ -363,12 +345,10 @@
  ],
  "tries": {},
  "sedes": {
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13115&lang=es": "https://manises.sedipualba.es/",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13142&lang=es": "https://utiel.sedelectronica.es/",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13254&lang=es": "https://beniparrell.sedelectronica.es/",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13324&lang=es": "https://massalfassar.sedelectronica.es/",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13432&lang=es": "https://lolleria.convoca.online/",
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13435&lang=es": "https://www.dival.es/",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13494&lang=es": "https://oliva.sedelectronica.es/",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13554&lang=es": "https://manra.sede.dival.es/",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13555&lang=es": "https://lolleria.convoca.online/",
@@ -408,10 +388,6 @@
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14562&lang=es": "https://www.sede.dival.es/"
  },
  "sedeRaw": {
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13115&lang=es": [
-   "https://manises.sedipualba.es/",
-   "https://bop.dival.es/"
-  ],
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13142&lang=es": [
    "https://utiel.sedelectronica.es/"
   ],
@@ -423,9 +399,6 @@
   ],
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13432&lang=es": [
    "https://lolleria.convoca.online/"
-  ],
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13435&lang=es": [
-   "https://www.dival.es/"
   ],
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13494&lang=es": [
    "https://oliva.sedelectronica.es/"
@@ -549,7 +522,6 @@
   ]
  },
  "sinSede": [
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13108&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13135&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13136&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13214&lang=es",
