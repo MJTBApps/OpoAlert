@@ -109,7 +109,9 @@ def audit(today=None):
     # Zamora publishes primarily Mondays, Wednesdays and Fridays.
     # The first 15 result entries cover the complete recent 30-day window.
     current=listing(get(SOURCE),start,end)
-    if len(current)<12:invalid("Zamora: faltan días de publicación de las últimas cuatro semanas")
+    # Lunes, miércoles y viernes: unas 13 ediciones en 30 días, pero los festivos
+    # (2/11/2026: 11) las reducen. Los huecos los detecta la numeración consecutiva.
+    if len(current)<10:invalid("Zamora: faltan días de publicación de las últimas cuatro semanas")
     if (end-current[0][0]).days>4 or (current[-1][0]-start).days>4:
         invalid("Zamora: no se cubren los límites del periodo")
     # La lista va de la más reciente a la más antigua.
