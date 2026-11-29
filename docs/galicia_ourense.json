@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Ourense",
   "source": "https://bop.depourense.es/portalapi/api/boletin/getFecha",
-  "lastCheckedUTC": "2026-11-28T22:17:56.120866+00:00",
+  "lastCheckedUTC": "2026-11-29T14:31:05.343186+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
     "bulletin": "228",
-    "pagesVisited": 20,
-    "announcementsRead": 236,
-    "opportunities": 11
+    "pagesVisited": 19,
+    "announcementsRead": 224,
+    "opportunities": 10
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-10-30",
-    "rangeEnd": "2026-11-28",
+    "rangeStart": "2026-10-31",
+    "rangeEnd": "2026-11-29",
     "bulletins": [
-      "209",
       "210",
       "211",
       "212",
@@ -38,7 +37,6 @@
       "228"
     ],
     "publicationDates": [
-      "2026-10-30",
       "2026-11-02",
       "2026-11-03",
       "2026-11-04",
@@ -69,11 +67,12 @@
       "2026-11-15",
       "2026-11-21",
       "2026-11-22",
-      "2026-11-28"
+      "2026-11-28",
+      "2026-11-29"
     ],
-    "issuesRead": 20,
-    "announcementsRead": 236,
-    "opportunities": 11
+    "issuesRead": 19,
+    "announcementsRead": 224,
+    "opportunities": 10
   },
   "notices": [
     {
@@ -175,16 +174,6 @@
       "bulletin": "210",
       "type": "Bolsa de trabajo",
       "url": "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353118/idioma/gl"
-    },
-    {
-      "id": "OU-2026-352942",
-      "province": "Ourense",
-      "title": "ANUNCIO BOLSA DE EMPLEO DE AUXILIAR A DOMICILIO",
-      "entity": "CONCELLO DE RIBADAVIA",
-      "date": "30/10/2026",
-      "bulletin": "209",
-      "type": "Bolsa de trabajo",
-      "url": "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/352942/idioma/gl"
     }
   ]
 }

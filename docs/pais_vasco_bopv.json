@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "País Vasco (BOPV)",
   "source": "https://api.euskadi.eus/bopv/administrative-acts",
-  "lastCheckedUTC": "2026-11-28T22:18:50.714957+00:00",
+  "lastCheckedUTC": "2026-11-29T14:31:53.654069+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
     "bulletin": "228",
-    "pagesVisited": 21,
-    "announcementsRead": 287,
-    "opportunities": 37
+    "pagesVisited": 20,
+    "announcementsRead": 270,
+    "opportunities": 22
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-10-30",
-    "rangeEnd": "2026-11-28",
+    "rangeStart": "2026-10-31",
+    "rangeEnd": "2026-11-29",
     "bulletins": [
-      "208",
       "209",
       "210",
       "211",
@@ -39,7 +38,6 @@
       "228"
     ],
     "publicationDates": [
-      "2026-10-30",
       "2026-11-02",
       "2026-11-03",
       "2026-11-04",
@@ -70,11 +68,12 @@
       "2026-11-15",
       "2026-11-21",
       "2026-11-22",
-      "2026-11-28"
+      "2026-11-28",
+      "2026-11-29"
     ],
-    "issuesRead": 21,
-    "announcementsRead": 287,
-    "opportunities": 37
+    "issuesRead": 20,
+    "announcementsRead": 270,
+    "opportunities": 22
   },
   "notices": [
     {
@@ -296,156 +295,6 @@
       "bulletin": "209",
       "type": "Plaza / oposición",
       "url": "https://www.euskadi.eus/bopv2/datos/2026/11/2604604a.pdf"
-    },
-    {
-      "id": "PV-2026-4586",
-      "province": "País Vasco (BOPV)",
-      "title": "RESOLUCIÓN 1688/2026, de 1 de octubre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se aprueban las bases específicas que han de regir el proceso selectivo para la adquisición del vínculo estatutario fijo en la categoría de farmacéutico/a (puesto funcional de facultativo/a especialista técnico/a farmacia hospitalaria) del grupo profesional de facultativos/as médicos/as y técnicos/as con destino en las organizaciones de servicios sanitarios de Osakidetza-Servicio vasco de salud.",
-      "entity": "Osakidetza-Servicio vasco de salud",
-      "date": "30/10/2026",
-      "bulletin": "208",
-      "type": "Plaza / oposición",
-      "url": "https://www.euskadi.eus/bopv2/datos/2026/10/2604586a.pdf"
-    },
-    {
-      "id": "PV-2026-4585",
-      "province": "País Vasco (BOPV)",
-      "title": "RESOLUCIÓN 1687/2026, de 1 de octubre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se aprueban las bases específicas que han de regir el proceso selectivo para la adquisición del vínculo estatutario fijo en la categoría de radiofísico/a hospitalario/a (puesto funcional de facultativo/a especialista médico/a-técnico/a radiofísica hospitalaria) del grupo profesional de facultativos/as médicos/as y técnicos/as con destino en las organizaciones de servicios sanitarios de Osakidetza-Servicio vasco de salud.",
-      "entity": "Osakidetza-Servicio vasco de salud",
-      "date": "30/10/2026",
-      "bulletin": "208",
-      "type": "Plaza / oposición",
-      "url": "https://www.euskadi.eus/bopv2/datos/2026/10/2604585a.pdf"
-    },
-    {
-      "id": "PV-2026-4584",
-      "province": "País Vasco (BOPV)",
-      "title": "RESOLUCIÓN 1686/2026, de 1 de octubre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se aprueban las bases específicas que han de regir el proceso selectivo para la adquisición del vínculo estatutario fijo en la categoría de microbiólogo/a-parasitólogo/a (puesto funcional de facultativo/a especialista médico/a-técnico/a microbiología y parasitología) del grupo profesional de facultativos/as médicos/as y técnicos/as con destino en las organizaciones de servicios sanitarios de Osakidetza-Servicio vasco de salud.",
-      "entity": "Osakidetza-Servicio vasco de salud",
-      "date": "30/10/2026",
-      "bulletin": "208",
-      "type": "Plaza / oposición",
-      "url": "https://www.euskadi.eus/bopv2/datos/2026/10/2604584a.pdf"
-    },
-    {
-      "id": "PV-2026-4583",
-      "province": "País Vasco (BOPV)",
-      "title": "RESOLUCIÓN 1685/2026, de 1 de octubre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se aprueban las bases específicas que han de regir el proceso selectivo para la adquisición del vínculo estatutario fijo en la categoría de inmunólogo/a (puesto funcional de facultativo/a especialista médico/a - técnico/a inmunología) del grupo profesional de facultativos/as médicos/as y técnicos/as con destino en las organizaciones de servicios sanitarios de Osakidetza-Servicio vasco de salud.",
-      "entity": "Osakidetza-Servicio vasco de salud",
-      "date": "30/10/2026",
-      "bulletin": "208",
-      "type": "Plaza / oposición",
-      "url": "https://www.euskadi.eus/bopv2/datos/2026/10/2604583a.pdf"
-    },
-    {
-      "id": "PV-2026-4582",
-      "province": "País Vasco (BOPV)",
-      "title": "RESOLUCIÓN 1684/2026, de 1 de octubre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se aprueban las bases específicas que han de regir el proceso selectivo para la adquisición del vínculo estatutario fijo en la categoría de médico/a (puesto funcional de facultativo/a especialista médico/a urgencias hospitalarias) del grupo profesional de facultativos/as médicos/as y técnicos/as con destino en las organizaciones de servicios sanitarios de Osakidetza-Servicio vasco de salud.",
-      "entity": "Osakidetza-Servicio vasco de salud",
-      "date": "30/10/2026",
-      "bulletin": "208",
-      "type": "Plaza / oposición",
-      "url": "https://www.euskadi.eus/bopv2/datos/2026/10/2604582a.pdf"
-    },
-    {
-      "id": "PV-2026-4581",
-      "province": "País Vasco (BOPV)",
-      "title": "RESOLUCIÓN 1683/2026, de 1 de octubre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se aprueban las bases específicas que han de regir el proceso selectivo para la adquisición del vínculo estatutario fijo en la categoría de médico/a (puesto funcional de facultativo/a especialista médico/a pediatra-EAP) del grupo profesional de facultativos/as médicos/as y técnicos/as con destino en las organizaciones de servicios sanitarios de Osakidetza-Servicio vasco de salud.",
-      "entity": "Osakidetza-Servicio vasco de salud",
-      "date": "30/10/2026",
-      "bulletin": "208",
-      "type": "Plaza / oposición",
-      "url": "https://www.euskadi.eus/bopv2/datos/2026/10/2604581a.pdf"
-    },
-    {
-      "id": "PV-2026-4580",
-      "province": "País Vasco (BOPV)",
-      "title": "RESOLUCIÓN 1682/2026, de 1 de octubre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se aprueban las bases específicas que han de regir el proceso selectivo para la adquisición del vínculo estatutario fijo en la categoría de médico/a (puesto funcional de facultativo/a especialista médico/a medicina del trabajo) del grupo profesional de facultativos/as médicos/as y técnicos/as con destino en las organizaciones de servicios sanitarios de Osakidetza-Servicio vasco de salud.",
-      "entity": "Osakidetza-Servicio vasco de salud",
-      "date": "30/10/2026",
-      "bulletin": "208",
-      "type": "Plaza / oposición",
-      "url": "https://www.euskadi.eus/bopv2/datos/2026/10/2604580a.pdf"
-    },
-    {
-      "id": "PV-2026-4579",
-      "province": "País Vasco (BOPV)",
-      "title": "RESOLUCIÓN 1681/2026, de 1 de octubre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se aprueban las bases específicas que han de regir el proceso selectivo para la adquisición del vínculo estatutario fijo en la categoría de médico/a (puesto funcional de facultativo/a especialista médico/a hospitalización a domicilio) del grupo profesional de facultativos/as médicos/as y técnicos/as con destino en las organizaciones de servicios sanitarios de Osakidetza-Servicio vasco de salud.",
-      "entity": "Osakidetza-Servicio vasco de salud",
-      "date": "30/10/2026",
-      "bulletin": "208",
-      "type": "Plaza / oposición",
-      "url": "https://www.euskadi.eus/bopv2/datos/2026/10/2604579a.pdf"
-    },
-    {
-      "id": "PV-2026-4578",
-      "province": "País Vasco (BOPV)",
-      "title": "RESOLUCIÓN 1680/2026, de 1 de octubre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se aprueban las bases específicas que han de regir el proceso selectivo para la adquisición del vínculo estatutario fijo en la categoría de médico/a (puesto funcional de facultativo/a especialista médico/a enfermedades infecciosas) del grupo profesional de facultativos/as médicos/as y técnicos/as con destino en las organizaciones de servicios sanitarios de Osakidetza-Servicio vasco de salud.",
-      "entity": "Osakidetza-Servicio vasco de salud",
-      "date": "30/10/2026",
-      "bulletin": "208",
-      "type": "Plaza / oposición",
-      "url": "https://www.euskadi.eus/bopv2/datos/2026/10/2604578a.pdf"
-    },
-    {
-      "id": "PV-2026-4577",
-      "province": "País Vasco (BOPV)",
-      "title": "RESOLUCIÓN 1679/2026, de 1 de octubre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se aprueban las bases específicas que han de regir el proceso selectivo para la adquisición del vínculo estatutario fijo en la categoría de médico/a (puesto funcional de facultativo/a especialista médico/a de familia-EAP) del grupo profesional de facultativos/as médicos/as y técnicos/as con destino en las organizaciones de servicios sanitarios de Osakidetza-Servicio vasco de salud.",
-      "entity": "Osakidetza-Servicio vasco de salud",
-      "date": "30/10/2026",
-      "bulletin": "208",
-      "type": "Plaza / oposición",
-      "url": "https://www.euskadi.eus/bopv2/datos/2026/10/2604577a.pdf"
-    },
-    {
-      "id": "PV-2026-4576",
-      "province": "País Vasco (BOPV)",
-      "title": "RESOLUCIÓN 1678/2026, de 1 de octubre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se aprueban las bases específicas que han de regir el proceso selectivo para la adquisición del vínculo estatutario fijo en la categoría de médico/a (puesto funcional de facultativo/a especialista médico/a cuidados paliativos) del grupo profesional de facultativos/as médicos/as y técnicos/as con destino en las organizaciones de servicios sanitarios de Osakidetza-Servicio vasco de salud.",
-      "entity": "Osakidetza-Servicio vasco de salud",
-      "date": "30/10/2026",
-      "bulletin": "208",
-      "type": "Plaza / oposición",
-      "url": "https://www.euskadi.eus/bopv2/datos/2026/10/2604576a.pdf"
-    },
-    {
-      "id": "PV-2026-4575",
-      "province": "País Vasco (BOPV)",
-      "title": "RESOLUCIÓN 1677/2026, de 1 de octubre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se aprueban las bases específicas que han de regir los procesos selectivos para la adquisición del vínculo estatutario fijo en la categoría de médico/a (varios puestos funcionales) del grupo profesional de facultativos/as médicos/as y técnicos/as con destino en las organizaciones de servicios sanitarios de Osakidetza-Servicio vasco de salud.",
-      "entity": "Osakidetza-Servicio vasco de salud",
-      "date": "30/10/2026",
-      "bulletin": "208",
-      "type": "Plaza / oposición",
-      "url": "https://www.euskadi.eus/bopv2/datos/2026/10/2604575a.pdf"
-    },
-    {
-      "id": "PV-2026-4574",
-      "province": "País Vasco (BOPV)",
-      "title": "ORDEN de 28 de septiembre de 2026, de la consejera de Justicia y Derechos Humanos, por la que se convoca concurso específico en razón de puesto y/o idioma, para la cobertura de los puestos singularizados de los Cuerpos de Gestión Procesal y Administrativa, Tramitación Procesal y Administrativa y Auxilio Judicial de los partidos judiciales de Amurrio, Azpeitia, Balmaseda, Bergara, Durango, Gernika-Lumo, Getxo, Irun, Tolosa, Eibar y Barakaldo, así como del Instituto Vasco de Medicina Legal, de Secretaría de Gobierno y de Oficina Fiscal de Vitoria-Gasteiz y Donostia / San Sebastián, y Juzgados de Paz del partido judicial de Bilbao.",
-      "entity": "Justicia y Derechos Humanos",
-      "date": "30/10/2026",
-      "bulletin": "208",
-      "type": "Plaza / oposición",
-      "url": "https://www.euskadi.eus/bopv2/datos/2026/10/2604574a.pdf"
-    },
-    {
-      "id": "PV-2026-4573",
-      "province": "País Vasco (BOPV)",
-      "title": "RESOLUCIÓN de 27 de octubre de 2026, de la directora del Instituto Vasco de Administración Pública, por la que se modifica la Resolución de 24 de agosto de 2026, en relación con la fecha y hora de realización de la prueba del proceso selectivo de acceso al puesto de médico/médica de Alto Rendimiento reservado a personal laboral del Convenio Colectivos laborales al servicio de la Administración de la Comunidad Autónoma de Euskadi.",
-      "entity": "IVAP",
-      "date": "30/10/2026",
-      "bulletin": "208",
-      "type": "Plaza / oposición",
-      "url": "https://www.euskadi.eus/bopv2/datos/2026/10/2604573a.pdf"
-    },
-    {
-      "id": "PV-2026-4572",
-      "province": "País Vasco (BOPV)",
-      "title": "ORDEN de 20 de octubre de 2026, de la consejera de Gobernanza, Administración Digital y Autogobierno, por la que se nombran los miembros del tribunal del proceso selectivo de la Escala de Ayudantes en Ejecución Penal de la Administración penitenciaria de la Comunidad Autónoma de Euskadi.",
-      "entity": "Gobernanza, Administración Digital y Autogobierno",
-      "date": "30/10/2026",
-      "bulletin": "208",
-      "type": "Plaza / oposición",
-      "url": "https://www.euskadi.eus/bopv2/datos/2026/10/2604572a.pdf"
     }
   ]
 }

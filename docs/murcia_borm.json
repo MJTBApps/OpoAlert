@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Región de Murcia (BORM)",
   "source": "https://transparencia.carm.es/rest-services/services/restFile/BORMIndice.json",
-  "lastCheckedUTC": "2026-11-28T22:18:48.102258+00:00",
+  "lastCheckedUTC": "2026-11-29T14:35:28.540288+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
     "bulletin": "276",
-    "pagesVisited": 28,
-    "announcementsRead": 610,
-    "opportunities": 66
+    "pagesVisited": 27,
+    "announcementsRead": 595,
+    "opportunities": 65
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-10-30",
-    "rangeEnd": "2026-11-28",
+    "rangeStart": "2026-10-31",
+    "rangeEnd": "2026-11-29",
     "bulletins": [
-      "251",
       "252",
       "253",
       "254",
@@ -46,7 +45,6 @@
       "276"
     ],
     "publicationDates": [
-      "2026-10-30",
       "2026-10-31",
       "2026-11-02",
       "2026-11-03",
@@ -79,11 +77,12 @@
       "2026-11-01",
       "2026-11-08",
       "2026-11-15",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
     ],
-    "issuesRead": 28,
-    "announcementsRead": 610,
-    "opportunities": 66
+    "issuesRead": 27,
+    "announcementsRead": 595,
+    "opportunities": 65
   },
   "notices": [
     {
@@ -735,16 +734,6 @@
       "bulletin": "253",
       "type": "Plaza / oposición",
       "url": "https://www.borm.es/services/anuncio/846015/pdf"
-    },
-    {
-      "id": "MU-2026-5304",
-      "province": "Región de Murcia (BORM)",
-      "title": "Resolución de ampliación del plazo de presentación de solicitudes de la convocatoria de ayudas para Programas de Integración Sociolaboral (APIS) para el año 2026.",
-      "entity": "Consejería de Política Social, Familias e Igualdad - Instituto Murciano de Acción Social",
-      "date": "30/10/2026",
-      "bulletin": "251",
-      "type": "Plaza / oposición",
-      "url": "https://www.borm.es/services/anuncio/845986/pdf"
     }
   ]
 }
