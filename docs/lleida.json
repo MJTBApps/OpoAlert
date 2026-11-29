@@ -2,22 +2,21 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Lleida",
-  "lastCheckedUTC": "2026-11-28T22:17:33.610816+00:00",
+  "lastCheckedUTC": "2026-11-29T14:36:52.749021+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 53,
-    "opportunities": 53,
+    "announcementsRead": 52,
+    "opportunities": 52,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-10-30",
-    "rangeEnd": "2026-11-28",
+    "rangeStart": "2026-10-31",
+    "rangeEnd": "2026-11-29",
     "publicationDates": [
-      "2026-10-30",
       "2026-11-02",
       "2026-11-03",
       "2026-11-05",
@@ -48,12 +47,13 @@
       "2026-11-21",
       "2026-11-22",
       "2026-11-25",
-      "2026-11-28"
+      "2026-11-28",
+      "2026-11-29"
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 53,
-    "opportunities": 53
+    "announcementsRead": 52,
+    "opportunities": 52
   },
   "notices": [
     {
@@ -575,16 +575,6 @@
       "province": "Lleida",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22382021"
-    },
-    {
-      "id": "CIDO7-22199121",
-      "title": "1 plaça d'Agutzil-peó de serveis generals i neteja viària",
-      "entity": "Ajuntament de Sant Esteve de la Sarga",
-      "date": "30/10/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22199121"
     }
   ]
 }

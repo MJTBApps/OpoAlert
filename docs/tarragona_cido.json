@@ -2,22 +2,21 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Tarragona",
-  "lastCheckedUTC": "2026-11-28T22:17:33.610816+00:00",
+  "lastCheckedUTC": "2026-11-29T14:36:52.749021+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 98,
-    "opportunities": 98,
+    "announcementsRead": 93,
+    "opportunities": 93,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-10-30",
-    "rangeEnd": "2026-11-28",
+    "rangeStart": "2026-10-31",
+    "rangeEnd": "2026-11-29",
     "publicationDates": [
-      "2026-10-30",
       "2026-11-03",
       "2026-11-04",
       "2026-11-05",
@@ -48,12 +47,13 @@
       "2026-11-15",
       "2026-11-21",
       "2026-11-22",
-      "2026-11-28"
+      "2026-11-28",
+      "2026-11-29"
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 98,
-    "opportunities": 98
+    "announcementsRead": 93,
+    "opportunities": 93
   },
   "notices": [
     {
@@ -985,56 +985,6 @@
       "province": "Tarragona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/21078364"
-    },
-    {
-      "id": "CIDO8-22410522",
-      "title": "Borsa de treball de places de Coordinador del Pla Educatiu d'Entorn",
-      "entity": "Ajuntament de Tortosa",
-      "date": "30/10/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22410522"
-    },
-    {
-      "id": "CIDO8-20654971",
-      "title": "1 plaça d'Operari de serveis varis - Peó de brigada",
-      "entity": "Ajuntament d'Altafulla",
-      "date": "30/10/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/20654971"
-    },
-    {
-      "id": "CIDO8-19800340",
-      "title": "1 plaça d'Oficial 1a paleta",
-      "entity": "Ajuntament del Morell",
-      "date": "30/10/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/19800340"
-    },
-    {
-      "id": "CIDO8-18155706",
-      "title": "1 plaça d'Oficial 1a electricista",
-      "entity": "Ajuntament del Morell",
-      "date": "30/10/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/18155706"
-    },
-    {
-      "id": "CIDO8-17988011",
-      "title": "Borsa de treball de places de Tècnic superior professor, especialitat contrabaix a l'Escola Municipal de Música Pau Casals",
-      "entity": "Ajuntament del Vendrell",
-      "date": "30/10/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/17988011"
     }
   ]
 }

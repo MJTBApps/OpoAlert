@@ -2,22 +2,21 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Barcelona",
-  "lastCheckedUTC": "2026-11-28T22:17:33.610816+00:00",
+  "lastCheckedUTC": "2026-11-29T14:36:52.749021+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 310,
-    "opportunities": 310,
+    "announcementsRead": 303,
+    "opportunities": 303,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-10-30",
-    "rangeEnd": "2026-11-28",
+    "rangeStart": "2026-10-31",
+    "rangeEnd": "2026-11-29",
     "publicationDates": [
-      "2026-10-30",
       "2026-10-31",
       "2026-11-02",
       "2026-11-03",
@@ -48,12 +47,13 @@
       "2026-11-08",
       "2026-11-15",
       "2026-11-22",
-      "2026-11-28"
+      "2026-11-28",
+      "2026-11-29"
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 310,
-    "opportunities": 310
+    "announcementsRead": 303,
+    "opportunities": 303
   },
   "notices": [
     {
@@ -3085,76 +3085,6 @@
       "province": "Barcelona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/16484959"
-    },
-    {
-      "id": "CIDO5-22410103",
-      "title": "Borsa de treball de places de Dinamitzador d'activitat física i esport",
-      "entity": "Ajuntament de Vic",
-      "date": "30/10/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22410103"
-    },
-    {
-      "id": "CIDO5-22409904",
-      "title": "1 plaça d'Operari de brigada. Pla Local d'Ocupació 2026",
-      "entity": "Ajuntament de Sant Martí de Tous",
-      "date": "30/10/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22409904"
-    },
-    {
-      "id": "CIDO5-22409836",
-      "title": "Borsa de treball de places de Mestre d'escola bressol",
-      "entity": "Ajuntament de Sant Cugat del Vallès - Organisme Autònom Municipal d'Educació (OAME)",
-      "date": "30/10/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22409836"
-    },
-    {
-      "id": "CIDO5-22387459",
-      "title": "1 plaça de Director",
-      "entity": "Ajuntament de Badalona - Museu de Badalona",
-      "date": "30/10/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22387459"
-    },
-    {
-      "id": "CIDO5-22380417",
-      "title": "1 plaça d'Educador social",
-      "entity": "Ajuntament de Sant Fost de Campsentelles",
-      "date": "30/10/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22380417"
-    },
-    {
-      "id": "CIDO5-22346721",
-      "title": "1 plaça de Tècnic superior de Gestió - Departament Sistemes d'informació",
-      "entity": "Ajuntament de Viladecans",
-      "date": "30/10/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22346721"
-    },
-    {
-      "id": "CIDO5-22327578",
-      "title": "1 plaça de Tècnic d'administració general (TAG)",
-      "entity": "Ajuntament de Montgat",
-      "date": "30/10/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22327578"
     }
   ]
 }
