@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "province": "Salamanca",
   "source": "https://www.lasalina.es/documentacion/bop/",
-  "lastCheckedUTC": "2026-11-29T22:20:26.675697+00:00",
+  "lastCheckedUTC": "2026-11-30T17:21:28.161544+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "230",
-    "pagesVisited": 19,
-    "announcementsRead": 317,
-    "opportunities": 7
+    "bulletin": "231",
+    "pagesVisited": 20,
+    "announcementsRead": 335,
+    "opportunities": 10
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-10-31",
-    "rangeEnd": "2026-11-29",
+    "rangeStart": "2026-11-01",
+    "rangeEnd": "2026-11-30",
     "bulletins": [
       "212",
       "213",
@@ -34,7 +34,8 @@
       "227",
       "228",
       "229",
-      "230"
+      "230",
+      "231"
     ],
     "publicationDates": [
       "2026-11-03",
@@ -55,10 +56,10 @@
       "2026-11-24",
       "2026-11-25",
       "2026-11-26",
-      "2026-11-27"
+      "2026-11-27",
+      "2026-11-30"
     ],
     "nonPublicationDates": [
-      "2026-10-31",
       "2026-11-01",
       "2026-11-02",
       "2026-11-07",
@@ -70,9 +71,9 @@
       "2026-11-28",
       "2026-11-29"
     ],
-    "issuesRead": 19,
-    "announcementsRead": 317,
-    "opportunities": 7,
+    "issuesRead": 20,
+    "announcementsRead": 335,
+    "opportunities": 10,
     "summaryPDFs": [
       "https://www.lasalina.es/documentacion/bop/2026/20261103/BOP-SA-20261103-000.pdf",
       "https://www.lasalina.es/documentacion/bop/2026/20261104/BOP-SA-20261104-000.pdf",
@@ -92,7 +93,8 @@
       "https://www.lasalina.es/documentacion/bop/2026/20261124/BOP-SA-20261124-000.pdf",
       "https://www.lasalina.es/documentacion/bop/2026/20261125/BOP-SA-20261125-000.pdf",
       "https://www.lasalina.es/documentacion/bop/2026/20261126/BOP-SA-20261126-000.pdf",
-      "https://www.lasalina.es/documentacion/bop/2026/20261127/BOP-SA-20261127-000.pdf"
+      "https://www.lasalina.es/documentacion/bop/2026/20261127/BOP-SA-20261127-000.pdf",
+      "https://www.lasalina.es/documentacion/bop/2026/20261130/BOP-SA-20261130-000.pdf"
     ],
     "CVECounts": [
       14,
@@ -113,11 +115,42 @@
       21,
       17,
       22,
-      17
+      17,
+      18
     ],
-    "originalPDFsChecked": 317
+    "originalPDFsChecked": 335
   },
   "notices": [
+    {
+      "id": "SA-20261130-016",
+      "province": "Salamanca",
+      "title": "Edicto. Convocatoria de concurso específi co de méritos para la provisión de puestos de trabajo vacantes en el Organismo Autónomo de Recaudación y Gestión Tributaria (REGTSA)",
+      "entity": "Ayuntamiento de Organismo Autónomo Recaudación y Gestión Tributaria. REGTSA",
+      "date": "30/11/2026",
+      "bulletin": "231",
+      "type": "Plaza / oposición",
+      "url": "https://www.lasalina.es/documentacion/bop/2026/20261130/BOP-SA-20261130-016.pdf"
+    },
+    {
+      "id": "SA-20261130-004",
+      "province": "Salamanca",
+      "title": "Anuncio. Convocatoria y bases para la cobertura en propiedad, mediante concurso-oposición restringido de treinta y cuatro plazas de Administrativo/a por el turno de promoción interna para el Personal Funcionario del Ayuntamiento de Salamanca",
+      "entity": "Ayuntamiento de ÁREA DE RÉGIMEN INTERIOR. DEPARTAMENTO DE RECURSOS HUMANOS",
+      "date": "30/11/2026",
+      "bulletin": "231",
+      "type": "Plaza / oposición",
+      "url": "https://www.lasalina.es/documentacion/bop/2026/20261130/BOP-SA-20261130-004.pdf"
+    },
+    {
+      "id": "SA-20261130-003",
+      "province": "Salamanca",
+      "title": "Anuncio. Convocatoria y bases para la cobertura en propiedad, mediante concurso-oposición restringido de veinte plazas de Ofi cial por el turno de promoción interna para el Personal Funcionario del Ayuntamiento de Salamanca",
+      "entity": "Ayuntamiento de ÁREA DE RÉGIMEN INTERIOR. DEPARTAMENTO DE RECURSOS HUMANOS",
+      "date": "30/11/2026",
+      "bulletin": "231",
+      "type": "Plaza / oposición",
+      "url": "https://www.lasalina.es/documentacion/bop/2026/20261130/BOP-SA-20261130-003.pdf"
+    },
     {
       "id": "SA-20261123-009",
       "province": "Salamanca",

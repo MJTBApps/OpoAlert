@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "province": "Ourense",
   "source": "https://bop.depourense.es/portalapi/api/boletin/getFecha",
-  "lastCheckedUTC": "2026-11-29T22:18:30.146679+00:00",
+  "lastCheckedUTC": "2026-11-30T17:19:15.664576+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "228",
-    "pagesVisited": 19,
-    "announcementsRead": 224,
-    "opportunities": 10
+    "bulletin": "229",
+    "pagesVisited": 20,
+    "announcementsRead": 238,
+    "opportunities": 11
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-10-31",
-    "rangeEnd": "2026-11-29",
+    "rangeStart": "2026-11-01",
+    "rangeEnd": "2026-11-30",
     "bulletins": [
       "210",
       "211",
@@ -34,7 +34,8 @@
       "225",
       "226",
       "227",
-      "228"
+      "228",
+      "229"
     ],
     "publicationDates": [
       "2026-11-02",
@@ -55,10 +56,10 @@
       "2026-11-24",
       "2026-11-25",
       "2026-11-26",
-      "2026-11-27"
+      "2026-11-27",
+      "2026-11-30"
     ],
     "nonPublicationDates": [
-      "2026-10-31",
       "2026-11-01",
       "2026-11-07",
       "2026-11-08",
@@ -70,11 +71,21 @@
       "2026-11-28",
       "2026-11-29"
     ],
-    "issuesRead": 19,
-    "announcementsRead": 224,
-    "opportunities": 10
+    "issuesRead": 20,
+    "announcementsRead": 238,
+    "opportunities": 11
   },
   "notices": [
+    {
+      "id": "OU-2026-353444",
+      "province": "Ourense",
+      "title": "Acuerdo de la Comisión Ejecutiva por lo que se aprueba la Oferta de Empleo Público correspondiente al ejercicio 2026 en el Consorcio de Aguas de Valdeorras. EXP: 2026/5793X",
+      "entity": "CONSORCIO DE AUGAS DE VALDEORRAS",
+      "date": "30/11/2026",
+      "bulletin": "229",
+      "type": "Plaza / oposición",
+      "url": "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353444/idioma/gl"
+    },
     {
       "id": "OU-2026-353491",
       "province": "Ourense",
