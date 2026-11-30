@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "province": "Asturias (BOPA)",
   "source": "https://miprincipado.asturias.es/ast/bopa-sumario",
-  "lastCheckedUTC": "2026-11-29T22:18:08.234903+00:00",
+  "lastCheckedUTC": "2026-11-30T17:30:41.706774+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "230",
-    "pagesVisited": 19,
-    "announcementsRead": 862,
-    "opportunities": 60
+    "bulletin": "231S2",
+    "pagesVisited": 22,
+    "announcementsRead": 920,
+    "opportunities": 64
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-10-31",
-    "rangeEnd": "2026-11-29",
+    "rangeStart": "2026-11-01",
+    "rangeEnd": "2026-11-30",
     "bulletins": [
       "212",
       "213",
@@ -34,7 +34,10 @@
       "227",
       "228",
       "229",
-      "230"
+      "230",
+      "231",
+      "231S1",
+      "231S2"
     ],
     "publicationDates": [
       "2026-11-03",
@@ -55,10 +58,12 @@
       "2026-11-24",
       "2026-11-25",
       "2026-11-26",
-      "2026-11-27"
+      "2026-11-27",
+      "2026-11-30",
+      "2026-11-30",
+      "2026-11-30"
     ],
     "nonPublicationDates": [
-      "2026-10-31",
       "2026-11-01",
       "2026-11-02",
       "2026-11-07",
@@ -70,11 +75,51 @@
       "2026-11-28",
       "2026-11-29"
     ],
-    "issuesRead": 19,
-    "announcementsRead": 862,
-    "opportunities": 60
+    "issuesRead": 22,
+    "announcementsRead": 920,
+    "opportunities": 64
   },
   "notices": [
+    {
+      "id": "AS-2026-09761",
+      "province": "Asturias (BOPA)",
+      "title": "Resolución de 20 de noviembre de 2026, de la Dirección Gerencia del Servicio de Salud del Principado de Asturias, por la que se declara la tramitación de urgencia de los procesos selectivos para el acceso a plazas de personal estatutario fijo de las Categorías de Matrón/a (Enfermera/o Obstetricoginecológica/o), Fisioterapeuta y Telefonista del SESPA derivados de la oferta de empleo público de 2023.",
+      "entity": "Servicio de Salud del Principado de Asturias (SESPA)",
+      "date": "30/11/2026",
+      "bulletin": "231",
+      "type": "Plaza / oposición",
+      "url": "https://www.asturias.es/bopa/2026/11/30/2026-09761.pdf"
+    },
+    {
+      "id": "AS-2026-09730",
+      "province": "Asturias (BOPA)",
+      "title": "Convocatoria de proceso selectivo para la cobertura de una plaza de Técnico/a de Gestión mediante procedimiento restringido a personal del sector público estatal, autonómico o local.",
+      "entity": "Fundación Centro Cultural Internacional Oscar Niemeyer Principado de Asturias",
+      "date": "30/11/2026",
+      "bulletin": "231",
+      "type": "Plaza / oposición",
+      "url": "https://www.asturias.es/bopa/2026/11/30/2026-09730.pdf"
+    },
+    {
+      "id": "AS-2026-09705",
+      "province": "Asturias (BOPA)",
+      "title": "Anuncio. Emplazamiento a posibles interesados/as en el procedimiento abreviado 327/2026 relativo a proceso selectivo para la creación de una bolsa de Agente de Policía Local.",
+      "entity": "Ayuntamiento de Carreño",
+      "date": "30/11/2026",
+      "bulletin": "231",
+      "type": "Bolsa de trabajo",
+      "url": "https://www.asturias.es/bopa/2026/11/30/2026-09705.pdf"
+    },
+    {
+      "id": "AS-2026-09687",
+      "province": "Asturias (BOPA)",
+      "title": "Anuncio. Aprobación de las bases y convocatoria del proceso selectivo para la constitución de una bolsa de empleo temporal, funcionario/a interino/a de limpieza del Ayuntamiento de Caso, Grupo E/AP.",
+      "entity": "Ayuntamiento de Caso",
+      "date": "30/11/2026",
+      "bulletin": "231",
+      "type": "Bolsa de trabajo",
+      "url": "https://www.asturias.es/bopa/2026/11/30/2026-09687.pdf"
+    },
     {
       "id": "AS-2026-09760",
       "province": "Asturias (BOPA)",
