@@ -2,20 +2,20 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Lleida",
-  "lastCheckedUTC": "2026-11-29T22:17:20.136520+00:00",
+  "lastCheckedUTC": "2026-11-30T17:27:35.820031+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 52,
-    "opportunities": 52,
+    "announcementsRead": 49,
+    "opportunities": 49,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-10-31",
-    "rangeEnd": "2026-11-29",
+    "rangeStart": "2026-11-01",
+    "rangeEnd": "2026-11-30",
     "publicationDates": [
       "2026-11-02",
       "2026-11-03",
@@ -24,22 +24,22 @@
       "2026-11-10",
       "2026-11-11",
       "2026-11-12",
-      "2026-11-13",
       "2026-11-16",
       "2026-11-17",
       "2026-11-19",
       "2026-11-23",
       "2026-11-24",
       "2026-11-26",
-      "2026-11-27"
+      "2026-11-27",
+      "2026-11-30"
     ],
     "nonPublicationDates": [
-      "2026-10-31",
       "2026-11-01",
       "2026-11-04",
       "2026-11-06",
       "2026-11-07",
       "2026-11-08",
+      "2026-11-13",
       "2026-11-14",
       "2026-11-15",
       "2026-11-18",
@@ -52,19 +52,29 @@
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 52,
-    "opportunities": 52
+    "announcementsRead": 49,
+    "opportunities": 49
   },
   "notices": [
     {
       "id": "CIDO7-22570697",
       "title": "Borsa de treball de places d'Agutzil",
       "entity": "Ajuntament de Sunyer",
-      "date": "27/11/2026",
+      "date": "30/11/2026",
       "bulletin": "CIDO",
       "province": "Lleida",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22570697"
+    },
+    {
+      "id": "CIDO7-22108435",
+      "title": "1 plaça de Tècnic mitjà subvencions",
+      "entity": "Ajuntament de Balaguer",
+      "date": "30/11/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22108435"
     },
     {
       "id": "CIDO7-17560905",
@@ -345,46 +355,6 @@
       "province": "Lleida",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/19976046"
-    },
-    {
-      "id": "CIDO7-22524709",
-      "title": "1 plaça d'Auxiliar de geriatria",
-      "entity": "Ajuntament de la Juneda -  Patronat Municipal Assistencial de la Residència d'Avis",
-      "date": "13/11/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22524709"
-    },
-    {
-      "id": "CIDO7-22524645",
-      "title": "1 plaça d'Auxiliar d'infermeria",
-      "entity": "Ajuntament de la Juneda -  Patronat Municipal Assistencial de la Residència d'Avis",
-      "date": "13/11/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22524645"
-    },
-    {
-      "id": "CIDO7-22489584",
-      "title": "1 plaça d'Auxiliar administratiu",
-      "entity": "Ajuntament de Balaguer",
-      "date": "13/11/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22489584"
-    },
-    {
-      "id": "CIDO7-22108435",
-      "title": "1 plaça de Tècnic mitjà subvencions",
-      "entity": "Ajuntament de Balaguer",
-      "date": "13/11/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22108435"
     },
     {
       "id": "CIDO7-22199087",

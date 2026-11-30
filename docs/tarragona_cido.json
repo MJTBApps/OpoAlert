@@ -2,20 +2,20 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Tarragona",
-  "lastCheckedUTC": "2026-11-29T22:17:20.136520+00:00",
+  "lastCheckedUTC": "2026-11-30T17:27:35.820031+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 93,
-    "opportunities": 93,
+    "announcementsRead": 96,
+    "opportunities": 96,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-10-31",
-    "rangeEnd": "2026-11-29",
+    "rangeStart": "2026-11-01",
+    "rangeEnd": "2026-11-30",
     "publicationDates": [
       "2026-11-03",
       "2026-11-04",
@@ -34,10 +34,10 @@
       "2026-11-24",
       "2026-11-25",
       "2026-11-26",
-      "2026-11-27"
+      "2026-11-27",
+      "2026-11-30"
     ],
     "nonPublicationDates": [
-      "2026-10-31",
       "2026-11-01",
       "2026-11-02",
       "2026-11-07",
@@ -52,25 +52,35 @@
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 93,
-    "opportunities": 93
+    "announcementsRead": 96,
+    "opportunities": 96
   },
   "notices": [
     {
-      "id": "CIDO8-22570850",
-      "title": "Borsa de treball de places d'Oficial 1a administratiu",
-      "entity": "Ajuntament de Tarragona - Mercats de Tarragona, SA",
-      "date": "27/11/2026",
+      "id": "CIDO8-22582097",
+      "title": "Borsa de treball de places d'Administratiu de gestió",
+      "entity": "Ajuntament de la Sénia",
+      "date": "30/11/2026",
       "bulletin": "CIDO",
       "province": "Tarragona",
       "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22570850"
+      "url": "https://cido.diba.cat/oposicions/22582097"
+    },
+    {
+      "id": "CIDO8-22581985",
+      "title": "1 plaça d'Administratiu de serveis territorials",
+      "entity": "Ajuntament de Roda de Berà",
+      "date": "30/11/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22581985"
     },
     {
       "id": "CIDO8-22570766",
       "title": "1 plaça d'Auxiliar administratiu de gestió",
       "entity": "Ajuntament de Montbrió del Camp",
-      "date": "27/11/2026",
+      "date": "30/11/2026",
       "bulletin": "CIDO",
       "province": "Tarragona",
       "type": "Plaza / oposición",
@@ -80,7 +90,7 @@
       "id": "CIDO8-22570763",
       "title": "2 places de Peó especialista",
       "entity": "Ajuntament de Montbrió del Camp",
-      "date": "27/11/2026",
+      "date": "30/11/2026",
       "bulletin": "CIDO",
       "province": "Tarragona",
       "type": "Plaza / oposición",
@@ -90,7 +100,7 @@
       "id": "CIDO8-22570760",
       "title": "4 places d'Operari de neteja de dependències municipals",
       "entity": "Ajuntament de Montbrió del Camp",
-      "date": "27/11/2026",
+      "date": "30/11/2026",
       "bulletin": "CIDO",
       "province": "Tarragona",
       "type": "Plaza / oposición",
@@ -100,11 +110,31 @@
       "id": "CIDO8-22570756",
       "title": "1 plaça de Dinamitzador juvenil",
       "entity": "Ajuntament de Montbrió del Camp",
-      "date": "27/11/2026",
+      "date": "30/11/2026",
       "bulletin": "CIDO",
       "province": "Tarragona",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/22570756"
+    },
+    {
+      "id": "CIDO8-22547660",
+      "title": "1 plaça de Cap del Servei de Recursos Humans",
+      "entity": "Ajuntament de Mont-roig del Camp",
+      "date": "30/11/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22547660"
+    },
+    {
+      "id": "CIDO8-22570850",
+      "title": "Borsa de treball de places d'Oficial 1a administratiu",
+      "entity": "Ajuntament de Tarragona - Mercats de Tarragona, SA",
+      "date": "27/11/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22570850"
     },
     {
       "id": "CIDO8-22547478",
@@ -275,16 +305,6 @@
       "province": "Tarragona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22547767"
-    },
-    {
-      "id": "CIDO8-22547660",
-      "title": "1 plaça de Cap del Servei de Recursos Humans",
-      "entity": "Ajuntament de Mont-roig del Camp",
-      "date": "24/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22547660"
     },
     {
       "id": "CIDO8-22547468",
@@ -685,6 +705,16 @@
       "province": "Tarragona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22451782"
+    },
+    {
+      "id": "CIDO8-22132489",
+      "title": "1 plaça d'Administratiu de gestió de l'Oficina d'Atenció al Ciutadà (OAC)",
+      "entity": "Ajuntament de Móra la Nova",
+      "date": "13/11/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22132489"
     },
     {
       "id": "CIDO8-16522604",
