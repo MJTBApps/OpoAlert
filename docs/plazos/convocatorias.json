@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-11-29T22:41:57+00:00",
+ "updatedUTC": "2026-11-30T19:17:04+00:00",
  "items": {
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13142&lang=es": {
    "days": 10,
@@ -307,6 +307,19 @@
    "kind": "hábiles",
    "text": "CUARTA.- SOLICITUDES DE PARTICIPACIÓN 4.1.- Las instancias solicitando formar parte en la convocatoria se dirigirán a la Alcaldía Presidencia del Ayuntamiento de Bétera en el plazo de 10 días hábiles contados a partir del día siguiente al de la publicación de la convocatoria en el Boletín Oficial del Estado.",
    "page": 4
+  },
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14543&lang=es": {
+   "days": 10,
+   "kind": "hábiles",
+   "text": "El plazo de presentación de solicitudes será de 10 días hábiles, contados a partir del día siguiente al de la publicación de la presente convocatoria en el Boletín Oficial de la Provincia (BOP).",
+   "page": 4,
+   "hasta": "2026-12-15"
+  },
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14534&lang=es": {
+   "days": 10,
+   "kind": "hábiles",
+   "text": "…d'accés lliure i torn de mobilitat, s'obri el termini de presentació de sol·licituds, que serà de deu dies hàbils a comptar des de l'endemà a la publicació del corresponent anunci d'aquesta convocatòria en el Butlletí Oficial de l'Estat.",
+   "page": 1
   }
  },
  "none": [
@@ -341,7 +354,9 @@
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14440&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14489&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14506&lang=es",
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14554&lang=es"
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14545&lang=es",
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14554&lang=es",
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14878&lang=es"
  ],
  "tries": {},
  "sedes": {
@@ -384,7 +399,10 @@
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14410&lang=es": "https://lolleria.sedelectronica.es/",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14422&lang=es": "https://requena.sedipualba.es/",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14511&lang=es": "https://sede.valencia.es/",
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14534&lang=es": "https://alfarb.sede.dival.es/",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14541&lang=es": "https://www.sede.dival.es/",
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14543&lang=es": "https://www.valencia.es/",
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14545&lang=es": "https://requena.sedipualba.es/",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14562&lang=es": "https://www.sede.dival.es/"
  },
  "sedeRaw": {
@@ -512,9 +530,18 @@
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14511&lang=es": [
    "https://sede.valencia.es/"
   ],
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14534&lang=es": [
+   "https://alfarb.sede.dival.es/"
+  ],
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14541&lang=es": [
    "https://www.sede.dival.es/",
    "https://www.dival.es/"
+  ],
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14543&lang=es": [
+   "https://www.valencia.es/"
+  ],
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14545&lang=es": [
+   "https://requena.sedipualba.es/"
   ],
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14562&lang=es": [
    "https://www.sede.dival.es/",
@@ -558,6 +585,7 @@
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14483&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14489&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14506&lang=es",
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14554&lang=es"
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14554&lang=es",
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14878&lang=es"
  ]
 }
