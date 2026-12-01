@@ -30,6 +30,15 @@ class SourcesTest(unittest.TestCase):
   <a href="/docm/cambiarBoletin.do?fecha=20261029">Ord.</a>"""
   d=calendar_docm(h,date(2026,10,28),D)
   self.assertEqual(len(d),3)
+ def test_docm_first_day_holiday(self):
+  from clm_docm import needs_first_check
+  start=date(2026,11,2)  # lunes festivo en Castilla-La Mancha, sin DOCM
+  idx={"20261103":date(2026,11,3),"20261130":date(2026,11,30),"20261201":date(2026,12,1)}
+  self.assertFalse(needs_first_check(idx,start))
+  # Calendario del mes de inicio ausente (el portal devolvió otro mes): comprobar.
+  self.assertTrue(needs_first_check({"20261201":date(2026,12,1)},start))
+  self.assertFalse(needs_first_check({"20261102":start},start))
+  self.assertFalse(needs_first_check({},date(2026,11,1)))  # domingo
  def test_toledo(self):
   h="""<div id="searchResult">
   <a href="DocGet?bop=207&amp;insert_year=2026&amp;publication_date=29102026&amp;anexo=0">Descargar Boletín 207 completo</a>

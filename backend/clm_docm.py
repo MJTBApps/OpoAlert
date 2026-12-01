@@ -94,6 +94,18 @@ def scan(info):
           "candidatas",len(result["notices"]),flush=True)
     return result
 
+def needs_first_check(idx,start):
+    """Pedir aparte la primera fecha solo si el calendario de su mes no llegó.
+
+    Si el calendario del mes de inicio trae ediciones de ese mes y no lista un
+    día laborable, ese día no hubo DOCM (festivo, p. ej. el 2/11/2026) y su
+    página responde «no está disponible». Si no trae ninguna edición de ese
+    mes, el portal devolvió otro calendario y hay que comprobar el día.
+    """
+    firstkey=start.strftime("%Y%m%d")
+    if start.weekday()>=5 or firstkey in idx:return False
+    return not any(d.year==start.year and d.month==start.month for d in idx.values())
+
 def audit(today=None):
     end=today or date.today()
     start=end-timedelta(days=29)
@@ -106,7 +118,7 @@ def audit(today=None):
     # El portal a veces conserva el calendario del mes actual al consultar
     # el mes anterior. Verificar explícitamente la primera edición del intervalo.
     firstkey=start.strftime("%Y%m%d")
-    if start.weekday()<5 and firstkey not in idx:
+    if needs_first_check(idx,start):
         firstpage=get(bulletin_link(firstkey),HOST,retries=5).text
         parse_issue(firstpage,firstkey,start)
         idx[firstkey]=start
