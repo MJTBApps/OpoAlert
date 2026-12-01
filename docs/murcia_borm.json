@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "province": "Región de Murcia (BORM)",
   "source": "https://transparencia.carm.es/rest-services/services/restFile/BORMIndice.json",
-  "lastCheckedUTC": "2026-12-01T00:17:01.086695+00:00",
+  "lastCheckedUTC": "2026-12-01T06:06:10.696068+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "277",
-    "pagesVisited": 27,
-    "announcementsRead": 596,
-    "opportunities": 65
+    "bulletin": "278",
+    "pagesVisited": 28,
+    "announcementsRead": 629,
+    "opportunities": 68
   },
   "historyCoverage": {
     "complete": true,
@@ -42,7 +42,8 @@
       "274",
       "275",
       "276",
-      "277"
+      "277",
+      "278"
     ],
     "publicationDates": [
       "2026-11-02",
@@ -71,20 +72,50 @@
       "2026-11-26",
       "2026-11-27",
       "2026-11-28",
-      "2026-11-30"
+      "2026-11-30",
+      "2026-12-01"
     ],
     "nonPublicationDates": [
       "2026-11-08",
       "2026-11-15",
       "2026-11-22",
-      "2026-11-29",
-      "2026-12-01"
+      "2026-11-29"
     ],
-    "issuesRead": 27,
-    "announcementsRead": 596,
-    "opportunities": 65
+    "issuesRead": 28,
+    "announcementsRead": 629,
+    "opportunities": 68
   },
   "notices": [
+    {
+      "id": "MU-2026-5936",
+      "province": "Región de Murcia (BORM)",
+      "title": "Resolución de la Dirección Gerencial del Servicio Murciano de Salud por la que se convocan pruebas selectivas para cubrir 9 plazas de la categoría de Técnico Auxiliar Sanitario, opción Emergencias Sanitarias/Teleoperador, por los turnos de acceso libre y promoción interna.",
+      "entity": "Consejería de Salud - Servicio Murciano de Salud",
+      "date": "01/12/2026",
+      "bulletin": "278",
+      "type": "Plaza / oposición",
+      "url": "https://www.borm.es/services/anuncio/846618/pdf"
+    },
+    {
+      "id": "MU-2026-5934",
+      "province": "Región de Murcia (BORM)",
+      "title": "Anuncio de la Resolución del Rector de la Universidad de Murcia R-1581/2026 de 25 de noviembre, referente a la convocatoria para proveer una plaza de Técnico/a Especialista de la misma.",
+      "entity": "Consejería de Medio Ambiente, Industria, Universidades, Investigación y Mar Menor - Universidad de Murcia",
+      "date": "01/12/2026",
+      "bulletin": "278",
+      "type": "Plaza / oposición",
+      "url": "https://www.borm.es/services/anuncio/846616/pdf"
+    },
+    {
+      "id": "MU-2026-5933",
+      "province": "Región de Murcia (BORM)",
+      "title": "Anuncio de la Resolución del Rector de la Universidad de Murcia R-1580/2026 de 25 de noviembre, referente a la convocatoria para proveer una plaza de Investigador/a Licenciado/a de la misma.",
+      "entity": "Consejería de Medio Ambiente, Industria, Universidades, Investigación y Mar Menor - Universidad de Murcia",
+      "date": "01/12/2026",
+      "bulletin": "278",
+      "type": "Plaza / oposición",
+      "url": "https://www.borm.es/services/anuncio/846615/pdf"
+    },
     {
       "id": "MU-2026-5902",
       "province": "Región de Murcia (BORM)",
