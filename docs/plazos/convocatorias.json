@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-01T02:16:02+00:00",
+ "updatedUTC": "2026-12-01T06:54:28+00:00",
  "items": {
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13142&lang=es": {
    "days": 10,
@@ -320,6 +320,32 @@
    "kind": "hábiles",
    "text": "…d'accés lliure i torn de mobilitat, s'obri el termini de presentació de sol·licituds, que serà de deu dies hàbils a comptar des de l'endemà a la publicació del corresponent anunci d'aquesta convocatòria en el Butlletí Oficial de l'Estat.",
    "page": 1
+  },
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14652&lang=es": {
+   "days": 10,
+   "kind": "hábiles",
+   "text": "El termini de presentació serà de deu dies hàbils, comptats des de l’endemà de la publicació de l’anunci de la convocatòria en el Butlletí Oficial de l’Estat.",
+   "page": 4
+  },
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14602&lang=es": {
+   "days": 10,
+   "kind": "hábiles",
+   "text": "2.- El plazo de presentación es de 10 días hábiles, a partir del siguiente de la publicación del extracto de la convocatoria en el DOGV En las instancias las personas aspirantes deberán Núm.",
+   "page": 3
+  },
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14596&lang=es": {
+   "days": 5,
+   "kind": "hábiles",
+   "text": "El plazo de presentación de instancias es de 5 días hábiles, a partir del siguiente de la publicación del presente extracto en el Boletín Oficial de la Provincia de Valencia.",
+   "page": 1,
+   "hasta": "2026-12-09"
+  },
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14580&lang=es": {
+   "days": 5,
+   "kind": "hábiles",
+   "text": "El plazo de presentación de instancias es de 5 días hábiles, a partir del siguiente de la publicación del presente extracto en el Boletín Oficial de la Provincia de Valencia.",
+   "page": 1,
+   "hasta": "2026-12-09"
   }
  },
  "none": [
@@ -356,6 +382,7 @@
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14506&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14545&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14554&lang=es",
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14603&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14878&lang=es"
  ],
  "tries": {},
@@ -403,7 +430,10 @@
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14541&lang=es": "https://www.sede.dival.es/",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14543&lang=es": "https://www.valencia.es/",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14545&lang=es": "https://requena.sedipualba.es/",
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14562&lang=es": "https://www.sede.dival.es/"
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14562&lang=es": "https://www.sede.dival.es/",
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14580&lang=es": "https://www.bunyol.es/",
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14596&lang=es": "https://www.bunyol.es/",
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14602&lang=es": "https://www.bunyol.es/"
  },
  "sedeRaw": {
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13142&lang=es": [
@@ -546,6 +576,15 @@
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14562&lang=es": [
    "https://www.sede.dival.es/",
    "https://www.dival.es/"
+  ],
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14580&lang=es": [
+   "https://www.bunyol.es/"
+  ],
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14596&lang=es": [
+   "https://www.bunyol.es/"
+  ],
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14602&lang=es": [
+   "https://www.bunyol.es/"
   ]
  },
  "sinSede": [
@@ -586,6 +625,8 @@
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14489&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14506&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14554&lang=es",
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14603&lang=es",
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14652&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14878&lang=es"
  ]
 }
