@@ -2,23 +2,23 @@
   "schemaVersion": 1,
   "source": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI",
   "province": "Zaragoza",
-  "lastCheckedUTC": "2026-11-30T22:36:15.531689+00:00",
+  "lastCheckedUTC": "2026-12-01T02:01:25.030044+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "276",
+    "bulletin": "277",
     "pagesVisited": 2,
-    "announcementsRead": 813,
-    "opportunities": 90
+    "announcementsRead": 851,
+    "opportunities": 99
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-01",
-    "rangeEnd": "2026-11-30",
-    "issuesRead": 24,
+    "rangeStart": "2026-11-02",
+    "rangeEnd": "2026-12-01",
+    "issuesRead": 25,
     "pagesVisited": 2,
-    "announcementsRead": 813,
-    "opportunities": 90,
+    "announcementsRead": 851,
+    "opportunities": 99,
     "bulletins": [
       "253",
       "254",
@@ -43,7 +43,8 @@
       "273",
       "274",
       "275",
-      "276"
+      "276",
+      "277"
     ],
     "publicationDates": [
       "2026-11-03",
@@ -69,7 +70,8 @@
       "2026-11-26",
       "2026-11-27",
       "2026-11-28",
-      "2026-11-30"
+      "2026-11-30",
+      "2026-12-01"
     ],
     "issuePublicationDates": [
       "2026-11-03",
@@ -95,10 +97,10 @@
       "2026-11-26",
       "2026-11-27",
       "2026-11-28",
-      "2026-11-30"
+      "2026-11-30",
+      "2026-12-01"
     ],
     "nonPublicationDates": [
-      "2026-11-01",
       "2026-11-02",
       "2026-11-08",
       "2026-11-15",
@@ -107,17 +109,107 @@
     ],
     "sectionsRead": {
       "SECCIÓN TERCERA": 34,
-      "SECCIÓN QUINTA": 116,
-      "SECCIÓN SEXTA": 634,
+      "SECCIÓN QUINTA": 120,
+      "SECCIÓN SEXTA": 668,
       "SECCIÓN SEPTIMA": 1,
       "PARTE NO OFICIAL": 18,
       "ELECCIONES A CORTES GENERALES DEL 29 DE NOVIEMBRE DE 2026": 3,
       "SECCIÓN SEGUNDA": 2,
       "ELECCIONES A CORTES GENERALES DE 29 DE NOVIEMBRE DE 2026": 5
     },
-    "documentsVerified": 112
+    "documentsVerified": 122
   },
   "notices": [
+    {
+      "id": "ZA-000345633",
+      "province": "Zaragoza",
+      "title": "ANUNCIO de aprobación definitiva del presupuesto general para el ejercicio 2027.",
+      "entity": "MANCOMUNIDAD INTERMUNICIPAL DE VILLAFELICHE-MONTÓN",
+      "date": "01/12/2026",
+      "bulletin": "277",
+      "type": "Plaza / oposición",
+      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1477333941313"
+    },
+    {
+      "id": "ZA-000345624",
+      "province": "Zaragoza",
+      "title": "ANUNCIO de aprobación provisional del presupuesto general para el ejercicio 2027.",
+      "entity": "AYUNTAMIENTO DE PLENAS",
+      "date": "01/12/2026",
+      "bulletin": "277",
+      "type": "Plaza / oposición",
+      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1477324851010"
+    },
+    {
+      "id": "ZA-000345620",
+      "province": "Zaragoza",
+      "title": "ANUNCIO de aprobación provisional del presupuesto general para el ejercicio 2027.",
+      "entity": "AYUNTAMIENTO DE MAINAR",
+      "date": "01/12/2026",
+      "bulletin": "277",
+      "type": "Plaza / oposición",
+      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1477320810909"
+    },
+    {
+      "id": "ZA-000345618",
+      "province": "Zaragoza",
+      "title": "Anuncio de aprobación provisional del presupuesto general para el ejercicio 2027.",
+      "entity": "AYUNTAMIENTO DE LUMPIAQUE",
+      "date": "01/12/2026",
+      "bulletin": "277",
+      "type": "Plaza / oposición",
+      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1477318790808"
+    },
+    {
+      "id": "ZA-000345617",
+      "province": "Zaragoza",
+      "title": "ANUNCIO de aprobación provisional del presupuesto general para el ejercicio 2027.",
+      "entity": "AYUNTAMIENTO DE LUCENI",
+      "date": "01/12/2026",
+      "bulletin": "277",
+      "type": "Plaza / oposición",
+      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1477317780808"
+    },
+    {
+      "id": "ZA-000345609",
+      "province": "Zaragoza",
+      "title": "ANUNCIO de aprobación provisional del presupuesto general para el ejercicio 2027.",
+      "entity": "AYUNTAMIENTO DE FOMBUENA",
+      "date": "01/12/2026",
+      "bulletin": "277",
+      "type": "Plaza / oposición",
+      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1477309700606"
+    },
+    {
+      "id": "ZA-000345605",
+      "province": "Zaragoza",
+      "title": "ANUNCIO de aprobación inicial del presupuesto general para el ejercicio 2027.",
+      "entity": "AYUNTAMIENTO DE CARIÑENA",
+      "date": "01/12/2026",
+      "bulletin": "277",
+      "type": "Plaza / oposición",
+      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1477305660404"
+    },
+    {
+      "id": "ZA-000345599",
+      "province": "Zaragoza",
+      "title": "Anuncio sobre rectificación de errores en las bases de la convocatoria del proceso selectivo para el ingreso y provisión de plazas de bombero/a conductor/a, mediante ingreso por el turno libre ordinario y los turnos libres de reserva, y el sistema selectivo de oposición.",
+      "entity": "EXCMO. AYUNTAMIENTO DE ZARAGOZA. ÁREA DE PARTICIPACIÓN CIUDADANA Y RÉGIMEN INTERIOR. OFICINA DE RECURSOS HUMANOS",
+      "date": "01/12/2026",
+      "bulletin": "277",
+      "type": "Plaza / oposición",
+      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1477299600303"
+    },
+    {
+      "id": "ZA-000345597",
+      "province": "Zaragoza",
+      "title": "Anuncio sobre rectificación de error en anuncio relativo al ingreso y provisión de siete plazas de técnico/a auxiliar emergencias sanitarias, por turno libre y el sistema selectivo de oposición.",
+      "entity": "EXCMO. AYUNTAMIENTO DE ZARAGOZA. ÁREA DE PARTICIPACIÓN CIUDADANA Y RÉGIMEN INTERIOR. OFICINA DE RECURSOS HUMANOS",
+      "date": "01/12/2026",
+      "bulletin": "277",
+      "type": "Plaza / oposición",
+      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1477297580202"
+    },
     {
       "id": "ZA-000345595",
       "province": "Zaragoza",
