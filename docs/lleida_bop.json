@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "province": "Lleida (BOP)",
   "source": "https://ebop.diputaciolleida.cat/bop/",
-  "lastCheckedUTC": "2026-11-30T21:51:12.016703+00:00",
+  "lastCheckedUTC": "2026-12-01T00:38:00.595824+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "229",
-    "pagesVisited": 22,
-    "announcementsRead": 1008,
-    "opportunities": 51
+    "bulletin": "230",
+    "pagesVisited": 23,
+    "announcementsRead": 1050,
+    "opportunities": 53
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-01",
-    "rangeEnd": "2026-11-30",
+    "rangeStart": "2026-11-02",
+    "rangeEnd": "2026-12-01",
     "bulletins": [
       "209",
       "210",
@@ -36,7 +36,8 @@
       "226",
       "227",
       "228",
-      "229"
+      "229",
+      "230"
     ],
     "publicationDates": [
       "2026-11-02",
@@ -59,10 +60,10 @@
       "2026-11-25",
       "2026-11-26",
       "2026-11-27",
-      "2026-11-30"
+      "2026-11-30",
+      "2026-12-01"
     ],
     "nonPublicationDates": [
-      "2026-11-01",
       "2026-11-07",
       "2026-11-08",
       "2026-11-14",
@@ -72,11 +73,31 @@
       "2026-11-28",
       "2026-11-29"
     ],
-    "issuesRead": 21,
-    "announcementsRead": 1008,
-    "opportunities": 51
+    "issuesRead": 22,
+    "announcementsRead": 1050,
+    "opportunities": 53
   },
   "notices": [
+    {
+      "id": "LE-202623009993",
+      "province": "Lleida (BOP)",
+      "title": "Anunci d’aprovació de bases reguladores que han de regir el procés selectiu per concurs-oposició, torn lliure, per proveir dues places de personal tècnic mitjà de promoció econòmica, com a personal laboral fix del Consorci GAL Noguera-Segrià Nord i constitució d’una borsa de treball i convocatòria.",
+      "entity": "CONSORCI GAL NOGUERA/SEGRIÀ NORD",
+      "date": "01/12/2026",
+      "bulletin": "230",
+      "type": "Bolsa de trabajo",
+      "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/230/202623009993.pdf"
+    },
+    {
+      "id": "LE-2026230010043",
+      "province": "Lleida (BOP)",
+      "title": "Anunci de l'ordre de prelació definitiu i constitució de la borsa de treball d'operari de brigada",
+      "entity": "AJUNTAMENT DE BELLPUIG (BELLPUIG)",
+      "date": "01/12/2026",
+      "bulletin": "230",
+      "type": "Bolsa de trabajo",
+      "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/230/2026230010043.pdf"
+    },
     {
       "id": "LE-2026229010117",
       "province": "Lleida (BOP)",

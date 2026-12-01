@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "province": "La Rioja (BOR)",
   "source": "https://ias1.larioja.org/boletin/ExportarBoletinServlet",
-  "lastCheckedUTC": "2026-11-30T21:56:27.787825+00:00",
+  "lastCheckedUTC": "2026-12-01T00:44:04.561153+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "231",
-    "pagesVisited": 21,
-    "announcementsRead": 653,
-    "opportunities": 43
+    "bulletin": "232",
+    "pagesVisited": 22,
+    "announcementsRead": 681,
+    "opportunities": 45
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-01",
-    "rangeEnd": "2026-11-30",
+    "rangeStart": "2026-11-02",
+    "rangeEnd": "2026-12-01",
     "bulletins": [
       "211",
       "212",
@@ -36,7 +36,8 @@
       "228",
       "229",
       "230",
-      "231"
+      "231",
+      "232"
     ],
     "publicationDates": [
       "2026-11-02",
@@ -59,10 +60,10 @@
       "2026-11-25",
       "2026-11-26",
       "2026-11-27",
-      "2026-11-30"
+      "2026-11-30",
+      "2026-12-01"
     ],
     "nonPublicationDates": [
-      "2026-11-01",
       "2026-11-07",
       "2026-11-08",
       "2026-11-14",
@@ -72,11 +73,35 @@
       "2026-11-28",
       "2026-11-29"
     ],
-    "issuesRead": 21,
-    "announcementsRead": 653,
-    "opportunities": 43
+    "issuesRead": 22,
+    "announcementsRead": 681,
+    "opportunities": 45
   },
   "notices": [
+    {
+      "id": "RI-2026-eb3c27d69e4cbf60b6",
+      "province": "La Rioja (BOR)",
+      "title": "AUXILIO JUDICIAL: relación de plazas que se ofrecen a las personas aprobadas correspondientes al ámbito de La Rioja, en las pruebas selectivas para ingreso en el Cuerpo de Auxilio Judicial de la Administración de Justicia, turno libre, del cupo de reserva para personas con discapacidad",
+      "entity": "CONSEJERÍA DE SALUD Y POLÍTICAS SOCIALES",
+      "date": "01/12/2026",
+      "bulletin": "232",
+      "type": "Plaza / oposición",
+      "url": "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=43651243-1-PDF-580660",
+      "officialHtml": "https://ias1.larioja.org/boletin/ExportarBoletinServlet?tipo=2&fecha=2026%2F12%2F01&referencia=43510050-4-HTML-580660-X",
+      "originalFormat": "pdf"
+    },
+    {
+      "id": "RI-2026-81070dc6b5215c9470",
+      "province": "La Rioja (BOR)",
+      "title": "CONCURSO DE MÉRITOS: se resuelve el concurso de méritos para la provisión de dos puestos de trabajo de personal técnico, de gestión y de administración y servicios",
+      "entity": "UNIVERSIDAD DE LA RIOJA",
+      "date": "01/12/2026",
+      "bulletin": "232",
+      "type": "Plaza / oposición",
+      "url": "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=43651195-1-PDF-581256",
+      "officialHtml": "https://ias1.larioja.org/boletin/ExportarBoletinServlet?tipo=2&fecha=2026%2F12%2F01&referencia=43621298-6-HTML-581256-X",
+      "originalFormat": "pdf"
+    },
     {
       "id": "RI-2026-f8add60754b95be498",
       "province": "La Rioja (BOR)",

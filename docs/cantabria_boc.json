@@ -2,20 +2,20 @@
   "schemaVersion": 1,
   "province": "Cantabria (BOC)",
   "source": "https://boc.cantabria.es/boces/",
-  "lastCheckedUTC": "2026-11-30T21:46:41.109401+00:00",
+  "lastCheckedUTC": "2026-12-01T00:31:05.592680+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "230",
-    "pagesVisited": 26,
-    "announcementsRead": 876,
-    "opportunities": 31,
+    "bulletin": "231",
+    "pagesVisited": 27,
+    "announcementsRead": 932,
+    "opportunities": 32,
     "announcementsReadMeaning": "anuncios (CVE) del sumario de cada BOC, ordinarios y extraordinarios, contrastados con el XML oficial del boletín"
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-01",
-    "rangeEnd": "2026-11-30",
+    "rangeStart": "2026-11-02",
+    "rangeEnd": "2026-12-01",
     "bulletins": [
       "210",
       "211",
@@ -42,7 +42,8 @@
       "227",
       "228",
       "229",
-      "230"
+      "230",
+      "231"
     ],
     "publicationDates": [
       "2026-11-02",
@@ -70,10 +71,10 @@
       "2026-11-25",
       "2026-11-26",
       "2026-11-27",
-      "2026-11-30"
+      "2026-11-30",
+      "2026-12-01"
     ],
     "nonPublicationDates": [
-      "2026-11-01",
       "2026-11-07",
       "2026-11-08",
       "2026-11-14",
@@ -83,9 +84,9 @@
       "2026-11-28",
       "2026-11-29"
     ],
-    "issuesRead": 26,
-    "announcementsRead": 876,
-    "opportunities": 31,
+    "issuesRead": 27,
+    "announcementsRead": 932,
+    "opportunities": 32,
     "regularBulletins": [
       "210",
       "211",
@@ -107,7 +108,8 @@
       "227",
       "228",
       "229",
-      "230"
+      "230",
+      "231"
     ],
     "extraordinaryBulletins": [
       "Ext. 30",
@@ -142,10 +144,21 @@
       47725,
       47745,
       47765,
-      47786
+      47786,
+      47785
     ]
   },
   "notices": [
+    {
+      "id": "CN-2026-9160",
+      "province": "Cantabria (BOC)",
+      "title": "Bases reguladoras y convocatoria del proceso selectivo para la provisión, mediante concurso de movilidad, de una (1) plaza de Agente de Policía Local, perteneciente a la Oferta de Empleo Público de 2025. Expediente 791/2026.",
+      "entity": "Ayuntamiento de Ribamontán al Mar",
+      "date": "01/12/2026",
+      "bulletin": "231",
+      "type": "Plaza / oposición",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=443548"
+    },
     {
       "id": "CN-2026-9349",
       "province": "Cantabria (BOC)",
