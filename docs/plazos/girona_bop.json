@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-11-30T22:44:14+00:00",
+ "updatedUTC": "2026-12-01T02:16:02+00:00",
  "items": {
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/210/202621009329.pdf": {
    "days": 20,
@@ -379,6 +379,25 @@
    "kind": "hábiles",
    "text": "La sol·licitud s’adreçarà a l’alcaldessa presidenta de l’Ajuntament de Cadaqués, durant el termini de presentació de sol·licituds, que serà de 20 dies hàbils comptats a partir de l’endemà de la publicació de l’anunci de la convocatòria en el Diari Oficial de la Generalitat de Catalunya (DOGC).",
    "page": 5
+  },
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/231/2026231010489.pdf": {
+   "days": 20,
+   "kind": "hábiles",
+   "text": "El termini de presentació de sol·licituds és de 20 dies hàbils, comptats des de l’endemà de la publicació de la convocatòria i de les seves bases al Butlletí Oficial de la Província de Girona.",
+   "page": 5,
+   "hasta": "2026-12-31"
+  },
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/231/2026231010373.pdf": {
+   "days": 20,
+   "kind": "hábiles",
+   "text": "El termini de presentació de sol·licituds serà de vint dies hàbils comptadors a partir de l’endemà de la publicació de la convocatòria al Diari Oficial de la Generalitat de Catalunya.",
+   "page": 5
+  },
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/231/2026231010269.pdf": {
+   "days": 20,
+   "kind": "naturales",
+   "text": "El termini de presentació de sol·licituds serà de 20 dies naturals, a comptar des del dia següent al de la publicació de l’extracte de la Convocatòria en el DOGC i s’han d’adreçar a l’Alcaldia de la Corporació.",
+   "page": 4
   }
  },
  "none": [
@@ -414,7 +433,8 @@
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/229/2026229010377.pdf",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/229/2026229010378.pdf",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/230/2026230010411.pdf",
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/230/2026230010426.pdf"
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/230/2026230010426.pdf",
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/231/2026231010470.pdf"
  ],
  "tries": {},
  "sedes": {
@@ -458,7 +478,10 @@
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/229/2026229010291.pdf": "https://platjadaro.convoca.online/",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/229/2026229010298.pdf": "https://platjadaro.convoca.online/",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/229/2026229010299.pdf": "https://platjadaro.convoca.online/",
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/229/2026229010301.pdf": "https://tauler.seu.cat/"
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/229/2026229010301.pdf": "https://tauler.seu.cat/",
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/231/2026231010269.pdf": "https://seu.banyoles.cat/",
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/231/2026231010373.pdf": "https://tauler.seu.cat/",
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/231/2026231010489.pdf": "https://seu.xalocgirona.cat/"
  },
  "sedeRaw": {
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/210/202621009206.pdf": [
@@ -591,6 +614,15 @@
   ],
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/229/2026229010301.pdf": [
    "https://tauler.seu.cat/"
+  ],
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/231/2026231010269.pdf": [
+   "https://seu.banyoles.cat/"
+  ],
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/231/2026231010373.pdf": [
+   "https://tauler.seu.cat/"
+  ],
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/231/2026231010489.pdf": [
+   "https://seu.xalocgirona.cat/"
   ]
  },
  "sinSede": [
@@ -645,6 +677,7 @@
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/230/2026230010414.pdf",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/230/2026230010415.pdf",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/230/2026230010426.pdf",
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/230/2026230010428.pdf"
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/230/2026230010428.pdf",
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/231/2026231010470.pdf"
  ]
 }
