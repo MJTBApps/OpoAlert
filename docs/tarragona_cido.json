@@ -2,13 +2,13 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Tarragona",
-  "lastCheckedUTC": "2026-12-01T00:36:39.477448+00:00",
+  "lastCheckedUTC": "2026-12-01T06:06:48.112907+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 96,
-    "opportunities": 96,
+    "announcementsRead": 84,
+    "opportunities": 84,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
@@ -21,7 +21,6 @@
       "2026-11-04",
       "2026-11-05",
       "2026-11-06",
-      "2026-11-09",
       "2026-11-10",
       "2026-11-11",
       "2026-11-13",
@@ -41,6 +40,7 @@
       "2026-11-02",
       "2026-11-07",
       "2026-11-08",
+      "2026-11-09",
       "2026-11-12",
       "2026-11-14",
       "2026-11-15",
@@ -52,8 +52,8 @@
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 96,
-    "opportunities": 96
+    "announcementsRead": 84,
+    "opportunities": 84
   },
   "notices": [
     {
@@ -487,16 +487,6 @@
       "url": "https://cido.diba.cat/oposicions/18012546"
     },
     {
-      "id": "CIDO8-22515561",
-      "title": "Borsa de treball de places de Personal de neteja",
-      "entity": "Ajuntament de Batea",
-      "date": "18/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22515561"
-    },
-    {
       "id": "CIDO8-22476187",
       "title": "Borsa de treball de places d'Oficial de serveis",
       "entity": "Ajuntament de Vandellòs i l'Hospitalet de l'Infant",
@@ -575,36 +565,6 @@
       "province": "Tarragona",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/22474607"
-    },
-    {
-      "id": "CIDO8-22499602",
-      "title": "Borsa de treball de places de Tècnic d'administració especial, àmbit econòmic",
-      "entity": "Ajuntament de Reus",
-      "date": "16/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22499602"
-    },
-    {
-      "id": "CIDO8-22499564",
-      "title": "Borsa de treball de places de Tècnic d'administració especial - Tècnic assessor SIAD",
-      "entity": "Ajuntament de Reus",
-      "date": "16/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22499564"
-    },
-    {
-      "id": "CIDO8-22499502",
-      "title": "Borsa de treball de places de Tècnic d'administració general",
-      "entity": "Ajuntament de Reus",
-      "date": "16/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22499502"
     },
     {
       "id": "CIDO8-22499446",
@@ -707,16 +667,6 @@
       "url": "https://cido.diba.cat/oposicions/22451782"
     },
     {
-      "id": "CIDO8-22132489",
-      "title": "1 plaça d'Administratiu de gestió de l'Oficina d'Atenció al Ciutadà (OAC)",
-      "entity": "Ajuntament de Móra la Nova",
-      "date": "13/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22132489"
-    },
-    {
       "id": "CIDO8-16522604",
       "title": "1 plaça d'Auxiliar administratiu",
       "entity": "Ajuntament de l'Argentera",
@@ -757,16 +707,6 @@
       "url": "https://cido.diba.cat/oposicions/13791629"
     },
     {
-      "id": "CIDO8-22469132",
-      "title": "Borsa de treball de places de monitor i dinamitzador de joventut",
-      "entity": "Ajuntament de Calafell",
-      "date": "10/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22469132"
-    },
-    {
       "id": "CIDO8-22420606",
       "title": "1 plaça de Vigilant municipal",
       "entity": "Ajuntament de l'Espluga de Francolí",
@@ -777,56 +717,6 @@
       "url": "https://cido.diba.cat/oposicions/22420606"
     },
     {
-      "id": "CIDO8-22410612",
-      "title": "Borsa de treball de places d'Oficial 2a de la brigada d'obres i serveis",
-      "entity": "Ajuntament de l'Ametlla de Mar",
-      "date": "10/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22410612"
-    },
-    {
-      "id": "CIDO8-22410609",
-      "title": "Borsa de treball de places de Peó especialista de la brigada d'obres i serveis",
-      "entity": "Ajuntament de l'Ametlla de Mar",
-      "date": "10/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22410609"
-    },
-    {
-      "id": "CIDO8-22410606",
-      "title": "Borsa de treball de places de Peó de la brigada d'obres i serveis",
-      "entity": "Ajuntament de l'Ametlla de Mar",
-      "date": "10/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22410606"
-    },
-    {
-      "id": "CIDO8-22410603",
-      "title": "Borsa de treball de places de Personal de neteja",
-      "entity": "Ajuntament de l'Ametlla de Mar",
-      "date": "10/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22410603"
-    },
-    {
-      "id": "CIDO8-22410596",
-      "title": "Borsa de treball de places d'Oficial 1a de la brigada d'obres i serveis",
-      "entity": "Ajuntament de l'Ametlla de Mar",
-      "date": "10/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22410596"
-    },
-    {
       "id": "CIDO8-21131872",
       "title": "Borsa de treball de places de Tècnic de programes a l'Àrea de Promoció Econòmica",
       "entity": "Ajuntament de Tortosa",
@@ -835,16 +725,6 @@
       "province": "Tarragona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/21131872"
-    },
-    {
-      "id": "CIDO8-22396855",
-      "title": "1 plaça de Cap de la Unitat d'Activitats",
-      "entity": "Ajuntament de Cambrils",
-      "date": "09/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22396855"
     },
     {
       "id": "CIDO8-18011934",

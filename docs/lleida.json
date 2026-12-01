@@ -2,13 +2,13 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Lleida",
-  "lastCheckedUTC": "2026-12-01T00:36:39.477448+00:00",
+  "lastCheckedUTC": "2026-12-01T06:06:48.112907+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 49,
-    "opportunities": 49,
+    "announcementsRead": 47,
+    "opportunities": 47,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
@@ -17,7 +17,6 @@
     "rangeStart": "2026-11-02",
     "rangeEnd": "2026-12-01",
     "publicationDates": [
-      "2026-11-02",
       "2026-11-03",
       "2026-11-05",
       "2026-11-09",
@@ -34,6 +33,7 @@
       "2026-11-30"
     ],
     "nonPublicationDates": [
+      "2026-11-02",
       "2026-11-04",
       "2026-11-06",
       "2026-11-07",
@@ -52,8 +52,8 @@
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 49,
-    "opportunities": 49
+    "announcementsRead": 47,
+    "opportunities": 47
   },
   "notices": [
     {
@@ -397,16 +397,6 @@
       "url": "https://cido.diba.cat/oposicions/22459892"
     },
     {
-      "id": "CIDO7-22445594",
-      "title": "1 plaça d'Agutzil",
-      "entity": "Ajuntament de la Granja d'Escarp",
-      "date": "10/11/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22445594"
-    },
-    {
       "id": "CIDO7-22382165",
       "title": "1 plaça d'Auxiliar administratiu",
       "entity": "Ajuntament d'Espot",
@@ -535,16 +525,6 @@
       "province": "Lleida",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22335055"
-    },
-    {
-      "id": "CIDO7-22382021",
-      "title": "Borsa de treball de places d'Arxiver municipal",
-      "entity": "Ajuntament de la Seu d'Urgell",
-      "date": "02/11/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22382021"
     }
   ]
 }

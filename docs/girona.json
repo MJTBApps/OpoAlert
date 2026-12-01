@@ -2,13 +2,13 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Girona",
-  "lastCheckedUTC": "2026-12-01T00:36:39.477448+00:00",
+  "lastCheckedUTC": "2026-12-01T06:06:48.112907+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 89,
-    "opportunities": 89,
+    "announcementsRead": 78,
+    "opportunities": 78,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
@@ -17,7 +17,6 @@
     "rangeStart": "2026-11-02",
     "rangeEnd": "2026-12-01",
     "publicationDates": [
-      "2026-11-02",
       "2026-11-03",
       "2026-11-04",
       "2026-11-06",
@@ -39,6 +38,7 @@
       "2026-11-30"
     ],
     "nonPublicationDates": [
+      "2026-11-02",
       "2026-11-05",
       "2026-11-07",
       "2026-11-08",
@@ -52,8 +52,8 @@
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 89,
-    "opportunities": 89
+    "announcementsRead": 78,
+    "opportunities": 78
   },
   "notices": [
     {
@@ -317,16 +317,6 @@
       "url": "https://cido.diba.cat/oposicions/21869844"
     },
     {
-      "id": "CIDO6-16732260",
-      "title": "1 plaça de Tècnic de so, llum i audiovisuals",
-      "entity": "Ajuntament de Salt",
-      "date": "26/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/16732260"
-    },
-    {
       "id": "CIDO6-22553526",
       "title": "Borsa de treball de places de Psicòleg",
       "entity": "Ajuntament de Palafrugell",
@@ -435,36 +425,6 @@
       "province": "Girona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22528670"
-    },
-    {
-      "id": "CIDO6-22528612",
-      "title": "2 places de Coordinació pel Parc de Nadal - Monitor de lleure pel Parc infantil de Nadal (JAN)",
-      "entity": "Ajuntament de Caldes de Malavella",
-      "date": "20/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22528612"
-    },
-    {
-      "id": "CIDO6-22528587",
-      "title": "10 places de Premonitor de lleure pel Parc infantil de Nadal (JAN)",
-      "entity": "Ajuntament de Caldes de Malavella",
-      "date": "20/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22528587"
-    },
-    {
-      "id": "CIDO6-22528567",
-      "title": "14 places de Monitor de lleure pel Parc infantil de Nadal (JAN)",
-      "entity": "Ajuntament de Caldes de Malavella",
-      "date": "20/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22528567"
     },
     {
       "id": "CIDO6-22528509",
@@ -647,26 +607,6 @@
       "url": "https://cido.diba.cat/oposicions/21416131"
     },
     {
-      "id": "CIDO6-22499983",
-      "title": "1 plaça de Tècnic mitjà de joventut",
-      "entity": "Ajuntament de Blanes",
-      "date": "16/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22499983"
-    },
-    {
-      "id": "CIDO6-22499926",
-      "title": "1 plaça de Tècnic superior d'educació. Cap de servei",
-      "entity": "Ajuntament de Blanes",
-      "date": "16/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22499926"
-    },
-    {
       "id": "CIDO6-22499741",
       "title": "Borsa de treball de places de Peó de brigada",
       "entity": "Ajuntament d'Anglès",
@@ -715,16 +655,6 @@
       "province": "Girona",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/21254700"
-    },
-    {
-      "id": "CIDO6-18010859",
-      "title": "1 plaça de Cap de departament, director d'escola bressol - mestre d'educació infantil",
-      "entity": "Ajuntament de Palafrugell",
-      "date": "16/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/18010859"
     },
     {
       "id": "CIDO6-22489484",
@@ -805,16 +735,6 @@
       "province": "Girona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22466771"
-    },
-    {
-      "id": "CIDO6-20799043",
-      "title": "1 plaça de Coordinador de neteja",
-      "entity": "Ajuntament de Ribes de Freser",
-      "date": "10/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/20799043"
     },
     {
       "id": "CIDO6-22447007",
@@ -915,36 +835,6 @@
       "province": "Girona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/20806477"
-    },
-    {
-      "id": "CIDO6-22381776",
-      "title": "Borsa de treball de places d'Oficial paleta de l'Àrea de Manteniment i Activitats",
-      "entity": "Ajuntament de Torroella de Montgrí",
-      "date": "02/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22381776"
-    },
-    {
-      "id": "CIDO6-21293434",
-      "title": "1 plaça d'Operari de menjador d'escoles bressol",
-      "entity": "Ajuntament de Celrà",
-      "date": "02/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/21293434"
-    },
-    {
-      "id": "CIDO6-20858650",
-      "title": "1 plaça d'Oficial 1a - Jardineria",
-      "entity": "Ajuntament de Palamós i Sant Joan",
-      "date": "02/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/20858650"
     }
   ]
 }
