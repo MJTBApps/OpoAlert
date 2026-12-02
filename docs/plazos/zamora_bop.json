@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-02T07:05:19+00:00",
+ "updatedUTC": "2026-12-02T10:58:11+00:00",
  "items": {
   "https://www.diputaciondezamora.es/opencms/export/sites/dipu-zamora/servicios/BOP/.Archivos/documentos/BOP/anuncios/2026/132/202602638.pdf": {
    "days": 15,
@@ -14,6 +14,12 @@
    "text": "…ayuntamiento de San miguel de la Ribera, el plazo de cinco días hábiles, a contar desde el siguiente al de la publicación de esta convocatoria en el Boletín oficial de la Provincia.",
    "page": 2,
    "hasta": "2026-11-25"
+  },
+  "https://www.diputaciondezamora.es/opencms/export/sites/dipu-zamora/servicios/BOP/.Archivos/documentos/BOP/anuncios/2026/141/202602693.pdf": {
+   "days": 20,
+   "kind": "hábiles",
+   "text": "…de las administraciones Públicas, en el plazo de veinte días hábiles, contados a partir del día siguiente al de la publicación del anuncio de la convocatoria en el Boletín oficial del estado.",
+   "page": 2
   }
  },
  "none": [
@@ -28,7 +34,8 @@
  "tries": {},
  "sedes": {
   "https://www.diputaciondezamora.es/opencms/export/sites/dipu-zamora/servicios/BOP/.Archivos/documentos/BOP/anuncios/2026/132/202602585.pdf": "https://www.toroayto.es/",
-  "https://www.diputaciondezamora.es/opencms/export/sites/dipu-zamora/servicios/BOP/.Archivos/documentos/BOP/anuncios/2026/132/202602638.pdf": "https://cubillos.sedelectronica.es/"
+  "https://www.diputaciondezamora.es/opencms/export/sites/dipu-zamora/servicios/BOP/.Archivos/documentos/BOP/anuncios/2026/132/202602638.pdf": "https://cubillos.sedelectronica.es/",
+  "https://www.diputaciondezamora.es/opencms/export/sites/dipu-zamora/servicios/BOP/.Archivos/documentos/BOP/anuncios/2026/141/202602693.pdf": "https://villaralbo.sedelectronica.es/"
  },
  "sedeRaw": {
   "https://www.diputaciondezamora.es/opencms/export/sites/dipu-zamora/servicios/BOP/.Archivos/documentos/BOP/anuncios/2026/132/202602585.pdf": [
@@ -59,6 +66,10 @@
   ],
   "https://www.diputaciondezamora.es/opencms/export/sites/dipu-zamora/servicios/BOP/.Archivos/documentos/BOP/anuncios/2026/139/202602768.pdf": [
    "https://diputaciondezamora.sedelectronica.es/"
+  ],
+  "https://www.diputaciondezamora.es/opencms/export/sites/dipu-zamora/servicios/BOP/.Archivos/documentos/BOP/anuncios/2026/141/202602693.pdf": [
+   "https://diputaciondezamora.sedelectronica.es/",
+   "https://villaralbo.sedelectronica.es/"
   ]
  },
  "sinSede": []

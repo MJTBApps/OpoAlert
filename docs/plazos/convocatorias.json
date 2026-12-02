@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-02T07:05:19+00:00",
+ "updatedUTC": "2026-12-02T10:58:11+00:00",
  "items": {
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13254&lang=es": {
    "days": 10,
@@ -340,6 +340,12 @@
    "text": "El plazo de presentación de instancias es de 5 días hábiles, a partir del siguiente de la publicación del presente extracto en el Boletín Oficial de la Provincia de Valencia.",
    "page": 1,
    "hasta": "2026-12-09"
+  },
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14670&lang=es": {
+   "days": 20,
+   "kind": "hábiles",
+   "text": "VER ANEXO El plazo de presentación de instancias será de 20 días hábiles a partir del siguiente al de la publicación del extracto de esta convocatoria en el BOE Lo que se hace público para general conocimiento y a los efectos oportunos.",
+   "page": 1
   }
  },
  "none": [
@@ -375,6 +381,7 @@
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14545&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14554&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14603&lang=es",
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14691&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14878&lang=es"
  ],
  "tries": {},
@@ -424,7 +431,8 @@
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14562&lang=es": "https://www.sede.dival.es/",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14580&lang=es": "https://www.bunyol.es/",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14596&lang=es": "https://www.bunyol.es/",
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14602&lang=es": "https://www.bunyol.es/"
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14602&lang=es": "https://www.bunyol.es/",
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14670&lang=es": "https://www.benetusser.es/"
  },
  "sedeRaw": {
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13254&lang=es": [
@@ -573,6 +581,9 @@
   ],
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14602&lang=es": [
    "https://www.bunyol.es/"
+  ],
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14670&lang=es": [
+   "https://www.benetusser.es/"
   ]
  },
  "sinSede": [
@@ -613,6 +624,7 @@
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14554&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14603&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14652&lang=es",
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14691&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14878&lang=es"
  ]
 }

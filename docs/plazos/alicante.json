@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-02T07:05:19+00:00",
+ "updatedUTC": "2026-12-02T10:58:11+00:00",
  "items": {
   "https://www.dip-alicante.es/bop2/pdftotal/2026/11/03_209/2026_008464.pdf": {
    "days": 10,
@@ -266,6 +266,12 @@
    "text": "El plazo de presentación de instancias será de 10 días naturales, contados a partir del día siguiente al de la publicación del presente anuncio en el Boletín Oficial de la Provincia.",
    "page": 1,
    "hasta": "2026-12-11"
+  },
+  "https://www.dip-alicante.es/bop2/pdftotal/2026/12/02_230/2026_009354.pdf": {
+   "days": 10,
+   "kind": "hábiles",
+   "text": "El plazo para la presentación de instancias es de 10 días hábiles a partir del día siguiente del presente anuncio, encontrándose las bases integras en el Tablón de Anuncios del Ayuntamiento (www.albatera.org y/o www.albatera.sedelectronica.es).",
+   "page": 1
   }
  },
  "none": [
@@ -287,7 +293,8 @@
   "https://www.dip-alicante.es/bop2/pdftotal/2026/11/24_224/2026_008677.pdf",
   "https://www.dip-alicante.es/bop2/pdftotal/2026/11/24_224/2026_009070.pdf",
   "https://www.dip-alicante.es/bop2/pdftotal/2026/11/27_227/2026_009198.pdf",
-  "https://www.dip-alicante.es/bop2/pdftotal/2026/11/27_227/2026_009199.pdf"
+  "https://www.dip-alicante.es/bop2/pdftotal/2026/11/27_227/2026_009199.pdf",
+  "https://www.dip-alicante.es/bop2/pdftotal/2026/12/02_230/2026_008444.pdf"
  ],
  "tries": {},
  "sedes": {
@@ -312,7 +319,9 @@
   "https://www.dip-alicante.es/bop2/pdftotal/2026/11/24_224/2026_009046.pdf": "https://polop.sedelectronica.es/",
   "https://www.dip-alicante.es/bop2/pdftotal/2026/11/24_224/2026_009070.pdf": "https://confrides.sedelectronica.es/",
   "https://www.dip-alicante.es/bop2/pdftotal/2026/11/25_225/2026_009112.pdf": "https://diputacionalicante.sedelectronica.es/",
-  "https://www.dip-alicante.es/bop2/pdftotal/2026/11/25_225/2026_009114.pdf": "https://diputacionalicante.sedelectronica.es/"
+  "https://www.dip-alicante.es/bop2/pdftotal/2026/11/25_225/2026_009114.pdf": "https://diputacionalicante.sedelectronica.es/",
+  "https://www.dip-alicante.es/bop2/pdftotal/2026/12/02_230/2026_008444.pdf": "https://orihuela.sedelectronica.es/",
+  "https://www.dip-alicante.es/bop2/pdftotal/2026/12/02_230/2026_009354.pdf": "https://www.albatera.sedelectronica.es/"
  },
  "sedeRaw": {
   "https://www.dip-alicante.es/bop2/pdftotal/2026/11/03_209/2026_007240.pdf": [
@@ -380,6 +389,12 @@
   ],
   "https://www.dip-alicante.es/bop2/pdftotal/2026/11/25_225/2026_009114.pdf": [
    "https://diputacionalicante.sedelectronica.es/"
+  ],
+  "https://www.dip-alicante.es/bop2/pdftotal/2026/12/02_230/2026_008444.pdf": [
+   "https://orihuela.sedelectronica.es/"
+  ],
+  "https://www.dip-alicante.es/bop2/pdftotal/2026/12/02_230/2026_009354.pdf": [
+   "https://www.albatera.sedelectronica.es/"
   ]
  },
  "sinSede": [
