@@ -1,13 +1,7 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-01T06:54:28+00:00",
+ "updatedUTC": "2026-12-02T02:35:19+00:00",
  "items": {
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13142&lang=es": {
-   "days": 10,
-   "kind": "hábiles",
-   "text": "Publicar un extracto de la convocatoria en el Diario Oficial de la Generalitat Valenciana, en el Boletín Oficial del Estado, siendo la fecha de este último anuncio la que servirá para el cómputo del plazo de 10 días hábiles para la presentación de instancias de conformidad con la Base Cuarta de las Bases Generales.",
-   "page": 5
-  },
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13254&lang=es": {
    "days": 10,
    "kind": "hábiles",
@@ -349,8 +343,6 @@
   }
  },
  "none": [
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13135&lang=es",
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13136&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13269&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13314&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13334&lang=es",
@@ -387,7 +379,6 @@
  ],
  "tries": {},
  "sedes": {
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13142&lang=es": "https://utiel.sedelectronica.es/",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13254&lang=es": "https://beniparrell.sedelectronica.es/",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13324&lang=es": "https://massalfassar.sedelectronica.es/",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13432&lang=es": "https://lolleria.convoca.online/",
@@ -436,9 +427,6 @@
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14602&lang=es": "https://www.bunyol.es/"
  },
  "sedeRaw": {
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13142&lang=es": [
-   "https://utiel.sedelectronica.es/"
-  ],
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13254&lang=es": [
    "https://beniparrell.sedelectronica.es/"
   ],
@@ -588,8 +576,6 @@
   ]
  },
  "sinSede": [
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13135&lang=es",
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13136&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13214&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13269&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13314&lang=es",

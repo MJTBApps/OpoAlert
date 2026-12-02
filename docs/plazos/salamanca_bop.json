@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-01T06:54:28+00:00",
+ "updatedUTC": "2026-12-02T02:35:19+00:00",
  "items": {
   "https://www.lasalina.es/documentacion/bop/2026/20261113/BOP-SA-20261113-005.pdf": {
    "days": 5,
@@ -20,6 +20,12 @@
    "kind": "hábiles",
    "text": "…Municipio de Ciudad Rodrigo, se abre el plazo de presentación de solicitudes, que será de veinte días hábiles a contar desde el día siguiente a la publicación de este anuncio en Boletín Oficial del Estado.",
    "page": 1
+  },
+  "https://www.lasalina.es/documentacion/bop/2026/20261201/BOP-SA-20261201-004.pdf": {
+   "days": 20,
+   "kind": "hábiles",
+   "text": "…régimen de personal funcionario, se abre el plazo de presentación de solicitudes, que será de veinte días hábiles a contar desde el día siguiente a la publicación de este anuncio en el Boletín oficial del Estado.",
+   "page": 1
   }
  },
  "none": [
@@ -34,7 +40,8 @@
  "tries": {},
  "sedes": {
   "https://www.lasalina.es/documentacion/bop/2026/20261113/BOP-SA-20261113-005.pdf": "https://bejar.sedeelectronica.es/",
-  "https://www.lasalina.es/documentacion/bop/2026/20261116/BOP-SA-20261116-001.pdf": "https://www.oager.net/SedeElectronica"
+  "https://www.lasalina.es/documentacion/bop/2026/20261116/BOP-SA-20261116-001.pdf": "https://www.oager.net/SedeElectronica",
+  "https://www.lasalina.es/documentacion/bop/2026/20261201/BOP-SA-20261201-004.pdf": "https://galindoyperahuy.sedelectronica.es/"
  },
  "sedeRaw": {
   "https://www.lasalina.es/documentacion/bop/2026/20261112/BOP-SA-20261112-002.pdf": [
@@ -68,6 +75,10 @@
   ],
   "https://www.lasalina.es/documentacion/bop/2026/20261130/BOP-SA-20261130-016.pdf": [
    "https://sede.diputaciondesalamanca.gob.es/"
+  ],
+  "https://www.lasalina.es/documentacion/bop/2026/20261201/BOP-SA-20261201-004.pdf": [
+   "https://sede.diputaciondesalamanca.gob.es/",
+   "https://galindoyperahuy.sedelectronica.es/"
   ]
  },
  "sinSede": []

@@ -1,26 +1,7 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-01T06:54:28+00:00",
+ "updatedUTC": "2026-12-02T02:35:19+00:00",
  "items": {
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/210/202621009329.pdf": {
-   "days": 20,
-   "kind": "hábiles",
-   "text": "El termini per a la presentació d’instàncies serà de 20 dies hàbils, a comptar des de l’endemà de la publicació de la convocatòria en el DOGC.",
-   "page": 5
-  },
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/210/202621009311.pdf": {
-   "days": 20,
-   "kind": "hábiles",
-   "text": "…l’Ajuntament de Maçanet de Cabrenys S’estableix un termini de 20 dies hàbils per a la presentació de sol·licituds comptats a partir de l’endemà de la publicació d’aquest anunci al Butlletí Oficial de la Província.",
-   "page": 1,
-   "hasta": "2026-11-30"
-  },
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/210/202621009206.pdf": {
-   "days": 20,
-   "kind": "hábiles",
-   "text": "El termini de presentació d’instàncies serà de 20 dies hàbils a partir de l’endemà de la publicació de la convocatòria al DOGC.",
-   "page": 1
-  },
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/211/202621109371.pdf": {
    "days": 20,
    "kind": "hábiles",
@@ -398,11 +379,22 @@
    "kind": "naturales",
    "text": "El termini de presentació de sol·licituds serà de 20 dies naturals, a comptar des del dia següent al de la publicació de l’extracte de la Convocatòria en el DOGC i s’han d’adreçar a l’Alcaldia de la Corporació.",
    "page": 4
+  },
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/232/2026232010316.pdf": {
+   "days": 10,
+   "kind": "hábiles",
+   "text": "…del Baix Empordà, de 9 a 14 hores, en el termini de 10 dies hàbils comptats a partir de l’endemà de la publicació de les bases i anunci de la convocatòria al Butlletí Oficial de la Província.",
+   "page": 3,
+   "hasta": "2026-12-17"
+  },
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/232/2026232010293.pdf": {
+   "days": 20,
+   "kind": "hábiles",
+   "text": "…les administracions públiques, durant el termini de vint dies hàbils comptats a partir del següent al de la publicació de l’anunci de la convocatòria al DOGC.",
+   "page": 3
   }
  },
  "none": [
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/210/202621009179.pdf",
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/210/202621009180.pdf",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/211/202621109242.pdf",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/211/202621109407.pdf",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/212/202621209266.pdf",
@@ -434,11 +426,13 @@
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/229/2026229010378.pdf",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/230/2026230010411.pdf",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/230/2026230010426.pdf",
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/231/2026231010470.pdf"
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/231/2026231010470.pdf",
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/232/2026232010508.pdf",
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/232/2026232010522.pdf",
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/232/2026232010538.pdf"
  ],
  "tries": {},
  "sedes": {
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/210/202621009206.pdf": "https://altemporda.convoca.online/",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/211/202621109340.pdf": "https://www.seu-e.cat/es/web/salt",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/211/202621109368.pdf": "https://baixemporda.convoca.online/",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/212/202621209266.pdf": "https://seu.girona.cat/",
@@ -481,12 +475,13 @@
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/229/2026229010301.pdf": "https://tauler.seu.cat/",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/231/2026231010269.pdf": "https://seu.banyoles.cat/",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/231/2026231010373.pdf": "https://tauler.seu.cat/",
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/231/2026231010489.pdf": "https://seu.xalocgirona.cat/"
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/231/2026231010489.pdf": "https://seu.xalocgirona.cat/",
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/232/2026232010293.pdf": "https://ciutadania.guixols.cat/",
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/232/2026232010316.pdf": "https://baixemporda.convoca.online/",
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/232/2026232010508.pdf": "https://albanya.cat/",
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/232/2026232010538.pdf": "https://www.santllorencdelamuga.cat/"
  },
  "sedeRaw": {
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/210/202621009206.pdf": [
-   "https://altemporda.convoca.online/"
-  ],
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/211/202621109340.pdf": [
    "https://www.seu-e.cat/es/web/salt",
    "https://seu-e.cat/ca/web/salt"
@@ -623,13 +618,21 @@
   ],
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/231/2026231010489.pdf": [
    "https://seu.xalocgirona.cat/"
+  ],
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/232/2026232010293.pdf": [
+   "https://ciutadania.guixols.cat/"
+  ],
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/232/2026232010316.pdf": [
+   "https://baixemporda.convoca.online/"
+  ],
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/232/2026232010508.pdf": [
+   "https://albanya.cat/"
+  ],
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/232/2026232010538.pdf": [
+   "https://www.santllorencdelamuga.cat/"
   ]
  },
  "sinSede": [
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/210/202621009179.pdf",
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/210/202621009180.pdf",
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/210/202621009311.pdf",
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/210/202621009329.pdf",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/211/202621109242.pdf",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/211/202621109371.pdf",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/211/202621109407.pdf",
@@ -678,6 +681,7 @@
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/230/2026230010415.pdf",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/230/2026230010426.pdf",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/230/2026230010428.pdf",
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/231/2026231010470.pdf"
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/231/2026231010470.pdf",
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/232/2026232010522.pdf"
  ]
 }

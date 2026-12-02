@@ -1,14 +1,7 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-01T06:54:28+00:00",
+ "updatedUTC": "2026-12-02T02:35:19+00:00",
  "items": {
-  "https://bop.dacoruna.gal/bopportal/publicado/2026/11/02/2026_0000006765.pdf": {
-   "days": 10,
-   "kind": "hábiles",
-   "text": "O prazo para a presentación de solicitudes remata aos 10 días hábiles a contar dende o día seguinte a publicación destas bases no BOP.",
-   "page": 2,
-   "hasta": "2026-11-16"
-  },
   "https://bop.dacoruna.gal/bopportal/publicado/2026/11/04/2026_0000007093.pdf": {
    "days": 20,
    "kind": "hábiles",
@@ -104,11 +97,15 @@
    "kind": "hábiles",
    "text": "O prazo de presentación de solicitudes será de 20 días hábiles contados a partir do día seguinte ao da publicación deste anuncio no BOE.",
    "page": 1
+  },
+  "https://bop.dacoruna.gal/bopportal/publicado/2026/12/02/2026_0000007836.pdf": {
+   "days": 20,
+   "kind": "hábiles",
+   "text": "O prazo de presentación de solicitudes será de 20 días hábiles, contados a partir do día seguinte ao da publicación do anuncio da presente convocatoria no Boletín Oficial del Estado.",
+   "page": 2
   }
  },
  "none": [
-  "https://bop.dacoruna.gal/bopportal/publicado/2026/11/02/2026_0000007018.pdf",
-  "https://bop.dacoruna.gal/bopportal/publicado/2026/11/02/2026_0000007099.pdf",
   "https://bop.dacoruna.gal/bopportal/publicado/2026/11/03/2026_0000007052.pdf",
   "https://bop.dacoruna.gal/bopportal/publicado/2026/11/03/2026_0000007053.pdf",
   "https://bop.dacoruna.gal/bopportal/publicado/2026/11/03/2026_0000007085.pdf",
@@ -152,7 +149,6 @@
  ],
  "tries": {},
  "sedes": {
-  "https://bop.dacoruna.gal/bopportal/publicado/2026/11/02/2026_0000006765.pdf": "https://sede.muros.gal/",
   "https://bop.dacoruna.gal/bopportal/publicado/2026/11/03/2026_0000007052.pdf": "https://sede.ribeira.gal/",
   "https://bop.dacoruna.gal/bopportal/publicado/2026/11/03/2026_0000007085.pdf": "https://sede.ribeira.gal/",
   "https://bop.dacoruna.gal/bopportal/publicado/2026/11/03/2026_0000007086.pdf": "https://sede.ribeira.gal/",
@@ -171,9 +167,6 @@
   "https://bop.dacoruna.gal/bopportal/publicado/2026/11/30/2026_0000007783.pdf": "https://sedeelectronica.naron.es/"
  },
  "sedeRaw": {
-  "https://bop.dacoruna.gal/bopportal/publicado/2026/11/02/2026_0000006765.pdf": [
-   "https://sede.muros.gal/"
-  ],
   "https://bop.dacoruna.gal/bopportal/publicado/2026/11/03/2026_0000007052.pdf": [
    "https://sede.ribeira.gal/"
   ],
@@ -224,8 +217,6 @@
   ]
  },
  "sinSede": [
-  "https://bop.dacoruna.gal/bopportal/publicado/2026/11/02/2026_0000007018.pdf",
-  "https://bop.dacoruna.gal/bopportal/publicado/2026/11/02/2026_0000007099.pdf",
   "https://bop.dacoruna.gal/bopportal/publicado/2026/11/03/2026_0000007053.pdf",
   "https://bop.dacoruna.gal/bopportal/publicado/2026/11/04/2026_0000007089.pdf",
   "https://bop.dacoruna.gal/bopportal/publicado/2026/11/04/2026_0000007093.pdf",
@@ -264,6 +255,7 @@
   "https://bop.dacoruna.gal/bopportal/publicado/2026/11/30/2026_0000007776.pdf",
   "https://bop.dacoruna.gal/bopportal/publicado/2026/11/30/2026_0000007845.pdf",
   "https://bop.dacoruna.gal/bopportal/publicado/2026/12/01/2026_0000007818.pdf",
-  "https://bop.dacoruna.gal/bopportal/publicado/2026/12/01/2026_0000007819.pdf"
+  "https://bop.dacoruna.gal/bopportal/publicado/2026/12/01/2026_0000007819.pdf",
+  "https://bop.dacoruna.gal/bopportal/publicado/2026/12/02/2026_0000007836.pdf"
  ]
 }

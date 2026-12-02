@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-01T06:54:28+00:00",
+ "updatedUTC": "2026-12-02T02:35:19+00:00",
  "items": {
   "https://bop.diputoledo.es/webEbop/DocGet?id=26105018;0&insert_number=5035&insert_year=2026": {
    "days": 10,
@@ -99,6 +99,12 @@
    "kind": "hábiles",
    "text": "Se abre el plazo de presentación de solicitudes, que será de veinte días hábiles a contar desde el día siguiente a la publicación de este anuncio en el “Boletín Oficial del Estado”.",
    "page": 1
+  },
+  "https://bop.diputoledo.es/webEbop/DocGet?id=26115499;0&insert_number=5515&insert_year=2026": {
+   "days": 20,
+   "kind": "hábiles",
+   "text": "Esta rectificación abre un nuevo plazo de presentación de solicitudes de veinte días hábiles, contados a partir del día siguiente al de la publicación del extracto de este anuncio en el “Boletín Oficial del Estado, conservándose las instancias ya presentadas con anterioridad, que se hayan presentado dentro del plazo…",
+   "page": 1
   }
  },
  "none": [
@@ -117,7 +123,8 @@
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115451;0&insert_number=5467&insert_year=2026",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115456;0&insert_number=5472&insert_year=2026",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115481;0&insert_number=5491&insert_year=2026",
-  "https://bop.diputoledo.es/webEbop/DocGet?id=26115498;0&insert_number=5506&insert_year=2026"
+  "https://bop.diputoledo.es/webEbop/DocGet?id=26115498;0&insert_number=5506&insert_year=2026",
+  "https://bop.diputoledo.es/webEbop/DocGet?id=26115504;0&insert_number=5521&insert_year=2026"
  ],
  "tries": {},
  "sedes": {
@@ -134,7 +141,8 @@
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115451;0&insert_number=5467&insert_year=2026": "https://ocana.sedelectronica.es/",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115452;0&insert_number=5468&insert_year=2026": "https://quintanardelaorden.sedelectronica.es/",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115467;0&insert_number=5484&insert_year=2026": "https://quintanardelaorden.sedelectronica.es/",
-  "https://bop.diputoledo.es/webEbop/DocGet?id=26115481;0&insert_number=5491&insert_year=2026": "https://noves.sedelectronica.es/"
+  "https://bop.diputoledo.es/webEbop/DocGet?id=26115481;0&insert_number=5491&insert_year=2026": "https://noves.sedelectronica.es/",
+  "https://bop.diputoledo.es/webEbop/DocGet?id=26115499;0&insert_number=5515&insert_year=2026": "https://portillodetoledo.sedelectronica.es/"
  },
  "sedeRaw": {
   "https://bop.diputoledo.es/webEbop/DocGet?id=26105050;0&insert_number=5067&insert_year=2026": [
@@ -179,6 +187,9 @@
   ],
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115481;0&insert_number=5491&insert_year=2026": [
    "https://noves.sedelectronica.es/"
+  ],
+  "https://bop.diputoledo.es/webEbop/DocGet?id=26115499;0&insert_number=5515&insert_year=2026": [
+   "https://portillodetoledo.sedelectronica.es/"
   ]
  },
  "sinSede": [
@@ -199,6 +210,7 @@
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115429;0&insert_number=5434&insert_year=2026",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115440;0&insert_number=5455&insert_year=2026",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115456;0&insert_number=5472&insert_year=2026",
-  "https://bop.diputoledo.es/webEbop/DocGet?id=26115498;0&insert_number=5506&insert_year=2026"
+  "https://bop.diputoledo.es/webEbop/DocGet?id=26115498;0&insert_number=5506&insert_year=2026",
+  "https://bop.diputoledo.es/webEbop/DocGet?id=26115504;0&insert_number=5521&insert_year=2026"
  ]
 }
