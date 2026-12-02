@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-02T02:35:19+00:00",
+ "updatedUTC": "2026-12-02T07:05:19+00:00",
  "items": {
   "https://www.borm.es/services/anuncio/846059/pdf": {
    "days": 10,
@@ -156,7 +156,9 @@
   "https://www.borm.es/services/anuncio/846584/pdf",
   "https://www.borm.es/services/anuncio/846615/pdf",
   "https://www.borm.es/services/anuncio/846616/pdf",
-  "https://www.borm.es/services/anuncio/846618/pdf"
+  "https://www.borm.es/services/anuncio/846618/pdf",
+  "https://www.borm.es/services/anuncio/846667/pdf",
+  "https://www.borm.es/services/anuncio/846668/pdf"
  ],
  "tries": {},
  "sedes": {
@@ -164,7 +166,8 @@
   "https://www.borm.es/services/anuncio/846519/pdf": "https://bullas.sedelectronica.es/",
   "https://www.borm.es/services/anuncio/846520/pdf": "https://bullas.sedelectronica.es/",
   "https://www.borm.es/services/anuncio/846584/pdf": "https://sede.bullas.regiondemurcia.es/",
-  "https://www.borm.es/services/anuncio/846618/pdf": "https://sede.carm.es/"
+  "https://www.borm.es/services/anuncio/846618/pdf": "https://sede.carm.es/",
+  "https://www.borm.es/services/anuncio/846668/pdf": "https://sedeelectronica.molinadesegura.es/"
  },
  "sedeRaw": {
   "https://www.borm.es/services/anuncio/846423/pdf": [
@@ -182,6 +185,9 @@
   ],
   "https://www.borm.es/services/anuncio/846618/pdf": [
    "https://sede.carm.es/"
+  ],
+  "https://www.borm.es/services/anuncio/846668/pdf": [
+   "https://sedeelectronica.molinadesegura.es/"
   ]
  },
  "sinSede": [
@@ -244,6 +250,7 @@
   "https://www.borm.es/services/anuncio/846568/pdf",
   "https://www.borm.es/services/anuncio/846569/pdf",
   "https://www.borm.es/services/anuncio/846615/pdf",
-  "https://www.borm.es/services/anuncio/846616/pdf"
+  "https://www.borm.es/services/anuncio/846616/pdf",
+  "https://www.borm.es/services/anuncio/846667/pdf"
  ]
 }
