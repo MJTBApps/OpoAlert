@@ -2,23 +2,23 @@
   "schemaVersion": 1,
   "source": "https://app.dipalme.org/pandora/results.vm?q=parent:0000010919&view=boletines",
   "province": "Almería",
-  "lastCheckedUTC": "2026-12-02T11:04:33.775081+00:00",
+  "lastCheckedUTC": "2026-12-02T14:00:43.149238+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "232",
-    "pagesVisited": 1025,
-    "announcementsRead": 383,
-    "opportunities": 62
+    "bulletin": "233",
+    "pagesVisited": 1052,
+    "announcementsRead": 398,
+    "opportunities": 66
   },
   "historyCoverage": {
     "complete": true,
     "rangeStart": "2026-11-03",
     "rangeEnd": "2026-12-02",
-    "issuesRead": 21,
-    "pagesVisited": 1025,
-    "announcementsRead": 383,
-    "opportunities": 62,
+    "issuesRead": 22,
+    "pagesVisited": 1052,
+    "announcementsRead": 398,
+    "opportunities": 66,
     "bulletins": [
       "212",
       "213",
@@ -40,7 +40,8 @@
       "229",
       "230",
       "231",
-      "232"
+      "232",
+      "233"
     ],
     "publicationDates": [
       "2026-11-03",
@@ -63,7 +64,8 @@
       "2026-11-26",
       "2026-11-27",
       "2026-11-30",
-      "2026-12-01"
+      "2026-12-01",
+      "2026-12-02"
     ],
     "nonPublicationDates": [
       "2026-11-07",
@@ -73,12 +75,11 @@
       "2026-11-21",
       "2026-11-22",
       "2026-11-28",
-      "2026-11-29",
-      "2026-12-02"
+      "2026-11-29"
     ],
-    "originalPdfPagesRead": 1025,
+    "originalPdfPagesRead": 1052,
     "archiveIndexPagesRead": 2,
-    "archiveTotalIssues": 48207,
+    "archiveTotalIssues": 48208,
     "editionPDFs": [
       "https://app.dipalme.org/pandora/high.raw?id=0000392785&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+3%2F11%2F2026.pdf",
       "https://app.dipalme.org/pandora/high.raw?id=0000392786&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+4%2F11%2F2026.pdf",
@@ -100,10 +101,51 @@
       "https://app.dipalme.org/pandora/high.raw?id=0000392802&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+26%2F11%2F2026.pdf",
       "https://app.dipalme.org/pandora/high.raw?id=0000392803&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+27%2F11%2F2026.pdf",
       "https://app.dipalme.org/pandora/high.raw?id=0000392804&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+30%2F11%2F2026.pdf",
-      "https://app.dipalme.org/pandora/high.raw?id=0000392805&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+1%2F12%2F2026.pdf"
+      "https://app.dipalme.org/pandora/high.raw?id=0000392805&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+1%2F12%2F2026.pdf",
+      "https://app.dipalme.org/pandora/high.raw?id=0000392806&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+2%2F12%2F2026.pdf"
     ]
   },
   "notices": [
+    {
+      "id": "AM-2026-03415",
+      "province": "Almería",
+      "title": "MODIFICACIÓN DE LAS BASES DE LA CONVOCATORIA Y AMPLIACIÓN DE PLAZO DEL 2º PLAN PROVINCIAL DE ASISTENCIA ECONÓMICA A ENTIDADES LOCALES DE LA PROVINCIA DE ALMERÍA MENORES DE 20.000 HABITANTES PARA INVERSIONES EN EQUIPAMIENTOS…",
+      "entity": "DIPUTACIÓN PROVINCIAL DE ALMERÍA ÁREA DE CULTURA, CINE E IDENTIDAD ALMERIENSE",
+      "date": "02/12/2026",
+      "bulletin": "233",
+      "type": "Plaza / oposición",
+      "url": "https://app.dipalme.org/bop/services/manager/edicto/2026/3415/anuncio.pdf"
+    },
+    {
+      "id": "AM-2026-03382",
+      "province": "Almería",
+      "title": "Expediente nº: 55/2026 Anuncio en el Boletín Oficial de la Provincia Procedimiento: Convocatoria y pruebas de selección por concurso-oposición de 6 plazas de Peón/a de Limpieza en Edificios Municipales y 1 plaza de Peón/a de…",
+      "entity": "AYUNTAMIENTO DE TIJOLA",
+      "date": "02/12/2026",
+      "bulletin": "233",
+      "type": "Plaza / oposición",
+      "url": "https://app.dipalme.org/bop/services/manager/edicto/2026/3382/anuncio.pdf"
+    },
+    {
+      "id": "AM-2026-03381",
+      "province": "Almería",
+      "title": "Expediente nº: 36/2026 Anuncio en el Boletín Oficial de la Provincia Procedimiento: Convocatoria y pruebas de selección por concurso-oposición de 5 plazas de Auxiliar de Enfermería y 1 plaza de Auxiliar de…",
+      "entity": "AYUNTAMIENTO DE TIJOLA",
+      "date": "02/12/2026",
+      "bulletin": "233",
+      "type": "Plaza / oposición",
+      "url": "https://app.dipalme.org/bop/services/manager/edicto/2026/3381/anuncio.pdf"
+    },
+    {
+      "id": "AM-2026-03227",
+      "province": "Almería",
+      "title": "Habiéndose aprobado por Resolución de Alcaldía n.º 252/2026, de fecha 12 de noviembre de 2026, la convocatoria y las bases reguladoras para la provisión, mediante el sistema de concurso-oposición libre, de una plaza de…",
+      "entity": "AYUNTAMIENTO DE ALCOLEA",
+      "date": "02/12/2026",
+      "bulletin": "233",
+      "type": "Plaza / oposición",
+      "url": "https://app.dipalme.org/bop/services/manager/edicto/2026/3227/anuncio.pdf"
+    },
     {
       "id": "AM-2026-03385",
       "province": "Almería",
