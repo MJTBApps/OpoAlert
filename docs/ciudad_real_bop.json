@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Ciudad Real",
   "source": "https://bop.dipucr.es/",
-  "lastCheckedUTC": "2026-12-01T06:01:39.807478+00:00",
+  "lastCheckedUTC": "2026-12-02T06:01:53.753098+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "231",
-    "pagesVisited": 21,
-    "announcementsRead": 340,
-    "opportunities": 34
+    "bulletin": "233",
+    "pagesVisited": 22,
+    "announcementsRead": 357,
+    "opportunities": 36
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-02",
-    "rangeEnd": "2026-12-01",
+    "rangeStart": "2026-11-03",
+    "rangeEnd": "2026-12-02",
     "bulletins": [
-      "211",
       "212",
       "213",
       "214",
@@ -36,10 +35,11 @@
       "228",
       "229",
       "230",
-      "231"
+      "231",
+      "232",
+      "233"
     ],
     "publicationDates": [
-      "2026-11-02",
       "2026-11-03",
       "2026-11-04",
       "2026-11-05",
@@ -59,7 +59,9 @@
       "2026-11-25",
       "2026-11-26",
       "2026-11-27",
-      "2026-11-30"
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02"
     ],
     "nonPublicationDates": [
       "2026-11-07",
@@ -69,14 +71,43 @@
       "2026-11-21",
       "2026-11-22",
       "2026-11-28",
-      "2026-11-29",
-      "2026-12-01"
+      "2026-11-29"
     ],
-    "issuesRead": 21,
-    "announcementsRead": 340,
-    "opportunities": 34
+    "issuesRead": 22,
+    "announcementsRead": 357,
+    "opportunities": 36
   },
   "notices": [
+    {
+      "id": "CR-2026-3885",
+      "province": "Ciudad Real",
+      "title": "Bases de la convocatoria para la provisión, mediante el sistema de movilidad, de tres puestos de trabajo de Policía del Cuerpo de Policía Local.",
+      "entity": "TOMELLOSO",
+      "date": "02/12/2026",
+      "bulletin": "233",
+      "type": "Plaza / oposición",
+      "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7923219"
+    },
+    {
+      "id": "CR-2026-3869",
+      "province": "Ciudad Real",
+      "title": "Bases de la convocatoria para la provisión de una plaza de Guarda Rural, como personal laboral fijo, mediante concurso-oposición libre, y constitución de bolsa de trabajo.",
+      "entity": "PUEBLA DE DON RODRIGO",
+      "date": "01/12/2026",
+      "bulletin": "232",
+      "type": "Bolsa de trabajo",
+      "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7920204"
+    },
+    {
+      "id": "CR-2026-3860",
+      "province": "Ciudad Real",
+      "title": "Aclaración sobre divergencia de fechas de presentación de las solicitudes de participación en proceso selectivo para la constitución de una bolsa de empleo de Administrativo de Personal y otros servicios.",
+      "entity": "ALDEA DEL REY",
+      "date": "01/12/2026",
+      "bulletin": "232",
+      "type": "Bolsa de trabajo",
+      "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7920195"
+    },
     {
       "id": "CR-2026-3859",
       "province": "Ciudad Real",
@@ -406,16 +437,6 @@
       "bulletin": "213",
       "type": "Plaza / oposición",
       "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7860622"
-    },
-    {
-      "id": "CR-2026-3525",
-      "province": "Ciudad Real",
-      "title": "Convocatoria y bases para la constitución de bolsa de Técnico/a Operador/a de Laboratorio de Ensayos Materiales para contratación temporal",
-      "entity": "SERVICIO DE PERSONAL",
-      "date": "02/11/2026",
-      "bulletin": "211",
-      "type": "Bolsa de trabajo",
-      "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7857881"
     }
   ]
 }
