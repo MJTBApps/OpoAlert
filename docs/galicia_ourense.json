@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Ourense",
   "source": "https://bop.depourense.es/portalapi/api/boletin/getFecha",
-  "lastCheckedUTC": "2026-12-01T06:04:59.768970+00:00",
+  "lastCheckedUTC": "2026-12-02T00:11:56.008269+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "230",
+    "bulletin": "231",
     "pagesVisited": 21,
-    "announcementsRead": 251,
-    "opportunities": 11
+    "announcementsRead": 250,
+    "opportunities": 10
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-02",
-    "rangeEnd": "2026-12-01",
+    "rangeStart": "2026-11-03",
+    "rangeEnd": "2026-12-02",
     "bulletins": [
-      "210",
       "211",
       "212",
       "213",
@@ -36,10 +35,10 @@
       "227",
       "228",
       "229",
-      "230"
+      "230",
+      "231"
     ],
     "publicationDates": [
-      "2026-11-02",
       "2026-11-03",
       "2026-11-04",
       "2026-11-05",
@@ -59,7 +58,8 @@
       "2026-11-26",
       "2026-11-27",
       "2026-11-30",
-      "2026-12-01"
+      "2026-12-01",
+      "2026-12-02"
     ],
     "nonPublicationDates": [
       "2026-11-07",
@@ -73,8 +73,8 @@
       "2026-11-29"
     ],
     "issuesRead": 21,
-    "announcementsRead": 251,
-    "opportunities": 11
+    "announcementsRead": 250,
+    "opportunities": 10
   },
   "notices": [
     {
@@ -176,16 +176,6 @@
       "bulletin": "213",
       "type": "Plaza / oposición",
       "url": "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353074/idioma/gl"
-    },
-    {
-      "id": "OU-2026-353118",
-      "province": "Ourense",
-      "title": "BOLSA DE EMPLEO PARA CUBRIR BAJAS, VACACIONES, SUSTITUCIONES Y VACANTES DE TRABAJADOR/A SOCIAL",
-      "entity": "CONCELLO DE CASTRO CALDELAS",
-      "date": "02/11/2026",
-      "bulletin": "210",
-      "type": "Bolsa de trabajo",
-      "url": "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353118/idioma/gl"
     }
   ]
 }

@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "A Coruña",
   "source": "https://bop.dacoruna.gal/bopportal/ultimoBoletin",
-  "lastCheckedUTC": "2026-12-01T06:00:59.549445+00:00",
+  "lastCheckedUTC": "2026-12-02T00:06:39.293661+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "230",
+    "bulletin": "231",
     "pagesVisited": 22,
-    "announcementsRead": 802,
-    "opportunities": 58
+    "announcementsRead": 799,
+    "opportunities": 56
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-02",
-    "rangeEnd": "2026-12-01",
+    "rangeStart": "2026-11-03",
+    "rangeEnd": "2026-12-02",
     "bulletins": [
-      "209",
       "210",
       "211",
       "212",
@@ -37,10 +36,10 @@
       "227",
       "228",
       "229",
-      "230"
+      "230",
+      "231"
     ],
     "publicationDates": [
-      "2026-11-02",
       "2026-11-03",
       "2026-11-04",
       "2026-11-05",
@@ -61,7 +60,8 @@
       "2026-11-26",
       "2026-11-27",
       "2026-11-30",
-      "2026-12-01"
+      "2026-12-01",
+      "2026-12-02"
     ],
     "nonPublicationDates": [
       "2026-11-07",
@@ -74,10 +74,20 @@
       "2026-11-29"
     ],
     "issuesRead": 22,
-    "announcementsRead": 802,
-    "opportunities": 58
+    "announcementsRead": 799,
+    "opportunities": 56
   },
   "notices": [
+    {
+      "id": "AC-2026-7836",
+      "province": "A Coruña",
+      "title": "Convocatoria e bases de selección para cubrir, por persoal funcionario de carreira, tres prazas de administrativo/a",
+      "entity": "Persoal",
+      "date": "02/12/2026",
+      "bulletin": "231",
+      "type": "Plaza / oposición",
+      "url": "https://bop.dacoruna.gal/bopportal/publicado/2026/12/02/2026_0000007836.pdf"
+    },
     {
       "id": "AC-2026-7819",
       "province": "A Coruña",
@@ -627,36 +637,6 @@
       "bulletin": "210",
       "type": "Plaza / oposición",
       "url": "https://bop.dacoruna.gal/bopportal/publicado/2026/11/03/2026_0000007052.pdf"
-    },
-    {
-      "id": "AC-2026-7099",
-      "province": "A Coruña",
-      "title": "Relación de aspirantes que aprobaron procesos selectivos para a cobertura de varias prazas e declaración de varias convocatorias desertas",
-      "entity": "Servizo de Recursos Humanos. Sección de Planificación de Recursos Humanos",
-      "date": "02/11/2026",
-      "bulletin": "209",
-      "type": "Plaza / oposición",
-      "url": "https://bop.dacoruna.gal/bopportal/publicado/2026/11/02/2026_0000007099.pdf"
-    },
-    {
-      "id": "AC-2026-7018",
-      "province": "A Coruña",
-      "title": "Modificación do decreto núm. 1010/2026, do 19 de outubro de 2026 P.S. convocatoria para selección dun auxiliar administrativo/a notificador/a grupo: C, subgrupo: C2 quenda libre: concurso-oposición; clasificación: administración xeral/auxiliar",
-      "entity": "Cee",
-      "date": "02/11/2026",
-      "bulletin": "209",
-      "type": "Plaza / oposición",
-      "url": "https://bop.dacoruna.gal/bopportal/publicado/2026/11/02/2026_0000007018.pdf"
-    },
-    {
-      "id": "AC-2026-6765",
-      "province": "A Coruña",
-      "title": "Anuncio bases bolsa porteiro conserxe",
-      "entity": "Muros",
-      "date": "02/11/2026",
-      "bulletin": "209",
-      "type": "Bolsa de trabajo",
-      "url": "https://bop.dacoruna.gal/bopportal/publicado/2026/11/02/2026_0000006765.pdf"
     }
   ]
 }

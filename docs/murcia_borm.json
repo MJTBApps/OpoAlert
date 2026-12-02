@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Región de Murcia (BORM)",
   "source": "https://transparencia.carm.es/rest-services/services/restFile/BORMIndice.json",
-  "lastCheckedUTC": "2026-12-01T06:06:10.696068+00:00",
+  "lastCheckedUTC": "2026-12-02T00:12:56.800150+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
     "bulletin": "278",
-    "pagesVisited": 28,
-    "announcementsRead": 629,
-    "opportunities": 68
+    "pagesVisited": 27,
+    "announcementsRead": 608,
+    "opportunities": 65
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-02",
-    "rangeEnd": "2026-12-01",
+    "rangeStart": "2026-11-03",
+    "rangeEnd": "2026-12-02",
     "bulletins": [
-      "253",
       "254",
       "255",
       "256",
@@ -46,7 +45,6 @@
       "278"
     ],
     "publicationDates": [
-      "2026-11-02",
       "2026-11-03",
       "2026-11-04",
       "2026-11-05",
@@ -79,11 +77,12 @@
       "2026-11-08",
       "2026-11-15",
       "2026-11-22",
-      "2026-11-29"
+      "2026-11-29",
+      "2026-12-02"
     ],
-    "issuesRead": 28,
-    "announcementsRead": 629,
-    "opportunities": 68
+    "issuesRead": 27,
+    "announcementsRead": 608,
+    "opportunities": 65
   },
   "notices": [
     {
@@ -735,36 +734,6 @@
       "bulletin": "254",
       "type": "Plaza / oposición",
       "url": "https://www.borm.es/services/anuncio/846037/pdf"
-    },
-    {
-      "id": "MU-2026-5335",
-      "province": "Región de Murcia (BORM)",
-      "title": "Resolución (R-1358/2026) de 19 de octubre, de la Universidad de Murcia por la que se convocan concursos de acceso a plazas de cuerpos docentes universitarios.",
-      "entity": "Consejería de Medio Ambiente, Industria, Universidades, Investigación y Mar Menor - Universidad de Murcia",
-      "date": "02/11/2026",
-      "bulletin": "253",
-      "type": "Plaza / oposición",
-      "url": "https://www.borm.es/services/anuncio/846017/pdf"
-    },
-    {
-      "id": "MU-2026-5334",
-      "province": "Región de Murcia (BORM)",
-      "title": "Resolución (R-1357/2026) de 19 de octubre, de la Universidad de Murcia, por la que se convocan concursos de acceso a plazas de cuerpos docentes universitarios.",
-      "entity": "Consejería de Medio Ambiente, Industria, Universidades, Investigación y Mar Menor - Universidad de Murcia",
-      "date": "02/11/2026",
-      "bulletin": "253",
-      "type": "Plaza / oposición",
-      "url": "https://www.borm.es/services/anuncio/846016/pdf"
-    },
-    {
-      "id": "MU-2026-5333",
-      "province": "Región de Murcia (BORM)",
-      "title": "Resolución (R-1354/2026) de 19 de octubre, de la Universidad de Murcia, por la que se convoca concurso de acceso a plazas de cuerpos docentes universitarios.",
-      "entity": "Consejería de Medio Ambiente, Industria, Universidades, Investigación y Mar Menor - Universidad de Murcia",
-      "date": "02/11/2026",
-      "bulletin": "253",
-      "type": "Plaza / oposición",
-      "url": "https://www.borm.es/services/anuncio/846015/pdf"
     }
   ]
 }
