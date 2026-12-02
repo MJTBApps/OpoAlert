@@ -2,22 +2,21 @@
   "schemaVersion": 1,
   "province": "Cantabria (BOC)",
   "source": "https://boc.cantabria.es/boces/",
-  "lastCheckedUTC": "2026-12-01T06:16:50.945876+00:00",
+  "lastCheckedUTC": "2026-12-02T00:36:51.415268+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "231",
+    "bulletin": "232",
     "pagesVisited": 27,
-    "announcementsRead": 932,
-    "opportunities": 32,
+    "announcementsRead": 939,
+    "opportunities": 34,
     "announcementsReadMeaning": "anuncios (CVE) del sumario de cada BOC, ordinarios y extraordinarios, contrastados con el XML oficial del boletín"
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-02",
-    "rangeEnd": "2026-12-01",
+    "rangeStart": "2026-11-03",
+    "rangeEnd": "2026-12-02",
     "bulletins": [
-      "210",
       "211",
       "212",
       "213",
@@ -43,10 +42,10 @@
       "228",
       "229",
       "230",
-      "231"
+      "231",
+      "232"
     ],
     "publicationDates": [
-      "2026-11-02",
       "2026-11-03",
       "2026-11-04",
       "2026-11-05",
@@ -72,7 +71,8 @@
       "2026-11-26",
       "2026-11-27",
       "2026-11-30",
-      "2026-12-01"
+      "2026-12-01",
+      "2026-12-02"
     ],
     "nonPublicationDates": [
       "2026-11-07",
@@ -85,10 +85,9 @@
       "2026-11-29"
     ],
     "issuesRead": 27,
-    "announcementsRead": 932,
-    "opportunities": 32,
+    "announcementsRead": 939,
+    "opportunities": 34,
     "regularBulletins": [
-      "210",
       "211",
       "212",
       "213",
@@ -109,7 +108,8 @@
       "228",
       "229",
       "230",
-      "231"
+      "231",
+      "232"
     ],
     "extraordinaryBulletins": [
       "Ext. 30",
@@ -119,7 +119,6 @@
       "Ext. 34"
     ],
     "officialIssueIds": [
-      47385,
       47405,
       47445,
       47205,
@@ -145,10 +144,31 @@
       47745,
       47765,
       47786,
-      47785
+      47785,
+      47805
     ]
   },
   "notices": [
+    {
+      "id": "CN-2026-9467",
+      "province": "Cantabria (BOC)",
+      "title": "Orden EDU/53/2026, de 26 de noviembre, por la que se aprueban los temas que se añaden al anexo II de la Orden EFD/968/2026, de 14 de septiembre, por la que se aprueba el temario de la fase de oposición del procedimiento selectivo de acceso al Cuerpo de Inspectores de Educación, en la Comunidad Autónoma de Cantabria.",
+      "entity": "Consejería de Educación, Formación Profesional y Universidades",
+      "date": "02/12/2026",
+      "bulletin": "232",
+      "type": "Plaza / oposición",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=443973"
+    },
+    {
+      "id": "CN-2026-9438",
+      "province": "Cantabria (BOC)",
+      "title": "Bases reguladoras y convocatoria del proceso selectivo para la provisión, mediante oposición, de una (1) plaza de Operario de Obras y Servicios.",
+      "entity": "Ayuntamiento de Mazcuerras",
+      "date": "02/12/2026",
+      "bulletin": "232",
+      "type": "Plaza / oposición",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=443930"
+    },
     {
       "id": "CN-2026-9160",
       "province": "Cantabria (BOC)",

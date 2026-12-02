@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "La Rioja (BOR)",
   "source": "https://ias1.larioja.org/boletin/ExportarBoletinServlet",
-  "lastCheckedUTC": "2026-12-01T06:31:12.159479+00:00",
+  "lastCheckedUTC": "2026-12-02T00:47:39.892052+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "232",
+    "bulletin": "233",
     "pagesVisited": 22,
-    "announcementsRead": 681,
-    "opportunities": 45
+    "announcementsRead": 673,
+    "opportunities": 46
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-02",
-    "rangeEnd": "2026-12-01",
+    "rangeStart": "2026-11-03",
+    "rangeEnd": "2026-12-02",
     "bulletins": [
-      "211",
       "212",
       "213",
       "214",
@@ -37,10 +36,10 @@
       "229",
       "230",
       "231",
-      "232"
+      "232",
+      "233"
     ],
     "publicationDates": [
-      "2026-11-02",
       "2026-11-03",
       "2026-11-04",
       "2026-11-05",
@@ -61,7 +60,8 @@
       "2026-11-26",
       "2026-11-27",
       "2026-11-30",
-      "2026-12-01"
+      "2026-12-01",
+      "2026-12-02"
     ],
     "nonPublicationDates": [
       "2026-11-07",
@@ -74,10 +74,34 @@
       "2026-11-29"
     ],
     "issuesRead": 22,
-    "announcementsRead": 681,
-    "opportunities": 45
+    "announcementsRead": 673,
+    "opportunities": 46
   },
   "notices": [
+    {
+      "id": "RI-2026-c5005daa64665de9b2",
+      "province": "La Rioja (BOR)",
+      "title": "ENFERMERO/A: convocatoria de pruebas selectivas (F.12/26)",
+      "entity": "CONSEJERÍA DE HACIENDA, GOBERNANZA PÚBLICA, SOCIEDAD DIGITAL Y PORTAVOCÍA DEL GOBIERNO",
+      "date": "02/12/2026",
+      "bulletin": "233",
+      "type": "Plaza / oposición",
+      "url": "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=43682348-1-PDF-581272",
+      "officialHtml": "https://ias1.larioja.org/boletin/ExportarBoletinServlet?tipo=2&fecha=2026%2F12%2F02&referencia=43645438-4-HTML-581272-X",
+      "originalFormat": "pdf"
+    },
+    {
+      "id": "RI-2026-089f9616c77e51379a",
+      "province": "La Rioja (BOR)",
+      "title": "BOMBERO-CONDUCTOR: convocatoria para la provisión en propiedad como funcionarios de carrera de 5 plazas vacantes (Grupo C, Subgrupo C1), mediante concurso-oposición",
+      "entity": "CONSORCIO PARA EL SERVICIO DE EXTINCIÓN DE INCENDIOS, SALVAMENTO Y PROTECCIÓN CIVIL",
+      "date": "02/12/2026",
+      "bulletin": "233",
+      "type": "Plaza / oposición",
+      "url": "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=43682327-1-PDF-581276",
+      "officialHtml": "https://ias1.larioja.org/boletin/ExportarBoletinServlet?tipo=2&fecha=2026%2F12%2F02&referencia=43655258-4-HTML-581276-X",
+      "originalFormat": "pdf"
+    },
     {
       "id": "RI-2026-eb3c27d69e4cbf60b6",
       "province": "La Rioja (BOR)",
@@ -604,18 +628,6 @@
       "type": "Plaza / oposición",
       "url": "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=43063125-1-PDF-580601",
       "officialHtml": "https://ias1.larioja.org/boletin/ExportarBoletinServlet?tipo=2&fecha=2026%2F11%2F03&referencia=43030785-6-HTML-580601-X",
-      "originalFormat": "pdf"
-    },
-    {
-      "id": "RI-2026-a85f157f44f4fccb6b",
-      "province": "La Rioja (BOR)",
-      "title": "Bases reguladoras para la concesión de varias autorizaciones para la instalación y explotación de la actividad de churrería en distintos puestos ubicados en la vía pública. Temporada 2026-2030",
-      "entity": "AYUNTAMIENTO DE LOGROÑO",
-      "date": "02/11/2026",
-      "bulletin": "211",
-      "type": "Plaza / oposición",
-      "url": "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=43029700-1-PDF-580540",
-      "officialHtml": "https://ias1.larioja.org/boletin/ExportarBoletinServlet?tipo=2&fecha=2026%2F11%2F02&referencia=42965116-3-HTML-580540-X",
       "originalFormat": "pdf"
     }
   ]
