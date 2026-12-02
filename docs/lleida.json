@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Lleida",
-  "lastCheckedUTC": "2026-12-01T06:06:48.112907+00:00",
+  "lastCheckedUTC": "2026-12-02T06:11:15.382809+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
@@ -14,8 +14,8 @@
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-11-02",
-    "rangeEnd": "2026-12-01",
+    "rangeStart": "2026-11-03",
+    "rangeEnd": "2026-12-02",
     "publicationDates": [
       "2026-11-03",
       "2026-11-05",
@@ -30,10 +30,10 @@
       "2026-11-24",
       "2026-11-26",
       "2026-11-27",
-      "2026-11-30"
+      "2026-11-30",
+      "2026-12-01"
     ],
     "nonPublicationDates": [
-      "2026-11-02",
       "2026-11-04",
       "2026-11-06",
       "2026-11-07",
@@ -48,7 +48,7 @@
       "2026-11-25",
       "2026-11-28",
       "2026-11-29",
-      "2026-12-01"
+      "2026-12-02"
     ],
     "bulletins": [],
     "issuesRead": 0,
@@ -56,6 +56,26 @@
     "opportunities": 47
   },
   "notices": [
+    {
+      "id": "CIDO7-22592810",
+      "title": "Borsa de treball de places de Director de lleure (ampliació)",
+      "entity": "Ajuntament de Rosselló",
+      "date": "01/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22592810"
+    },
+    {
+      "id": "CIDO7-21809890",
+      "title": "2 places de Tècnic mitjà de promoció econòmica",
+      "entity": "Consorci Grup d'Acció Local Noguera-Segrià Nord",
+      "date": "01/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/21809890"
+    },
     {
       "id": "CIDO7-22570697",
       "title": "Borsa de treball de places d'Agutzil",
@@ -115,16 +135,6 @@
       "province": "Lleida",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22394879"
-    },
-    {
-      "id": "CIDO7-22552809",
-      "title": "1 plaça de Subaltern de la Biblioteca Municipal",
-      "entity": "Ajuntament de les Borges Blanques",
-      "date": "24/11/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22552809"
     },
     {
       "id": "CIDO7-22515295",
@@ -515,16 +525,6 @@
       "province": "Lleida",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/22420021"
-    },
-    {
-      "id": "CIDO7-22335055",
-      "title": "1 plaça d'Operari del servei de neteja",
-      "entity": "Ajuntament d'Artesa de Segre",
-      "date": "03/11/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22335055"
     }
   ]
 }

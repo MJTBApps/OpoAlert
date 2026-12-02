@@ -2,20 +2,20 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Tarragona",
-  "lastCheckedUTC": "2026-12-01T06:06:48.112907+00:00",
+  "lastCheckedUTC": "2026-12-02T06:11:15.382809+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 84,
-    "opportunities": 84,
+    "announcementsRead": 79,
+    "opportunities": 79,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-11-02",
-    "rangeEnd": "2026-12-01",
+    "rangeStart": "2026-11-03",
+    "rangeEnd": "2026-12-02",
     "publicationDates": [
       "2026-11-03",
       "2026-11-04",
@@ -34,10 +34,10 @@
       "2026-11-25",
       "2026-11-26",
       "2026-11-27",
-      "2026-11-30"
+      "2026-11-30",
+      "2026-12-01"
     ],
     "nonPublicationDates": [
-      "2026-11-02",
       "2026-11-07",
       "2026-11-08",
       "2026-11-09",
@@ -48,14 +48,34 @@
       "2026-11-22",
       "2026-11-28",
       "2026-11-29",
-      "2026-12-01"
+      "2026-12-02"
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 84,
-    "opportunities": 84
+    "announcementsRead": 79,
+    "opportunities": 79
   },
   "notices": [
+    {
+      "id": "CIDO8-22547767",
+      "title": "Borsa de treball de places d'Auxiliar polivalent de mitjans de comunicació",
+      "entity": "Ajuntament de Vandellòs i l'Hospitalet de l'Infant - Patronat de Mitjans de Comunicació",
+      "date": "01/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22547767"
+    },
+    {
+      "id": "CIDO8-21030757",
+      "title": "1 plaça d'Auxiliar administratiu",
+      "entity": "Ajuntament de Tivenys",
+      "date": "01/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/21030757"
+    },
     {
       "id": "CIDO8-22582097",
       "title": "Borsa de treball de places d'Administratiu de gestió",
@@ -237,16 +257,6 @@
       "url": "https://cido.diba.cat/oposicions/22421550"
     },
     {
-      "id": "CIDO8-21030757",
-      "title": "1 plaça d'Auxiliar administratiu",
-      "entity": "Ajuntament de Tivenys",
-      "date": "26/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/21030757"
-    },
-    {
       "id": "CIDO8-22555358",
       "title": "Borsa de treball de places d'Enginyer de camins, canals i ports",
       "entity": "Ajuntament de Tarragona",
@@ -295,16 +305,6 @@
       "province": "Tarragona",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/22421559"
-    },
-    {
-      "id": "CIDO8-22547767",
-      "title": "Borsa de treball de places d'Auxiliar polivalent de mitjans de comunicació",
-      "entity": "Ajuntament de Vandellòs i l'Hospitalet de l'Infant - Patronat de Mitjans de Comunicació",
-      "date": "24/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22547767"
     },
     {
       "id": "CIDO8-22547468",
@@ -777,46 +777,6 @@
       "url": "https://cido.diba.cat/oposicions/20367290"
     },
     {
-      "id": "CIDO8-22429765",
-      "title": "Borsa de treball de places de Monitor de lleure (ampliació)",
-      "entity": "Ajuntament de Flix",
-      "date": "03/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22429765"
-    },
-    {
-      "id": "CIDO8-22429734",
-      "title": "Borsa de treball de places de Monitor de lleure especialment qualificat (ampliació)",
-      "entity": "Ajuntament de Flix",
-      "date": "03/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22429734"
-    },
-    {
-      "id": "CIDO8-22429731",
-      "title": "Borsa de treball de places de Coordinador de campus (ampliació)",
-      "entity": "Ajuntament de Flix",
-      "date": "03/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22429731"
-    },
-    {
-      "id": "CIDO8-22429725",
-      "title": "Borsa de treball de places de Director de lleure (ampliació)",
-      "entity": "Ajuntament de Flix",
-      "date": "03/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22429725"
-    },
-    {
       "id": "CIDO8-22421580",
       "title": "1 plaça d'Agent de la Guàrdia Urbana",
       "entity": "Ajuntament de Reus",
@@ -885,16 +845,6 @@
       "province": "Tarragona",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/22323082"
-    },
-    {
-      "id": "CIDO8-21078364",
-      "title": "1 plaça d'Auxiliar administratiu de gestió de l'Escola de Música Municipal",
-      "entity": "Ajuntament d'Alcover",
-      "date": "03/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/21078364"
     }
   ]
 }
