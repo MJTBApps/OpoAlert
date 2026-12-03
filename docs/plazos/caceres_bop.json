@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-02T13:55:12+00:00",
+ "updatedUTC": "2026-12-03T07:25:09+00:00",
  "items": {
   "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5201": {
    "days": 45,
@@ -63,6 +63,18 @@
    "text": "…sistema de concurso-oposición, se abre el plazo de presentación de solicitudes, que será de diez días hábiles a contar desde el día siguiente a la publicación de este anuncio en el Boletín Oficial de la Provincia.",
    "page": 1,
    "hasta": "2026-12-14"
+  },
+  "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5658": {
+   "days": 20,
+   "kind": "hábiles",
+   "text": "3.3.- Plazo de presentación de instancias Las personas interesadas dispondrán de un plazo de 20 DÍAS HÁBILES, que se computará desde el siguiente al de la publicación del anuncio de estas Bases en el BOLETÍN OFICIAL DEL ESTADO.",
+   "page": 5
+  },
+  "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5657": {
+   "days": 20,
+   "kind": "hábiles",
+   "text": "3.3.- Plazo de presentación de instancias Las personas interesadas dispondrán de un plazo de 20 DÍAS HÁBILES, que se computará desde el siguiente al de la publicación del anuncio de estas Bases en el BOLETÍN OFICIAL DEL ESTADO.",
+   "page": 5
   }
  },
  "none": [
@@ -85,7 +97,9 @@
   "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5369",
   "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5452",
   "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5468",
-  "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5587"
+  "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5587",
+  "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5634",
+  "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5650"
  ],
  "tries": {},
  "sedes": {
@@ -104,7 +118,10 @@
   "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5469": "https://sede.plasencia.es/",
   "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5470": "https://sede.plasencia.es/",
   "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5556": "https://casasdedonantonio.sedelectronica.es/",
-  "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5564": "https://miajadas.sedelectronica.es/"
+  "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5564": "https://miajadas.sedelectronica.es/",
+  "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5650": "https://madronera.sedelectronica.es/",
+  "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5657": "https://sede.plasencia.es/",
+  "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5658": "https://sede.plasencia.es/"
  },
  "sedeRaw": {
   "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5182": [
@@ -154,6 +171,15 @@
   ],
   "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5564": [
    "https://miajadas.sedelectronica.es/"
+  ],
+  "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5650": [
+   "https://madronera.sedelectronica.es/"
+  ],
+  "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5657": [
+   "https://sede.plasencia.es/"
+  ],
+  "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5658": [
+   "https://sede.plasencia.es/"
   ]
  },
  "sinSede": [
@@ -170,6 +196,7 @@
   "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5358",
   "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5361",
   "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5369",
-  "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5587"
+  "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5587",
+  "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5634"
  ]
 }

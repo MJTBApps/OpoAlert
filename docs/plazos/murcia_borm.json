@@ -1,14 +1,7 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-02T13:55:12+00:00",
+ "updatedUTC": "2026-12-03T07:25:09+00:00",
  "items": {
-  "https://www.borm.es/services/anuncio/846059/pdf": {
-   "days": 10,
-   "kind": "naturales",
-   "text": "El plazo de presentación de solicitudes será de 10 días naturales a contar desde el día siguiente a la publicación del anuncio de convocatoria en el BORM.",
-   "page": 1,
-   "hasta": "2026-11-13"
-  },
   "https://www.borm.es/services/anuncio/846106/pdf": {
    "days": 15,
    "kind": "hábiles",
@@ -105,15 +98,16 @@
    "text": "El plazo de presentación de solicitudes será de 10 días hábiles a partir del siguiente al de la publicación de este anuncio en el “Boletín Oficial de la Región de Murcia”.",
    "page": 1,
    "hasta": "2026-12-11"
+  },
+  "https://www.borm.es/services/anuncio/846695/pdf": {
+   "days": 10,
+   "kind": "hábiles",
+   "text": "De conformidad con la base Quinta de la convocatoria, el plazo de presentación de solicitudes por los aspirantes es de diez días hábiles a contar desde el siguiente al de la publicación de extracto de la convocatoria en el Boletín Oficial de la Región de Murcia.",
+   "page": 1,
+   "hasta": "2026-12-18"
   }
  },
  "none": [
-  "https://www.borm.es/services/anuncio/846037/pdf",
-  "https://www.borm.es/services/anuncio/846038/pdf",
-  "https://www.borm.es/services/anuncio/846039/pdf",
-  "https://www.borm.es/services/anuncio/846040/pdf",
-  "https://www.borm.es/services/anuncio/846041/pdf",
-  "https://www.borm.es/services/anuncio/846046/pdf",
   "https://www.borm.es/services/anuncio/846082/pdf",
   "https://www.borm.es/services/anuncio/846135/pdf",
   "https://www.borm.es/services/anuncio/846153/pdf",
@@ -167,7 +161,8 @@
   "https://www.borm.es/services/anuncio/846520/pdf": "https://bullas.sedelectronica.es/",
   "https://www.borm.es/services/anuncio/846584/pdf": "https://sede.bullas.regiondemurcia.es/",
   "https://www.borm.es/services/anuncio/846618/pdf": "https://sede.carm.es/",
-  "https://www.borm.es/services/anuncio/846668/pdf": "https://sedeelectronica.molinadesegura.es/"
+  "https://www.borm.es/services/anuncio/846668/pdf": "https://sedeelectronica.molinadesegura.es/",
+  "https://www.borm.es/services/anuncio/846695/pdf": "https://sede.torrepacheco.es/"
  },
  "sedeRaw": {
   "https://www.borm.es/services/anuncio/846423/pdf": [
@@ -188,16 +183,12 @@
   ],
   "https://www.borm.es/services/anuncio/846668/pdf": [
    "https://sedeelectronica.molinadesegura.es/"
+  ],
+  "https://www.borm.es/services/anuncio/846695/pdf": [
+   "https://sede.torrepacheco.es/"
   ]
  },
  "sinSede": [
-  "https://www.borm.es/services/anuncio/846037/pdf",
-  "https://www.borm.es/services/anuncio/846038/pdf",
-  "https://www.borm.es/services/anuncio/846039/pdf",
-  "https://www.borm.es/services/anuncio/846040/pdf",
-  "https://www.borm.es/services/anuncio/846041/pdf",
-  "https://www.borm.es/services/anuncio/846046/pdf",
-  "https://www.borm.es/services/anuncio/846059/pdf",
   "https://www.borm.es/services/anuncio/846082/pdf",
   "https://www.borm.es/services/anuncio/846106/pdf",
   "https://www.borm.es/services/anuncio/846135/pdf",

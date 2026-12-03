@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-02T13:55:12+00:00",
+ "updatedUTC": "2026-12-03T07:25:09+00:00",
  "items": {
   "https://bop.dacoruna.gal/bopportal/publicado/2026/11/04/2026_0000007093.pdf": {
    "days": 20,
@@ -106,10 +106,6 @@
   }
  },
  "none": [
-  "https://bop.dacoruna.gal/bopportal/publicado/2026/11/03/2026_0000007052.pdf",
-  "https://bop.dacoruna.gal/bopportal/publicado/2026/11/03/2026_0000007053.pdf",
-  "https://bop.dacoruna.gal/bopportal/publicado/2026/11/03/2026_0000007085.pdf",
-  "https://bop.dacoruna.gal/bopportal/publicado/2026/11/03/2026_0000007086.pdf",
   "https://bop.dacoruna.gal/bopportal/publicado/2026/11/04/2026_0000007089.pdf",
   "https://bop.dacoruna.gal/bopportal/publicado/2026/11/04/2026_0000007171.pdf",
   "https://bop.dacoruna.gal/bopportal/publicado/2026/11/05/2026_0000007013.pdf",
@@ -145,13 +141,15 @@
   "https://bop.dacoruna.gal/bopportal/publicado/2026/11/30/2026_0000007783.pdf",
   "https://bop.dacoruna.gal/bopportal/publicado/2026/11/30/2026_0000007845.pdf",
   "https://bop.dacoruna.gal/bopportal/publicado/2026/12/01/2026_0000007818.pdf",
-  "https://bop.dacoruna.gal/bopportal/publicado/2026/12/01/2026_0000007819.pdf"
+  "https://bop.dacoruna.gal/bopportal/publicado/2026/12/01/2026_0000007819.pdf",
+  "https://bop.dacoruna.gal/bopportal/publicado/2026/12/03/2026_0000007870.pdf",
+  "https://bop.dacoruna.gal/bopportal/publicado/2026/12/03/2026_0000007886.pdf",
+  "https://bop.dacoruna.gal/bopportal/publicado/2026/12/03/2026_0000007887.pdf",
+  "https://bop.dacoruna.gal/bopportal/publicado/2026/12/03/2026_0000007890.pdf",
+  "https://bop.dacoruna.gal/bopportal/publicado/2026/12/03/2026_0000007901.pdf"
  ],
  "tries": {},
  "sedes": {
-  "https://bop.dacoruna.gal/bopportal/publicado/2026/11/03/2026_0000007052.pdf": "https://sede.ribeira.gal/",
-  "https://bop.dacoruna.gal/bopportal/publicado/2026/11/03/2026_0000007085.pdf": "https://sede.ribeira.gal/",
-  "https://bop.dacoruna.gal/bopportal/publicado/2026/11/03/2026_0000007086.pdf": "https://sede.ribeira.gal/",
   "https://bop.dacoruna.gal/bopportal/publicado/2026/11/06/2026_0000007153.pdf": "https://sede.sada.gal/",
   "https://bop.dacoruna.gal/bopportal/publicado/2026/11/17/2026_0000007396.pdf": "https://dacoruna.convoca.online/",
   "https://bop.dacoruna.gal/bopportal/publicado/2026/11/17/2026_0000007420.pdf": "https://sede.manon.es/",
@@ -164,18 +162,10 @@
   "https://bop.dacoruna.gal/bopportal/publicado/2026/11/24/2026_0000007653.pdf": "https://sede.ribeira.gal/",
   "https://bop.dacoruna.gal/bopportal/publicado/2026/11/27/2026_0000007734.pdf": "https://ortigueira.sedelectronica.es/",
   "https://bop.dacoruna.gal/bopportal/publicado/2026/11/30/2026_0000007780.pdf": "https://santiagodecompostela.convoca.online/",
-  "https://bop.dacoruna.gal/bopportal/publicado/2026/11/30/2026_0000007783.pdf": "https://sedeelectronica.naron.es/"
+  "https://bop.dacoruna.gal/bopportal/publicado/2026/11/30/2026_0000007783.pdf": "https://sedeelectronica.naron.es/",
+  "https://bop.dacoruna.gal/bopportal/publicado/2026/12/03/2026_0000007870.pdf": "https://sede.valdodubra.gal/"
  },
  "sedeRaw": {
-  "https://bop.dacoruna.gal/bopportal/publicado/2026/11/03/2026_0000007052.pdf": [
-   "https://sede.ribeira.gal/"
-  ],
-  "https://bop.dacoruna.gal/bopportal/publicado/2026/11/03/2026_0000007085.pdf": [
-   "https://sede.ribeira.gal/"
-  ],
-  "https://bop.dacoruna.gal/bopportal/publicado/2026/11/03/2026_0000007086.pdf": [
-   "https://sede.ribeira.gal/"
-  ],
   "https://bop.dacoruna.gal/bopportal/publicado/2026/11/06/2026_0000007153.pdf": [
    "https://sede.sada.gal/"
   ],
@@ -214,10 +204,12 @@
   ],
   "https://bop.dacoruna.gal/bopportal/publicado/2026/11/30/2026_0000007783.pdf": [
    "https://sedeelectronica.naron.es/"
+  ],
+  "https://bop.dacoruna.gal/bopportal/publicado/2026/12/03/2026_0000007870.pdf": [
+   "https://sede.valdodubra.gal/"
   ]
  },
  "sinSede": [
-  "https://bop.dacoruna.gal/bopportal/publicado/2026/11/03/2026_0000007053.pdf",
   "https://bop.dacoruna.gal/bopportal/publicado/2026/11/04/2026_0000007089.pdf",
   "https://bop.dacoruna.gal/bopportal/publicado/2026/11/04/2026_0000007093.pdf",
   "https://bop.dacoruna.gal/bopportal/publicado/2026/11/04/2026_0000007171.pdf",
@@ -256,6 +248,10 @@
   "https://bop.dacoruna.gal/bopportal/publicado/2026/11/30/2026_0000007845.pdf",
   "https://bop.dacoruna.gal/bopportal/publicado/2026/12/01/2026_0000007818.pdf",
   "https://bop.dacoruna.gal/bopportal/publicado/2026/12/01/2026_0000007819.pdf",
-  "https://bop.dacoruna.gal/bopportal/publicado/2026/12/02/2026_0000007836.pdf"
+  "https://bop.dacoruna.gal/bopportal/publicado/2026/12/02/2026_0000007836.pdf",
+  "https://bop.dacoruna.gal/bopportal/publicado/2026/12/03/2026_0000007886.pdf",
+  "https://bop.dacoruna.gal/bopportal/publicado/2026/12/03/2026_0000007887.pdf",
+  "https://bop.dacoruna.gal/bopportal/publicado/2026/12/03/2026_0000007890.pdf",
+  "https://bop.dacoruna.gal/bopportal/publicado/2026/12/03/2026_0000007901.pdf"
  ]
 }

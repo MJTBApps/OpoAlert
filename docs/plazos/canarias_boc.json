@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-02T13:55:12+00:00",
+ "updatedUTC": "2026-12-03T07:25:09+00:00",
  "items": {
   "https://sede.gobiernodecanarias.org/boc/boc-a-2026-221-3799.pdf": {
    "days": 10,
@@ -108,6 +108,25 @@
    "kind": "hábiles",
    "text": "…desistimiento no se encuentra abierto el plazo para presentar solicitudes, de conformidad con lo recogido en el resuelvo segundo “Las solicitudes para participar en el procedimiento de provisión, ajustadas al modelo que se inserta como Anexo II, deberán presentarse dentro del plazo de quince días hábiles, contados a…",
    "page": 1
+  },
+  "https://sede.gobiernodecanarias.org/boc/boc-a-2026-243-4238.pdf": {
+   "days": 20,
+   "kind": "hábiles",
+   "text": "El plazo de presentación de instancias será de veinte días hábiles, contados desde el día siguiente al de la publicación del extracto de la presente convocatoria en el Boletín Oficial del Estado.",
+   "page": 4
+  },
+  "https://sede.gobiernodecanarias.org/boc/boc-a-2026-243-4237.pdf": {
+   "days": 20,
+   "kind": "hábiles",
+   "text": "Tercero.- Abrir un nuevo plazo de veinte días hábiles para la presentación de solicitudes de participación, a contar desde el día siguiente al de la publicación del extracto de la presente corrección en el Boletín Oficial del Estado.",
+   "page": 3
+  },
+  "https://sede.gobiernodecanarias.org/boc/boc-a-2026-243-4226.pdf": {
+   "days": 20,
+   "kind": "naturales",
+   "text": "El plazo de presentación de instancias será de veinte días naturales, contados a partir del día siguiente al de la publicación de la presente Resolución en el Boletín Oficial de Canarias.",
+   "page": 5,
+   "hasta": "2026-12-23"
   }
  },
  "none": [
@@ -175,7 +194,9 @@
   "https://sede.gobiernodecanarias.org/boc/boc-a-2026-233-4036.pdf": "https://sede.ull.es/",
   "https://sede.gobiernodecanarias.org/boc/boc-a-2026-233-4038.pdf": "https://administracion.ulpgc.es/",
   "https://sede.gobiernodecanarias.org/boc/boc-a-2026-233-4055.pdf": "https://sede.losrelejos.es/",
-  "https://sede.gobiernodecanarias.org/boc/boc-a-2026-238-4155.pdf": "https://administracion.ulpgc.es/"
+  "https://sede.gobiernodecanarias.org/boc/boc-a-2026-238-4155.pdf": "https://administracion.ulpgc.es/",
+  "https://sede.gobiernodecanarias.org/boc/boc-a-2026-243-4226.pdf": "https://administracion.ulpgc.es/",
+  "https://sede.gobiernodecanarias.org/boc/boc-a-2026-243-4238.pdf": "https://sedetributaria.gestmogan.com/"
  },
  "sedeRaw": {
   "https://sede.gobiernodecanarias.org/boc/boc-a-2026-220-3778.pdf": [
@@ -400,6 +421,18 @@
   ],
   "https://sede.gobiernodecanarias.org/boc/boc-a-2026-242-4225.pdf": [
    "https://sede.gobiernodecanarias.org/"
+  ],
+  "https://sede.gobiernodecanarias.org/boc/boc-a-2026-243-4226.pdf": [
+   "https://sede.gobiernodecanarias.org/",
+   "https://administracion.ulpgc.es/"
+  ],
+  "https://sede.gobiernodecanarias.org/boc/boc-a-2026-243-4237.pdf": [
+   "https://sede.gobiernodecanarias.org/"
+  ],
+  "https://sede.gobiernodecanarias.org/boc/boc-a-2026-243-4238.pdf": [
+   "https://sede.gobiernodecanarias.org/",
+   "https://sedetributaria.gestmogan.com/",
+   "https://www.mogan.es/"
   ]
  },
  "sinSede": []
