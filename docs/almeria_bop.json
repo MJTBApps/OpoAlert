@@ -2,25 +2,24 @@
   "schemaVersion": 1,
   "source": "https://app.dipalme.org/pandora/results.vm?q=parent:0000010919&view=boletines",
   "province": "Almería",
-  "lastCheckedUTC": "2026-12-02T14:00:43.149238+00:00",
+  "lastCheckedUTC": "2026-12-03T07:50:06.707918+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
     "bulletin": "233",
-    "pagesVisited": 1052,
-    "announcementsRead": 398,
-    "opportunities": 66
+    "pagesVisited": 1010,
+    "announcementsRead": 378,
+    "opportunities": 60
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-03",
-    "rangeEnd": "2026-12-02",
-    "issuesRead": 22,
-    "pagesVisited": 1052,
-    "announcementsRead": 398,
-    "opportunities": 66,
+    "rangeStart": "2026-11-04",
+    "rangeEnd": "2026-12-03",
+    "issuesRead": 21,
+    "pagesVisited": 1010,
+    "announcementsRead": 378,
+    "opportunities": 60,
     "bulletins": [
-      "212",
       "213",
       "214",
       "215",
@@ -44,7 +43,6 @@
       "233"
     ],
     "publicationDates": [
-      "2026-11-03",
       "2026-11-04",
       "2026-11-05",
       "2026-11-06",
@@ -75,13 +73,13 @@
       "2026-11-21",
       "2026-11-22",
       "2026-11-28",
-      "2026-11-29"
+      "2026-11-29",
+      "2026-12-03"
     ],
-    "originalPdfPagesRead": 1052,
+    "originalPdfPagesRead": 1010,
     "archiveIndexPagesRead": 2,
     "archiveTotalIssues": 48208,
     "editionPDFs": [
-      "https://app.dipalme.org/pandora/high.raw?id=0000392785&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+3%2F11%2F2026.pdf",
       "https://app.dipalme.org/pandora/high.raw?id=0000392786&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+4%2F11%2F2026.pdf",
       "https://app.dipalme.org/pandora/high.raw?id=0000392787&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+5%2F11%2F2026.pdf",
       "https://app.dipalme.org/pandora/high.raw?id=0000392788&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+6%2F11%2F2026.pdf",
@@ -705,66 +703,6 @@
       "bulletin": "213",
       "type": "Bolsa de trabajo",
       "url": "https://app.dipalme.org/bop/services/manager/edicto/2026/2992/anuncio.pdf"
-    },
-    {
-      "id": "AM-2026-03007",
-      "province": "Almería",
-      "title": "De conformidad con lo establecido en las bases de la convocatoria de concurso oposición para la provisión en propiedad de una plaza de cocinero/a, se ha dictado resolución de la Presidencia núm. 2.740/2026, de 30 de octubre,…",
-      "entity": "DIPUTACIÓN PROVINCIAL DE ALMERÍA AREA DE RECURSOS HUMANOS Y CONTRATACION",
-      "date": "03/11/2026",
-      "bulletin": "212",
-      "type": "Plaza / oposición",
-      "url": "https://app.dipalme.org/bop/services/manager/edicto/2026/3007/anuncio.pdf"
-    },
-    {
-      "id": "AM-2026-02990",
-      "province": "Almería",
-      "title": "De conformidad con lo establecido en las bases de la convocatoria de concurso oposición para la provisión en propiedad de una plaza de portero/a, se ha dictado resolución de la Presidencia núm. 2.697/2026, de 28 de octubre,…",
-      "entity": "DIPUTACIÓN PROVINCIAL DE ALMERÍA AREA DE RECURSOS HUMANOS Y CONTRATACION",
-      "date": "03/11/2026",
-      "bulletin": "212",
-      "type": "Plaza / oposición",
-      "url": "https://app.dipalme.org/bop/services/manager/edicto/2026/2990/anuncio.pdf"
-    },
-    {
-      "id": "AM-2026-02989",
-      "province": "Almería",
-      "title": "Documento firmado electrónicamente. Verificable en https://ov.dipalme.org/csv?id=8pAym5ItbmHOrLJxxE9BOA== . BASES PARA PROVEER POR CONCURSO OPOSICION UNA PLAZA DE AGENTE VERIFICADOR DE LA PLANTILLA DE FUNCIONARIOS, VACANTE…",
-      "entity": "AYUNTAMIENTO DE EL EJIDO",
-      "date": "03/11/2026",
-      "bulletin": "212",
-      "type": "Plaza / oposición",
-      "url": "https://app.dipalme.org/bop/services/manager/edicto/2026/2989/anuncio.pdf"
-    },
-    {
-      "id": "AM-2026-02988",
-      "province": "Almería",
-      "title": "Documento firmado electrónicamente. Verificable en https://ov.dipalme.org/csv?id=8pAym5ItbmHOrLJxxE9BOA== . BASES PARA PROVEER POR CONCURSO OPOSICION UNA PLAZA DE TÉCNICO SUPERIOR ADMINISTRACIÓN ESPECIAL BIENESTAR SOCIAL DE…",
-      "entity": "AYUNTAMIENTO DE EL EJIDO",
-      "date": "03/11/2026",
-      "bulletin": "212",
-      "type": "Plaza / oposición",
-      "url": "https://app.dipalme.org/bop/services/manager/edicto/2026/2988/anuncio.pdf"
-    },
-    {
-      "id": "AM-2026-02987",
-      "province": "Almería",
-      "title": "Documento firmado electrónicamente. Verificable en https://ov.dipalme.org/csv?id=8pAym5ItbmHOrLJxxE9BOA== . BASES PARA PROVEER UNA PLAZA DE OFICAL DE LA PLANTILLA DE FUNCIONARIOS, VACANTE EN LA PLANTILLA DE PERSONAL…",
-      "entity": "AYUNTAMIENTO DE EL EJIDO",
-      "date": "03/11/2026",
-      "bulletin": "212",
-      "type": "Plaza / oposición",
-      "url": "https://app.dipalme.org/bop/services/manager/edicto/2026/2987/anuncio.pdf"
-    },
-    {
-      "id": "AM-2026-02956",
-      "province": "Almería",
-      "title": "De conformidad con lo establecido en las bases de la convocatoria de concurso oposición para la provisión en propiedad de tres plazas de agente de recaudación, se ha dictado resolución de la Presidencia núm. 2.637/2026, de…",
-      "entity": "DIPUTACIÓN PROVINCIAL DE ALMERÍA AREA DE RECURSOS HUMANOS Y CONTRATACION",
-      "date": "03/11/2026",
-      "bulletin": "212",
-      "type": "Plaza / oposición",
-      "url": "https://app.dipalme.org/bop/services/manager/edicto/2026/2956/anuncio.pdf"
     }
   ]
 }
