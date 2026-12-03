@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-03T07:25:09+00:00",
+ "updatedUTC": "2026-12-03T11:47:27+00:00",
  "items": {
   "https://bop.diputoledo.es/webEbop/DocGet?id=26105018;0&insert_number=5035&insert_year=2026": {
    "days": 10,
@@ -128,7 +128,8 @@
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115456;0&insert_number=5472&insert_year=2026",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115481;0&insert_number=5491&insert_year=2026",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115498;0&insert_number=5506&insert_year=2026",
-  "https://bop.diputoledo.es/webEbop/DocGet?id=26115504;0&insert_number=5521&insert_year=2026"
+  "https://bop.diputoledo.es/webEbop/DocGet?id=26115504;0&insert_number=5521&insert_year=2026",
+  "https://bop.diputoledo.es/webEbop/DocGet?id=26115532;0&insert_number=5546&insert_year=2026"
  ],
  "tries": {},
  "sedes": {
@@ -146,7 +147,8 @@
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115452;0&insert_number=5468&insert_year=2026": "https://quintanardelaorden.sedelectronica.es/",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115467;0&insert_number=5484&insert_year=2026": "https://quintanardelaorden.sedelectronica.es/",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115481;0&insert_number=5491&insert_year=2026": "https://noves.sedelectronica.es/",
-  "https://bop.diputoledo.es/webEbop/DocGet?id=26115499;0&insert_number=5515&insert_year=2026": "https://portillodetoledo.sedelectronica.es/"
+  "https://bop.diputoledo.es/webEbop/DocGet?id=26115499;0&insert_number=5515&insert_year=2026": "https://portillodetoledo.sedelectronica.es/",
+  "https://bop.diputoledo.es/webEbop/DocGet?id=26115532;0&insert_number=5546&insert_year=2026": "https://lagartera.sedelectronica.es/"
  },
  "sedeRaw": {
   "https://bop.diputoledo.es/webEbop/DocGet?id=26105050;0&insert_number=5067&insert_year=2026": [
@@ -194,6 +196,9 @@
   ],
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115499;0&insert_number=5515&insert_year=2026": [
    "https://portillodetoledo.sedelectronica.es/"
+  ],
+  "https://bop.diputoledo.es/webEbop/DocGet?id=26115532;0&insert_number=5546&insert_year=2026": [
+   "https://lagartera.sedelectronica.es/"
   ]
  },
  "sinSede": [
