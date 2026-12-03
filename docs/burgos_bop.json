@@ -2,23 +2,22 @@
   "schemaVersion": 1,
   "province": "Burgos",
   "source": "https://bopbur.diputaciondeburgos.es/",
-  "lastCheckedUTC": "2026-12-02T13:18:19.081627+00:00",
+  "lastCheckedUTC": "2026-12-03T05:42:40.779390+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "229",
-    "pagesVisited": 26,
-    "announcementsRead": 697,
-    "opportunities": 13,
+    "bulletin": "230",
+    "pagesVisited": 25,
+    "announcementsRead": 703,
+    "opportunities": 12,
     "announcementsReadMeaning": "anuncios de todos los boletines (ordinarios y extraordinarios) con su PDF oficial",
     "pdfChecked": 8
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-03",
-    "rangeEnd": "2026-12-02",
+    "rangeStart": "2026-11-04",
+    "rangeEnd": "2026-12-03",
     "bulletins": [
-      "208",
       "209",
       "210",
       "211",
@@ -39,10 +38,10 @@
       "226",
       "227",
       "228",
-      "229"
+      "229",
+      "230"
     ],
     "publicationDates": [
-      "2026-11-03",
       "2026-11-04",
       "2026-11-05",
       "2026-11-06",
@@ -63,7 +62,8 @@
       "2026-11-27",
       "2026-11-30",
       "2026-12-01",
-      "2026-12-02"
+      "2026-12-02",
+      "2026-12-03"
     ],
     "nonPublicationDates": [
       "2026-11-07",
@@ -76,10 +76,9 @@
       "2026-11-29"
     ],
     "issuesRead": 22,
-    "announcementsRead": 697,
-    "opportunities": 13,
+    "announcementsRead": 703,
+    "opportunities": 12,
     "regularBulletins": [
-      "208",
       "209",
       "210",
       "211",
@@ -100,11 +99,11 @@
       "226",
       "227",
       "228",
-      "229"
+      "229",
+      "230"
     ],
     "extraordinaryBulletins": [],
     "issueUrls": [
-      "https://bopbur.diputaciondeburgos.es/bopbur-2026-208",
       "https://bopbur.diputaciondeburgos.es/bopbur-2026-209",
       "https://bopbur.diputaciondeburgos.es/bopbur-2026-210",
       "https://bopbur.diputaciondeburgos.es/bopbur-2026-211",
@@ -125,10 +124,22 @@
       "https://bopbur.diputaciondeburgos.es/bopbur-2026-226",
       "https://bopbur.diputaciondeburgos.es/bopbur-2026-227",
       "https://bopbur.diputaciondeburgos.es/bopbur-2026-228",
-      "https://bopbur.diputaciondeburgos.es/bopbur-2026-229"
+      "https://bopbur.diputaciondeburgos.es/bopbur-2026-229",
+      "https://bopbur.diputaciondeburgos.es/bopbur-2026-230"
     ]
   },
   "notices": [
+    {
+      "id": "BU-2026-202605456",
+      "province": "Burgos",
+      "title": "Reserva de plazas para personas con discapacidad, derivada de la ampliación de plazas en el proceso selectivo de administrativos",
+      "entity": "Ayuntamiento de Burgos – Concejalía de Personal, Seguridad y Régimen Interior",
+      "date": "03/12/2026",
+      "bulletin": "230",
+      "type": "Plaza / oposición",
+      "url": "https://bopbur.diputaciondeburgos.es/sites/default/files/private/publicado/bopbur-2026-230/bopbur-2026-230-anuncio-202605456.pdf",
+      "publisherArticle": "202605456"
+    },
     {
       "id": "BU-2026-202605213",
       "province": "Burgos",
@@ -249,28 +260,6 @@
       "type": "Bolsa de trabajo",
       "url": "https://bopbur.diputaciondeburgos.es/sites/default/files/private/publicado/bopbur-2026-209/bopbur-2026-209-anuncio-202604665.pdf",
       "publisherArticle": "202604665"
-    },
-    {
-      "id": "BU-2026-202604657",
-      "province": "Burgos",
-      "title": "Bases de la convocatoria para cubrir en propiedad cinco plazas vacantes de oficial de Policía Local, por promoción interna, mediante el sistema de concurso-oposición",
-      "entity": "Ayuntamiento de Miranda de Ebro",
-      "date": "03/11/2026",
-      "bulletin": "208",
-      "type": "Plaza / oposición",
-      "url": "https://bopbur.diputaciondeburgos.es/sites/default/files/private/publicado/bopbur-2026-208/bopbur-2026-208-anuncio-202604657.pdf",
-      "publisherArticle": "202604657"
-    },
-    {
-      "id": "BU-2026-202604656",
-      "province": "Burgos",
-      "title": "Bases de la convocatoria para cubrir en propiedad dos plazas vacantes de psicólogo, mediante el sistema de oposición libre",
-      "entity": "Ayuntamiento de Miranda de Ebro",
-      "date": "03/11/2026",
-      "bulletin": "208",
-      "type": "Plaza / oposición",
-      "url": "https://bopbur.diputaciondeburgos.es/sites/default/files/private/publicado/bopbur-2026-208/bopbur-2026-208-anuncio-202604656.pdf",
-      "publisherArticle": "202604656"
     }
   ]
 }

@@ -2,22 +2,21 @@
   "schemaVersion": 1,
   "province": "Cantabria (BOC)",
   "source": "https://boc.cantabria.es/boces/",
-  "lastCheckedUTC": "2026-12-02T13:22:14.160661+00:00",
+  "lastCheckedUTC": "2026-12-03T05:46:36.029876+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "232",
+    "bulletin": "233",
     "pagesVisited": 27,
-    "announcementsRead": 939,
-    "opportunities": 34,
+    "announcementsRead": 977,
+    "opportunities": 35,
     "announcementsReadMeaning": "anuncios (CVE) del sumario de cada BOC, ordinarios y extraordinarios, contrastados con el XML oficial del boletín"
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-03",
-    "rangeEnd": "2026-12-02",
+    "rangeStart": "2026-11-04",
+    "rangeEnd": "2026-12-03",
     "bulletins": [
-      "211",
       "212",
       "213",
       "214",
@@ -43,10 +42,10 @@
       "229",
       "230",
       "231",
-      "232"
+      "232",
+      "233"
     ],
     "publicationDates": [
-      "2026-11-03",
       "2026-11-04",
       "2026-11-05",
       "2026-11-06",
@@ -72,7 +71,8 @@
       "2026-11-27",
       "2026-11-30",
       "2026-12-01",
-      "2026-12-02"
+      "2026-12-02",
+      "2026-12-03"
     ],
     "nonPublicationDates": [
       "2026-11-07",
@@ -85,10 +85,9 @@
       "2026-11-29"
     ],
     "issuesRead": 27,
-    "announcementsRead": 939,
-    "opportunities": 34,
+    "announcementsRead": 977,
+    "opportunities": 35,
     "regularBulletins": [
-      "211",
       "212",
       "213",
       "214",
@@ -109,7 +108,8 @@
       "229",
       "230",
       "231",
-      "232"
+      "232",
+      "233"
     ],
     "extraordinaryBulletins": [
       "Ext. 30",
@@ -119,7 +119,6 @@
       "Ext. 34"
     ],
     "officialIssueIds": [
-      47405,
       47445,
       47205,
       47466,
@@ -145,10 +144,21 @@
       47765,
       47786,
       47785,
-      47805
+      47805,
+      47825
     ]
   },
   "notices": [
+    {
+      "id": "CN-2026-9484",
+      "province": "Cantabria (BOC)",
+      "title": "Bases reguladoras y convocatoria, mediante oposición libre, de una (1) plaza de Administrativo/a, de Administración General, Subgrupo C1, mediante promoción interna, correspondiente a la Oferta de Empleo Público de 2026. Expediente 2026/809.",
+      "entity": "Ayuntamiento de Santoña",
+      "date": "03/12/2026",
+      "bulletin": "233",
+      "type": "Plaza / oposición",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=444024"
+    },
     {
       "id": "CN-2026-9467",
       "province": "Cantabria (BOC)",

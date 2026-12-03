@@ -2,23 +2,22 @@
   "schemaVersion": 1,
   "province": "Jaén",
   "source": "https://bop.dipujaen.es/",
-  "lastCheckedUTC": "2026-12-02T13:27:38.310636+00:00",
+  "lastCheckedUTC": "2026-12-03T05:51:57.966793+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "234",
+    "bulletin": "235",
     "pagesVisited": 21,
-    "announcementsRead": 567,
-    "opportunities": 30,
+    "announcementsRead": 542,
+    "opportunities": 29,
     "announcementsReadMeaning": "edictos del sumario de cada BOP (web y sumario PDF coinciden)",
-    "pdfLinksVerified": 30
+    "pdfLinksVerified": 29
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-03",
-    "rangeEnd": "2026-12-02",
+    "rangeStart": "2026-11-04",
+    "rangeEnd": "2026-12-03",
     "bulletins": [
-      "214",
       "215",
       "216",
       "217",
@@ -38,10 +37,10 @@
       "231",
       "232",
       "233",
-      "234"
+      "234",
+      "235"
     ],
     "publicationDates": [
-      "2026-11-03",
       "2026-11-04",
       "2026-11-05",
       "2026-11-06",
@@ -61,7 +60,8 @@
       "2026-11-27",
       "2026-11-30",
       "2026-12-01",
-      "2026-12-02"
+      "2026-12-02",
+      "2026-12-03"
     ],
     "nonPublicationDates": [
       "2026-11-07",
@@ -75,15 +75,35 @@
       "2026-11-29"
     ],
     "issuesRead": 21,
-    "announcementsRead": 567,
-    "opportunities": 30,
+    "announcementsRead": 542,
+    "opportunities": 29,
     "daysRequested": 30,
     "previousBulletin": {
-      "number": "213",
-      "date": "2026-10-30"
+      "number": "214",
+      "date": "2026-11-03"
     }
   },
   "notices": [
+    {
+      "id": "JA-2026-5447",
+      "province": "Jaén",
+      "title": "Aprobación de las bases para la provisión de una plaza de Policía Local por turno libre.",
+      "entity": "AYUNTAMIENTO DE HUELMA (JAÉN)",
+      "date": "03/12/2026",
+      "bulletin": "235",
+      "type": "Plaza / oposición",
+      "url": "https://bop.dipujaen.es/descargarws.dip?fechaBoletin=2026-12-03&numeroEdicto=5447&boletinSuplemento=0&ejercicioBop=2026&tipo=bop&anioExpedienteEdicto=2026"
+    },
+    {
+      "id": "JA-2026-5444",
+      "province": "Jaén",
+      "title": "Aprobación de las bases para la provisión de una plaza de Administrativo de Administración General, de la Plantilla de personal funcionario de carrera, mediante el sistema de oposición.",
+      "entity": "AYUNTAMIENTO DE HUELMA (JAÉN)",
+      "date": "03/12/2026",
+      "bulletin": "235",
+      "type": "Plaza / oposición",
+      "url": "https://bop.dipujaen.es/descargarws.dip?fechaBoletin=2026-12-03&numeroEdicto=5444&boletinSuplemento=0&ejercicioBop=2026&tipo=bop&anioExpedienteEdicto=2026"
+    },
     {
       "id": "JA-2026-5387",
       "province": "Jaén",
@@ -353,36 +373,6 @@
       "bulletin": "218",
       "type": "Plaza / oposición",
       "url": "https://bop.dipujaen.es/descargarws.dip?fechaBoletin=2026-11-09&numeroEdicto=5228&boletinSuplemento=0&ejercicioBop=2026&tipo=bop&anioExpedienteEdicto=2026"
-    },
-    {
-      "id": "JA-2026-5137",
-      "province": "Jaén",
-      "title": "Aprobación de las bases y la convocatoria para cubrir la plaza de Técnico/a de Contabilidad y Recaudación/a para el Ayuntamiento de Siles, por turno libre, mediante oposición.",
-      "entity": "AYUNTAMIENTO DE SILES (JAÉN)",
-      "date": "03/11/2026",
-      "bulletin": "214",
-      "type": "Plaza / oposición",
-      "url": "https://bop.dipujaen.es/descargarws.dip?fechaBoletin=2026-11-03&numeroEdicto=5137&boletinSuplemento=0&ejercicioBop=2026&tipo=bop&anioExpedienteEdicto=2026"
-    },
-    {
-      "id": "JA-2026-5134",
-      "province": "Jaén",
-      "title": "Aprobación de las bases y la convocatoria para cubrir la plaza de Educador/a Escuela Infantil para el Ayuntamiento de Siles, por turno libre, mediante concurso-oposición.",
-      "entity": "AYUNTAMIENTO DE SILES (JAÉN)",
-      "date": "03/11/2026",
-      "bulletin": "214",
-      "type": "Plaza / oposición",
-      "url": "https://bop.dipujaen.es/descargarws.dip?fechaBoletin=2026-11-03&numeroEdicto=5134&boletinSuplemento=0&ejercicioBop=2026&tipo=bop&anioExpedienteEdicto=2026"
-    },
-    {
-      "id": "JA-2026-4879",
-      "province": "Jaén",
-      "title": "Bases para la convocatoria de una plaza de Sepulturero/a como personal laboral fijo del Ayuntamiento de Mengíbar.",
-      "entity": "AYUNTAMIENTO DE MENGÍBAR (JAÉN)",
-      "date": "03/11/2026",
-      "bulletin": "214",
-      "type": "Plaza / oposición",
-      "url": "https://bop.dipujaen.es/descargarws.dip?fechaBoletin=2026-11-03&numeroEdicto=4879&boletinSuplemento=0&ejercicioBop=2026&tipo=bop&anioExpedienteEdicto=2026"
     }
   ]
 }
