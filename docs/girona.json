@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Girona",
-  "lastCheckedUTC": "2026-12-03T10:42:53.542650+00:00",
+  "lastCheckedUTC": "2026-12-03T13:53:36.329736+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
@@ -35,7 +35,8 @@
       "2026-11-27",
       "2026-11-30",
       "2026-12-01",
-      "2026-12-02"
+      "2026-12-02",
+      "2026-12-03"
     ],
     "nonPublicationDates": [
       "2026-11-05",
@@ -47,8 +48,7 @@
       "2026-11-21",
       "2026-11-22",
       "2026-11-28",
-      "2026-11-29",
-      "2026-12-03"
+      "2026-11-29"
     ],
     "bulletins": [],
     "issuesRead": 0,
@@ -56,6 +56,76 @@
     "opportunities": 73
   },
   "notices": [
+    {
+      "id": "CIDO6-22581048",
+      "title": "1 plaça de Tècnic de medi ambient",
+      "entity": "Ajuntament de Cadaqués",
+      "date": "03/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22581048"
+    },
+    {
+      "id": "CIDO6-22580828",
+      "title": "Borsa de treball de places de Tècnic mitjà pel Pla Educatiu d'Entorn",
+      "entity": "Ajuntament d'Anglès",
+      "date": "03/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22580828"
+    },
+    {
+      "id": "CIDO6-22570577",
+      "title": "1 plaça d'Agent cívic caps de setmana",
+      "entity": "Ajuntament de Castell d'Aro, Platja d'Aro i s'Agaró",
+      "date": "03/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22570577"
+    },
+    {
+      "id": "CIDO6-21654492",
+      "title": "2 places d'Integrador social",
+      "entity": "Ajuntament de Castell d'Aro, Platja d'Aro i s'Agaró",
+      "date": "03/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/21654492"
+    },
+    {
+      "id": "CIDO6-16486751",
+      "title": "1 plaça d'Administratiu de Cultura i Turisme",
+      "entity": "Ajuntament de Cadaqués",
+      "date": "03/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/16486751"
+    },
+    {
+      "id": "CIDO6-16486725",
+      "title": "1 plaça de Tècnic jurídic d'administració especial (TAE)",
+      "entity": "Ajuntament de Cadaqués",
+      "date": "03/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/16486725"
+    },
+    {
+      "id": "CIDO6-16486629",
+      "title": "1 plaça de Tècnic Serveis Econòmics i Secretaria",
+      "entity": "Ajuntament de Cadaqués",
+      "date": "03/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/16486629"
+    },
     {
       "id": "CIDO6-22596376",
       "title": "Borsa de treball de places d'Educador ambiental",
@@ -117,26 +187,6 @@
       "url": "https://cido.diba.cat/oposicions/22586455"
     },
     {
-      "id": "CIDO6-22581048",
-      "title": "1 plaça de Tècnic de medi ambient",
-      "entity": "Ajuntament de Cadaqués",
-      "date": "30/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22581048"
-    },
-    {
-      "id": "CIDO6-22580828",
-      "title": "Borsa de treball de places de Tècnic mitjà pel Pla Educatiu d'Entorn",
-      "entity": "Ajuntament d'Anglès",
-      "date": "30/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22580828"
-    },
-    {
       "id": "CIDO6-22389617",
       "title": "1 plaça d'Administratiu",
       "entity": "Ajuntament de Bescanó",
@@ -145,36 +195,6 @@
       "province": "Girona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22389617"
-    },
-    {
-      "id": "CIDO6-16486751",
-      "title": "1 plaça d'Administratiu de Cultura i Turisme",
-      "entity": "Ajuntament de Cadaqués",
-      "date": "30/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/16486751"
-    },
-    {
-      "id": "CIDO6-16486725",
-      "title": "1 plaça de Tècnic jurídic d'administració especial (TAE)",
-      "entity": "Ajuntament de Cadaqués",
-      "date": "30/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/16486725"
-    },
-    {
-      "id": "CIDO6-16486629",
-      "title": "1 plaça de Tècnic Serveis Econòmics i Secretaria",
-      "entity": "Ajuntament de Cadaqués",
-      "date": "30/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/16486629"
     },
     {
       "id": "CIDO6-22570655",
@@ -197,16 +217,6 @@
       "url": "https://cido.diba.cat/oposicions/22570629"
     },
     {
-      "id": "CIDO6-22570577",
-      "title": "1 plaça d'Agent cívic caps de setmana",
-      "entity": "Ajuntament de Castell d'Aro, Platja d'Aro i s'Agaró",
-      "date": "27/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22570577"
-    },
-    {
       "id": "CIDO6-22563492",
       "title": "1 plaça d'Arquitecte -TP",
       "entity": "Ajuntament de Palau-saverdera",
@@ -215,16 +225,6 @@
       "province": "Girona",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/22563492"
-    },
-    {
-      "id": "CIDO6-21654492",
-      "title": "2 places d'Integrador social",
-      "entity": "Ajuntament de Castell d'Aro, Platja d'Aro i s'Agaró",
-      "date": "27/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/21654492"
     },
     {
       "id": "CIDO6-18247071",

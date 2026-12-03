@@ -2,13 +2,13 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Lleida",
-  "lastCheckedUTC": "2026-12-03T10:42:53.542650+00:00",
+  "lastCheckedUTC": "2026-12-03T13:53:36.329736+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 40,
-    "opportunities": 40,
+    "announcementsRead": 45,
+    "opportunities": 45,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
@@ -30,7 +30,8 @@
       "2026-11-27",
       "2026-11-30",
       "2026-12-01",
-      "2026-12-02"
+      "2026-12-02",
+      "2026-12-03"
     ],
     "nonPublicationDates": [
       "2026-11-04",
@@ -47,15 +48,64 @@
       "2026-11-22",
       "2026-11-25",
       "2026-11-28",
-      "2026-11-29",
-      "2026-12-03"
+      "2026-11-29"
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 40,
-    "opportunities": 40
+    "announcementsRead": 45,
+    "opportunities": 45
   },
   "notices": [
+    {
+      "id": "CIDO7-22604774",
+      "title": "1 plaça de Tècnic d'administració general",
+      "entity": "Ajuntament de Menàrguens",
+      "date": "03/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22604774"
+    },
+    {
+      "id": "CIDO7-22604752",
+      "title": "1 plaça de Secretari - Interventor",
+      "entity": "Ajuntament de Gimenells i el Pla de la Font",
+      "date": "03/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22604752"
+    },
+    {
+      "id": "CIDO7-22604730",
+      "title": "1 plaça de Cap Unitat Tècnica Mesures Correctores Agenda Urbana",
+      "entity": "Ajuntament de Lleida",
+      "date": "03/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22604730"
+    },
+    {
+      "id": "CIDO7-22604663",
+      "title": "1 plaça de Cap Unitat Tècnica Protecció Legalitat",
+      "entity": "Ajuntament de Lleida",
+      "date": "03/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22604663"
+    },
+    {
+      "id": "CIDO7-22604631",
+      "title": "1 plaça de Tècnic lingüista",
+      "entity": "Ajuntament de Lleida",
+      "date": "03/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22604631"
+    },
     {
       "id": "CIDO7-22596457",
       "title": "Borsa de treball de places d'Auxiliar administratiu",
