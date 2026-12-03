@@ -2,22 +2,21 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Lleida",
-  "lastCheckedUTC": "2026-12-02T09:29:09.994291+00:00",
+  "lastCheckedUTC": "2026-12-03T05:37:36.179533+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 47,
-    "opportunities": 47,
+    "announcementsRead": 42,
+    "opportunities": 42,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-11-03",
-    "rangeEnd": "2026-12-02",
+    "rangeStart": "2026-11-04",
+    "rangeEnd": "2026-12-03",
     "publicationDates": [
-      "2026-11-03",
       "2026-11-05",
       "2026-11-09",
       "2026-11-10",
@@ -31,7 +30,8 @@
       "2026-11-26",
       "2026-11-27",
       "2026-11-30",
-      "2026-12-01"
+      "2026-12-01",
+      "2026-12-02"
     ],
     "nonPublicationDates": [
       "2026-11-04",
@@ -48,14 +48,54 @@
       "2026-11-25",
       "2026-11-28",
       "2026-11-29",
-      "2026-12-02"
+      "2026-12-03"
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 47,
-    "opportunities": 47
+    "announcementsRead": 42,
+    "opportunities": 42
   },
   "notices": [
+    {
+      "id": "CIDO7-22596457",
+      "title": "Borsa de treball de places d'Auxiliar administratiu",
+      "entity": "Ajuntament del Cogul",
+      "date": "02/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22596457"
+    },
+    {
+      "id": "CIDO7-22596416",
+      "title": "1 plaça d'Arquitecte tècnic de l'Oficina del Pla de Barri",
+      "entity": "Ajuntament de Solsona",
+      "date": "02/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22596416"
+    },
+    {
+      "id": "CIDO7-22562116",
+      "title": "1 plaça d'Oficial paleta",
+      "entity": "Ajuntament de Cervera",
+      "date": "02/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22562116"
+    },
+    {
+      "id": "CIDO7-22562087",
+      "title": "1 plaça d'Administratiu",
+      "entity": "Ajuntament de Cervera",
+      "date": "02/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22562087"
+    },
     {
       "id": "CIDO7-22592810",
       "title": "Borsa de treball de places de Director de lleure (ampliació)",
@@ -105,26 +145,6 @@
       "province": "Lleida",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/17560905"
-    },
-    {
-      "id": "CIDO7-22562116",
-      "title": "1 plaça d'Oficial paleta",
-      "entity": "Ajuntament de Cervera",
-      "date": "26/11/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22562116"
-    },
-    {
-      "id": "CIDO7-22562087",
-      "title": "1 plaça d'Administratiu",
-      "entity": "Ajuntament de Cervera",
-      "date": "26/11/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22562087"
     },
     {
       "id": "CIDO7-22394879",
@@ -455,76 +475,6 @@
       "province": "Lleida",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/22447020"
-    },
-    {
-      "id": "CIDO7-22420072",
-      "title": "1 plaça de Tècnic d'esports",
-      "entity": "Ajuntament de Bellver de Cerdanya",
-      "date": "03/11/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22420072"
-    },
-    {
-      "id": "CIDO7-22420068",
-      "title": "2 places de Socorrista aquàtic",
-      "entity": "Ajuntament de Bellver de Cerdanya",
-      "date": "03/11/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22420068"
-    },
-    {
-      "id": "CIDO7-22420064",
-      "title": "1 plaça de Tècnic de suport àmbit urbanisme i serveis tècnics",
-      "entity": "Ajuntament de Bellver de Cerdanya",
-      "date": "03/11/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22420064"
-    },
-    {
-      "id": "CIDO7-22420052",
-      "title": "1 plaça de Responsable de la biblioteca",
-      "entity": "Ajuntament de Bellver de Cerdanya",
-      "date": "03/11/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22420052"
-    },
-    {
-      "id": "CIDO7-22420041",
-      "title": "2 places d'Oficial 2a de la brigada municipal",
-      "entity": "Ajuntament de Bellver de Cerdanya",
-      "date": "03/11/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22420041"
-    },
-    {
-      "id": "CIDO7-22420026",
-      "title": "1 plaça d'Administratiu de suport de les oficines municipals",
-      "entity": "Ajuntament de Bellver de Cerdanya",
-      "date": "03/11/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22420026"
-    },
-    {
-      "id": "CIDO7-22420021",
-      "title": "1 plaça de Vigilant municipal",
-      "entity": "Ajuntament de Bellver de Cerdanya",
-      "date": "03/11/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22420021"
     }
   ]
 }
