@@ -30,15 +30,31 @@ class TestHistoryAjax045(unittest.TestCase):
     def test_windows_cover_all_thirty_days_in_five_day_windows(self):
         first, last = date(2026, 9, 28), date(2026, 10, 27)
         windows = date_windows(first, last, 5)
-        self.assertEqual(len(windows), 6)
-        self.assertEqual(windows[0], (date(2026,9,28),date(2026,10,2)))
-        self.assertEqual(windows[-1], (date(2026,10,23),date(2026,10,27)))
+        self.assertEqual(len(windows), 7)
+        self.assertEqual(windows[0], (date(2026,9,28),date(2026,9,30)))
+        self.assertEqual(windows[1], (date(2026,10,1),date(2026,10,5)))
+        self.assertEqual(windows[-1], (date(2026,10,26),date(2026,10,27)))
         expanded = [d for a,b in windows for d in
                     (a + timedelta(days=i) for i in range((b-a).days+1))]
         self.assertEqual(len(expanded), 30)
         self.assertEqual(len(set(expanded)),30)
         self.assertEqual(expanded[0],first)
         self.assertEqual(expanded[-1],last)
+
+    def test_windows_never_cross_month(self):
+        # 2 y 3/12/2026: «Desde: Value is not valid» con 30/11 -> 02/12.
+        first, last = date(2026, 11, 4), date(2026, 12, 3)
+        windows = date_windows(first, last, 5)
+        for a, b in windows:
+            self.assertEqual((a.year, a.month), (b.year, b.month))
+        self.assertIn((date(2026,11,29),date(2026,11,30)), windows)
+        self.assertEqual(windows[-1], (date(2026,12,1),date(2026,12,3)))
+        expanded = [a + timedelta(days=i) for a,b in windows for i in range((b-a).days+1)]
+        self.assertEqual(expanded, [first + timedelta(days=i) for i in range(30)])
+        # Cambio de año.
+        windows = date_windows(date(2026,12,29), date(2027,1,4), 5)
+        self.assertEqual(windows, [(date(2026,12,29),date(2026,12,31)),
+                                   (date(2027,1,1),date(2027,1,4))])
 
     def test_date_post_fields_are_read_from_real_request(self):
         data = ('j_idt131=j_idt131&filtroCalendarioIni_input=28%2F09%2F2026&'

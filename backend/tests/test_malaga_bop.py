@@ -51,8 +51,10 @@ def simulate(folder,start,end,holidays=(),skip_runs=(),not_yet_today=False):
     numbers={d:len(publication_days(date(d.year,1,1),d,holidays)) for d in days}
     obs=start-timedelta(days=10)
     while obs<=end:
-        if obs not in skip_runs:
-            out=[d for d in days if d<=obs and not (not_yet_today and obs==end and d==end)]
+        out=[d for d in days if d<=obs and not (not_yet_today and obs==end and d==end)]
+        # Si la simulación empieza en fin de semana aún no hay ningún BOP anterior
+        # (fallaba cuando hoy-39 días caía en sábado o domingo, 3/12/2026).
+        if obs not in skip_runs and out:
             last=out[-1]
             month={d:numbers[d] for d in out if (d.year,d.month)==(last.year,last.month)}
             mg.accumulate(folder,obs,portada(last,numbers[last],month))

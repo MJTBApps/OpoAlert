@@ -581,13 +581,22 @@ def publication_windows(first: date, last: date, published: list[date],
 
 
 def date_windows(first: date, last: date, days_per_window: int = 5):
-    """Intervalos inclusivos, sin huecos, solapamientos ni perdida de dias."""
+    """Intervalos inclusivos, sin huecos, solapamientos ni perdida de dias.
+
+    Ninguna ventana cruza de un mes a otro: los dos calendarios del BOP
+    comparten el estado del mes visible (evento AJAX viewChange) y el
+    servidor rechaza a veces «Desde» si la ventana va de un mes al
+    siguiente (30/11 -> 02/12, 2 y 3/12/2026). El lector lo tomaba por
+    «el boletin de hoy aun no esta» y dejaba fuera el de hoy.
+    """
     if last < first or days_per_window < 1:
         raise ValueError('Rango de fechas o tamano de intervalo invalidos')
     windows = []
     at = first
     while at <= last:
-        end = min(last, at + timedelta(days=days_per_window - 1))
+        next_month = (at.replace(day=28) + timedelta(days=4)).replace(day=1)
+        end = min(last, at + timedelta(days=days_per_window - 1),
+                  next_month - timedelta(days=1))
         windows.append((at, end))
         at = end + timedelta(days=1)
     return windows

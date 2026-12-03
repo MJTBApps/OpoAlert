@@ -36,12 +36,12 @@ class OfficialCalendarTests(unittest.TestCase):
         official += sorted(published_days_in_month(SOURCE, 2026,10))
         official += [date(2026,10,28)]  # La captura era del dia 27.
         plan=publication_windows(first,last,sorted(official),5)
-        self.assertEqual(len(plan),6)
+        self.assertEqual(len(plan),7)
         self.assertEqual((plan[0]['start'],plan[0]['end']),
-                         (date(2026,9,29),date(2026,10,2)))
+                         (date(2026,9,29),date(2026,9,30)))
         self.assertEqual((plan[1]['start'],plan[1]['end']),
-                         (date(2026,10,5),date(2026,10,8)))
-        self.assertIn(date(2026,10,3),plan[0]['nonPublicationDates'])
+                         (date(2026,10,1),date(2026,10,5)))
+        self.assertIn(date(2026,10,3),plan[1]['nonPublicationDates'])
         self.assertIn(date(2026,10,4),plan[1]['nonPublicationDates'])
         self.assertIn(date(2026,10,9),plan[2]['nonPublicationDates'])
         self.assertEqual(sorted(d for w in plan for d in w['publishedDates']), sorted(official))
