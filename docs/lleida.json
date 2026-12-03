@@ -2,13 +2,13 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Lleida",
-  "lastCheckedUTC": "2026-12-03T05:37:36.179533+00:00",
+  "lastCheckedUTC": "2026-12-03T10:42:53.542650+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 42,
-    "opportunities": 42,
+    "announcementsRead": 40,
+    "opportunities": 40,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
@@ -21,7 +21,6 @@
       "2026-11-09",
       "2026-11-10",
       "2026-11-11",
-      "2026-11-12",
       "2026-11-16",
       "2026-11-17",
       "2026-11-19",
@@ -38,6 +37,7 @@
       "2026-11-06",
       "2026-11-07",
       "2026-11-08",
+      "2026-11-12",
       "2026-11-13",
       "2026-11-14",
       "2026-11-15",
@@ -52,8 +52,8 @@
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 42,
-    "opportunities": 42
+    "announcementsRead": 40,
+    "opportunities": 40
   },
   "notices": [
     {
@@ -195,16 +195,6 @@
       "province": "Lleida",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/22515284"
-    },
-    {
-      "id": "CIDO7-22499784",
-      "title": "Borsa de treball de places de Tècnic d'estratègies comercials, mercats i fires",
-      "entity": "Ajuntament de la Seu d'Urgell",
-      "date": "24/11/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22499784"
     },
     {
       "id": "CIDO7-19970364",
@@ -385,16 +375,6 @@
       "province": "Lleida",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/19976046"
-    },
-    {
-      "id": "CIDO7-22199087",
-      "title": "1 plaça de Peó de brigada",
-      "entity": "Ajuntament de l'Albi",
-      "date": "12/11/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22199087"
     },
     {
       "id": "CIDO7-22474210",

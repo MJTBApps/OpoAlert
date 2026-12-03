@@ -2,13 +2,13 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Tarragona",
-  "lastCheckedUTC": "2026-12-03T05:37:36.179533+00:00",
+  "lastCheckedUTC": "2026-12-03T10:42:53.542650+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 74,
-    "opportunities": 74,
+    "announcementsRead": 70,
+    "opportunities": 70,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
@@ -17,7 +17,6 @@
     "rangeStart": "2026-11-04",
     "rangeEnd": "2026-12-03",
     "publicationDates": [
-      "2026-11-04",
       "2026-11-05",
       "2026-11-06",
       "2026-11-10",
@@ -38,6 +37,7 @@
       "2026-12-02"
     ],
     "nonPublicationDates": [
+      "2026-11-04",
       "2026-11-07",
       "2026-11-08",
       "2026-11-09",
@@ -52,8 +52,8 @@
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 74,
-    "opportunities": 74
+    "announcementsRead": 70,
+    "opportunities": 70
   },
   "notices": [
     {
@@ -517,26 +517,6 @@
       "url": "https://cido.diba.cat/oposicions/18012546"
     },
     {
-      "id": "CIDO8-22476187",
-      "title": "Borsa de treball de places d'Oficial de serveis",
-      "entity": "Ajuntament de Vandellòs i l'Hospitalet de l'Infant",
-      "date": "18/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22476187"
-    },
-    {
-      "id": "CIDO8-22475831",
-      "title": "Borsa de treball de places de Tècnic de benestar social",
-      "entity": "Ajuntament de Vandellòs i l'Hospitalet de l'Infant",
-      "date": "18/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22475831"
-    },
-    {
       "id": "CIDO8-22469386",
       "title": "Borsa de treball de places de Docent de música, especialitat Cant",
       "entity": "Ajuntament de Vila-seca - Patronat Municipal de Música",
@@ -775,26 +755,6 @@
       "province": "Tarragona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/21038832"
-    },
-    {
-      "id": "CIDO8-22437739",
-      "title": "Borsa de treball de places d'Enginyer tècnic municipal",
-      "entity": "Ajuntament de l'Ampolla",
-      "date": "04/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22437739"
-    },
-    {
-      "id": "CIDO8-20367290",
-      "title": "1 plaça de Tècnic auxiliar de biblioteca",
-      "entity": "Ajuntament de Castellvell del Camp",
-      "date": "04/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/20367290"
     }
   ]
 }
