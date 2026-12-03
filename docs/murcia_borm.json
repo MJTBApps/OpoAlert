@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Región de Murcia (BORM)",
   "source": "https://transparencia.carm.es/rest-services/services/restFile/BORMIndice.json",
-  "lastCheckedUTC": "2026-12-02T13:19:36.399106+00:00",
+  "lastCheckedUTC": "2026-12-03T05:30:23.220785+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "279",
+    "bulletin": "280",
     "pagesVisited": 28,
     "announcementsRead": 635,
-    "opportunities": 67
+    "opportunities": 61
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-03",
-    "rangeEnd": "2026-12-02",
+    "rangeStart": "2026-11-04",
+    "rangeEnd": "2026-12-03",
     "bulletins": [
-      "254",
       "255",
       "256",
       "257",
@@ -43,10 +42,10 @@
       "276",
       "277",
       "278",
-      "279"
+      "279",
+      "280"
     ],
     "publicationDates": [
-      "2026-11-03",
       "2026-11-04",
       "2026-11-05",
       "2026-11-06",
@@ -73,7 +72,8 @@
       "2026-11-28",
       "2026-11-30",
       "2026-12-01",
-      "2026-12-02"
+      "2026-12-02",
+      "2026-12-03"
     ],
     "nonPublicationDates": [
       "2026-11-08",
@@ -83,9 +83,19 @@
     ],
     "issuesRead": 28,
     "announcementsRead": 635,
-    "opportunities": 67
+    "opportunities": 61
   },
   "notices": [
+    {
+      "id": "MU-2026-6013",
+      "province": "Región de Murcia (BORM)",
+      "title": "Edicto de aprobación de bases y programa que regirán la convocatoria de pruebas selectivas para la elaboración de una relación de candidatos, para la constitución de varias bolsas de empleo de diferentes categorías profesionales en el Ayuntamiento de Torre Pacheco.",
+      "entity": "Torre Pacheco",
+      "date": "03/12/2026",
+      "bulletin": "280",
+      "type": "Bolsa de trabajo",
+      "url": "https://www.borm.es/services/anuncio/846695/pdf"
+    },
     {
       "id": "MU-2026-5986",
       "province": "Región de Murcia (BORM)",
@@ -685,76 +695,6 @@
       "bulletin": "255",
       "type": "Plaza / oposición",
       "url": "https://www.borm.es/services/anuncio/846082/pdf"
-    },
-    {
-      "id": "MU-2026-5377",
-      "province": "Región de Murcia (BORM)",
-      "title": "Anuncio de bases de selección de un Agente de Emergencias/Auxiliar Técnico de Emergencias.",
-      "entity": "Blanca",
-      "date": "03/11/2026",
-      "bulletin": "254",
-      "type": "Plaza / oposición",
-      "url": "https://www.borm.es/services/anuncio/846059/pdf"
-    },
-    {
-      "id": "MU-2026-5364",
-      "province": "Región de Murcia (BORM)",
-      "title": "Resolución del Director General de Recursos Humanos del Servicio Murciano de Salud por la que se acuerda el emplazamiento de las personas interesadas en el procedimiento abreviado n.º 282/2025, seguido ante el Juzgado de lo Contencioso-Administrativo n.º 2 de Murcia, interpuesto por D.ª Ana Josefa Hurtado Gil, relativo a la bolsa de trabajo ordinaria de Técnico Auxiliar no Sanitario, opción Auxiliar Administrativo, correspondiente al periodo de presentación de instancias y méritos de 31 de octubre de 2023.",
-      "entity": "Consejería de Salud - Servicio Murciano de Salud",
-      "date": "03/11/2026",
-      "bulletin": "254",
-      "type": "Bolsa de trabajo",
-      "url": "https://www.borm.es/services/anuncio/846046/pdf"
-    },
-    {
-      "id": "MU-2026-5359",
-      "province": "Región de Murcia (BORM)",
-      "title": "Resolución del Rector de la Universidad de Murcia (R-1416/2026) de 29 de octubre, por la que se convoca concurso público para la provisión de plazas de Profesorado Asociado de Ciencias de la Salud.",
-      "entity": "Consejería de Medio Ambiente, Industria, Universidades, Investigación y Mar Menor - Universidad de Murcia",
-      "date": "03/11/2026",
-      "bulletin": "254",
-      "type": "Plaza / oposición",
-      "url": "https://www.borm.es/services/anuncio/846041/pdf"
-    },
-    {
-      "id": "MU-2026-5358",
-      "province": "Región de Murcia (BORM)",
-      "title": "Resolución del Rector de la Universidad de Murcia (R-1415/2026) de 29 de octubre, por la que se convoca concurso público de méritos para la constitución de bolsas de empleo, para la contratación de personal docente de sustitución de profesorado que ocupe plaza vinculada y de Profesorado Asociado en Ciencias de la Salud.",
-      "entity": "Consejería de Medio Ambiente, Industria, Universidades, Investigación y Mar Menor - Universidad de Murcia",
-      "date": "03/11/2026",
-      "bulletin": "254",
-      "type": "Bolsa de trabajo",
-      "url": "https://www.borm.es/services/anuncio/846040/pdf"
-    },
-    {
-      "id": "MU-2026-5357",
-      "province": "Región de Murcia (BORM)",
-      "title": "Resolución del Rector de la Universidad de Murcia (R-1414/2026) de 29 de octubre, por la que se convoca concurso público para la provisión de plazas de Profesorado Asociado de Ciencias de la Salud.",
-      "entity": "Consejería de Medio Ambiente, Industria, Universidades, Investigación y Mar Menor - Universidad de Murcia",
-      "date": "03/11/2026",
-      "bulletin": "254",
-      "type": "Plaza / oposición",
-      "url": "https://www.borm.es/services/anuncio/846039/pdf"
-    },
-    {
-      "id": "MU-2026-5356",
-      "province": "Región de Murcia (BORM)",
-      "title": "Resolución (R-1365/2026) de 20 de octubre de 2026, de la Universidad de Murcia, por la que se convocan concursos de acceso a plazas de cuerpos docentes universitarios.",
-      "entity": "Consejería de Medio Ambiente, Industria, Universidades, Investigación y Mar Menor - Universidad de Murcia",
-      "date": "03/11/2026",
-      "bulletin": "254",
-      "type": "Plaza / oposición",
-      "url": "https://www.borm.es/services/anuncio/846038/pdf"
-    },
-    {
-      "id": "MU-2026-5355",
-      "province": "Región de Murcia (BORM)",
-      "title": "Resolución (R-1364/2026) de 20 de octubre, de la Universidad de Murcia por la que se convocan concursos de acceso a plazas de cuerpos docentes universitarios.",
-      "entity": "Consejería de Medio Ambiente, Industria, Universidades, Investigación y Mar Menor - Universidad de Murcia",
-      "date": "03/11/2026",
-      "bulletin": "254",
-      "type": "Plaza / oposición",
-      "url": "https://www.borm.es/services/anuncio/846037/pdf"
     }
   ]
 }

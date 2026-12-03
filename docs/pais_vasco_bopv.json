@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "País Vasco (BOPV)",
   "source": "https://api.euskadi.eus/bopv/administrative-acts",
-  "lastCheckedUTC": "2026-12-02T13:18:57.875243+00:00",
+  "lastCheckedUTC": "2026-12-03T05:30:35.435242+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
     "bulletin": "231",
-    "pagesVisited": 22,
-    "announcementsRead": 307,
-    "opportunities": 30
+    "pagesVisited": 21,
+    "announcementsRead": 278,
+    "opportunities": 24
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-03",
-    "rangeEnd": "2026-12-02",
+    "rangeStart": "2026-11-04",
+    "rangeEnd": "2026-12-03",
     "bulletins": [
-      "210",
       "211",
       "212",
       "213",
@@ -40,7 +39,6 @@
       "231"
     ],
     "publicationDates": [
-      "2026-11-03",
       "2026-11-04",
       "2026-11-05",
       "2026-11-06",
@@ -71,63 +69,14 @@
       "2026-11-21",
       "2026-11-22",
       "2026-11-28",
-      "2026-11-29"
+      "2026-11-29",
+      "2026-12-03"
     ],
-    "issuesRead": 22,
-    "announcementsRead": 307,
-    "opportunities": 30
+    "issuesRead": 21,
+    "announcementsRead": 278,
+    "opportunities": 24
   },
   "notices": [
-    {
-      "id": "PV-2026-5151",
-      "province": "País Vasco (BOPV)",
-      "title": "RESOLUCIÓN de 24 de noviembre de 2026, del rector de la Universidad del País Vasco / Euskal Herriko Unibertsitatea, por la que se nombra profesora agregada de Universidad, cuyo concurso de acceso a plazas fue convocado por Resolución de 17 de junio de 2026 (BOPV de 06-07-2026).",
-      "entity": "Emisor: consultar anuncio oficial (BOPV)",
-      "date": "02/12/2026",
-      "bulletin": "231",
-      "type": "Plaza / oposición",
-      "url": "https://www.euskadi.eus/bopv2/datos/2026/12/2605151a.pdf"
-    },
-    {
-      "id": "PV-2026-5150",
-      "province": "País Vasco (BOPV)",
-      "title": "RESOLUCIÓN de 24 de noviembre de 2026, del rector de la Universidad del País Vasco / Euskal Herriko Unibertsitatea, por la que se nombra profesora titular de Universidad, cuyo concurso de acceso a plazas de Cuerpos de Funcionarios Docentes Universitarios fue convocado por Resolución de 16 de junio de 2026 (BOE de 23-06-2026 y BOPV de 07-07-2026).",
-      "entity": "Emisor: consultar anuncio oficial (BOPV)",
-      "date": "02/12/2026",
-      "bulletin": "231",
-      "type": "Plaza / oposición",
-      "url": "https://www.euskadi.eus/bopv2/datos/2026/12/2605150a.pdf"
-    },
-    {
-      "id": "PV-2026-5149",
-      "province": "País Vasco (BOPV)",
-      "title": "RESOLUCIÓN de 24 de noviembre de 2026, del rector de la Universidad del País Vasco / Euskal Herriko Unibertsitatea, por la que se nombra profesor titular de Universidad, cuyo concurso de acceso a plazas de Cuerpos de Funcionarios Docentes Universitarios fue convocado por Resolución de 16 de junio de 2026 (BOE de 23-06-2026 y BOPV de 07-07-2026).",
-      "entity": "Emisor: consultar anuncio oficial (BOPV)",
-      "date": "02/12/2026",
-      "bulletin": "231",
-      "type": "Plaza / oposición",
-      "url": "https://www.euskadi.eus/bopv2/datos/2026/12/2605149a.pdf"
-    },
-    {
-      "id": "PV-2026-5148",
-      "province": "País Vasco (BOPV)",
-      "title": "RESOLUCIÓN de 23 de noviembre de 2026, del rector de la Universidad del País Vasco / Euskal Herriko Unibertsitatea, por la que se nombra profesor titular de Universidad, cuyo concurso de acceso a plazas de Cuerpos de Funcionarios Docentes Universitarios fue convocado por Resolución de 16 de junio de 2026 (BOE de 23-06-2026 y BOPV de 07-07-2026).",
-      "entity": "Emisor: consultar anuncio oficial (BOPV)",
-      "date": "02/12/2026",
-      "bulletin": "231",
-      "type": "Plaza / oposición",
-      "url": "https://www.euskadi.eus/bopv2/datos/2026/12/2605148a.pdf"
-    },
-    {
-      "id": "PV-2026-5147",
-      "province": "País Vasco (BOPV)",
-      "title": "RESOLUCIÓN de 19 de noviembre de 2026, del rector de la Universidad del País Vasco / Euskal Herriko Unibertsitatea, por la que se nombra profesora titular de Universidad, cuyo concurso de acceso a plazas de Cuerpos de Funcionarios Docentes Universitarios fue convocado por Resolución de 16 de junio de 2026 (BOE de 23-06-2026 y BOPV de 07-07-2026).",
-      "entity": "Emisor: consultar anuncio oficial (BOPV)",
-      "date": "02/12/2026",
-      "bulletin": "231",
-      "type": "Plaza / oposición",
-      "url": "https://www.euskadi.eus/bopv2/datos/2026/12/2605147a.pdf"
-    },
     {
       "id": "PV-2026-5126",
       "province": "País Vasco (BOPV)",
@@ -367,16 +316,6 @@
       "bulletin": "211",
       "type": "Plaza / oposición",
       "url": "https://www.euskadi.eus/bopv2/datos/2026/11/2604646a.pdf"
-    },
-    {
-      "id": "PV-2026-4618",
-      "province": "País Vasco (BOPV)",
-      "title": "ORDEN de 21 de octubre de 2026, del consejero de Hacienda y Finanzas, por la que se resuelve la convocatoria pública para la provisión, por el sistema de libre designación, del puesto de trabajo de secretario/a de alto cargo en la Dirección de Gabinete y Comunicación del Departamento de Hacienda y Finanzas.",
-      "entity": "Hacienda y Finanzas",
-      "date": "03/11/2026",
-      "bulletin": "210",
-      "type": "Plaza / oposición",
-      "url": "https://www.euskadi.eus/bopv2/datos/2026/11/2604618a.pdf"
     }
   ]
 }

@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "La Rioja (BOR)",
   "source": "https://ias1.larioja.org/boletin/ExportarBoletinServlet",
-  "lastCheckedUTC": "2026-12-02T13:33:43.273223+00:00",
+  "lastCheckedUTC": "2026-12-03T05:31:45.633419+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "233",
+    "bulletin": "234",
     "pagesVisited": 22,
-    "announcementsRead": 673,
-    "opportunities": 46
+    "announcementsRead": 654,
+    "opportunities": 44
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-03",
-    "rangeEnd": "2026-12-02",
+    "rangeStart": "2026-11-04",
+    "rangeEnd": "2026-12-03",
     "bulletins": [
-      "212",
       "213",
       "214",
       "215",
@@ -37,10 +36,10 @@
       "230",
       "231",
       "232",
-      "233"
+      "233",
+      "234"
     ],
     "publicationDates": [
-      "2026-11-03",
       "2026-11-04",
       "2026-11-05",
       "2026-11-06",
@@ -61,7 +60,8 @@
       "2026-11-27",
       "2026-11-30",
       "2026-12-01",
-      "2026-12-02"
+      "2026-12-02",
+      "2026-12-03"
     ],
     "nonPublicationDates": [
       "2026-11-07",
@@ -74,10 +74,22 @@
       "2026-11-29"
     ],
     "issuesRead": 22,
-    "announcementsRead": 673,
-    "opportunities": 46
+    "announcementsRead": 654,
+    "opportunities": 44
   },
   "notices": [
+    {
+      "id": "RI-2026-26eddf351e344615d3",
+      "province": "La Rioja (BOR)",
+      "title": "LIBRE DESIGNACIÓN: convocatoria pública para la provisión de un puesto de trabajo",
+      "entity": "UNIVERSIDAD DE LA RIOJA",
+      "date": "03/12/2026",
+      "bulletin": "234",
+      "type": "Plaza / oposición",
+      "url": "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=43703248-1-PDF-581288",
+      "officialHtml": "https://ias1.larioja.org/boletin/ExportarBoletinServlet?tipo=2&fecha=2026%2F12%2F03&referencia=43668214-2-HTML-581288-X",
+      "originalFormat": "pdf"
+    },
     {
       "id": "RI-2026-c5005daa64665de9b2",
       "province": "La Rioja (BOR)",
@@ -592,42 +604,6 @@
       "type": "Plaza / oposición",
       "url": "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=43121299-1-PDF-580648",
       "officialHtml": "https://ias1.larioja.org/boletin/ExportarBoletinServlet?tipo=2&fecha=2026%2F11%2F05&referencia=43111839-2-HTML-580648-X",
-      "originalFormat": "pdf"
-    },
-    {
-      "id": "RI-2026-eefedcafa3e2f773cf",
-      "province": "La Rioja (BOR)",
-      "title": "TÉCNICO ESPECIALISTA EN INCENDIOS: aprobación de las bases de la convocatoria para cubrir, mediante personal funcionario de carrera, una plaza (Turno Libre)",
-      "entity": "AYUNTAMIENTO DE LOGROÑO",
-      "date": "03/11/2026",
-      "bulletin": "212",
-      "type": "Plaza / oposición",
-      "url": "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=43062929-1-PDF-580597",
-      "officialHtml": "https://ias1.larioja.org/boletin/ExportarBoletinServlet?tipo=2&fecha=2026%2F11%2F03&referencia=43030391-4-HTML-580597-X",
-      "originalFormat": "pdf"
-    },
-    {
-      "id": "RI-2026-a2ba045338564dec11",
-      "province": "La Rioja (BOR)",
-      "title": "TÉCNICO SUPERIOR (Fondos Europeos): aprobación de las bases de la convocatoria para cubrir, mediante personal funcionario de carrera, una plaza (Turno Libre)",
-      "entity": "AYUNTAMIENTO DE LOGROÑO",
-      "date": "03/11/2026",
-      "bulletin": "212",
-      "type": "Plaza / oposición",
-      "url": "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=43062820-1-PDF-580599",
-      "officialHtml": "https://ias1.larioja.org/boletin/ExportarBoletinServlet?tipo=2&fecha=2026%2F11%2F03&referencia=43030917-4-HTML-580599-X",
-      "originalFormat": "pdf"
-    },
-    {
-      "id": "RI-2026-32e425ab314804fe18",
-      "province": "La Rioja (BOR)",
-      "title": "TÉCNICO GRADO MEDIO (Fondos Europeos): aprobación de las bases de la convocatoria para cubrir, mediante personal funcionario de carrera, dos plazas (Turno Libre)",
-      "entity": "AYUNTAMIENTO DE LOGROÑO",
-      "date": "03/11/2026",
-      "bulletin": "212",
-      "type": "Plaza / oposición",
-      "url": "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=43063125-1-PDF-580601",
-      "officialHtml": "https://ias1.larioja.org/boletin/ExportarBoletinServlet?tipo=2&fecha=2026%2F11%2F03&referencia=43030785-6-HTML-580601-X",
       "originalFormat": "pdf"
     }
   ]
