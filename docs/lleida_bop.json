@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Lleida (BOP)",
   "source": "https://ebop.diputaciolleida.cat/bop/",
-  "lastCheckedUTC": "2026-12-03T17:43:17.560416+00:00",
+  "lastCheckedUTC": "2026-12-04T06:36:12.202988+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "232",
+    "bulletin": "233",
     "pagesVisited": 23,
-    "announcementsRead": 1038,
-    "opportunities": 61
+    "announcementsRead": 1050,
+    "opportunities": 63
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-04",
-    "rangeEnd": "2026-12-03",
+    "rangeStart": "2026-11-05",
+    "rangeEnd": "2026-12-04",
     "bulletins": [
-      "211",
       "212",
       "213",
       "214",
@@ -37,10 +36,10 @@
       "229",
       "230",
       "231",
-      "232"
+      "232",
+      "233"
     ],
     "publicationDates": [
-      "2026-11-04",
       "2026-11-05",
       "2026-11-06",
       "2026-11-09",
@@ -61,7 +60,8 @@
       "2026-11-30",
       "2026-12-01",
       "2026-12-02",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-04"
     ],
     "nonPublicationDates": [
       "2026-11-07",
@@ -74,10 +74,50 @@
       "2026-11-29"
     ],
     "issuesRead": 22,
-    "announcementsRead": 1038,
-    "opportunities": 61
+    "announcementsRead": 1050,
+    "opportunities": 63
   },
   "notices": [
+    {
+      "id": "LE-2026233010341",
+      "province": "Lleida (BOP)",
+      "title": "Anunci de les bases i convocatòria del procés de selecció per a la provisió mitjançant concurs oposició d’una plaça de peó de la plantilla de personal laboral de la societat municipal distribuïdora d’electricitat de Tírvia, SL i formació d’una borsa de treball",
+      "entity": "AJUNTAMENT DE TÍRVIA",
+      "date": "04/12/2026",
+      "bulletin": "233",
+      "type": "Bolsa de trabajo",
+      "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/233/2026233010341.pdf"
+    },
+    {
+      "id": "LE-2026233010313",
+      "province": "Lleida (BOP)",
+      "title": "ANUNCI referent a la convocatòria i les bases reguladores del procés selectiu per a la cobertura en propietat d’una plaça de tècnic/a, de la plantilla de personal funcionari, de l’Escala d’Administració General, subescala Tècnica, grup A, subgrup A1, mitjançant el sistema de concurs oposició lliure, i constitució d’una borsa de treball.",
+      "entity": "AJUNTAMENT DE LES BORGES BLANQUES (BORGES BLANQUES, LES)",
+      "date": "04/12/2026",
+      "bulletin": "233",
+      "type": "Bolsa de trabajo",
+      "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/233/2026233010313.pdf"
+    },
+    {
+      "id": "LE-2026233010182",
+      "province": "Lleida (BOP)",
+      "title": "Anunci de les bases que han de regir el procés de selecció en torn lliure, en règim de personal funcionari de carrera, per a la cobertura d'una plaça d'administratiu/va, de l'escala d'administració general, subescala administrativa, subgrup de classificació C1, i constitució d'una borsa de treball.",
+      "entity": "CONSELL COMARCAL DE LES GARRIGUES (BORGES BLANQUES, LES)",
+      "date": "04/12/2026",
+      "bulletin": "233",
+      "type": "Bolsa de trabajo",
+      "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/233/2026233010182.pdf"
+    },
+    {
+      "id": "LE-2026233010167",
+      "province": "Lleida (BOP)",
+      "title": "Bases i la convocatòria que regiran el procés de selecció de Tècnic/a d’educació infantil TEI, funcionari/ària per promoció interna mitjançant concurs-oposició",
+      "entity": "AJUNTAMENT DE VILAGRASSA (VILAGRASSA)",
+      "date": "04/12/2026",
+      "bulletin": "233",
+      "type": "Plaza / oposición",
+      "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/233/2026233010167.pdf"
+    },
     {
       "id": "LE-2026232010247",
       "province": "Lleida (BOP)",
@@ -667,26 +707,6 @@
       "bulletin": "212",
       "type": "Bolsa de trabajo",
       "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/212/202621209123.pdf"
-    },
-    {
-      "id": "LE-202621109182",
-      "province": "Lleida (BOP)",
-      "title": "Convocatòria borsa Secretaria - Intervenció",
-      "entity": "AJUNTAMENT DE TORRES DE SEGRE (TORRES DE SEGRE)",
-      "date": "04/11/2026",
-      "bulletin": "211",
-      "type": "Bolsa de trabajo",
-      "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/211/202621109182.pdf"
-    },
-    {
-      "id": "LE-202621109156",
-      "province": "Lleida (BOP)",
-      "title": "Convocatòria i bases del procés de promoció interna vertical, a través de procés de funcionarització, d’una plaça de Tècnic/a Superior de Serveis Econòmics (A1), mitjançant concurs-oposició",
-      "entity": "AJUNTAMENT DE LA VALL DE BOÍ (VALL DE BOÍ, LA)",
-      "date": "04/11/2026",
-      "bulletin": "211",
-      "type": "Plaza / oposición",
-      "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/211/202621109156.pdf"
     }
   ]
 }

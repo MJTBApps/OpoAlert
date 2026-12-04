@@ -2,22 +2,22 @@
   "schemaVersion": 1,
   "province": "Ceuta (BOCCE)",
   "source": "https://www.ceuta.es/ceuta/bocce",
-  "lastCheckedUTC": "2026-12-03T17:36:52.120024+00:00",
+  "lastCheckedUTC": "2026-12-04T06:27:53.668608+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "6674",
-    "pagesVisited": 16,
-    "announcementsRead": 85,
-    "opportunities": 7,
+    "bulletin": "6675",
+    "pagesVisited": 17,
+    "announcementsRead": 95,
+    "opportunities": 8,
     "announcementsReadMeaning": "edictos del sumario de cada BOCCE (ordinarios y extraordinarios), todos localizados en el PDF completo",
-    "originalFullPdfIssues": 16,
-    "pdfPagesRead": 397
+    "originalFullPdfIssues": 17,
+    "pdfPagesRead": 438
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-04",
-    "rangeEnd": "2026-12-03",
+    "rangeStart": "2026-11-05",
+    "rangeEnd": "2026-12-04",
     "bulletins": [
       "6667",
       "EXTRA52",
@@ -34,7 +34,8 @@
       "6673",
       "EXTRA58",
       "EXTRA59",
-      "6674"
+      "6674",
+      "6675"
     ],
     "publicationDates": [
       "2026-11-06",
@@ -52,10 +53,10 @@
       "2026-11-27",
       "2026-11-27",
       "2026-11-30",
-      "2026-12-01"
+      "2026-12-01",
+      "2026-12-04"
     ],
     "nonPublicationDates": [
-      "2026-11-04",
       "2026-11-05",
       "2026-11-08",
       "2026-11-09",
@@ -75,9 +76,9 @@
       "2026-12-02",
       "2026-12-03"
     ],
-    "issuesRead": 16,
-    "announcementsRead": 85,
-    "opportunities": 7,
+    "issuesRead": 17,
+    "announcementsRead": 95,
+    "opportunities": 8,
     "regularBulletins": [
       "6667",
       "6668",
@@ -86,7 +87,8 @@
       "6671",
       "6672",
       "6673",
-      "6674"
+      "6674",
+      "6675"
     ],
     "extraordinaryBulletins": [
       "EXTRA52",
@@ -290,10 +292,33 @@
           797,
           802
         ]
+      },
+      {
+        "number": "6675",
+        "date": "2026-12-04",
+        "url": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1984-diciembre/23345-bocce-6675-04-12-2026?Itemid=534",
+        "sha256": "346edcfbcb892653a3c9613653ff761490abd2d169d81e19899c427cebdab4bf",
+        "bytes": 4832719,
+        "pages": 41,
+        "edicts": [
+          803,
+          812
+        ]
       }
     ]
   },
   "notices": [
+    {
+      "id": "CE-2026-803",
+      "province": "Ceuta (BOCCE)",
+      "title": "PROCESA.-Decreto de la Consejera de Educación, Cultura y Juventud, Dª. Pilar Orozco Valverde, por el que se aprueban las bases reguladoras para la concesión de ayuda extraordinaria a las personas físicas o jurídicas titulares de concesión de espacios para la implantación de atracciones de feria y puestos de turrones, afectados por la cancelación de las Fiestas Patronales de Ceuta 2026.",
+      "entity": "Ciudad Autónoma de Ceuta",
+      "date": "04/12/2026",
+      "bulletin": "6675",
+      "type": "Plaza / oposición",
+      "url": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1984-diciembre/23345-bocce-6675-04-12-2026?Itemid=534",
+      "publisherArticle": "803"
+    },
     {
       "id": "CE-2026-800",
       "province": "Ceuta (BOCCE)",

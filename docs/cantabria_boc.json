@@ -2,22 +2,21 @@
   "schemaVersion": 1,
   "province": "Cantabria (BOC)",
   "source": "https://boc.cantabria.es/boces/",
-  "lastCheckedUTC": "2026-12-03T17:37:22.593163+00:00",
+  "lastCheckedUTC": "2026-12-04T06:29:27.792811+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "233",
+    "bulletin": "234",
     "pagesVisited": 27,
-    "announcementsRead": 977,
-    "opportunities": 35,
+    "announcementsRead": 971,
+    "opportunities": 37,
     "announcementsReadMeaning": "anuncios (CVE) del sumario de cada BOC, ordinarios y extraordinarios, contrastados con el XML oficial del boletín"
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-04",
-    "rangeEnd": "2026-12-03",
+    "rangeStart": "2026-11-05",
+    "rangeEnd": "2026-12-04",
     "bulletins": [
-      "212",
       "213",
       "214",
       "215",
@@ -43,10 +42,10 @@
       "230",
       "231",
       "232",
-      "233"
+      "233",
+      "234"
     ],
     "publicationDates": [
-      "2026-11-04",
       "2026-11-05",
       "2026-11-06",
       "2026-11-09",
@@ -72,7 +71,8 @@
       "2026-11-30",
       "2026-12-01",
       "2026-12-02",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-04"
     ],
     "nonPublicationDates": [
       "2026-11-07",
@@ -85,10 +85,9 @@
       "2026-11-29"
     ],
     "issuesRead": 27,
-    "announcementsRead": 977,
-    "opportunities": 35,
+    "announcementsRead": 971,
+    "opportunities": 37,
     "regularBulletins": [
-      "212",
       "213",
       "214",
       "215",
@@ -109,7 +108,8 @@
       "230",
       "231",
       "232",
-      "233"
+      "233",
+      "234"
     ],
     "extraordinaryBulletins": [
       "Ext. 30",
@@ -119,7 +119,6 @@
       "Ext. 34"
     ],
     "officialIssueIds": [
-      47445,
       47205,
       47466,
       47485,
@@ -145,10 +144,41 @@
       47786,
       47785,
       47805,
-      47825
+      47825,
+      47865
     ]
   },
   "notices": [
+    {
+      "id": "CN-2026-9560",
+      "province": "Cantabria (BOC)",
+      "title": "Bases reguladoras y convocatoria de pruebas selectivas para el nombramiento, mediante oposición libre, de ocho (8) plazas de Policía Local, incluidos en la oferta de empleo público 2025. Expediente 2026/1876.",
+      "entity": "Ayuntamiento de Santoña",
+      "date": "04/12/2026",
+      "bulletin": "234",
+      "type": "Plaza / oposición",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=444113"
+    },
+    {
+      "id": "CN-2026-9550",
+      "province": "Cantabria (BOC)",
+      "title": "Bases reguladoras y convocatoria del proceso selectivo para la provisión, mediante concurso de movilidad, de una (1) plaza de Policía Local, incluida en la Oferta de Empleo Público de 2026. Expediente 2026/1339.",
+      "entity": "Ayuntamiento de Marina de Cudeyo",
+      "date": "04/12/2026",
+      "bulletin": "234",
+      "type": "Plaza / oposición",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=444104"
+    },
+    {
+      "id": "CN-2026-9548",
+      "province": "Cantabria (BOC)",
+      "title": "Bases reguladoras y convocatoria para la provisión en propiedad, mediante concurso-oposición por turno libre, de una plaza de Agente de Apoyo Administrativo y de Servicios, personal funcionario de carrera, y la constitución de una bolsa de trabajo. Expediente 2026/61.",
+      "entity": "Ayuntamiento de Valle de Villaverde",
+      "date": "04/12/2026",
+      "bulletin": "234",
+      "type": "Bolsa de trabajo",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=444084"
+    },
     {
       "id": "CN-2026-9484",
       "province": "Cantabria (BOC)",
@@ -488,16 +518,6 @@
       "bulletin": "213",
       "type": "Plaza / oposición",
       "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=442725"
-    },
-    {
-      "id": "CN-2026-8283",
-      "province": "Cantabria (BOC)",
-      "title": "Acuerdo de la Junta de Gobierno Local de 16 de octubre de 2026, reunida en sesión extraordinaria, de declaración de aspirante que ha superado el proceso selectivo para la provisión, como funcionaria de carrera, mediante el sistema selectivo de oposición, de una plaza de Conserje, por el turno libre. Expediente 2025/1438.",
-      "entity": "Ayuntamiento de Laredo",
-      "date": "04/11/2026",
-      "bulletin": "212",
-      "type": "Plaza / oposición",
-      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=442177"
     }
   ]
 }
