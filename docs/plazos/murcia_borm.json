@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-03T18:11:13+00:00",
+ "updatedUTC": "2026-12-04T14:53:26+00:00",
  "items": {
   "https://www.borm.es/services/anuncio/846106/pdf": {
    "days": 15,
@@ -108,7 +108,6 @@
   }
  },
  "none": [
-  "https://www.borm.es/services/anuncio/846082/pdf",
   "https://www.borm.es/services/anuncio/846135/pdf",
   "https://www.borm.es/services/anuncio/846153/pdf",
   "https://www.borm.es/services/anuncio/846155/pdf",
@@ -152,7 +151,8 @@
   "https://www.borm.es/services/anuncio/846616/pdf",
   "https://www.borm.es/services/anuncio/846618/pdf",
   "https://www.borm.es/services/anuncio/846667/pdf",
-  "https://www.borm.es/services/anuncio/846668/pdf"
+  "https://www.borm.es/services/anuncio/846668/pdf",
+  "https://www.borm.es/services/anuncio/846722/pdf"
  ],
  "tries": {},
  "sedes": {
@@ -162,7 +162,8 @@
   "https://www.borm.es/services/anuncio/846584/pdf": "https://sede.bullas.regiondemurcia.es/",
   "https://www.borm.es/services/anuncio/846618/pdf": "https://sede.carm.es/",
   "https://www.borm.es/services/anuncio/846668/pdf": "https://sedeelectronica.molinadesegura.es/",
-  "https://www.borm.es/services/anuncio/846695/pdf": "https://sede.torrepacheco.es/"
+  "https://www.borm.es/services/anuncio/846695/pdf": "https://sede.torrepacheco.es/",
+  "https://www.borm.es/services/anuncio/846722/pdf": "https://www.lorca.es/"
  },
  "sedeRaw": {
   "https://www.borm.es/services/anuncio/846423/pdf": [
@@ -186,10 +187,12 @@
   ],
   "https://www.borm.es/services/anuncio/846695/pdf": [
    "https://sede.torrepacheco.es/"
+  ],
+  "https://www.borm.es/services/anuncio/846722/pdf": [
+   "https://www.lorca.es/"
   ]
  },
  "sinSede": [
-  "https://www.borm.es/services/anuncio/846082/pdf",
   "https://www.borm.es/services/anuncio/846106/pdf",
   "https://www.borm.es/services/anuncio/846135/pdf",
   "https://www.borm.es/services/anuncio/846143/pdf",

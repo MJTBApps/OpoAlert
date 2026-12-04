@@ -1,14 +1,7 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-03T18:11:13+00:00",
+ "updatedUTC": "2026-12-04T14:53:26+00:00",
  "items": {
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/212/202621209460.pdf": {
-   "days": 10,
-   "kind": "hábiles",
-   "text": "…l’apartat 3.2 d’aquestes bases, durant el termini de presentació de sol·licituds que serà de 10 dies hàbils comptats a partir de l’endemà de la publicació de l’anunci de la convocatòria al Butlletí Oficial de la província de Girona (BOP).",
-   "page": 5,
-   "hasta": "2026-11-18"
-  },
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/213/202621309585.pdf": {
    "days": 5,
    "kind": "hábiles",
@@ -401,14 +394,21 @@
    "kind": "hábiles",
    "text": "El termini per a la presentació de sol·licituds és de (20) vint dies hàbils a comptar des de l'endemà de la data de publicació de l’anunci de referència de la convocatòria al «Diari Oficial de la Generalitat de Catalunya, DOGC».",
    "page": 1
+  },
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/234/2026234010626.pdf": {
+   "days": 10,
+   "kind": "hábiles",
+   "text": "El termini de presentació de sol·licituds serà de 10 dies hàbils, comptats a partir de l'endemà de la publicació de l'anunci de la convocatòria al Diari Oficial de la Generalitat de Catalunya (DOGC).",
+   "page": 1
+  },
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/234/2026234010402.pdf": {
+   "days": 20,
+   "kind": "hábiles",
+   "text": "Termini El termini de presentació de sol·licituds serà de 20 dies hàbils comptats a partir de l'endemà de la publicació de l’anunci de les bases i la convocatòria al Butlletí Oficial de la Província de Girona i al Diari Oficial de la Generalitat de Catalunya.",
+   "page": 4
   }
  },
  "none": [
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/212/202621209266.pdf",
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/212/202621209268.pdf",
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/212/202621209269.pdf",
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/212/202621209277.pdf",
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/212/202621209289.pdf",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/213/202621309490.pdf",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/214/202621409392.pdf",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/214/202621409393.pdf",
@@ -438,14 +438,12 @@
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/232/2026232010522.pdf",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/232/2026232010538.pdf",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/233/2026233010466.pdf",
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/233/2026233010571.pdf"
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/233/2026233010571.pdf",
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/234/2026234010392.pdf",
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/234/2026234010578.pdf"
  ],
  "tries": {},
  "sedes": {
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/212/202621209266.pdf": "https://seu.girona.cat/",
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/212/202621209268.pdf": "https://seu.girona.cat/",
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/212/202621209269.pdf": "https://web.girona.cat/",
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/212/202621209277.pdf": "https://www.seu-e.cat/ca/web/blanes",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/213/202621309490.pdf": "https://www.lloret.cat/",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/213/202621309585.pdf": "https://www.castello.cat/",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/214/202621409364.pdf": "https://tossademar.eadministracio.cat/",
@@ -487,23 +485,11 @@
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/232/2026232010316.pdf": "https://baixemporda.convoca.online/",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/232/2026232010508.pdf": "https://albanya.cat/",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/232/2026232010538.pdf": "https://www.santllorencdelamuga.cat/",
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/233/2026233010347.pdf": "https://puigcerda.eadministracio.cat/"
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/233/2026233010347.pdf": "https://puigcerda.eadministracio.cat/",
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/234/2026234010392.pdf": "https://web.girona.cat/",
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/234/2026234010626.pdf": "https://www.santllorencdelamuga.cat/"
  },
  "sedeRaw": {
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/212/202621209266.pdf": [
-   "https://seu.girona.cat/"
-  ],
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/212/202621209268.pdf": [
-   "https://seu.girona.cat/"
-  ],
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/212/202621209269.pdf": [
-   "https://web.girona.cat/"
-  ],
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/212/202621209277.pdf": [
-   "https://www.seu-e.cat/ca/web/blanes",
-   "https://sede.sepe.gob.es/",
-   "https://www.blanes.cat/"
-  ],
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/213/202621309490.pdf": [
    "https://www.lloret.cat/"
   ],
@@ -634,11 +620,15 @@
   ],
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/233/2026233010347.pdf": [
    "https://puigcerda.eadministracio.cat/"
+  ],
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/234/2026234010392.pdf": [
+   "https://web.girona.cat/"
+  ],
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/234/2026234010626.pdf": [
+   "https://www.santllorencdelamuga.cat/"
   ]
  },
  "sinSede": [
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/212/202621209289.pdf",
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/212/202621209460.pdf",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/213/202621309476.pdf",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/214/202621409374.pdf",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/214/202621409392.pdf",
@@ -688,6 +678,8 @@
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/233/2026233010368.pdf",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/233/2026233010369.pdf",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/233/2026233010466.pdf",
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/233/2026233010571.pdf"
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/233/2026233010571.pdf",
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/234/2026234010402.pdf",
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/234/2026234010578.pdf"
  ]
 }
