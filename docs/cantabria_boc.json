@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "province": "Cantabria (BOC)",
   "source": "https://boc.cantabria.es/boces/",
-  "lastCheckedUTC": "2026-12-04T06:29:27.792811+00:00",
+  "lastCheckedUTC": "2026-12-04T17:35:30.035247+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "234",
-    "pagesVisited": 27,
-    "announcementsRead": 971,
-    "opportunities": 37,
+    "bulletin": "Ext. 35",
+    "pagesVisited": 28,
+    "announcementsRead": 974,
+    "opportunities": 38,
     "announcementsReadMeaning": "anuncios (CVE) del sumario de cada BOC, ordinarios y extraordinarios, contrastados con el XML oficial del boletín"
   },
   "historyCoverage": {
@@ -43,7 +43,8 @@
       "231",
       "232",
       "233",
-      "234"
+      "234",
+      "Ext. 35"
     ],
     "publicationDates": [
       "2026-11-05",
@@ -72,6 +73,7 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
+      "2026-12-04",
       "2026-12-04"
     ],
     "nonPublicationDates": [
@@ -84,9 +86,9 @@
       "2026-11-28",
       "2026-11-29"
     ],
-    "issuesRead": 27,
-    "announcementsRead": 971,
-    "opportunities": 37,
+    "issuesRead": 28,
+    "announcementsRead": 974,
+    "opportunities": 38,
     "regularBulletins": [
       "213",
       "214",
@@ -116,7 +118,8 @@
       "Ext. 31",
       "Ext. 32",
       "Ext. 33",
-      "Ext. 34"
+      "Ext. 34",
+      "Ext. 35"
     ],
     "officialIssueIds": [
       47205,
@@ -145,10 +148,21 @@
       47785,
       47805,
       47825,
-      47865
+      47865,
+      47945
     ]
   },
   "notices": [
+    {
+      "id": "CN-2026-9735",
+      "province": "Cantabria (BOC)",
+      "title": "Resolución por la que se da publicidad a los listados provisionales de las bolsas de trabajo de funcionarios interinos de los cuerpos al servicio de la Administración de Justicia de Médicos forenses, Gestión Procesal y Administrativa, Tramitación Procesal y Administrativa y Auxilio Judicial en el ámbito gestionado por la Comunidad Autónoma de Cantabria, convocada por Resolución de 9 de noviembre de 2026 (Boletín Oficial de Cantabria Extraordinario de 11 de noviembre de 2026).",
+      "entity": "Consejería de Presidencia, Justicia, Seguridad y Simplificación Administrativa. Dirección General de Justicia y Victimas del Terrorismo",
+      "date": "04/12/2026",
+      "bulletin": "Ext. 35",
+      "type": "Bolsa de trabajo",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=444374"
+    },
     {
       "id": "CN-2026-9560",
       "province": "Cantabria (BOC)",
