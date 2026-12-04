@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-04T14:53:26+00:00",
+ "updatedUTC": "2026-12-04T18:10:25+00:00",
  "items": {
   "https://www.diputacionavila.es/bops/2026/05-11-2026/05-11-2026_179826.pdf": {
    "days": 20,
@@ -14,6 +14,13 @@
    "text": "El plazo de presentación de solicitudes será de DIEZ DÍAS HÁBILES, contados a partir del día siguiente al de la fecha de publicación del anuncio de las bases en el Boletín Oficial de la Provincia de Ávila.",
    "page": 2,
    "hasta": "2026-11-20"
+  },
+  "https://www.diputacionavila.es/bops/2026/04-12-2026/04-12-2026_245526.pdf": {
+   "days": 10,
+   "kind": "hábiles",
+   "text": "…Registro del Ayuntamiento de Arévalo en el plazo de 10 días hábiles a contar desde el siguiente al de la publicación de esta convocatoria en el Boletín Oficial de la Provincia.",
+   "page": 2,
+   "hasta": "2026-12-21"
   }
  },
  "none": [
@@ -28,11 +35,15 @@
  ],
  "tries": {},
  "sedes": {
+  "https://www.diputacionavila.es/bops/2026/04-12-2026/04-12-2026_245526.pdf": "https://www.arevalo.es/",
   "https://www.diputacionavila.es/bops/2026/05-11-2026/05-11-2026_179826.pdf": "https://serviciosdelaltotietar.sedelectronica.es/",
   "https://www.diputacionavila.es/bops/2026/06-11-2026/06-11-2026_215726.pdf": "https://santacruzdelvalle.sedelectronica.es/",
   "https://www.diputacionavila.es/bops/2026/11-11-2026/11-11-2026_219326.pdf": "https://cuevasdelvalle.sedelectronica.es/"
  },
  "sedeRaw": {
+  "https://www.diputacionavila.es/bops/2026/04-12-2026/04-12-2026_245526.pdf": [
+   "https://www.arevalo.es/"
+  ],
   "https://www.diputacionavila.es/bops/2026/05-11-2026/05-11-2026_179826.pdf": [
    "https://serviciosdelaltotietar.sedelectronica.es/"
   ],
