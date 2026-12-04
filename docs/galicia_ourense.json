@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Ourense",
   "source": "https://bop.depourense.es/portalapi/api/boletin/getFecha",
-  "lastCheckedUTC": "2026-12-03T17:32:14.130499+00:00",
+  "lastCheckedUTC": "2026-12-04T06:15:36.565501+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "232",
+    "bulletin": "233",
     "pagesVisited": 21,
-    "announcementsRead": 254,
-    "opportunities": 10
+    "announcementsRead": 263,
+    "opportunities": 12
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-04",
-    "rangeEnd": "2026-12-03",
+    "rangeStart": "2026-11-05",
+    "rangeEnd": "2026-12-04",
     "bulletins": [
-      "212",
       "213",
       "214",
       "215",
@@ -36,10 +35,10 @@
       "229",
       "230",
       "231",
-      "232"
+      "232",
+      "233"
     ],
     "publicationDates": [
-      "2026-11-04",
       "2026-11-05",
       "2026-11-06",
       "2026-11-09",
@@ -59,7 +58,8 @@
       "2026-11-30",
       "2026-12-01",
       "2026-12-02",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-04"
     ],
     "nonPublicationDates": [
       "2026-11-07",
@@ -73,10 +73,30 @@
       "2026-11-29"
     ],
     "issuesRead": 21,
-    "announcementsRead": 254,
-    "opportunities": 10
+    "announcementsRead": 263,
+    "opportunities": 12
   },
   "notices": [
+    {
+      "id": "OU-2026-353486",
+      "province": "Ourense",
+      "title": "Resolver el proceso selectivo para la cobertura por el sistema de concurso de veintiocho (28) plazas de Auxiliar de Administración General, Escala de Administración General, Subescala auxiliar, Subgrupo C2, personal funcionario de carrera, incluidas en la oferta de empleo público extraordinaria para la estabilización del empleo temporal correspondiente el ejercicio 2022",
+      "entity": "CONCELLO DE OURENSE - Servizo de Persoal e Recursos Humanos",
+      "date": "04/12/2026",
+      "bulletin": "233",
+      "type": "Plaza / oposición",
+      "url": "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353486/idioma/gl"
+    },
+    {
+      "id": "OU-2026-353478",
+      "province": "Ourense",
+      "title": "anuncio CONVOCATORIA PLAZA JUEZ O JUEZA DE PAZ TITULAR VILARIÑO DE CONSO",
+      "entity": "TRIBUNAL SUPERIOR DE XUSTIZA DE GALICIA-Secretaría de Goberno",
+      "date": "04/12/2026",
+      "bulletin": "233",
+      "type": "Plaza / oposición",
+      "url": "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353478/idioma/gl"
+    },
     {
       "id": "OU-2026-353444",
       "province": "Ourense",

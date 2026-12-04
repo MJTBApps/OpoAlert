@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Segovia",
   "source": "https://www.dipsegovia.es/bop",
-  "lastCheckedUTC": "2026-12-03T17:34:17.124656+00:00",
+  "lastCheckedUTC": "2026-12-04T06:17:30.989790+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "144",
+    "bulletin": "145",
     "pagesVisited": 14,
-    "announcementsRead": 313,
-    "opportunities": 12
+    "announcementsRead": 303,
+    "opportunities": 11
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-04",
-    "rangeEnd": "2026-12-03",
+    "rangeStart": "2026-11-05",
+    "rangeEnd": "2026-12-04",
     "bulletins": [
-      "132",
       "133",
       "134",
       "135",
@@ -29,10 +28,10 @@
       "142",
       "143",
       "EXTRAORDINARIO",
-      "144"
+      "144",
+      "145"
     ],
     "publicationDates": [
-      "2026-11-04",
       "2026-11-06",
       "2026-11-09",
       "2026-11-11",
@@ -45,7 +44,8 @@
       "2026-11-27",
       "2026-11-30",
       "2026-12-01",
-      "2026-12-02"
+      "2026-12-02",
+      "2026-12-04"
     ],
     "nonPublicationDates": [
       "2026-11-05",
@@ -66,10 +66,9 @@
       "2026-12-03"
     ],
     "issuesRead": 14,
-    "announcementsRead": 313,
-    "opportunities": 12,
+    "announcementsRead": 303,
+    "opportunities": 11,
     "editionPDFs": [
-      "https://www.dipsegovia.es/documents/39512/ea79c617-295f-ac89-8cf9-382869f06ebd",
       "https://www.dipsegovia.es/documents/39512/ddb9ecc2-34b4-30b5-7eb6-2f95a6ffe58b",
       "https://www.dipsegovia.es/documents/39512/fd22df13-1993-1e86-3b21-ed4dec8fefea",
       "https://www.dipsegovia.es/documents/39512/5225d5ee-eadf-918d-87de-c5e80807d507",
@@ -82,11 +81,11 @@
       "https://www.dipsegovia.es/documents/39512/16853606-693d-4349-be20-f175750cec61",
       "https://www.dipsegovia.es/documents/39512/302eb2d8-2e06-70b6-dd31-99cc8fd4ef85",
       "https://www.dipsegovia.es/documents/39512/fd226465-7963-2cf9-2f14-840e1939eef7",
-      "https://www.dipsegovia.es/documents/39512/06521341-dbe8-16c0-37ac-1cdc57904b12"
+      "https://www.dipsegovia.es/documents/39512/06521341-dbe8-16c0-37ac-1cdc57904b12",
+      "https://www.dipsegovia.es/documents/39512/b408e091-4997-3e97-bd6f-f01397f47248"
     ],
-    "originalPdfPagesRead": 821,
+    "originalPdfPagesRead": 828,
     "editionArticleCounts": [
-      19,
       22,
       31,
       27,
@@ -99,10 +98,22 @@
       25,
       15,
       10,
-      19
+      19,
+      9
     ]
   },
   "notices": [
+    {
+      "id": "SG-2026-3ccf16b12170f5a715",
+      "province": "Segovia",
+      "title": "Servicio de Recursos Humanos Convocatoria de oposición libre para la contratación, como personal laboral fijo, de un/a Educador/a de Familia de Programas Especializados. Bases",
+      "entity": "DIPUTACIÓN DE SEGOVIA",
+      "date": "04/12/2026",
+      "bulletin": "145",
+      "type": "Plaza / oposición",
+      "url": "https://www.dipsegovia.es/documents/39512/b408e091-4997-3e97-bd6f-f01397f47248",
+      "pageInPdf": 4
+    },
     {
       "id": "SG-2026-8fca6fc05baa1fc027",
       "province": "Segovia",
@@ -212,28 +223,6 @@
       "type": "Plaza / oposición",
       "url": "https://www.dipsegovia.es/documents/39512/ddb9ecc2-34b4-30b5-7eb6-2f95a6ffe58b",
       "pageInPdf": 3
-    },
-    {
-      "id": "SG-2026-caab95d4f8de54482b",
-      "province": "Segovia",
-      "title": "Bases que han de regir la convocatoria y proceso de selección para la contratación como personal laboral fijo, mediante concurso-oposición libre, de una plaza de Operario de Servicios Múltiples, incluida en la Oferta de Empleo Público del año 2026",
-      "entity": "Ayuntamiento de Prádena",
-      "date": "04/11/2026",
-      "bulletin": "132",
-      "type": "Plaza / oposición",
-      "url": "https://www.dipsegovia.es/documents/39512/ea79c617-295f-ac89-8cf9-382869f06ebd",
-      "pageInPdf": 35
-    },
-    {
-      "id": "SG-2026-118af1aa9eac82aa36",
-      "province": "Segovia",
-      "title": "Bases que han de regir la convocatoria y proceso de selección para la contratación como personal laboral fijo, mediante concurso-oposición libre, de una plaza de Auxiliar Administrativo, incluida en la Oferta de Empleo Público del año 2026",
-      "entity": "Ayuntamiento de Prádena",
-      "date": "04/11/2026",
-      "bulletin": "132",
-      "type": "Plaza / oposición",
-      "url": "https://www.dipsegovia.es/documents/39512/ea79c617-295f-ac89-8cf9-382869f06ebd",
-      "pageInPdf": 20
     }
   ]
 }

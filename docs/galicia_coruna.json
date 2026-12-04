@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "A Coruña",
   "source": "https://bop.dacoruna.gal/bopportal/ultimoBoletin",
-  "lastCheckedUTC": "2026-12-03T17:27:09.766674+00:00",
+  "lastCheckedUTC": "2026-12-04T06:11:11.115499+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "232",
+    "bulletin": "233",
     "pagesVisited": 22,
-    "announcementsRead": 782,
-    "opportunities": 57
+    "announcementsRead": 767,
+    "opportunities": 55
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-04",
-    "rangeEnd": "2026-12-03",
+    "rangeStart": "2026-11-05",
+    "rangeEnd": "2026-12-04",
     "bulletins": [
-      "211",
       "212",
       "213",
       "214",
@@ -37,10 +36,10 @@
       "229",
       "230",
       "231",
-      "232"
+      "232",
+      "233"
     ],
     "publicationDates": [
-      "2026-11-04",
       "2026-11-05",
       "2026-11-06",
       "2026-11-09",
@@ -61,7 +60,8 @@
       "2026-11-30",
       "2026-12-01",
       "2026-12-02",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-04"
     ],
     "nonPublicationDates": [
       "2026-11-07",
@@ -74,10 +74,20 @@
       "2026-11-29"
     ],
     "issuesRead": 22,
-    "announcementsRead": 782,
-    "opportunities": 57
+    "announcementsRead": 767,
+    "opportunities": 55
   },
   "notices": [
+    {
+      "id": "AC-2026-7925",
+      "province": "A Coruña",
+      "title": "Aprobación da Oferta de Emprego Público para o ano 2026",
+      "entity": "Persoal e Organización",
+      "date": "04/12/2026",
+      "bulletin": "233",
+      "type": "Plaza / oposición",
+      "url": "https://bop.dacoruna.gal/bopportal/publicado/2026/12/04/2026_0000007925.pdf"
+    },
     {
       "id": "AC-2026-7901",
       "province": "A Coruña",
@@ -617,36 +627,6 @@
       "bulletin": "212",
       "type": "Plaza / oposición",
       "url": "https://bop.dacoruna.gal/bopportal/publicado/2026/11/05/2026_0000007013.pdf"
-    },
-    {
-      "id": "AC-2026-7171",
-      "province": "A Coruña",
-      "title": "Ampliación do prazo para presentación de documentación xustificativa das bolsas para material escolar concedidas da convocatoria de bolsas para a adquisición de material escolar 2026-2027",
-      "entity": "Área de Servizos Sociais",
-      "date": "04/11/2026",
-      "bulletin": "211",
-      "type": "Bolsa de trabajo",
-      "url": "https://bop.dacoruna.gal/bopportal/publicado/2026/11/04/2026_0000007171.pdf"
-    },
-    {
-      "id": "AC-2026-7093",
-      "province": "A Coruña",
-      "title": "Convocatoria e bases de selección para cubrir, por persoal funcionario de carreira, unha praza de técnico/a de persoal",
-      "entity": "Persoal",
-      "date": "04/11/2026",
-      "bulletin": "211",
-      "type": "Plaza / oposición",
-      "url": "https://bop.dacoruna.gal/bopportal/publicado/2026/11/04/2026_0000007093.pdf"
-    },
-    {
-      "id": "AC-2026-7089",
-      "province": "A Coruña",
-      "title": "Convocatoria e bases de selección reguladoras do proceso de contratación de seis traballadoras, como persoal laboral, ao abeiro da subvención concedida pola Consellería de política social e igualdade da Xunta de Galicia, anualidade 2026",
-      "entity": "Promoción Económica, Emprego e Comercio",
-      "date": "04/11/2026",
-      "bulletin": "211",
-      "type": "Plaza / oposición",
-      "url": "https://bop.dacoruna.gal/bopportal/publicado/2026/11/04/2026_0000007089.pdf"
     }
   ]
 }

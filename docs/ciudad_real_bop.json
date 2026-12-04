@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Ciudad Real",
   "source": "https://bop.dipucr.es/",
-  "lastCheckedUTC": "2026-12-03T17:27:56.366293+00:00",
+  "lastCheckedUTC": "2026-12-04T06:11:49.765636+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "234",
+    "bulletin": "235",
     "pagesVisited": 22,
-    "announcementsRead": 369,
+    "announcementsRead": 383,
     "opportunities": 36
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-04",
-    "rangeEnd": "2026-12-03",
+    "rangeStart": "2026-11-05",
+    "rangeEnd": "2026-12-04",
     "bulletins": [
-      "213",
       "214",
       "215",
       "216",
@@ -37,10 +36,10 @@
       "231",
       "232",
       "233",
-      "234"
+      "234",
+      "235"
     ],
     "publicationDates": [
-      "2026-11-04",
       "2026-11-05",
       "2026-11-06",
       "2026-11-09",
@@ -61,7 +60,8 @@
       "2026-11-30",
       "2026-12-01",
       "2026-12-02",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-04"
     ],
     "nonPublicationDates": [
       "2026-11-07",
@@ -74,10 +74,20 @@
       "2026-11-29"
     ],
     "issuesRead": 22,
-    "announcementsRead": 369,
+    "announcementsRead": 383,
     "opportunities": 36
   },
   "notices": [
+    {
+      "id": "CR-2026-3930",
+      "province": "Ciudad Real",
+      "title": "Modificación de la base 8.3 apartado a), reguladora del proceso proceso selectivo para la provisión de una plaza de Educador/a, mediante el sistema de concurso-oposición.",
+      "entity": "MIGUELTURRA",
+      "date": "04/12/2026",
+      "bulletin": "235",
+      "type": "Plaza / oposición",
+      "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7929422"
+    },
     {
       "id": "CR-2026-3885",
       "province": "Ciudad Real",
@@ -427,16 +437,6 @@
       "bulletin": "214",
       "type": "Bolsa de trabajo",
       "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7864886"
-    },
-    {
-      "id": "CR-2026-3546",
-      "province": "Ciudad Real",
-      "title": "Modificación de las bases reguladoras del proceso selectivo para la provisión de una plaza de Educador/a, mediante el sistema de concurso-oposición, incluida en la Oferta de Empleo Público ejercicio 2024.",
-      "entity": "MIGUELTURRA",
-      "date": "04/11/2026",
-      "bulletin": "213",
-      "type": "Plaza / oposición",
-      "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7860622"
     }
   ]
 }
