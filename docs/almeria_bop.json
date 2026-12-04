@@ -2,25 +2,24 @@
   "schemaVersion": 1,
   "source": "https://app.dipalme.org/pandora/results.vm?q=parent:0000010919&view=boletines",
   "province": "Almería",
-  "lastCheckedUTC": "2026-12-03T18:21:10.953515+00:00",
+  "lastCheckedUTC": "2026-12-04T15:04:26.887728+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "233",
-    "pagesVisited": 1010,
-    "announcementsRead": 378,
-    "opportunities": 60
+    "bulletin": "235",
+    "pagesVisited": 1028,
+    "announcementsRead": 395,
+    "opportunities": 59
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-04",
-    "rangeEnd": "2026-12-03",
-    "issuesRead": 21,
-    "pagesVisited": 1010,
-    "announcementsRead": 378,
-    "opportunities": 60,
+    "rangeStart": "2026-11-05",
+    "rangeEnd": "2026-12-04",
+    "issuesRead": 22,
+    "pagesVisited": 1028,
+    "announcementsRead": 395,
+    "opportunities": 59,
     "bulletins": [
-      "213",
       "214",
       "215",
       "216",
@@ -40,10 +39,11 @@
       "230",
       "231",
       "232",
-      "233"
+      "233",
+      "234",
+      "235"
     ],
     "publicationDates": [
-      "2026-11-04",
       "2026-11-05",
       "2026-11-06",
       "2026-11-09",
@@ -63,7 +63,9 @@
       "2026-11-27",
       "2026-11-30",
       "2026-12-01",
-      "2026-12-02"
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04"
     ],
     "nonPublicationDates": [
       "2026-11-07",
@@ -73,14 +75,12 @@
       "2026-11-21",
       "2026-11-22",
       "2026-11-28",
-      "2026-11-29",
-      "2026-12-03"
+      "2026-11-29"
     ],
-    "originalPdfPagesRead": 1010,
+    "originalPdfPagesRead": 1028,
     "archiveIndexPagesRead": 2,
-    "archiveTotalIssues": 48208,
+    "archiveTotalIssues": 48210,
     "editionPDFs": [
-      "https://app.dipalme.org/pandora/high.raw?id=0000392786&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+4%2F11%2F2026.pdf",
       "https://app.dipalme.org/pandora/high.raw?id=0000392787&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+5%2F11%2F2026.pdf",
       "https://app.dipalme.org/pandora/high.raw?id=0000392788&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+6%2F11%2F2026.pdf",
       "https://app.dipalme.org/pandora/high.raw?id=0000392789&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+9%2F11%2F2026.pdf",
@@ -100,7 +100,9 @@
       "https://app.dipalme.org/pandora/high.raw?id=0000392803&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+27%2F11%2F2026.pdf",
       "https://app.dipalme.org/pandora/high.raw?id=0000392804&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+30%2F11%2F2026.pdf",
       "https://app.dipalme.org/pandora/high.raw?id=0000392805&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+1%2F12%2F2026.pdf",
-      "https://app.dipalme.org/pandora/high.raw?id=0000392806&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+2%2F12%2F2026.pdf"
+      "https://app.dipalme.org/pandora/high.raw?id=0000392806&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+2%2F12%2F2026.pdf",
+      "https://app.dipalme.org/pandora/high.raw?id=0000392807&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+3%2F12%2F2026.pdf",
+      "https://app.dipalme.org/pandora/high.raw?id=0000392808&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+4%2F12%2F2026.pdf"
     ]
   },
   "notices": [
@@ -693,16 +695,6 @@
       "bulletin": "214",
       "type": "Plaza / oposición",
       "url": "https://app.dipalme.org/bop/services/manager/edicto/2026/3045/anuncio.pdf"
-    },
-    {
-      "id": "AM-2026-02992",
-      "province": "Almería",
-      "title": "RESOLUCIÓN DE ALCALDÍA N.º 2026-0074 DE FECHA 28/10/2026, DE LA ENTIDAD AYUNTAMIENTO DE HUÉCIJA POR LA QUE SE APRUEBAN LAS BASES PARA LA CONSTITUCIÓN DE UNA BOLSA DE TRABAJO, MEDIANTE EL SISTEMA DE CONCURSO-OPOSICIÓN.…",
-      "entity": "AYUNTAMIENTO DE HUECIJA",
-      "date": "04/11/2026",
-      "bulletin": "213",
-      "type": "Bolsa de trabajo",
-      "url": "https://app.dipalme.org/bop/services/manager/edicto/2026/2992/anuncio.pdf"
     }
   ]
 }
