@@ -2,20 +2,20 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Lleida",
-  "lastCheckedUTC": "2026-12-03T17:31:29.359676+00:00",
+  "lastCheckedUTC": "2026-12-04T17:26:18.878360+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 45,
-    "opportunities": 45,
+    "announcementsRead": 51,
+    "opportunities": 51,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-11-04",
-    "rangeEnd": "2026-12-03",
+    "rangeStart": "2026-11-05",
+    "rangeEnd": "2026-12-04",
     "publicationDates": [
       "2026-11-05",
       "2026-11-09",
@@ -31,10 +31,10 @@
       "2026-11-30",
       "2026-12-01",
       "2026-12-02",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-04"
     ],
     "nonPublicationDates": [
-      "2026-11-04",
       "2026-11-06",
       "2026-11-07",
       "2026-11-08",
@@ -52,10 +52,180 @@
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 45,
-    "opportunities": 45
+    "announcementsRead": 51,
+    "opportunities": 51
   },
   "notices": [
+    {
+      "id": "CIDO7-22613264",
+      "title": "1 plaça de Monitor (Cosmolúdic 2026-2027)",
+      "entity": "Ajuntament de Balaguer - Institut Municipal de Progrés i Cultura",
+      "date": "04/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22613264"
+    },
+    {
+      "id": "CIDO7-22613080",
+      "title": "1 plaça de Peó",
+      "entity": "Ajuntament de Tírvia",
+      "date": "04/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22613080"
+    },
+    {
+      "id": "CIDO7-22612891",
+      "title": "1 plaça de Netejador",
+      "entity": "Ajuntament d'Albesa",
+      "date": "04/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22612891"
+    },
+    {
+      "id": "CIDO7-22612873",
+      "title": "1 plaça d'Arquitecte",
+      "entity": "Ajuntament d'Alpicat",
+      "date": "04/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22612873"
+    },
+    {
+      "id": "CIDO7-22612701",
+      "title": "2 places de Peó de brigada municipal",
+      "entity": "Ajuntament d'Alpicat",
+      "date": "04/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22612701"
+    },
+    {
+      "id": "CIDO7-21009755",
+      "title": "1 plaça de Tècnic d'intervenció i recursos humans",
+      "entity": "Ajuntament de les Borges Blanques",
+      "date": "04/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/21009755"
+    },
+    {
+      "id": "CIDO7-16724684",
+      "title": "2 places d'Auxiliar educador jardineria",
+      "entity": "Ajuntament de Lleida - Institut Municipal d'Ocupació Salvador Seguí",
+      "date": "04/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/16724684"
+    },
+    {
+      "id": "CIDO7-16724125",
+      "title": "1 plaça de Tècnic especialista EMBA",
+      "entity": "Ajuntament de Lleida",
+      "date": "04/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/16724125"
+    },
+    {
+      "id": "CIDO7-16723939",
+      "title": "2 places de Tècnic auxiliar",
+      "entity": "Ajuntament de Lleida",
+      "date": "04/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/16723939"
+    },
+    {
+      "id": "CIDO7-16723875",
+      "title": "5 places de Professor especialista Conservatori",
+      "entity": "Ajuntament de Lleida",
+      "date": "04/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/16723875"
+    },
+    {
+      "id": "CIDO7-16723782",
+      "title": "1 plaça d'Enginyer Tècnic Espais Verds",
+      "entity": "Ajuntament de Lleida",
+      "date": "04/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/16723782"
+    },
+    {
+      "id": "CIDO7-16723734",
+      "title": "1 plaça de Bibliotecari",
+      "entity": "Ajuntament de Lleida",
+      "date": "04/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/16723734"
+    },
+    {
+      "id": "CIDO7-13774036",
+      "title": "2 places de Veterinari",
+      "entity": "Ajuntament de Lleida",
+      "date": "04/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/13774036"
+    },
+    {
+      "id": "CIDO7-13774024",
+      "title": "1 plaça de Tècnic mitjà de gestió cultural",
+      "entity": "Ajuntament de Lleida",
+      "date": "04/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/13774024"
+    },
+    {
+      "id": "CIDO7-13774020",
+      "title": "1 plaça de Tècnic mitjà d'informàtica",
+      "entity": "Ajuntament de Lleida",
+      "date": "04/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/13774020"
+    },
+    {
+      "id": "CIDO7-13774016",
+      "title": "1 plaça de Tècnic de protecció civil",
+      "entity": "Ajuntament de Lleida",
+      "date": "04/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/13774016"
+    },
+    {
+      "id": "CIDO7-13773988",
+      "title": "1 plaça de Tècnic d'auditoria",
+      "entity": "Ajuntament de Lleida",
+      "date": "04/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/13773988"
+    },
     {
       "id": "CIDO7-22604774",
       "title": "1 plaça de Tècnic d'administració general",
@@ -255,116 +425,6 @@
       "province": "Lleida",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/19970364"
-    },
-    {
-      "id": "CIDO7-16724684",
-      "title": "2 places d'Auxiliar educador jardineria",
-      "entity": "Ajuntament de Lleida - Institut Municipal d'Ocupació Salvador Seguí",
-      "date": "24/11/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/16724684"
-    },
-    {
-      "id": "CIDO7-16724125",
-      "title": "1 plaça de Tècnic especialista EMBA",
-      "entity": "Ajuntament de Lleida",
-      "date": "24/11/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/16724125"
-    },
-    {
-      "id": "CIDO7-16723939",
-      "title": "2 places de Tècnic auxiliar",
-      "entity": "Ajuntament de Lleida",
-      "date": "24/11/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/16723939"
-    },
-    {
-      "id": "CIDO7-16723875",
-      "title": "5 places de Professor especialista Conservatori",
-      "entity": "Ajuntament de Lleida",
-      "date": "24/11/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/16723875"
-    },
-    {
-      "id": "CIDO7-16723782",
-      "title": "1 plaça d'Enginyer Tècnic Espais Verds",
-      "entity": "Ajuntament de Lleida",
-      "date": "24/11/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/16723782"
-    },
-    {
-      "id": "CIDO7-16723734",
-      "title": "1 plaça de Bibliotecari",
-      "entity": "Ajuntament de Lleida",
-      "date": "24/11/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/16723734"
-    },
-    {
-      "id": "CIDO7-13774036",
-      "title": "2 places de Veterinari",
-      "entity": "Ajuntament de Lleida",
-      "date": "24/11/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/13774036"
-    },
-    {
-      "id": "CIDO7-13774024",
-      "title": "1 plaça de Tècnic mitjà de gestió cultural",
-      "entity": "Ajuntament de Lleida",
-      "date": "24/11/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/13774024"
-    },
-    {
-      "id": "CIDO7-13774020",
-      "title": "1 plaça de Tècnic mitjà d'informàtica",
-      "entity": "Ajuntament de Lleida",
-      "date": "24/11/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/13774020"
-    },
-    {
-      "id": "CIDO7-13774016",
-      "title": "1 plaça de Tècnic de protecció civil",
-      "entity": "Ajuntament de Lleida",
-      "date": "24/11/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/13774016"
-    },
-    {
-      "id": "CIDO7-13773988",
-      "title": "1 plaça de Tècnic d'auditoria",
-      "entity": "Ajuntament de Lleida",
-      "date": "24/11/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/13773988"
     },
     {
       "id": "CIDO7-22524580",

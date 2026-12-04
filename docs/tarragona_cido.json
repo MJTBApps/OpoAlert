@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Tarragona",
-  "lastCheckedUTC": "2026-12-03T17:31:29.359676+00:00",
+  "lastCheckedUTC": "2026-12-04T17:26:18.878360+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
@@ -14,10 +14,9 @@
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-11-04",
-    "rangeEnd": "2026-12-03",
+    "rangeStart": "2026-11-05",
+    "rangeEnd": "2026-12-04",
     "publicationDates": [
-      "2026-11-05",
       "2026-11-06",
       "2026-11-10",
       "2026-11-11",
@@ -35,10 +34,11 @@
       "2026-11-30",
       "2026-12-01",
       "2026-12-02",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-04"
     ],
     "nonPublicationDates": [
-      "2026-11-04",
+      "2026-11-05",
       "2026-11-07",
       "2026-11-08",
       "2026-11-09",
@@ -57,10 +57,20 @@
   },
   "notices": [
     {
+      "id": "CIDO8-22613894",
+      "title": "Borsa de treball de places d'Administratiu o tècnic",
+      "entity": "Ajuntament de Tivissa",
+      "date": "04/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22613894"
+    },
+    {
       "id": "CIDO8-22605617",
       "title": "1 plaça de Netejador",
       "entity": "Ajuntament de Valls",
-      "date": "03/12/2026",
+      "date": "04/12/2026",
       "bulletin": "CIDO",
       "province": "Tarragona",
       "type": "Plaza / oposición",
@@ -70,7 +80,7 @@
       "id": "CIDO8-22605607",
       "title": "2 places d'Auxiliar administratiu",
       "entity": "Ajuntament de Valls",
-      "date": "03/12/2026",
+      "date": "04/12/2026",
       "bulletin": "CIDO",
       "province": "Tarragona",
       "type": "Plaza / oposición",
@@ -80,7 +90,7 @@
       "id": "CIDO8-22605601",
       "title": "1 plaça de Conserge Museu de Valls",
       "entity": "Ajuntament de Valls",
-      "date": "03/12/2026",
+      "date": "04/12/2026",
       "bulletin": "CIDO",
       "province": "Tarragona",
       "type": "Plaza / oposición",
@@ -90,7 +100,7 @@
       "id": "CIDO8-22605593",
       "title": "1 plaça de Professor de música: flauta travessera i llenguatge musical",
       "entity": "Ajuntament de Valls",
-      "date": "03/12/2026",
+      "date": "04/12/2026",
       "bulletin": "CIDO",
       "province": "Tarragona",
       "type": "Plaza / oposición",
@@ -100,7 +110,7 @@
       "id": "CIDO8-22605585",
       "title": "1 plaça de Professor de música: saxofon",
       "entity": "Ajuntament de Valls",
-      "date": "03/12/2026",
+      "date": "04/12/2026",
       "bulletin": "CIDO",
       "province": "Tarragona",
       "type": "Plaza / oposición",
@@ -110,7 +120,7 @@
       "id": "CIDO8-22605567",
       "title": "1 plaça d'Agent Policia",
       "entity": "Ajuntament de Valls",
-      "date": "03/12/2026",
+      "date": "04/12/2026",
       "bulletin": "CIDO",
       "province": "Tarragona",
       "type": "Plaza / oposición",
@@ -120,7 +130,7 @@
       "id": "CIDO8-22605554",
       "title": "2 places de Tècnic auxiliar integrador social",
       "entity": "Ajuntament de Valls",
-      "date": "03/12/2026",
+      "date": "04/12/2026",
       "bulletin": "CIDO",
       "province": "Tarragona",
       "type": "Plaza / oposición",
@@ -130,7 +140,7 @@
       "id": "CIDO8-22605543",
       "title": "2 places de Tècnic mitjà jurídic",
       "entity": "Ajuntament de Valls",
-      "date": "03/12/2026",
+      "date": "04/12/2026",
       "bulletin": "CIDO",
       "province": "Tarragona",
       "type": "Plaza / oposición",
@@ -140,7 +150,7 @@
       "id": "CIDO8-22605530",
       "title": "3 places de Treballador social",
       "entity": "Ajuntament de Valls",
-      "date": "03/12/2026",
+      "date": "04/12/2026",
       "bulletin": "CIDO",
       "province": "Tarragona",
       "type": "Plaza / oposición",
@@ -150,7 +160,7 @@
       "id": "CIDO8-22605525",
       "title": "1 plaça d'Arquitecte",
       "entity": "Ajuntament de Valls",
-      "date": "03/12/2026",
+      "date": "04/12/2026",
       "bulletin": "CIDO",
       "province": "Tarragona",
       "type": "Plaza / oposición",
@@ -160,7 +170,7 @@
       "id": "CIDO8-22605522",
       "title": "1 plaça de Tècnic mitjà informàtic",
       "entity": "Ajuntament de Valls",
-      "date": "03/12/2026",
+      "date": "04/12/2026",
       "bulletin": "CIDO",
       "province": "Tarragona",
       "type": "Plaza / oposición",
@@ -170,7 +180,7 @@
       "id": "CIDO8-22605508",
       "title": "1 plaça de Tècnic mitjà dinamitzador cívic",
       "entity": "Ajuntament de Valls",
-      "date": "03/12/2026",
+      "date": "04/12/2026",
       "bulletin": "CIDO",
       "province": "Tarragona",
       "type": "Plaza / oposición",
@@ -180,7 +190,7 @@
       "id": "CIDO8-22605495",
       "title": "4 places d'Auxiliar administratiu",
       "entity": "Ajuntament de Valls",
-      "date": "03/12/2026",
+      "date": "04/12/2026",
       "bulletin": "CIDO",
       "province": "Tarragona",
       "type": "Plaza / oposición",
@@ -190,7 +200,7 @@
       "id": "CIDO8-22605487",
       "title": "2 places de Tècnic auxiliar biblioteca",
       "entity": "Ajuntament de Valls",
-      "date": "03/12/2026",
+      "date": "04/12/2026",
       "bulletin": "CIDO",
       "province": "Tarragona",
       "type": "Plaza / oposición",
@@ -200,11 +210,61 @@
       "id": "CIDO8-22605085",
       "title": "1 plaça de Tècnic d'educació infantil (TEI) per a les llars d'infants municipals",
       "entity": "Ajuntament de Cambrils - Infraestructures i Gestió de Sòl (INGESOL)",
-      "date": "03/12/2026",
+      "date": "04/12/2026",
       "bulletin": "CIDO",
       "province": "Tarragona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22605085"
+    },
+    {
+      "id": "CIDO8-22538776",
+      "title": "1 plaça de Director de l'Escola municipal de Música i del Conservatori professional de Música",
+      "entity": "Ajuntament de Vila-seca - Patronat Municipal de Música",
+      "date": "04/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22538776"
+    },
+    {
+      "id": "CIDO8-22323088",
+      "title": "1 plaça de Conserge",
+      "entity": "Ajuntament de Valls - Institut Municipal de Desenvolupament Local - Vallsgenera",
+      "date": "04/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22323088"
+    },
+    {
+      "id": "CIDO8-22323082",
+      "title": "1 plaça d'Administratiu",
+      "entity": "Ajuntament de Valls - Institut Municipal de Desenvolupament Local - Vallsgenera",
+      "date": "04/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22323082"
+    },
+    {
+      "id": "CIDO8-21183851",
+      "title": "1 plaça de Tècnic social",
+      "entity": "Ajuntament de Valls - Promocions Econòmiques Valls, SA (PROVALLS)",
+      "date": "04/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/21183851"
+    },
+    {
+      "id": "CIDO8-18513140",
+      "title": "2 places d'Auxiliar d'escola bressol",
+      "entity": "Ajuntament de Falset",
+      "date": "04/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/18513140"
     },
     {
       "id": "CIDO8-22604958",
@@ -268,7 +328,7 @@
     },
     {
       "id": "CIDO8-22421556",
-      "title": "1 plaça de Tècnic superior - Reg. Relacions ciutadanes",
+      "title": "1 plaça de Tècnic superior - Regidoria Relacions ciutadanes",
       "entity": "Ajuntament de Reus",
       "date": "03/12/2026",
       "bulletin": "CIDO",
@@ -325,6 +385,16 @@
       "province": "Tarragona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/16574739"
+    },
+    {
+      "id": "CIDO8-22607701",
+      "title": "Borsa de treball de places d'Oficial 2a d'il·luminació i so",
+      "entity": "Ajuntament de Tarragona",
+      "date": "02/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22607701"
     },
     {
       "id": "CIDO8-22596693",
@@ -477,16 +547,6 @@
       "url": "https://cido.diba.cat/oposicions/22547478"
     },
     {
-      "id": "CIDO8-18513140",
-      "title": "2 places d'Auxiliar d'escola bressol",
-      "entity": "Ajuntament de Falset",
-      "date": "27/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/18513140"
-    },
-    {
       "id": "CIDO8-22555819",
       "title": "2 places de Vigilant",
       "entity": "Ajuntament de la Secuita",
@@ -495,16 +555,6 @@
       "province": "Tarragona",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/22555819"
-    },
-    {
-      "id": "CIDO8-22538776",
-      "title": "1 plaça de Director de l'Escola municipal de Música i del Conservatori professional de Música",
-      "entity": "Ajuntament de Vila-seca - Patronat Municipal de Música",
-      "date": "26/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22538776"
     },
     {
       "id": "CIDO8-22524818",
@@ -585,16 +635,6 @@
       "province": "Tarragona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/119114"
-    },
-    {
-      "id": "CIDO8-22538826",
-      "title": "1 plaça de Monitor de lleure",
-      "entity": "Ajuntament de Roda de Berà",
-      "date": "23/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22538826"
     },
     {
       "id": "CIDO8-22538628",
@@ -797,16 +837,6 @@
       "url": "https://cido.diba.cat/oposicions/22491747"
     },
     {
-      "id": "CIDO8-22490933",
-      "title": "1 plaça d'Assessor jurídic",
-      "entity": "Ajuntament de Tortosa - Gestió Sanitària i Assistencial de Tortosa, SAM (GESAT, SAM)",
-      "date": "13/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22490933"
-    },
-    {
       "id": "CIDO8-22489732",
       "title": "Borsa de treball de places d'Oficial 2a",
       "entity": "Ajuntament de Tortosa",
@@ -835,16 +865,6 @@
       "province": "Tarragona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22489720"
-    },
-    {
-      "id": "CIDO8-22451782",
-      "title": "Borsa de treball de places de Tècnic de Sistemes d'Informació Geogràfica (SIG)",
-      "entity": "Ajuntament d'Amposta",
-      "date": "13/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22451782"
     },
     {
       "id": "CIDO8-16522604",
@@ -915,26 +935,6 @@
       "province": "Tarragona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/18011934"
-    },
-    {
-      "id": "CIDO8-21837947",
-      "title": "1 plaça d'Oficial 1a Neteja",
-      "entity": "Ajuntament d'Ascó",
-      "date": "05/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/21837947"
-    },
-    {
-      "id": "CIDO8-21038832",
-      "title": "1 plaça de Tècnic superior en dret",
-      "entity": "Ajuntament de Mont-roig del Camp - Entitat Pública Empresarial per la Gestió del Cicle Complet de l'Aigua (Nostraigua)",
-      "date": "05/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/21038832"
     }
   ]
 }
