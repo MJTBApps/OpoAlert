@@ -1,21 +1,7 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-04T23:16:22+00:00",
+ "updatedUTC": "2026-12-05T15:39:21+00:00",
  "items": {
-  "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1473401860606": {
-   "days": 10,
-   "kind": "hábiles",
-   "text": "El plazo de presentación de instancias será de diez días hábiles, contados a partir del siguiente al de la publicación del anuncio de la convocatoria en el BOPZ.",
-   "page": 3,
-   "hasta": "2026-11-19"
-  },
-  "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1473400850606": {
-   "days": 10,
-   "kind": "hábiles",
-   "text": "El plazo de presentación de instancias será de diez días hábiles, contados a partir del siguiente al de la publicación del anuncio de la convocatoria en el BOPZ.",
-   "page": 2,
-   "hasta": "2026-11-19"
-  },
   "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1473617140505": {
    "days": 20,
    "kind": "hábiles",
@@ -131,7 +117,6 @@
   }
  },
  "none": [
-  "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1473397820505",
   "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1473604010303",
   "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1473613100404",
   "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1473794000303",
@@ -227,8 +212,6 @@
  ],
  "tries": {},
  "sedes": {
-  "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1473400850606": "https://rialebro.sedelectronica.es/",
-  "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1473401860606": "https://rialebro.sedelectronica.es/",
   "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1474200580404": "https://laalmunia.sedelectronica.es/",
   "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1474435090707": "https://malon.sedelectronica.es/",
   "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1474642120505": "https://cadrete.sedelectronica.es/",
@@ -251,12 +234,6 @@
   "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478025990909": "https://mallen.sedelectronica.es/"
  },
  "sedeRaw": {
-  "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1473400850606": [
-   "https://rialebro.sedelectronica.es/"
-  ],
-  "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1473401860606": [
-   "https://rialebro.sedelectronica.es/"
-  ],
   "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1474200580404": [
    "https://laalmunia.sedelectronica.es/"
   ],
@@ -322,7 +299,6 @@
   ]
  },
  "sinSede": [
-  "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1473397820505",
   "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1473602990303",
   "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1473604010303",
   "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1473613100404",
