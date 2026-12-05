@@ -2,25 +2,24 @@
   "schemaVersion": 1,
   "source": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI",
   "province": "Zaragoza",
-  "lastCheckedUTC": "2026-12-04T23:20:21.696331+00:00",
+  "lastCheckedUTC": "2026-12-05T15:37:10.146792+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "280",
+    "bulletin": "281",
     "pagesVisited": 2,
-    "announcementsRead": 931,
-    "opportunities": 113
+    "announcementsRead": 904,
+    "opportunities": 110
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-05",
-    "rangeEnd": "2026-12-04",
+    "rangeStart": "2026-11-06",
+    "rangeEnd": "2026-12-05",
     "issuesRead": 26,
     "pagesVisited": 2,
-    "announcementsRead": 931,
-    "opportunities": 113,
+    "announcementsRead": 904,
+    "opportunities": 110,
     "bulletins": [
-      "255",
       "256",
       "257",
       "258",
@@ -45,10 +44,10 @@
       "277",
       "278",
       "279",
-      "280"
+      "280",
+      "281"
     ],
     "publicationDates": [
-      "2026-11-05",
       "2026-11-06",
       "2026-11-07",
       "2026-11-09",
@@ -73,10 +72,10 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-05"
     ],
     "issuePublicationDates": [
-      "2026-11-05",
       "2026-11-06",
       "2026-11-07",
       "2026-11-09",
@@ -101,7 +100,8 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-05"
     ],
     "nonPublicationDates": [
       "2026-11-08",
@@ -110,15 +110,15 @@
       "2026-11-29"
     ],
     "sectionsRead": {
-      "SECCIÓN QUINTA": 135,
-      "SECCIÓN SEXTA": 731,
       "SECCIÓN TERCERA": 33,
+      "SECCIÓN QUINTA": 134,
+      "SECCIÓN SEXTA": 705,
       "PARTE NO OFICIAL": 20,
       "ELECCIONES A CORTES GENERALES DEL 29 DE NOVIEMBRE DE 2026": 3,
       "SECCIÓN SEGUNDA": 4,
       "ELECCIONES A CORTES GENERALES DE 29 DE NOVIEMBRE DE 2026": 5
     },
-    "documentsVerified": 137
+    "documentsVerified": 134
   },
   "notices": [
     {
@@ -1220,36 +1220,6 @@
       "bulletin": "256",
       "type": "Plaza / oposición",
       "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1473602990303"
-    },
-    {
-      "id": "ZA-000344869",
-      "province": "Zaragoza",
-      "title": "ACUERDO del Consejo Comarcal de la Comarca de la Ribera Alta del Ebro de fecha 28 de octubre de 2026, de aprobación de las bases de la convocatoria para la constitución de bolsa de trabajo para la seleccion de…",
-      "entity": "COMARCA DE LA RIBERA ALTA DEL EBRO",
-      "date": "05/11/2026",
-      "bulletin": "255",
-      "type": "Bolsa de trabajo",
-      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1473401860606"
-    },
-    {
-      "id": "ZA-000344868",
-      "province": "Zaragoza",
-      "title": "ACUERDO del Consejo Comarcal de la Comarca de la Ribera Alta del Ebro de fecha 28 de octubre de 2026, de aprobación de las bases de la convocatoria para la constitución de bolsa de trabajo para la selección de…",
-      "entity": "COMARCA DE LA RIBERA ALTA DEL EBRO",
-      "date": "05/11/2026",
-      "bulletin": "255",
-      "type": "Bolsa de trabajo",
-      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1473400850606"
-    },
-    {
-      "id": "ZA-000344865",
-      "province": "Zaragoza",
-      "title": "De conformidad con lo acordado por resolución de Alcaldía de octubre de 2026, por medio del presente anuncio se efectúa convocatoria del procedimiento abierto, mediante concurso, con varios criterios…",
-      "entity": "AYUNTAMIENTO DE TORRES DE BERRELLÉN",
-      "date": "05/11/2026",
-      "bulletin": "255",
-      "type": "Plaza / oposición",
-      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1473397820505"
     }
   ]
 }
