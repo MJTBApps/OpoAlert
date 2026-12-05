@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Región de Murcia (BORM)",
   "source": "https://transparencia.carm.es/rest-services/services/restFile/BORMIndice.json",
-  "lastCheckedUTC": "2026-12-04T22:48:09.805958+00:00",
+  "lastCheckedUTC": "2026-12-05T14:42:52.872114+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "281",
+    "bulletin": "282",
     "pagesVisited": 28,
-    "announcementsRead": 644,
-    "opportunities": 61
+    "announcementsRead": 647,
+    "opportunities": 62
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-05",
-    "rangeEnd": "2026-12-04",
+    "rangeStart": "2026-11-06",
+    "rangeEnd": "2026-12-05",
     "bulletins": [
-      "256",
       "257",
       "258",
       "259",
@@ -43,10 +42,10 @@
       "278",
       "279",
       "280",
-      "281"
+      "281",
+      "282"
     ],
     "publicationDates": [
-      "2026-11-05",
       "2026-11-06",
       "2026-11-07",
       "2026-11-09",
@@ -73,7 +72,8 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-05"
     ],
     "nonPublicationDates": [
       "2026-11-08",
@@ -82,10 +82,20 @@
       "2026-11-29"
     ],
     "issuesRead": 28,
-    "announcementsRead": 644,
-    "opportunities": 61
+    "announcementsRead": 647,
+    "opportunities": 62
   },
   "notices": [
+    {
+      "id": "MU-2026-6063",
+      "province": "Región de Murcia (BORM)",
+      "title": "Convocatoria para la provisión temporal, mediante comisión de servicios, de tres puestos vacantes de Agente de Policía Local.",
+      "entity": "La Unión",
+      "date": "05/12/2026",
+      "bulletin": "282",
+      "type": "Plaza / oposición",
+      "url": "https://www.borm.es/services/anuncio/846745/pdf"
+    },
     {
       "id": "MU-2026-6040",
       "province": "Región de Murcia (BORM)",

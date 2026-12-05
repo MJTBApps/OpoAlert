@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Ourense",
   "source": "https://bop.depourense.es/portalapi/api/boletin/getFecha",
-  "lastCheckedUTC": "2026-12-04T22:46:43.012388+00:00",
+  "lastCheckedUTC": "2026-12-05T14:41:30.736127+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
     "bulletin": "233",
-    "pagesVisited": 21,
-    "announcementsRead": 263,
-    "opportunities": 12
+    "pagesVisited": 20,
+    "announcementsRead": 250,
+    "opportunities": 11
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-05",
-    "rangeEnd": "2026-12-04",
+    "rangeStart": "2026-11-06",
+    "rangeEnd": "2026-12-05",
     "bulletins": [
-      "213",
       "214",
       "215",
       "216",
@@ -39,7 +38,6 @@
       "233"
     ],
     "publicationDates": [
-      "2026-11-05",
       "2026-11-06",
       "2026-11-09",
       "2026-11-10",
@@ -70,11 +68,12 @@
       "2026-11-21",
       "2026-11-22",
       "2026-11-28",
-      "2026-11-29"
+      "2026-11-29",
+      "2026-12-05"
     ],
-    "issuesRead": 21,
-    "announcementsRead": 263,
-    "opportunities": 12
+    "issuesRead": 20,
+    "announcementsRead": 250,
+    "opportunities": 11
   },
   "notices": [
     {
@@ -186,16 +185,6 @@
       "bulletin": "218",
       "type": "Plaza / oposición",
       "url": "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353151/idioma/gl"
-    },
-    {
-      "id": "OU-2026-353074",
-      "province": "Ourense",
-      "title": "APROBACIÓN INICIAL DEL PRESUPUESTO GENERAL, BASES DE EJECUCIÓN, Y LA PLANTILLA DE PERSONAL FUNCIONARIO, LABORAL Y EVENTUAL PARA EL EJERCICIO ECONÓMICO 2026",
-      "entity": "CONCELLO DE BOBORÁS",
-      "date": "05/11/2026",
-      "bulletin": "213",
-      "type": "Plaza / oposición",
-      "url": "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353074/idioma/gl"
     }
   ]
 }
