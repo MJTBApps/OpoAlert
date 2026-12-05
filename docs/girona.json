@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Girona",
-  "lastCheckedUTC": "2026-12-04T19:59:10.625445+00:00",
+  "lastCheckedUTC": "2026-12-05T14:47:29.271325+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
@@ -14,8 +14,8 @@
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-11-05",
-    "rangeEnd": "2026-12-04",
+    "rangeStart": "2026-11-06",
+    "rangeEnd": "2026-12-05",
     "publicationDates": [
       "2026-11-06",
       "2026-11-09",
@@ -39,7 +39,6 @@
       "2026-12-04"
     ],
     "nonPublicationDates": [
-      "2026-11-05",
       "2026-11-07",
       "2026-11-08",
       "2026-11-10",
@@ -48,7 +47,8 @@
       "2026-11-21",
       "2026-11-22",
       "2026-11-28",
-      "2026-11-29"
+      "2026-11-29",
+      "2026-12-05"
     ],
     "bulletins": [],
     "issuesRead": 0,

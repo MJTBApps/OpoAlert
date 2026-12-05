@@ -2,22 +2,21 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Lleida",
-  "lastCheckedUTC": "2026-12-04T19:59:10.625445+00:00",
+  "lastCheckedUTC": "2026-12-05T14:47:29.271325+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 51,
-    "opportunities": 51,
+    "announcementsRead": 48,
+    "opportunities": 48,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-11-05",
-    "rangeEnd": "2026-12-04",
+    "rangeStart": "2026-11-06",
+    "rangeEnd": "2026-12-05",
     "publicationDates": [
-      "2026-11-05",
       "2026-11-09",
       "2026-11-10",
       "2026-11-11",
@@ -48,12 +47,13 @@
       "2026-11-22",
       "2026-11-25",
       "2026-11-28",
-      "2026-11-29"
+      "2026-11-29",
+      "2026-12-05"
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 51,
-    "opportunities": 51
+    "announcementsRead": 48,
+    "opportunities": 48
   },
   "notices": [
     {
@@ -535,36 +535,6 @@
       "province": "Lleida",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22459821"
-    },
-    {
-      "id": "CIDO7-22447035",
-      "title": "1 plaça de Peó de brigada",
-      "entity": "Ajuntament de la Pobla de Segur",
-      "date": "05/11/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22447035"
-    },
-    {
-      "id": "CIDO7-22447029",
-      "title": "1 plaça d'Educador de l'escola bressol",
-      "entity": "Ajuntament de la Pobla de Segur",
-      "date": "05/11/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22447029"
-    },
-    {
-      "id": "CIDO7-22447020",
-      "title": "1 plaça de Netejador",
-      "entity": "Ajuntament de la Pobla de Segur",
-      "date": "05/11/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22447020"
     }
   ]
 }
