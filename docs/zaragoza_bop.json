@@ -2,25 +2,24 @@
   "schemaVersion": 1,
   "source": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI",
   "province": "Zaragoza",
-  "lastCheckedUTC": "2026-12-05T22:45:33.229473+00:00",
+  "lastCheckedUTC": "2026-12-06T17:55:23.056600+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
     "bulletin": "281",
     "pagesVisited": 2,
-    "announcementsRead": 904,
-    "opportunities": 110
+    "announcementsRead": 881,
+    "opportunities": 106
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-06",
-    "rangeEnd": "2026-12-05",
-    "issuesRead": 26,
+    "rangeStart": "2026-11-07",
+    "rangeEnd": "2026-12-06",
+    "issuesRead": 25,
     "pagesVisited": 2,
-    "announcementsRead": 904,
-    "opportunities": 110,
+    "announcementsRead": 881,
+    "opportunities": 106,
     "bulletins": [
-      "256",
       "257",
       "258",
       "259",
@@ -48,7 +47,6 @@
       "281"
     ],
     "publicationDates": [
-      "2026-11-06",
       "2026-11-07",
       "2026-11-09",
       "2026-11-10",
@@ -76,7 +74,6 @@
       "2026-12-05"
     ],
     "issuePublicationDates": [
-      "2026-11-06",
       "2026-11-07",
       "2026-11-09",
       "2026-11-10",
@@ -107,18 +104,19 @@
       "2026-11-08",
       "2026-11-15",
       "2026-11-22",
-      "2026-11-29"
+      "2026-11-29",
+      "2026-12-06"
     ],
     "sectionsRead": {
-      "SECCIÓN TERCERA": 33,
-      "SECCIÓN QUINTA": 134,
-      "SECCIÓN SEXTA": 705,
+      "SECCIÓN QUINTA": 128,
+      "SECCIÓN SEXTA": 690,
       "PARTE NO OFICIAL": 20,
+      "SECCIÓN TERCERA": 31,
       "ELECCIONES A CORTES GENERALES DEL 29 DE NOVIEMBRE DE 2026": 3,
       "SECCIÓN SEGUNDA": 4,
       "ELECCIONES A CORTES GENERALES DE 29 DE NOVIEMBRE DE 2026": 5
     },
-    "documentsVerified": 134
+    "documentsVerified": 129
   },
   "notices": [
     {
@@ -1180,46 +1178,6 @@
       "bulletin": "257",
       "type": "Plaza / oposición",
       "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1473794000303"
-    },
-    {
-      "id": "ZA-000344890",
-      "province": "Zaragoza",
-      "title": "Mediante decreto de Alcaldía 2026-1397, de fecha 29 de octubre de 2026, se han aprobado las bases reguladoras de la selección y provisión a través de sistema de concurso-oposición de una plaza de conserje de…",
-      "entity": "AYUNTAMIENTO DE VILLANUEVA DE GÁLLEGO",
-      "date": "06/11/2026",
-      "bulletin": "256",
-      "type": "Plaza / oposición",
-      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1473617140505"
-    },
-    {
-      "id": "ZA-000344886",
-      "province": "Zaragoza",
-      "title": "Anuncio de aprobación inicial en el BOPZ.",
-      "entity": "AYUNTAMIENTO DE PEDROLA",
-      "date": "06/11/2026",
-      "bulletin": "256",
-      "type": "Plaza / oposición",
-      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1473613100404"
-    },
-    {
-      "id": "ZA-000344877",
-      "province": "Zaragoza",
-      "title": "Anuncio sobre aprobación de la adjudicación a la persona aspirante que ha superado el proceso selectivo para la provisión de un puesto de director/a de Programas, Eventos y Proyectos Deportivos.",
-      "entity": "ZARAGOZA DEPORTE MUNICIPAL, S.A.U.",
-      "date": "06/11/2026",
-      "bulletin": "256",
-      "type": "Plaza / oposición",
-      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1473604010303"
-    },
-    {
-      "id": "ZA-000344875",
-      "province": "Zaragoza",
-      "title": "Anuncio sobre rectificación de error material en las bases de la convocatoria que ha de regir el proceso selectivo para la cobertura de una plaza/puesto de trabajo de jefe/a de sala del Patronato Municipal de las Artes Escénicas y de la Imagen.",
-      "entity": "EXCMO. AYUNTAMIENTO DE ZARAGOZA. ÁREA DE CULTURA, EDUCACIÓN Y TURISMO. SERVICIO ADMINISTRATIVO DE CULTURA Y EDUCACIÓN",
-      "date": "06/11/2026",
-      "bulletin": "256",
-      "type": "Plaza / oposición",
-      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1473602990303"
     }
   ]
 }
