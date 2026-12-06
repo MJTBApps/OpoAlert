@@ -2,22 +2,21 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Tarragona",
-  "lastCheckedUTC": "2026-12-05T22:31:41.466897+00:00",
+  "lastCheckedUTC": "2026-12-06T14:45:02.834969+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 88,
-    "opportunities": 88,
+    "announcementsRead": 87,
+    "opportunities": 87,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-11-06",
-    "rangeEnd": "2026-12-05",
+    "rangeStart": "2026-11-07",
+    "rangeEnd": "2026-12-06",
     "publicationDates": [
-      "2026-11-06",
       "2026-11-10",
       "2026-11-11",
       "2026-11-13",
@@ -48,12 +47,13 @@
       "2026-11-22",
       "2026-11-28",
       "2026-11-29",
-      "2026-12-05"
+      "2026-12-05",
+      "2026-12-06"
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 88,
-    "opportunities": 88
+    "announcementsRead": 87,
+    "opportunities": 87
   },
   "notices": [
     {
@@ -925,16 +925,6 @@
       "province": "Tarragona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/21131872"
-    },
-    {
-      "id": "CIDO8-18011934",
-      "title": "1 plaça de Tècnic mitjà en gent gran",
-      "entity": "Ajuntament de Mont-roig del Camp",
-      "date": "06/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/18011934"
     }
   ]
 }

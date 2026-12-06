@@ -2,22 +2,21 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Barcelona",
-  "lastCheckedUTC": "2026-12-05T22:31:41.466897+00:00",
+  "lastCheckedUTC": "2026-12-06T14:45:02.834969+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 315,
-    "opportunities": 315,
+    "announcementsRead": 302,
+    "opportunities": 302,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-11-06",
-    "rangeEnd": "2026-12-05",
+    "rangeStart": "2026-11-07",
+    "rangeEnd": "2026-12-06",
     "publicationDates": [
-      "2026-11-06",
       "2026-11-09",
       "2026-11-10",
       "2026-11-11",
@@ -48,12 +47,13 @@
       "2026-11-22",
       "2026-11-28",
       "2026-11-29",
-      "2026-12-05"
+      "2026-12-05",
+      "2026-12-06"
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 315,
-    "opportunities": 315
+    "announcementsRead": 302,
+    "opportunities": 302
   },
   "notices": [
     {
@@ -3075,136 +3075,6 @@
       "province": "Barcelona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/17601481"
-    },
-    {
-      "id": "CIDO5-22452399",
-      "title": "1 plaça de Cap de colla de manteniment",
-      "entity": "Ajuntament de Sentmenat",
-      "date": "06/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22452399"
-    },
-    {
-      "id": "CIDO5-22449490",
-      "title": "Borsa de treball de places de Tècnic mitjà d'ocupació juvenil",
-      "entity": "Ajuntament de Sant Feliu de Guíxols",
-      "date": "06/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22449490"
-    },
-    {
-      "id": "CIDO5-22425988",
-      "title": "1 plaça de Gerent",
-      "entity": "Ajuntament de Badalona - Badalona Cultura, SL",
-      "date": "06/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22425988"
-    },
-    {
-      "id": "CIDO5-22389571",
-      "title": "1 plaça d'Arquitecte tècnic",
-      "entity": "Ajuntament de Sant Celoni",
-      "date": "06/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22389571"
-    },
-    {
-      "id": "CIDO5-22276767",
-      "title": "1 plaça d'Educador social a l'ABSS",
-      "entity": "Mancomunitat de Municipis de la Comarca del Lluçanès",
-      "date": "06/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22276767"
-    },
-    {
-      "id": "CIDO5-22258249",
-      "title": "1 plaça de Tècnic mitjà enginyer",
-      "entity": "Ajuntament de Sant Fruitós de Bages",
-      "date": "06/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22258249"
-    },
-    {
-      "id": "CIDO5-21645600",
-      "title": "1 plaça de Tècnic mitjà de joventut",
-      "entity": "Ajuntament de Sant Fruitós de Bages",
-      "date": "06/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/21645600"
-    },
-    {
-      "id": "CIDO5-21548846",
-      "title": "1 plaça de Tècnic auxiliar de joventut",
-      "entity": "Ajuntament de Sant Fruitós de Bages",
-      "date": "06/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/21548846"
-    },
-    {
-      "id": "CIDO5-21548840",
-      "title": "1 plaça de Treballador social",
-      "entity": "Ajuntament de Sant Fruitós de Bages",
-      "date": "06/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/21548840"
-    },
-    {
-      "id": "CIDO5-21548807",
-      "title": "4 places d'Administratiu",
-      "entity": "Ajuntament de Sant Fruitós de Bages",
-      "date": "06/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/21548807"
-    },
-    {
-      "id": "CIDO5-21548791",
-      "title": "1 plaça de Tècnic superior arquitecte",
-      "entity": "Ajuntament de Sant Fruitós de Bages",
-      "date": "06/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/21548791"
-    },
-    {
-      "id": "CIDO5-18743603",
-      "title": "1 plaça d'Arquitecte",
-      "entity": "Ajuntament de Sant Celoni",
-      "date": "06/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/18743603"
-    },
-    {
-      "id": "CIDO5-13743557",
-      "title": "Bases generals reguladores dels processos selectius de cobertura definitiva de places de la plantilla de l'Ajuntament per via de l'estabilització de l'ocupació temporal",
-      "entity": "Ajuntament de Mataró",
-      "date": "06/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/13743557"
     }
   ]
 }

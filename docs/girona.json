@@ -2,22 +2,21 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Girona",
-  "lastCheckedUTC": "2026-12-05T22:31:41.466897+00:00",
+  "lastCheckedUTC": "2026-12-06T14:45:02.834969+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 72,
-    "opportunities": 72,
+    "announcementsRead": 70,
+    "opportunities": 70,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-11-06",
-    "rangeEnd": "2026-12-05",
+    "rangeStart": "2026-11-07",
+    "rangeEnd": "2026-12-06",
     "publicationDates": [
-      "2026-11-06",
       "2026-11-09",
       "2026-11-11",
       "2026-11-12",
@@ -48,12 +47,13 @@
       "2026-11-22",
       "2026-11-28",
       "2026-11-29",
-      "2026-12-05"
+      "2026-12-05",
+      "2026-12-06"
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 72,
-    "opportunities": 72
+    "announcementsRead": 70,
+    "opportunities": 70
   },
   "notices": [
     {
@@ -755,26 +755,6 @@
       "province": "Girona",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/20534820"
-    },
-    {
-      "id": "CIDO6-22450081",
-      "title": "1 plaça d'Auxiliar d'administració especial",
-      "entity": "Ajuntament de Castell d'Aro, Platja d'Aro i s'Agaró",
-      "date": "06/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22450081"
-    },
-    {
-      "id": "CIDO6-21398776",
-      "title": "1 plaça de Tècnic superior per al Servei d'arts visuals, museus i patrimoni cultural",
-      "entity": "Ajuntament de Girona",
-      "date": "06/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/21398776"
     }
   ]
 }
