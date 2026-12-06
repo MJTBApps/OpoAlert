@@ -580,6 +580,33 @@ def publication_windows(first: date, last: date, published: list[date],
     return planned
 
 
+def empty_window_chunk(window: dict) -> dict:
+    """Ventana sin ningun boletin segun el calendario oficial.
+
+    Lleva los mismos campos que las demas (requestedStart, requestedEnd,
+    publishedDates vacio) porque validar_feed.py los exige a todas. Desde
+    que las ventanas no cruzan de mes puede quedar una ventana de solo
+    fin de semana o festivo (domingo 6/12/2026: «requestedStart: None»).
+    """
+    if window['start'] is not None or window['publishedDates']:
+        raise CoverageError('La ventana tiene boletines: no puede ir vacia')
+    requested_start, requested_end = window['requestedStart'], window['requestedEnd']
+    absent = window['nonPublicationDates']
+    span = (requested_end - requested_start).days + 1
+    if sorted(absent) != [requested_start + timedelta(days=i) for i in range(span)]:
+        raise CoverageError('Ventana vacia que no marca todos sus dias sin edicion')
+    return {'start': requested_start.isoformat(),
+            'end': requested_end.isoformat(),
+            'requestedStart': requested_start.isoformat(),
+            'requestedEnd': requested_end.isoformat(),
+            'publishedDates': [],
+            'nonPublicationDates': [d.isoformat() for d in absent],
+            'pagesVisited': 0, 'announcementsRead': 0,
+            'bulletins': [], 'opportunities': 0,
+            'complete': True,
+            'status': 'no_issues_in_official_calendar'}
+
+
 def date_windows(first: date, last: date, days_per_window: int = 5):
     """Intervalos inclusivos, sin huecos, solapamientos ni perdida de dias.
 
@@ -731,13 +758,7 @@ def run():
                 if start is None:
                     # Intervalo sin boletines: confirmado por el calendario
                     # de publicaciones del propio portal.
-                    chunks.append({'start': requested_start.isoformat(),
-                                   'end': requested_end.isoformat(),
-                                   'pagesVisited': 0, 'announcementsRead': 0,
-                                   'bulletins': [], 'opportunities': 0,
-                                   'nonPublicationDates': [d.isoformat() for d in absent],
-                                   'complete': True,
-                                   'status': 'no_issues_in_official_calendar'})
+                    chunks.append(empty_window_chunk(window))
                     continue
                 active_window = (start, end)
                 # El portal falla a veces en una sola ventana (calendario que no marca
