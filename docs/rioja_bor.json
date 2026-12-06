@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "La Rioja (BOR)",
   "source": "https://ias1.larioja.org/boletin/ExportarBoletinServlet",
-  "lastCheckedUTC": "2026-12-05T22:47:30.290726+00:00",
+  "lastCheckedUTC": "2026-12-06T15:02:36.944704+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
     "bulletin": "235",
-    "pagesVisited": 21,
-    "announcementsRead": 629,
-    "opportunities": 43
+    "pagesVisited": 20,
+    "announcementsRead": 594,
+    "opportunities": 41
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-06",
-    "rangeEnd": "2026-12-05",
+    "rangeStart": "2026-11-07",
+    "rangeEnd": "2026-12-06",
     "bulletins": [
-      "215",
       "216",
       "217",
       "218",
@@ -39,7 +38,6 @@
       "235"
     ],
     "publicationDates": [
-      "2026-11-06",
       "2026-11-09",
       "2026-11-10",
       "2026-11-11",
@@ -70,11 +68,12 @@
       "2026-11-22",
       "2026-11-28",
       "2026-11-29",
-      "2026-12-05"
+      "2026-12-05",
+      "2026-12-06"
     ],
-    "issuesRead": 21,
-    "announcementsRead": 629,
-    "opportunities": 43
+    "issuesRead": 20,
+    "announcementsRead": 594,
+    "opportunities": 41
   },
   "notices": [
     {
@@ -567,30 +566,6 @@
       "type": "Plaza / oposición",
       "url": "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=43196790-1-PDF-580703",
       "officialHtml": "https://ias1.larioja.org/boletin/ExportarBoletinServlet?tipo=2&fecha=2026%2F11%2F09&referencia=43137531-3-HTML-580703-X",
-      "originalFormat": "pdf"
-    },
-    {
-      "id": "RI-2026-f6629d216c577ec1b4",
-      "province": "La Rioja (BOR)",
-      "title": "OPERARIO/A: convocatoria bolsa de empleo temporal en la categoría de Operario/a del Parque de Obras y Servicios",
-      "entity": "AYUNTAMIENTO DE CALAHORRA",
-      "date": "06/11/2026",
-      "bulletin": "215",
-      "type": "Bolsa de trabajo",
-      "url": "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=43152294-1-PDF-580681",
-      "officialHtml": "https://ias1.larioja.org/boletin/ExportarBoletinServlet?tipo=2&fecha=2026%2F11%2F06&referencia=43122089-4-HTML-580681-X",
-      "originalFormat": "pdf"
-    },
-    {
-      "id": "RI-2026-5f2391aff5a6d0e800",
-      "province": "La Rioja (BOR)",
-      "title": "SECRETARÍA-INTERVENCIÓN: aprobación de las bases de la convocatoria para la provisión temporal del puesto",
-      "entity": "AYUNTAMIENTO DE MURILLO DE RÍO LEZA",
-      "date": "06/11/2026",
-      "bulletin": "215",
-      "type": "Plaza / oposición",
-      "url": "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=43152113-1-PDF-580654",
-      "officialHtml": "https://ias1.larioja.org/boletin/ExportarBoletinServlet?tipo=2&fecha=2026%2F11%2F06&referencia=43090639-4-HTML-580654-X",
       "originalFormat": "pdf"
     }
   ]
