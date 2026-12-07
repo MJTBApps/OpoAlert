@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "province": "País Vasco (BOPV)",
   "source": "https://api.euskadi.eus/bopv/administrative-acts",
-  "lastCheckedUTC": "2026-12-06T22:32:14.773609+00:00",
+  "lastCheckedUTC": "2026-12-07T17:27:55.966907+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "233",
-    "pagesVisited": 20,
-    "announcementsRead": 259,
-    "opportunities": 20
+    "bulletin": "234",
+    "pagesVisited": 21,
+    "announcementsRead": 276,
+    "opportunities": 21
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-07",
-    "rangeEnd": "2026-12-06",
+    "rangeStart": "2026-11-08",
+    "rangeEnd": "2026-12-07",
     "bulletins": [
       "214",
       "215",
@@ -35,7 +35,8 @@
       "230",
       "231",
       "232",
-      "233"
+      "233",
+      "234"
     ],
     "publicationDates": [
       "2026-11-09",
@@ -57,10 +58,10 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-07"
     ],
     "nonPublicationDates": [
-      "2026-11-07",
       "2026-11-08",
       "2026-11-14",
       "2026-11-15",
@@ -71,11 +72,21 @@
       "2026-12-05",
       "2026-12-06"
     ],
-    "issuesRead": 20,
-    "announcementsRead": 259,
-    "opportunities": 20
+    "issuesRead": 21,
+    "announcementsRead": 276,
+    "opportunities": 21
   },
   "notices": [
+    {
+      "id": "PV-2026-5220",
+      "province": "País Vasco (BOPV)",
+      "title": "RESOLUCIÓN de 26 de noviembre de 2026, del rector de la Universidad del País Vasco / Euskal Herriko Unibertsitatea, por la que se nombra profesora agregada de Universidad, cuyo concurso de acceso a plazas fue convocado por Resolución de 17 de junio de 2026 (BOPV de 06-07-2026).",
+      "entity": "Emisor: consultar anuncio oficial (BOPV)",
+      "date": "07/12/2026",
+      "bulletin": "234",
+      "type": "Plaza / oposición",
+      "url": "https://www.euskadi.eus/bopv2/datos/2026/12/2605220a.pdf"
+    },
     {
       "id": "PV-2026-5126",
       "province": "País Vasco (BOPV)",

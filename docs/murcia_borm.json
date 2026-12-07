@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Región de Murcia (BORM)",
   "source": "https://transparencia.carm.es/rest-services/services/restFile/BORMIndice.json",
-  "lastCheckedUTC": "2026-12-06T22:32:32.249696+00:00",
+  "lastCheckedUTC": "2026-12-07T17:28:16.952175+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
     "bulletin": "282",
-    "pagesVisited": 27,
-    "announcementsRead": 616,
-    "opportunities": 61
+    "pagesVisited": 26,
+    "announcementsRead": 597,
+    "opportunities": 58
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-07",
-    "rangeEnd": "2026-12-06",
+    "rangeStart": "2026-11-08",
+    "rangeEnd": "2026-12-07",
     "bulletins": [
-      "258",
       "259",
       "260",
       "8E",
@@ -45,7 +44,6 @@
       "282"
     ],
     "publicationDates": [
-      "2026-11-07",
       "2026-11-09",
       "2026-11-10",
       "2026-11-10",
@@ -78,11 +76,12 @@
       "2026-11-15",
       "2026-11-22",
       "2026-11-29",
-      "2026-12-06"
+      "2026-12-06",
+      "2026-12-07"
     ],
-    "issuesRead": 27,
-    "announcementsRead": 616,
-    "opportunities": 61
+    "issuesRead": 26,
+    "announcementsRead": 597,
+    "opportunities": 58
   },
   "notices": [
     {
@@ -664,36 +663,6 @@
       "bulletin": "259",
       "type": "Plaza / oposición",
       "url": "https://www.borm.es/services/anuncio/846153/pdf"
-    },
-    {
-      "id": "MU-2026-5470",
-      "province": "Región de Murcia (BORM)",
-      "title": "Bases que rigen la convocatoria para la provisión de una plaza de Director/Técnico Deportivo como funcionario/a de carrera del Ayuntamiento de Santomera por promoción interna.",
-      "entity": "Santomera",
-      "date": "07/11/2026",
-      "bulletin": "258",
-      "type": "Plaza / oposición",
-      "url": "https://www.borm.es/services/anuncio/846152/pdf"
-    },
-    {
-      "id": "MU-2026-5461",
-      "province": "Región de Murcia (BORM)",
-      "title": "Anuncio de convocatoria y bases específicas para la provisión de una plaza como personal laboral fijo de Encargado/a de Biblioteca del Ayuntamiento de Fortuna y la creación de una lista de espera, mediante el sistema de oposición libre. Expte. n.º 1340/2026.",
-      "entity": "Fortuna",
-      "date": "07/11/2026",
-      "bulletin": "258",
-      "type": "Plaza / oposición",
-      "url": "https://www.borm.es/services/anuncio/846143/pdf"
-    },
-    {
-      "id": "MU-2026-5453",
-      "province": "Región de Murcia (BORM)",
-      "title": "Resolución del Rector de la Universidad de Murcia R-1447/2026 de 4 de noviembre por la que se aprueban las bases reguladoras y la convocatoria de ayudas para la formación de Personal Investigador Predoctoral (R1) del Plan de Fomento de la Investigación de la Universidad de Murcia para 2027.",
-      "entity": "Consejería de Medio Ambiente, Industria, Universidades, Investigación y Mar Menor - Universidad de Murcia",
-      "date": "07/11/2026",
-      "bulletin": "258",
-      "type": "Plaza / oposición",
-      "url": "https://www.borm.es/services/anuncio/846135/pdf"
     }
   ]
 }
