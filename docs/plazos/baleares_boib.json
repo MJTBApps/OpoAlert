@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-08T05:02:51+00:00",
+ "updatedUTC": "2026-12-08T18:29:20+00:00",
  "items": {
   "https://www.caib.es/eboibfront/pdf/es/2026/143/1232546": {
    "days": 10,
@@ -484,6 +484,19 @@
    "text": "…alcaldesa del Ayuntamiento de Campos, en el plazo de diez (10) días hábiles, a contar desde el día siguiente al de la publicación de la convocatoria en el Boletín Oficial de las Illes Balears (BOIB).",
    "page": 2,
    "hasta": "2026-12-21"
+  },
+  "https://www.caib.es/eboibfront/pdf/es/2026/157/1234910": {
+   "days": 10,
+   "kind": "hábiles",
+   "text": "…Ayuntamiento de Sant Josep de sa Talaia dentro del plazo de 10 días hábiles a contar desde el siguiente al de la publicación de esta convocatoria en el Boletín Oficial de las Illes Balears (BOIB).",
+   "page": 2,
+   "hasta": "2026-12-22"
+  },
+  "https://www.caib.es/eboibfront/pdf/es/2026/157/1234850": {
+   "days": 20,
+   "kind": "hábiles",
+   "text": "Las solicitudes para participar en el proceso selectivo se han de presentar dentro del plazo de veinte (20) días hábiles, a contar desde el día siguiente al de la publicación del anuncio de la convocatoria en el Boletín Oficial del Estado (BOE), previa publicación íntegra de estas bases en el BOIB.",
+   "page": 3
   }
  },
  "none": [
@@ -612,7 +625,15 @@
   "https://www.caib.es/eboibfront/pdf/es/2026/156/1234719",
   "https://www.caib.es/eboibfront/pdf/es/2026/156/1234726",
   "https://www.caib.es/eboibfront/pdf/es/2026/156/1234727",
-  "https://www.caib.es/eboibfront/pdf/es/2026/156/1234785"
+  "https://www.caib.es/eboibfront/pdf/es/2026/156/1234785",
+  "https://www.caib.es/eboibfront/pdf/es/2026/157/1234350",
+  "https://www.caib.es/eboibfront/pdf/es/2026/157/1234485",
+  "https://www.caib.es/eboibfront/pdf/es/2026/157/1234784",
+  "https://www.caib.es/eboibfront/pdf/es/2026/157/1234792",
+  "https://www.caib.es/eboibfront/pdf/es/2026/157/1234795",
+  "https://www.caib.es/eboibfront/pdf/es/2026/157/1234798",
+  "https://www.caib.es/eboibfront/pdf/es/2026/157/1234812",
+  "https://www.caib.es/eboibfront/pdf/es/2026/157/1234875"
  ],
  "tries": {},
  "sedes": {
@@ -654,7 +675,8 @@
   "https://www.caib.es/eboibfront/pdf/es/2026/154/1234238": "https://palma.sedipualba.es/",
   "https://www.caib.es/eboibfront/pdf/es/2026/155/1234471": "https://ajfelanitx.eadministracio.cat/",
   "https://www.caib.es/eboibfront/pdf/es/2026/155/1234532": "https://soller.sedelectronica.es/",
-  "https://www.caib.es/eboibfront/pdf/es/2026/156/1234788": "https://seu.conselldemallorca.net/"
+  "https://www.caib.es/eboibfront/pdf/es/2026/156/1234788": "https://seu.conselldemallorca.net/",
+  "https://www.caib.es/eboibfront/pdf/es/2026/157/1234910": "https://santjosep.sedelectronica.es/"
  },
  "sedeRaw": {
   "https://www.caib.es/eboibfront/pdf/es/2026/143/1232502": [
@@ -802,6 +824,14 @@
   ],
   "https://www.caib.es/eboibfront/pdf/es/2026/156/1234788": [
    "https://seu.conselldemallorca.net/"
+  ],
+  "https://www.caib.es/eboibfront/pdf/es/2026/157/1234795": [
+   "https://www.caib.es/"
+  ],
+  "https://www.caib.es/eboibfront/pdf/es/2026/157/1234910": [
+   "https://santjosep.sedelectronica.es/",
+   "https://www.santjosep.org/",
+   "https://www.caib.es/"
   ]
  },
  "sinSede": [
@@ -959,6 +989,14 @@
   "https://www.caib.es/eboibfront/pdf/es/2026/156/1234719",
   "https://www.caib.es/eboibfront/pdf/es/2026/156/1234726",
   "https://www.caib.es/eboibfront/pdf/es/2026/156/1234727",
-  "https://www.caib.es/eboibfront/pdf/es/2026/156/1234785"
+  "https://www.caib.es/eboibfront/pdf/es/2026/156/1234785",
+  "https://www.caib.es/eboibfront/pdf/es/2026/157/1234350",
+  "https://www.caib.es/eboibfront/pdf/es/2026/157/1234485",
+  "https://www.caib.es/eboibfront/pdf/es/2026/157/1234784",
+  "https://www.caib.es/eboibfront/pdf/es/2026/157/1234792",
+  "https://www.caib.es/eboibfront/pdf/es/2026/157/1234798",
+  "https://www.caib.es/eboibfront/pdf/es/2026/157/1234812",
+  "https://www.caib.es/eboibfront/pdf/es/2026/157/1234850",
+  "https://www.caib.es/eboibfront/pdf/es/2026/157/1234875"
  ]
 }
