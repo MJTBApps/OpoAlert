@@ -2,13 +2,13 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Girona",
-  "lastCheckedUTC": "2026-12-08T04:38:29.465640+00:00",
+  "lastCheckedUTC": "2026-12-08T20:56:19.782022+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 69,
-    "opportunities": 69,
+    "announcementsRead": 66,
+    "opportunities": 66,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
@@ -52,8 +52,8 @@
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 69,
-    "opportunities": 69
+    "announcementsRead": 66,
+    "opportunities": 66
   },
   "notices": [
     {
@@ -597,16 +597,6 @@
       "url": "https://cido.diba.cat/oposicions/22374077"
     },
     {
-      "id": "CIDO6-22499838",
-      "title": "Borsa de treball de places d'Auxiliar administratiu-recepcionista",
-      "entity": "Ajuntament d'Anglès",
-      "date": "17/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22499838"
-    },
-    {
       "id": "CIDO6-22445024",
       "title": "1 plaça d'Administratiu de gestió i OAC",
       "entity": "Ajuntament d'Amer",
@@ -725,26 +715,6 @@
       "province": "Girona",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/22447007"
-    },
-    {
-      "id": "CIDO6-22329399",
-      "title": "2 places de Guàrdia municipal",
-      "entity": "Ajuntament de Ribes de Freser",
-      "date": "09/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22329399"
-    },
-    {
-      "id": "CIDO6-20534820",
-      "title": "1 plaça d'Administratiu d'administració general",
-      "entity": "Ajuntament de Bàscara",
-      "date": "09/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/20534820"
     }
   ]
 }
