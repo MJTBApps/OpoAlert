@@ -151,7 +151,9 @@ def parse_issue(html,year=None,number=None):
     num=blocks[0]["number"];day=blocks[0]["day"]
     if any(b["number"]!=num or b["day"]!=day for b in blocks):
         fail(f"BOP {num}: la página mezcla ediciones distintas")
-    if [b["suffix"] for b in blocks]!=list(range(len(blocks))):
+    # La portada puede listar la edición adicional antes que la ordinaria (234/1, 234/0
+    # el 08/12/2026): el orden da igual, pero deben estar todas, de 0 a n-1, sin repetir.
+    if sorted(b["suffix"] for b in blocks)!=list(range(len(blocks))):
         fail(f"BOP {num}: ediciones adicionales no consecutivas {[b['suffix'] for b in blocks]}")
     if number is not None and num!=number:fail(f"BOP {num} recibido, esperado {number}")
     if year is not None and day.year!=year:fail(f"BOP {num} de {day.year}, esperado {year}")

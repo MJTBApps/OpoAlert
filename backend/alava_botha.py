@@ -22,7 +22,7 @@ MONTHS=("enero","febrero","marzo","abril","mayo","junio","julio","agosto",
 HEAD_RE=re.compile(r"Sumario del Bolet[ií]n\s+n[.º°]?\s*(\d{1,3})\s+del\s+\w+,\s+(\d{1,2})\s+de\s+([a-z]+)\s+de\s+(\d{4})",re.I)
 MIN_ISSUES=10   # lunes, miércoles y viernes: 12-13 en 30 días; 11 en Navidad
 MAX_ISSUES=16
-EDGE_DAYS=3
+EDGE_DAYS=4
 S=threading.local()
 def sess():
  if not hasattr(S,"s"):

@@ -120,7 +120,7 @@ def calendar(end):
     if not issues:invalid("ningún boletín en la ventana")
     if not numbering_ok([(d,n) for d,n,_ in issues]):
         invalid("numeración no consecutiva: "+", ".join(str(n) for _,n,_ in issues))
-    if (issues[0][0]-start).days>3 or (end-issues[-1][0]).days>3:
+    if (issues[0][0]-start).days>4 or (end-issues[-1][0]).days>4:
         invalid(f"faltan boletines al principio o al final de {start}–{end}")
     return start,issues
 

@@ -32,7 +32,7 @@ MONTHS={1:("ENERO","XANEIRO"),2:("FEBRERO","FEBREIRO"),3:("MARZO","MARZO"),4:("A
         9:("SEPTIEMBRE","SETEMBRO"),10:("OCTUBRE","OUTUBRO"),11:("NOVIEMBRE","NOVEMBRO"),12:("DICIEMBRE","DECEMBRO")}
 MIN_ISSUES=20   # lunes a sábado: unas 25 ediciones en 30 días; menos en Navidad
 MAX_ISSUES=28
-EDGE_DAYS=3
+EDGE_DAYS=4
 MAX_INDEX_PAGES=8
 S=threading.local()
 def session():

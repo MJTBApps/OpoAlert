@@ -116,7 +116,7 @@ def calendar(end):
         days|={d for d in found if start<=d<=end}
     days=sorted(days)
     if not days:invalid("ningún boletín en la ventana")
-    if (days[0]-start).days>3 or (end-days[-1]).days>3:
+    if (days[0]-start).days>4 or (end-days[-1]).days>4:
         invalid(f"faltan boletines al principio o al final de {start}–{end}")
     return start,days
 

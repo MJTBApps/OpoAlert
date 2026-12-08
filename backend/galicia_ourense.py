@@ -101,7 +101,7 @@ def audit(today=None):
     ordinarias=[x for x in editions if not x["number"].endswith("E")]
     numbers=[int(x["number"]) for x in ordinarias]
     if (len(editions)<17 or len(editions)>28 or
-        (ordinarias[0]["day"]-start).days>3 or (end-ordinarias[-1]["day"]).days>3 or
+        (ordinarias[0]["day"]-start).days>4 or (end-ordinarias[-1]["day"]).days>4 or
         not numbering_ok([(x["day"],n) for x,n in zip(ordinarias,numbers)])):
         invalid(f"Ourense: BOP ordinarios no cubren 30 días: {numbers}")
     return publish_audit(SOURCE,"Ourense",editions,today=end)

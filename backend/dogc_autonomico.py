@@ -31,7 +31,7 @@ PROVINCE = "Cataluña (DOGC)"
 DAYS = 30
 # Fines de semana y festivos: la primera y la última edición pueden caer hasta
 # 3 días dentro de la ventana (p. ej. 25-26/12 + fin de semana).
-EDGE_DAYS = 3
+EDGE_DAYS = 4
 # Diario de lunes a viernes: unas 21-22 ediciones en 30 días, 15 con la Navidad.
 MIN_MAIN_ISSUES = 15
 MAX_WORKERS = 3

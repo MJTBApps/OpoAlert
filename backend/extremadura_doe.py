@@ -64,7 +64,7 @@ def calendar(start,end):
             invalid(f"DOE: calendario {year}-{month} sin todas sus ediciones ({matching})")
     ordered=sorted(editions)
     ords=[day for day,t in ordered if t=="o"]
-    if len(ords)<18 or (ords[0]-start).days>3 or (end-ords[-1]).days>3:
+    if len(ords)<18 or (ords[0]-start).days>4 or (end-ords[-1]).days>4:
         invalid("DOE: faltan diarios del intervalo móvil")
     return ordered
 def extract_issue(html,day,kind):

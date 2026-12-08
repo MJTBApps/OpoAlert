@@ -14,7 +14,7 @@ PROVINCE="Aragón (BOA)"
 DAYS=30
 # Fines de semana y festivos: la primera y la última edición pueden caer
 # hasta 3 días dentro de la ventana.
-EDGE_DAYS=3
+EDGE_DAYS=4
 # Diario de lunes a viernes: unas 21 ediciones en 30 días, 15 con la Navidad.
 MIN_ISSUES=15
 # Unos 25-40 anuncios por edición: por debajo, exportación incompleta.

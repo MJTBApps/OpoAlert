@@ -22,12 +22,16 @@ def session():
  if not hasattr(S,"req"):
   q=requests.Session();q.headers.update({"User-Agent":"Mozilla/5.0","Accept-Language":"es-ES,es;q=0.9"});S.req=q
  return S.req
-def get_html(day):
+def get_html(day,leading=False):
  url=f"https://{HOST}/bopportal/cambioBoletin?fechaInput={day:%d/%m/%Y}"
  try:
   for attempt in range(5):
    r=session().get(url,timeout=(9,32),allow_redirects=False)
    if r.status_code in (404,410) or (r.status_code==500 and day.weekday()>=5):return None
+   # Los festivos entre semana (08/12/2026) el portal da el mismo error 500 que en fin de
+   # semana. Solo se acepta al buscar la última edición desde hoy; dentro del recorrido
+   # se llega por el enlace «anterior» oficial y un 500 sigue siendo un fallo.
+   if leading and r.status_code==500 and attempt==4:return None
    if r.status_code==200 and 400<len(r.content)<500000:
     return BeautifulSoup(r.content,"html.parser")
    if attempt<4:time.sleep(0.7*(attempt+1))
@@ -47,8 +51,8 @@ def pdf_check(url):
   valid=raw.startswith(b"%PDF-");r.close()
   if not valid:invalid(f"A Coruña: supuesto PDF no oficial {url}")
  except requests.RequestException as e:invalid(f"A Coruña: error PDF {e}")
-def read_day(day):
- soup=get_html(day)
+def read_day(day,leading=False):
+ soup=get_html(day,leading)
  if soup is None:return None
  head=soup.find(string=HEAD)
  if head is None:
@@ -100,11 +104,11 @@ def audit(today=None):
  end=today or date.today();start=end-timedelta(days=29)
  issues=[];day=end
  # Fines de semana y festivos no hay BOP: empezar por la última edición publicada.
- result=read_day(day)
+ result=read_day(day,leading=True)
  while result is None:
   day-=timedelta(days=1)
-  if (end-day).days>3:invalid("A Coruña: sin boletín en los últimos cuatro días")
-  result=read_day(day)
+  if (end-day).days>4:invalid("A Coruña: sin boletín en los últimos cinco días")
+  result=read_day(day,leading=True)
  for i in range(30):
   if day<start:break
   if i:result=read_day(day)
@@ -117,7 +121,7 @@ def audit(today=None):
  seq=[int(x["number"]) for x in issues]
  if not 19<=len(issues)<=27 or not numbering_ok([(x["day"],n) for x,n in zip(issues,seq)]):
   invalid(f"A Coruña: numeración de boletines incompleta {seq}")
- if (issues[0]["day"]-start).days>3 or (end-issues[-1]["day"]).days>3:
+ if (issues[0]["day"]-start).days>4 or (end-issues[-1]["day"]).days>4:
   invalid("A Coruña: faltan boletines inicial/final")
  return publish_audit(SOURCE,"A Coruña",issues,today=end)
 if __name__=="__main__":

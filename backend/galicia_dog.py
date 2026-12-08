@@ -90,7 +90,7 @@ def audit(today=None):
  nums=[int(x["number"]) for x in issues]
  if len(issues)<18 or not numbering_ok([(x["day"],n) for x,n in zip(issues,nums)]):
   invalid(f"DOG: falta alguna edición {nums}")
- if (issues[0]["day"]-start).days>3 or (end-issues[-1]["day"]).days>3:
+ if (issues[0]["day"]-start).days>4 or (end-issues[-1]["day"]).days>4:
   invalid("DOG: extremos del periodo incompletos")
  return publish_audit(SOURCE,"Galicia (DOG)",issues,today=end)
 if __name__=="__main__":

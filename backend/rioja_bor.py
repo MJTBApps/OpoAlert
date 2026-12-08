@@ -129,7 +129,7 @@ def calendar(end):
     items=[r for r in rows if start<=r[0]<=end]
     if len(items)<MIN_ISSUES:
         invalid(f"Histórico 30 días incompleto: {len(items)} boletines")
-    if (items[0][0]-start).days>3 or (end-items[-1][0]).days>3:
+    if (items[0][0]-start).days>4 or (end-items[-1][0]).days>4:
         invalid(f"Faltan boletines al principio o al final: {items[0][0]}–{items[-1][0]} para {start}–{end}")
     print(f"BOR: calendario {start}–{end}, {len(items)} ediciones {items[0][1]}-{items[-1][1]}",flush=True)
     return items

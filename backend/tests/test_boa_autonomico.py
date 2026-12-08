@@ -54,10 +54,11 @@ class BoaTest(unittest.TestCase):
             boa.check_issues(keys[:5]+keys[6:],start,end)
         with self.assertRaises(ProvincialCoverageError):
             boa.check_issues(keys[3:],start,end)
-        # Última edición el martes 27 con hoy viernes 30: 3 días, admitido.
-        boa.check_issues(keys[:-3],start,end)
+        # Última edición el lunes 26 con hoy viernes 30: 4 días, admitido (como el
+        # validador común: puente del 7 y 8 de diciembre de 2026).
+        boa.check_issues(keys[:-4],start,end)
         with self.assertRaises(ProvincialCoverageError):
-            boa.check_issues(keys[:-4],start,end)
+            boa.check_issues(keys[:-5],start,end)
 
     def test_json_dates_must_be_in_window(self):
         start,end=date(2025,12,17),date(2026,1,15)

@@ -141,9 +141,24 @@ def extract_pdf(detail_html: str, number: str, registry: str, day: date) -> str:
     return direct
 
 
+# Festivos nacionales de fecha fija (mes, día): sin BOPT entre semana. El portal
+# responde HTTP 500 igual que en fin de semana (08/12/2026).
+NATIONAL_HOLIDAYS = {(1, 1), (1, 6), (5, 1), (8, 15), (10, 12), (11, 1), (12, 6), (12, 8), (12, 25)}
+
+
+class NoEdition(ProvincialCoverageError):
+    """El portal devuelve HTTP 500 para la fecha: no hay BOPT ese día."""
+
+
 def scan_day(day: date, fetcher=request_html) -> dict:
     source = SOURCE + day.isoformat()
-    total, first_rows = parse_index(fetcher(source), day)
+    try:
+        first = fetcher(source)
+    except ProvincialCoverageError as exc:
+        if "HTTP Error 500" in str(exc):
+            raise NoEdition(str(exc)) from exc
+        raise
+    total, first_rows = parse_index(first, day)
     rows = list(first_rows)
     for page in range(2, ceil(total / PAGE_SIZE) + 1):
         part_total, part_rows = parse_index(fetcher(source + f"/{page}"), day, page)
@@ -185,7 +200,14 @@ def build_history(days: int = 30, until: date | None = None, scanner=scan_day) -
         if day.weekday() >= 5:
             result = {"date": day, "total": 0, "notices": [], "pages": 0}
         else:
-            result = scanner(day)
+            try:
+                result = scanner(day)
+            except NoEdition:
+                # Solo se acepta en un festivo nacional o hoy (aún sin publicar o festivo);
+                # cualquier otro día laborable sin índice sigue siendo un fallo.
+                if day != end and (day.month, day.day) not in NATIONAL_HOLIDAYS:
+                    raise
+                result = {"date": day, "total": 0, "notices": [], "pages": 0}
         if result["date"] != day or result["total"] < len(result["notices"]):
             raise ProvincialCoverageError(f"BOPT {day}: datos de auditoria incoherentes")
         all_rows.append(result)

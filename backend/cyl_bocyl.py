@@ -107,7 +107,7 @@ def audit(today=None):
         u=SOURCE+f"portada.do?m={month-1}&an={year}"
         entries |=days_in_calendar(get(u),start,end)
     ordered=sorted(entries)
-    if len(ordered)<18 or (ordered[0]-start).days>3 or (end-ordered[-1]).days>3:
+    if len(ordered)<18 or (ordered[0]-start).days>4 or (end-ordered[-1]).days>4:
         invalid("BOCYL: faltan días o número de boletines")
     with ThreadPoolExecutor(max_workers=4) as pool:
         issues=list(pool.map(scan,ordered))

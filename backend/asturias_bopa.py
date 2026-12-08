@@ -90,6 +90,13 @@ def invalid(message):
     raise ProvincialCoverageError("Asturias BOPA: " + str(message))
 
 
+class NoBulletin(ProvincialCoverageError):
+    """El portal dice expresamente que no hay BOPA en esa fecha (festivo entre semana)."""
+    def __init__(self, day):
+        super().__init__(f"Asturias BOPA: no hay boletín el {day}")
+        self.day = day
+
+
 def fold(text):
     d = unicodedata.normalize("NFD", str(text).casefold())
     return re.sub(r"\s+", " ", "".join(c for c in d if unicodedata.category(c) != "Mn")).strip()
@@ -211,6 +218,13 @@ def parse_summary(html, requested=None):
     if len(h1s) != 1:
         if "formato de la fecha" in fold(root.get_text(" ")):
             invalid(f"el portal rechaza la fecha pedida {requested}")
+        # Festivo entre semana (08/12/2026): en vez del último boletín, el portal dice
+        # «No se ha encontrado el boletín del día DD/MM/AAAA». Solo vale si es la fecha pedida.
+        m = re.search(r"no se ha encontrado el boletin del dia (\d{2}/\d{2}/\d{4})", fold(root.get_text(" ")))
+        if m:
+            missing = datetime.strptime(m[1], "%d/%m/%Y").date()
+            if requested is None or missing == requested:
+                raise NoBulletin(missing)
         invalid("página sin un boletín único")
     number, day = parse_h1(h1s[0].get_text(" "))
     previous = None
@@ -284,9 +298,21 @@ def walk(end, latest, loader=load_summary):
     issues = []
     day = end
     for _ in range(MAX_LEAD_DAYS + 1):
-        page = loader(day)
+        try:
+            page = loader(day)
+        except NoBulletin as e:
+            if e.day != day:
+                raise
+            day -= timedelta(days=1)
+            continue
         if page["day"] == day:
             break
+        if latest is None:
+            # Hoy era festivo y no se sabía cuál es el último: el primer día sin BOPA que
+            # muestra otro boletín (fin de semana) fija el último publicado, que ha de ser anterior.
+            if page["day"] >= day:
+                invalid(f"el sumario del {day} muestra el boletín del {page['day']}")
+            latest = page
         # Día sin BOPA: el portal muestra el último boletín publicado.
         if (page["day"], page["number"]) != (latest["day"], latest["number"]):
             invalid(f"el sumario del {day} muestra el boletín del {page['day']}, que no es el último publicado")
@@ -429,8 +455,15 @@ def notice(day, bulletin, code, title, entity, url):
 def audit(today=None):
     end = today or date.today()
     start = end - timedelta(days=DAYS - 1)
-    latest = load_summary(None)
-    print(f"BOPA: último boletín publicado n.º {latest['number']} del {latest['day']}; ventana {start}–{end}", flush=True)
+    try:
+        latest = load_summary(None)
+        print(f"BOPA: último boletín publicado n.º {latest['number']} del {latest['day']}; ventana {start}–{end}", flush=True)
+    except NoBulletin as e:
+        # Hoy no hay BOPA y el portal no muestra el último: se busca hacia atrás por fecha.
+        if e.day != end:
+            invalid(f"el portal dice que no hay boletín el {e.day} (hoy es {end})")
+        latest = None
+        print(f"BOPA: hoy {end} no hay boletín; ventana {start}–{end}", flush=True)
     pages = walk(end, latest)
     codes = {}
     for p in pages:
