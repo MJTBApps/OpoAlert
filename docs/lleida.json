@@ -2,25 +2,24 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Lleida",
-  "lastCheckedUTC": "2026-12-06T22:34:46.956681+00:00",
+  "lastCheckedUTC": "2026-12-08T00:59:51.750145+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 48,
-    "opportunities": 48,
+    "announcementsRead": 51,
+    "opportunities": 51,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-11-07",
-    "rangeEnd": "2026-12-06",
+    "rangeStart": "2026-11-09",
+    "rangeEnd": "2026-12-08",
     "publicationDates": [
       "2026-11-09",
       "2026-11-10",
       "2026-11-11",
-      "2026-11-16",
       "2026-11-17",
       "2026-11-19",
       "2026-11-23",
@@ -31,15 +30,15 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-07"
     ],
     "nonPublicationDates": [
-      "2026-11-07",
-      "2026-11-08",
       "2026-11-12",
       "2026-11-13",
       "2026-11-14",
       "2026-11-15",
+      "2026-11-16",
       "2026-11-18",
       "2026-11-20",
       "2026-11-21",
@@ -48,14 +47,75 @@
       "2026-11-28",
       "2026-11-29",
       "2026-12-05",
-      "2026-12-06"
+      "2026-12-06",
+      "2026-12-08"
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 48,
-    "opportunities": 48
+    "announcementsRead": 51,
+    "opportunities": 51
   },
   "notices": [
+    {
+      "id": "CIDO7-22620760",
+      "title": "1 plaça de Maquinista llevaneus",
+      "entity": "Ajuntament de Naut Aran",
+      "date": "07/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22620760"
+    },
+    {
+      "id": "CIDO7-22620757",
+      "title": "1 plaça de Peó forestal",
+      "entity": "Ajuntament de Naut Aran",
+      "date": "07/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22620757"
+    },
+    {
+      "id": "CIDO7-22620746",
+      "title": "2 places d'Administratiu",
+      "entity": "Ajuntament de Naut Aran",
+      "date": "07/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22620746"
+    },
+    {
+      "id": "CIDO7-22620741",
+      "title": "1 plaça de Tècnic esportiu",
+      "entity": "Ajuntament de Naut Aran",
+      "date": "07/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22620741"
+    },
+    {
+      "id": "CIDO7-22604774",
+      "title": "1 plaça de Tècnic d'administració general",
+      "entity": "Ajuntament de Menàrguens",
+      "date": "07/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22604774"
+    },
+    {
+      "id": "CIDO7-22420052",
+      "title": "1 plaça de Responsable (director) de la biblioteca",
+      "entity": "Ajuntament de Bellver de Cerdanya",
+      "date": "07/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22420052"
+    },
     {
       "id": "CIDO7-22613264",
       "title": "1 plaça de Monitor (Cosmolúdic 2026-2027)",
@@ -227,16 +287,6 @@
       "url": "https://cido.diba.cat/oposicions/13773988"
     },
     {
-      "id": "CIDO7-22604774",
-      "title": "1 plaça de Tècnic d'administració general",
-      "entity": "Ajuntament de Menàrguens",
-      "date": "03/12/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22604774"
-    },
-    {
       "id": "CIDO7-22604752",
       "title": "1 plaça de Secretari - Interventor",
       "entity": "Ajuntament de Gimenells i el Pla de la Font",
@@ -315,16 +365,6 @@
       "province": "Lleida",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/22562087"
-    },
-    {
-      "id": "CIDO7-22592810",
-      "title": "Borsa de treball de places de Director de lleure (ampliació)",
-      "entity": "Ajuntament de Rosselló",
-      "date": "01/12/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22592810"
     },
     {
       "id": "CIDO7-21809890",
@@ -475,16 +515,6 @@
       "province": "Lleida",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/21397114"
-    },
-    {
-      "id": "CIDO7-19976046",
-      "title": "1 plaça de Netejador",
-      "entity": "Ajuntament de la Pobla de Segur",
-      "date": "16/11/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/19976046"
     },
     {
       "id": "CIDO7-22474210",

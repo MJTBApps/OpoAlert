@@ -2,20 +2,20 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Tarragona",
-  "lastCheckedUTC": "2026-12-06T22:34:46.956681+00:00",
+  "lastCheckedUTC": "2026-12-08T00:59:51.750145+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 87,
-    "opportunities": 87,
+    "announcementsRead": 92,
+    "opportunities": 92,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-11-07",
-    "rangeEnd": "2026-12-06",
+    "rangeStart": "2026-11-09",
+    "rangeEnd": "2026-12-08",
     "publicationDates": [
       "2026-11-10",
       "2026-11-11",
@@ -34,11 +34,10 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-07"
     ],
     "nonPublicationDates": [
-      "2026-11-07",
-      "2026-11-08",
       "2026-11-09",
       "2026-11-12",
       "2026-11-14",
@@ -48,14 +47,75 @@
       "2026-11-28",
       "2026-11-29",
       "2026-12-05",
-      "2026-12-06"
+      "2026-12-06",
+      "2026-12-08"
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 87,
-    "opportunities": 87
+    "announcementsRead": 92,
+    "opportunities": 92
   },
   "notices": [
+    {
+      "id": "CIDO8-22621093",
+      "title": "Borsa de treball de places de Tècnic superior en l'àmbit d'ocupació",
+      "entity": "Ajuntament de Reus - Institut Municipal de Formació i Empresa Mas Carandell",
+      "date": "07/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22621093"
+    },
+    {
+      "id": "CIDO8-22621001",
+      "title": "Borsa de treball de places de Tècnic d'equitat en els treballs",
+      "entity": "Ajuntament de Tortosa",
+      "date": "07/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22621001"
+    },
+    {
+      "id": "CIDO8-22620969",
+      "title": "Borsa de treball de places de Peó de brigada",
+      "entity": "Ajuntament de la Sénia",
+      "date": "07/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22620969"
+    },
+    {
+      "id": "CIDO8-22620940",
+      "title": "Borsa de treball de places d'Administratiu",
+      "entity": "Ajuntament de la Masó",
+      "date": "07/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22620940"
+    },
+    {
+      "id": "CIDO8-22620897",
+      "title": "Borsa de treball de places d'Educador de la Llar d'Infants",
+      "entity": "Ajuntament d'Alcover",
+      "date": "07/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22620897"
+    },
+    {
+      "id": "CIDO8-17153552",
+      "title": "1 plaça de Tècnic de cultura i biblioteca",
+      "entity": "Ajuntament de la Bisbal del Penedès",
+      "date": "07/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/17153552"
+    },
     {
       "id": "CIDO8-22613894",
       "title": "Borsa de treball de places d'Administratiu o tècnic",
@@ -805,16 +865,6 @@
       "province": "Tarragona",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/22474607"
-    },
-    {
-      "id": "CIDO8-22499446",
-      "title": "Borsa de treball de places de Secretari",
-      "entity": "Ajuntament de Montblanc",
-      "date": "16/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22499446"
     },
     {
       "id": "CIDO8-22249978",

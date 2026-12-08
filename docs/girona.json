@@ -2,20 +2,20 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Girona",
-  "lastCheckedUTC": "2026-12-06T22:34:46.956681+00:00",
+  "lastCheckedUTC": "2026-12-08T00:59:51.750145+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 70,
-    "opportunities": 70,
+    "announcementsRead": 69,
+    "opportunities": 69,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-11-07",
-    "rangeEnd": "2026-12-06",
+    "rangeStart": "2026-11-09",
+    "rangeEnd": "2026-12-08",
     "publicationDates": [
       "2026-11-09",
       "2026-11-11",
@@ -35,11 +35,11 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-07"
     ],
     "nonPublicationDates": [
-      "2026-11-07",
-      "2026-11-08",
       "2026-11-10",
       "2026-11-14",
       "2026-11-15",
@@ -47,15 +47,65 @@
       "2026-11-22",
       "2026-11-28",
       "2026-11-29",
-      "2026-12-05",
-      "2026-12-06"
+      "2026-12-06",
+      "2026-12-08"
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 70,
-    "opportunities": 70
+    "announcementsRead": 69,
+    "opportunities": 69
   },
   "notices": [
+    {
+      "id": "CIDO6-22620617",
+      "title": "1 plaça de Tècnic de gestió cultural",
+      "entity": "Ajuntament de Girona - Patronat Call de Girona",
+      "date": "07/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22620617"
+    },
+    {
+      "id": "CIDO6-22620420",
+      "title": "Borsa de treball de places de Tècnic mitjà",
+      "entity": "Ajuntament de Santa Cristina d'Aro",
+      "date": "07/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22620420"
+    },
+    {
+      "id": "CIDO6-22561934",
+      "title": "1 plaça d'Administratiu",
+      "entity": "Ajuntament de Terrades",
+      "date": "07/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22561934"
+    },
+    {
+      "id": "CIDO6-21038940",
+      "title": "1 plaça d'Agent de la Policia Local",
+      "entity": "Ajuntament de Riells i Viabrea",
+      "date": "07/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/21038940"
+    },
+    {
+      "id": "CIDO6-22113470",
+      "title": "1 plaça de Tècnic superior d'Esports - Cap de l'Àrea d'Esports",
+      "entity": "Ajuntament de Palafrugell",
+      "date": "05/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22113470"
+    },
     {
       "id": "CIDO6-22612575",
       "title": "Borsa de treball de places de Tècnic d'educació i joventut",
@@ -267,26 +317,6 @@
       "url": "https://cido.diba.cat/oposicions/18247071"
     },
     {
-      "id": "CIDO6-22561934",
-      "title": "1 plaça d'Administratiu",
-      "entity": "Ajuntament de Terrades",
-      "date": "26/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22561934"
-    },
-    {
-      "id": "CIDO6-22561923",
-      "title": "Borsa de treball de places d'Agent d'ocupació i desenvolupament local",
-      "entity": "Ajuntament de Cassà de la Selva",
-      "date": "26/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22561923"
-    },
-    {
       "id": "CIDO6-22547360",
       "title": "1 plaça d'Administratiu a l'oficina de turisme",
       "entity": "Ajuntament de Peralada",
@@ -477,16 +507,6 @@
       "url": "https://cido.diba.cat/oposicions/22450110"
     },
     {
-      "id": "CIDO6-22113470",
-      "title": "1 plaça de Tècnic superior d'Esports - Cap de l'Àrea d'Esports",
-      "entity": "Ajuntament de Palafrugell",
-      "date": "23/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22113470"
-    },
-    {
       "id": "CIDO6-22528670",
       "title": "Borsa de treball de places de Tècnic de Joventut",
       "entity": "Ajuntament de Puigcerdà",
@@ -495,16 +515,6 @@
       "province": "Girona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22528670"
-    },
-    {
-      "id": "CIDO6-22528509",
-      "title": "Borsa de treball de places d'Arquitecte de l'Àrea de Territori - Departament d'Urbanisme",
-      "entity": "Ajuntament de Blanes",
-      "date": "20/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22528509"
     },
     {
       "id": "CIDO6-22525237",
@@ -605,26 +615,6 @@
       "province": "Girona",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/22445024"
-    },
-    {
-      "id": "CIDO6-22499741",
-      "title": "Borsa de treball de places de Peó de brigada",
-      "entity": "Ajuntament d'Anglès",
-      "date": "16/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22499741"
-    },
-    {
-      "id": "CIDO6-22459589",
-      "title": "1 plaça d'Arquitecte tècnic",
-      "entity": "Ajuntament de Banyoles",
-      "date": "16/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22459589"
     },
     {
       "id": "CIDO6-22094691",
