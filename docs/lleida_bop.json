@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "province": "Lleida (BOP)",
   "source": "https://ebop.diputaciolleida.cat/bop/",
-  "lastCheckedUTC": "2026-12-06T22:39:09.563817+00:00",
+  "lastCheckedUTC": "2026-12-08T09:22:55.091446+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "233",
-    "pagesVisited": 21,
-    "announcementsRead": 933,
-    "opportunities": 56
+    "bulletin": "234",
+    "pagesVisited": 22,
+    "announcementsRead": 988,
+    "opportunities": 61
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-07",
-    "rangeEnd": "2026-12-06",
+    "rangeStart": "2026-11-09",
+    "rangeEnd": "2026-12-08",
     "bulletins": [
       "214",
       "215",
@@ -35,7 +35,8 @@
       "230",
       "231",
       "232",
-      "233"
+      "233",
+      "234"
     ],
     "publicationDates": [
       "2026-11-09",
@@ -57,11 +58,10 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-07"
     ],
     "nonPublicationDates": [
-      "2026-11-07",
-      "2026-11-08",
       "2026-11-14",
       "2026-11-15",
       "2026-11-21",
@@ -69,13 +69,64 @@
       "2026-11-28",
       "2026-11-29",
       "2026-12-05",
-      "2026-12-06"
+      "2026-12-06",
+      "2026-12-08"
     ],
-    "issuesRead": 20,
-    "announcementsRead": 933,
-    "opportunities": 56
+    "issuesRead": 21,
+    "announcementsRead": 988,
+    "opportunities": 61
   },
   "notices": [
+    {
+      "id": "LE-2026234010392",
+      "province": "Lleida (BOP)",
+      "title": "Constitució borsa treball peó brigada",
+      "entity": "AJUNTAMENT DE SOSES (SOSES)",
+      "date": "07/12/2026",
+      "bulletin": "234",
+      "type": "Bolsa de trabajo",
+      "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/234/2026234010392.pdf"
+    },
+    {
+      "id": "LE-2026234010382",
+      "province": "Lleida (BOP)",
+      "title": "Edicte d'Aprovació Definitiva del Pressupost, bases i relació de llocs de treball de 2027.",
+      "entity": "AJUNTAMENT DE ROSSELLÓ (ROSSELLÓ)",
+      "date": "07/12/2026",
+      "bulletin": "234",
+      "type": "Plaza / oposición",
+      "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/234/2026234010382.pdf"
+    },
+    {
+      "id": "LE-2026234010354",
+      "province": "Lleida (BOP)",
+      "title": "Anunci d'aprovació de les bases i convocatòria del procés selectiu per a la cobertura definitiva d’una plaça de director/a de biblioteca (A2) i la constitució d’una borsa de treball, per a l’ajuntament de Bellver de Cerdanya pel sistema de concurs oposició i torn lliure.",
+      "entity": "AJUNTAMENT DE BELLVER DE CERDANYA (BELLVER DE CERDANYA)",
+      "date": "07/12/2026",
+      "bulletin": "234",
+      "type": "Bolsa de trabajo",
+      "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/234/2026234010354.pdf"
+    },
+    {
+      "id": "LE-2026234010351",
+      "province": "Lleida (BOP)",
+      "title": "Bases específiques i la convocatòria que han de regir el procés de selecció, mitjançant concurs de mèrits i pel procediment d’urgència, per a la provisió d’una plaça de tècnic/a de suport a l’ocupació juvenil i la constitució d’una borsa de treball del Consell Comarcal de les Garrigues.",
+      "entity": "CONSELL COMARCAL DE LES GARRIGUES (BORGES BLANQUES, LES)",
+      "date": "07/12/2026",
+      "bulletin": "234",
+      "type": "Bolsa de trabajo",
+      "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/234/2026234010351.pdf"
+    },
+    {
+      "id": "LE-2026234010218",
+      "province": "Lleida (BOP)",
+      "title": "Aprovació inicial del Pressupost general, bases d'execució, i la plantilla de personal funcionari, laboral i eventual per a l'exercici econòmic 2027",
+      "entity": "AJUNTAMENT DE SOLSONA (SOLSONA)",
+      "date": "07/12/2026",
+      "bulletin": "234",
+      "type": "Plaza / oposición",
+      "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/234/2026234010218.pdf"
+    },
     {
       "id": "LE-2026233010341",
       "province": "Lleida (BOP)",
