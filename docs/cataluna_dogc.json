@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "province": "Cataluña (DOGC)",
   "source": "https://portaldogc.gencat.cat/eadop-rest/api/dogc/summaryDOGC",
-  "lastCheckedUTC": "2026-12-07T22:07:04.947692+00:00",
+  "lastCheckedUTC": "2026-12-08T00:41:43.776955+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
@@ -13,8 +13,8 @@
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-08",
-    "rangeEnd": "2026-12-07",
+    "rangeStart": "2026-11-09",
+    "rangeEnd": "2026-12-08",
     "bulletins": [
       "9790",
       "9790SN",
@@ -104,7 +104,6 @@
       "2026-12-07"
     ],
     "nonPublicationDates": [
-      "2026-11-08",
       "2026-11-14",
       "2026-11-15",
       "2026-11-21",
@@ -112,16 +111,13 @@
       "2026-11-28",
       "2026-11-29",
       "2026-12-05",
-      "2026-12-06"
+      "2026-12-06",
+      "2026-12-08"
     ],
     "issuesRead": 42,
     "announcementsRead": 2129,
     "opportunities": 506,
     "calendarEvidence": [
-      {
-        "date": "2026-11-08",
-        "mainBulletin": null
-      },
       {
         "date": "2026-11-09",
         "mainBulletin": "9790"
@@ -237,6 +233,10 @@
       {
         "date": "2026-12-07",
         "mainBulletin": "9810"
+      },
+      {
+        "date": "2026-12-08",
+        "mainBulletin": null
       }
     ],
     "sumariosVerificados": [
