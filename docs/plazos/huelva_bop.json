@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-08T23:36:02+00:00",
+ "updatedUTC": "2026-12-09T01:52:34+00:00",
  "items": {
   "https://s2.diphuelva.es/portalweb/bope/anuncios/Anuncio_385046_BOP-216_2026.pdf": {
    "days": 10,
@@ -103,6 +103,13 @@
    "text": "…del Ayuntamiento de Ayamonte durante el plazo de 10 DÍAS HÁBILES a contar desde el día siguiente al de la publicación del anuncio de esta convocatoria en el BOP de Huelva, declarando reunir los requisitos exigidos para la plaza.",
    "page": 4,
    "hasta": "2026-12-17"
+  },
+  "https://s2.diphuelva.es/portalweb/bope/anuncios/Anuncio_388709_BOP-235_2026.pdf": {
+   "days": 10,
+   "kind": "hábiles",
+   "text": "El plazo de presentación de solicitudes será de DIEZ DÍAS HÁBILES a contar desde el día siguiente a la publicación de este anuncio.",
+   "page": 1,
+   "hasta": "2026-12-23"
   }
  },
  "none": [
@@ -129,7 +136,8 @@
   "https://s2.diphuelva.es/portalweb/bope/anuncios/Anuncio_386672_BOP-232_2026.pdf",
   "https://s2.diphuelva.es/portalweb/bope/anuncios/Anuncio_386680_BOP-232_2026.pdf",
   "https://s2.diphuelva.es/portalweb/bope/anuncios/Anuncio_386917_BOP-225_2026.pdf",
-  "https://s2.diphuelva.es/portalweb/bope/anuncios/Anuncio_388511_BOP-232_2026.pdf"
+  "https://s2.diphuelva.es/portalweb/bope/anuncios/Anuncio_388511_BOP-232_2026.pdf",
+  "https://s2.diphuelva.es/portalweb/bope/anuncios/Anuncio_388693_BOP-235_2026.pdf"
  ],
  "tries": {},
  "sedes": {
@@ -169,7 +177,9 @@
   "https://s2.diphuelva.es/portalweb/bope/anuncios/Anuncio_386766_BOP-232_2026.pdf": "https://ayamonte.sedelectronica.es/",
   "https://s2.diphuelva.es/portalweb/bope/anuncios/Anuncio_386917_BOP-225_2026.pdf": "https://bonares.sedelectronica.es/",
   "https://s2.diphuelva.es/portalweb/bope/anuncios/Anuncio_387132_BOP-227_2026.pdf": "https://lepe.sedelectronica.es/",
-  "https://s2.diphuelva.es/portalweb/bope/anuncios/Anuncio_387780_BOP-230_2026.pdf": "https://sanjuandelpuerto.sedelectronica.es/"
+  "https://s2.diphuelva.es/portalweb/bope/anuncios/Anuncio_387780_BOP-230_2026.pdf": "https://sanjuandelpuerto.sedelectronica.es/",
+  "https://s2.diphuelva.es/portalweb/bope/anuncios/Anuncio_388693_BOP-235_2026.pdf": "https://bonares.sedelectronica.es/",
+  "https://s2.diphuelva.es/portalweb/bope/anuncios/Anuncio_388709_BOP-235_2026.pdf": "https://lucenadelpuerto.sedelectronica.es/"
  },
  "sedeRaw": {
   "https://s2.diphuelva.es/portalweb/bope/anuncios/Anuncio_382823_BOP-217_2026.pdf": [
@@ -282,6 +292,12 @@
   ],
   "https://s2.diphuelva.es/portalweb/bope/anuncios/Anuncio_387780_BOP-230_2026.pdf": [
    "https://sanjuandelpuerto.sedelectronica.es/"
+  ],
+  "https://s2.diphuelva.es/portalweb/bope/anuncios/Anuncio_388693_BOP-235_2026.pdf": [
+   "https://bonares.sedelectronica.es/"
+  ],
+  "https://s2.diphuelva.es/portalweb/bope/anuncios/Anuncio_388709_BOP-235_2026.pdf": [
+   "https://lucenadelpuerto.sedelectronica.es/"
   ]
  },
  "sinSede": [

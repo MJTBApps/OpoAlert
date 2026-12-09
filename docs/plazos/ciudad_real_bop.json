@@ -1,19 +1,7 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-08T23:36:02+00:00",
+ "updatedUTC": "2026-12-09T01:52:34+00:00",
  "items": {
-  "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7871438": {
-   "days": 20,
-   "kind": "hábiles",
-   "text": "El plazo de presentación de solicitudes será de veinte días hábiles, contados desde el día siguiente al de la publicación del anuncio de la convocatoria en el Boletín Oficial del Estado.",
-   "page": 1
-  },
-  "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7871432": {
-   "days": 20,
-   "kind": "hábiles",
-   "text": "…el proceso selectivo se presentaran en el plazo de 20 días hábiles contados desde el siguiente a la publicación del anuncio en extracto de la convocatoria en el BOE, el aspirante deberá manifestar que reúne todas y cada una de las condiciones exigidas en la base segunda y que se compromete a prestar el juramento o…",
-   "page": 3
-  },
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7874477": {
    "days": 20,
    "kind": "hábiles",
@@ -140,10 +128,15 @@
    "kind": "hábiles",
    "text": "…de las Administraciones Públicas, en el plazo de quince días hábiles, contados a partir del siguiente al de publicarse el anuncio de convocatoria en el Boletín Oficial de la Provincia de Ciudad Real.",
    "page": 3
+  },
+  "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7933845": {
+   "days": 15,
+   "kind": "hábiles",
+   "text": "…www.lasolana.es, y deberá presentarse en el plazo de 15 días hábiles, contados a partir del siguiente al de la publicación del anuncio de la convocatoria en el Diario Oficial de Castilla-La Mancha, acompañada de la siguiente documentación: a) Fotocopia compulsada del Documento Nacional de Identidad. b) Resguardo…",
+   "page": 2
   }
  },
  "none": [
-  "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7871440",
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7890884",
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7897440",
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7902907",
@@ -156,12 +149,11 @@
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7923219",
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7929422",
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7932218",
-  "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7932222"
+  "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7932222",
+  "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7933841"
  ],
  "tries": {},
  "sedes": {
-  "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7871432": "https://www.ciudadreal.es/sede",
-  "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7871438": "https://puebladedonrodrigo.sedelectronica.es/",
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7887305": "https://www.almodovardelcampo.es/",
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7887310": "https://herencia.sedelectronica.es/",
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7902907": "https://almodovardelcampo.sedelectronica.es/",
@@ -173,12 +165,6 @@
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7932223": "https://valdepenas.sedelectronica.es/"
  },
  "sedeRaw": {
-  "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7871432": [
-   "https://www.ciudadreal.es/sede"
-  ],
-  "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7871438": [
-   "https://puebladedonrodrigo.sedelectronica.es/"
-  ],
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7878005": [
    "https://sede.dipucr.es/"
   ],
@@ -238,7 +224,6 @@
   ]
  },
  "sinSede": [
-  "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7871440",
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7874477",
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7890884",
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7897440",
@@ -253,6 +238,8 @@
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7923219",
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7929422",
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7932221",
-  "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7932222"
+  "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7932222",
+  "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7933841",
+  "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7933845"
  ]
 }
