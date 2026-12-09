@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "source": "https://bop.dival.es/bop/xhtml/portal.xhtml",
-  "lastCheckedUTC": "2026-12-09T01:31:18.802751+00:00",
+  "lastCheckedUTC": "2026-12-09T19:27:00.530212+00:00",
   "coverage": {
-    "bulletin": "235",
-    "pagesVisited": 3,
-    "announcementsRead": 53,
-    "opportunities": 4,
+    "bulletin": "236",
+    "pagesVisited": 2,
+    "announcementsRead": 41,
+    "opportunities": 0,
     "complete": true,
     "status": "paginator_last_page",
     "details": "Se alcanzo la ultima pagina del paginador visible."
   },
-  "countNewBulletin": 4,
+  "countNewBulletin": 0,
   "notices": [
     {
       "id": "2026/15225",
@@ -730,8 +730,8 @@
     "complete": true,
     "rangeStart": "2026-11-10",
     "rangeEnd": "2026-12-09",
-    "pagesVisited": 55,
-    "announcementsRead": 1281,
+    "pagesVisited": 56,
+    "announcementsRead": 1322,
     "opportunities": 79,
     "bulletins": [
       "216",
@@ -753,10 +753,11 @@
       "232",
       "233",
       "234",
-      "235"
+      "235",
+      "236"
     ],
     "status": "windows_ajax_verified",
-    "verifiedUTC": "2026-12-09T01:31:18.802764+00:00",
+    "verifiedUTC": "2026-12-09T19:27:00.530226+00:00",
     "chunks": [
       {
         "start": "2026-11-10",
@@ -900,21 +901,22 @@
       },
       {
         "start": "2026-12-07",
-        "end": "2026-12-07",
+        "end": "2026-12-09",
         "requestedStart": "2026-12-06",
         "requestedEnd": "2026-12-09",
         "publishedDates": [
-          "2026-12-07"
+          "2026-12-07",
+          "2026-12-09"
         ],
         "nonPublicationDates": [
           "2026-12-06",
-          "2026-12-08",
-          "2026-12-09"
+          "2026-12-08"
         ],
-        "pagesVisited": 3,
-        "announcementsRead": 53,
+        "pagesVisited": 4,
+        "announcementsRead": 94,
         "bulletins": [
-          "235"
+          "235",
+          "236"
         ],
         "opportunities": 4,
         "complete": true
