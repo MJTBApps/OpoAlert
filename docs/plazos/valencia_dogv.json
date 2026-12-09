@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-09T01:52:34+00:00",
+ "updatedUTC": "2026-12-09T21:02:35+00:00",
  "items": {
   "https://dogv.gva.es/datos/2026/11/11/pdf/2026_34761_es.pdf": {
    "days": 10,
@@ -748,6 +748,25 @@
    "kind": "hábiles",
    "text": "3.3 El plazo de presentación de solicitudes de participación será de 10 días hábiles, contados a partir del día siguiente a la publicación de esta convocatoria en el Boletín Oficial del Estado (BOE).",
    "page": 5
+  },
+  "https://dogv.gva.es/datos/2026/12/09/pdf/2026_36247_es.pdf": {
+   "days": 10,
+   "kind": "hábiles",
+   "text": "El plazo de presentación de solicitudes será de diez días hábiles contados a partir del siguiente al de la publicación de esta convocatoria en el Diari Oficial de la Generalitat Valenciana.",
+   "page": 2,
+   "hasta": "2026-12-23"
+  },
+  "https://dogv.gva.es/datos/2026/12/09/pdf/2026_36246_es.pdf": {
+   "days": 20,
+   "kind": "hábiles",
+   "text": "El plazo de presentación de solicitudes será de veinte días hábiles a contar desde el día siguiente a la publicación de este anuncio en el Boletín Oficial del Estado.",
+   "page": 1
+  },
+  "https://dogv.gva.es/datos/2026/12/09/pdf/2026_35657_es.pdf": {
+   "days": 15,
+   "kind": "hábiles",
+   "text": "…Universidad Miguel Hernández de Elche, en el plazo de 15 días hábiles contados a partir del día siguiente al de la publicación de esta convocatoria en el Diari Oficial de la Generalitat Valenciana, a través de la sede electrónica en el portal https://sede.umh.es/procedimientos/, eligiendo la opción «Provisión…",
+   "page": 2
   }
  },
  "none": [
@@ -860,7 +879,10 @@
   "https://dogv.gva.es/datos/2026/12/07/pdf/2026_38065_es.pdf",
   "https://dogv.gva.es/datos/2026/12/07/pdf/2026_38071_es.pdf",
   "https://dogv.gva.es/datos/2026/12/07/pdf/2026_38074_es.pdf",
-  "https://dogv.gva.es/datos/2026/12/07/pdf/2026_38265_es.pdf"
+  "https://dogv.gva.es/datos/2026/12/07/pdf/2026_38265_es.pdf",
+  "https://dogv.gva.es/datos/2026/12/09/pdf/2026_38181_es.pdf",
+  "https://dogv.gva.es/datos/2026/12/09/pdf/2026_38251_es.pdf",
+  "https://dogv.gva.es/datos/2026/12/09/pdf/2026_38258_es.pdf"
  ],
  "tries": {},
  "sedes": {
@@ -959,7 +981,12 @@
   "https://dogv.gva.es/datos/2026/12/07/pdf/2026_38065_es.pdf": "https://seuelectronica.ua.es/",
   "https://dogv.gva.es/datos/2026/12/07/pdf/2026_38071_es.pdf": "https://seuelectronica.ua.es/",
   "https://dogv.gva.es/datos/2026/12/07/pdf/2026_38074_es.pdf": "https://seuelectronica.ua.es/",
-  "https://dogv.gva.es/datos/2026/12/07/pdf/2026_38381_es.pdf": "https://sede.gva.es/"
+  "https://dogv.gva.es/datos/2026/12/07/pdf/2026_38381_es.pdf": "https://sede.gva.es/",
+  "https://dogv.gva.es/datos/2026/12/09/pdf/2026_35657_es.pdf": "https://sede.umh.es/",
+  "https://dogv.gva.es/datos/2026/12/09/pdf/2026_36247_es.pdf": "https://sede.upv.es/",
+  "https://dogv.gva.es/datos/2026/12/09/pdf/2026_38181_es.pdf": "https://seuelectronica.ua.es/",
+  "https://dogv.gva.es/datos/2026/12/09/pdf/2026_38251_es.pdf": "https://seuelectronica.ua.es/",
+  "https://dogv.gva.es/datos/2026/12/09/pdf/2026_38258_es.pdf": "https://seuelectronica.ua.es/"
  },
  "sedeRaw": {
   "https://dogv.gva.es/datos/2026/11/11/pdf/2026_34703_es.pdf": [
@@ -1276,6 +1303,24 @@
   ],
   "https://dogv.gva.es/datos/2026/12/07/pdf/2026_38381_es.pdf": [
    "https://sede.gva.es/"
+  ],
+  "https://dogv.gva.es/datos/2026/12/09/pdf/2026_35657_es.pdf": [
+   "https://sede.umh.es/"
+  ],
+  "https://dogv.gva.es/datos/2026/12/09/pdf/2026_36247_es.pdf": [
+   "https://sede.upv.es/"
+  ],
+  "https://dogv.gva.es/datos/2026/12/09/pdf/2026_38181_es.pdf": [
+   "https://seuelectronica.ua.es/",
+   "https://universidades.sede.gob.es/"
+  ],
+  "https://dogv.gva.es/datos/2026/12/09/pdf/2026_38251_es.pdf": [
+   "https://seuelectronica.ua.es/",
+   "https://universidades.sede.gob.es/"
+  ],
+  "https://dogv.gva.es/datos/2026/12/09/pdf/2026_38258_es.pdf": [
+   "https://seuelectronica.ua.es/",
+   "https://universidades.sede.gob.es/"
   ]
  },
  "sinSede": [
@@ -1409,6 +1454,7 @@
   "https://dogv.gva.es/datos/2026/12/07/pdf/2026_36322_es.pdf",
   "https://dogv.gva.es/datos/2026/12/07/pdf/2026_36541_es.pdf",
   "https://dogv.gva.es/datos/2026/12/07/pdf/2026_37989_es.pdf",
-  "https://dogv.gva.es/datos/2026/12/07/pdf/2026_38265_es.pdf"
+  "https://dogv.gva.es/datos/2026/12/07/pdf/2026_38265_es.pdf",
+  "https://dogv.gva.es/datos/2026/12/09/pdf/2026_36246_es.pdf"
  ]
 }
