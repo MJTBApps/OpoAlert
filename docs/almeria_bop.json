@@ -2,25 +2,24 @@
   "schemaVersion": 1,
   "source": "https://app.dipalme.org/pandora/results.vm?q=parent:0000010919&view=boletines",
   "province": "Almería",
-  "lastCheckedUTC": "2026-12-08T23:42:30.361438+00:00",
+  "lastCheckedUTC": "2026-12-09T21:22:55.226804+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "235",
-    "pagesVisited": 955,
-    "announcementsRead": 356,
-    "opportunities": 58
+    "bulletin": "236",
+    "pagesVisited": 909,
+    "announcementsRead": 353,
+    "opportunities": 57
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-09",
-    "rangeEnd": "2026-12-08",
+    "rangeStart": "2026-11-10",
+    "rangeEnd": "2026-12-09",
     "issuesRead": 20,
-    "pagesVisited": 955,
-    "announcementsRead": 356,
-    "opportunities": 58,
+    "pagesVisited": 909,
+    "announcementsRead": 353,
+    "opportunities": 57,
     "bulletins": [
-      "216",
       "217",
       "218",
       "219",
@@ -39,10 +38,10 @@
       "232",
       "233",
       "234",
-      "235"
+      "235",
+      "236"
     ],
     "publicationDates": [
-      "2026-11-09",
       "2026-11-10",
       "2026-11-11",
       "2026-11-12",
@@ -61,7 +60,8 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-09"
     ],
     "nonPublicationDates": [
       "2026-11-14",
@@ -75,11 +75,10 @@
       "2026-12-07",
       "2026-12-08"
     ],
-    "originalPdfPagesRead": 955,
-    "archiveIndexPagesRead": 2,
-    "archiveTotalIssues": 48210,
+    "originalPdfPagesRead": 909,
+    "archiveIndexPagesRead": 3,
+    "archiveTotalIssues": 48211,
     "editionPDFs": [
-      "https://app.dipalme.org/pandora/high.raw?id=0000392789&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+9%2F11%2F2026.pdf",
       "https://app.dipalme.org/pandora/high.raw?id=0000392790&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+10%2F11%2F2026.pdf",
       "https://app.dipalme.org/pandora/high.raw?id=0000392791&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+11%2F11%2F2026.pdf",
       "https://app.dipalme.org/pandora/high.raw?id=0000392792&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+12%2F11%2F2026.pdf",
@@ -98,7 +97,8 @@
       "https://app.dipalme.org/pandora/high.raw?id=0000392805&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+1%2F12%2F2026.pdf",
       "https://app.dipalme.org/pandora/high.raw?id=0000392806&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+2%2F12%2F2026.pdf",
       "https://app.dipalme.org/pandora/high.raw?id=0000392807&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+3%2F12%2F2026.pdf",
-      "https://app.dipalme.org/pandora/high.raw?id=0000392808&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+4%2F12%2F2026.pdf"
+      "https://app.dipalme.org/pandora/high.raw?id=0000392808&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+4%2F12%2F2026.pdf",
+      "https://app.dipalme.org/pandora/high.raw?id=0000392809&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+9%2F12%2F2026.pdf"
     ]
   },
   "notices": [
@@ -671,16 +671,6 @@
       "bulletin": "217",
       "type": "Plaza / oposición",
       "url": "https://app.dipalme.org/bop/services/manager/edicto/2026/3057/anuncio.pdf"
-    },
-    {
-      "id": "AM-2026-03030",
-      "province": "Almería",
-      "title": "RESOLUCIÓN DE ALCALDÍA N.° 825 DE FECHA 28 DE OCTUBRE DEL AYUNTAMIENTO DE DALIAS POR LA QUE SE APRUEBAN LAS BASES Y LA CONVOCATORIA PARA LA SELECCIÓN EN RÉGIMEN DE INTERINIDAD POR CONCURSO OPOSICIÓN, PARA CUBRIR LA PLAZA DE…",
-      "entity": "AYUNTAMIENTO DE DALIAS",
-      "date": "09/11/2026",
-      "bulletin": "216",
-      "type": "Plaza / oposición",
-      "url": "https://app.dipalme.org/bop/services/manager/edicto/2026/3030/anuncio.pdf"
     }
   ]
 }
