@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Región de Murcia (BORM)",
   "source": "https://transparencia.carm.es/rest-services/services/restFile/BORMIndice.json",
-  "lastCheckedUTC": "2026-12-08T22:36:07.031941+00:00",
+  "lastCheckedUTC": "2026-12-09T19:18:43.477690+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "282",
+    "bulletin": "283",
     "pagesVisited": 26,
-    "announcementsRead": 597,
-    "opportunities": 58
+    "announcementsRead": 601,
+    "opportunities": 59
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-09",
-    "rangeEnd": "2026-12-08",
+    "rangeStart": "2026-11-10",
+    "rangeEnd": "2026-12-09",
     "bulletins": [
-      "259",
       "260",
       "8E",
       "261",
@@ -41,10 +40,10 @@
       "279",
       "280",
       "281",
-      "282"
+      "282",
+      "283"
     ],
     "publicationDates": [
-      "2026-11-09",
       "2026-11-10",
       "2026-11-10",
       "2026-11-11",
@@ -69,7 +68,8 @@
       "2026-12-02",
       "2026-12-03",
       "2026-12-04",
-      "2026-12-05"
+      "2026-12-05",
+      "2026-12-09"
     ],
     "nonPublicationDates": [
       "2026-11-15",
@@ -80,10 +80,50 @@
       "2026-12-08"
     ],
     "issuesRead": 26,
-    "announcementsRead": 597,
-    "opportunities": 58
+    "announcementsRead": 601,
+    "opportunities": 59
   },
   "notices": [
+    {
+      "id": "MU-2026-6084",
+      "province": "Región de Murcia (BORM)",
+      "title": "Bases para la provisión, mediante concurso-oposición libre, de una plaza de Arquitecto/a Técnico/a del Ayuntamiento de Molina de Segura.",
+      "entity": "Molina de Segura",
+      "date": "09/12/2026",
+      "bulletin": "283",
+      "type": "Plaza / oposición",
+      "url": "https://www.borm.es/services/anuncio/846768/pdf"
+    },
+    {
+      "id": "MU-2026-6083",
+      "province": "Región de Murcia (BORM)",
+      "title": "Bases para la provisión, mediante concurso-oposición libre, de una plaza de Auxiliar de Protección Civil.",
+      "entity": "Molina de Segura",
+      "date": "09/12/2026",
+      "bulletin": "283",
+      "type": "Plaza / oposición",
+      "url": "https://www.borm.es/services/anuncio/846767/pdf"
+    },
+    {
+      "id": "MU-2026-6078",
+      "province": "Región de Murcia (BORM)",
+      "title": "Desconvocatoria de proceso selectivo para la provisión de 6 plazas de Administrativo, por promoción interna.",
+      "entity": "Águilas",
+      "date": "09/12/2026",
+      "bulletin": "283",
+      "type": "Plaza / oposición",
+      "url": "https://www.borm.es/services/anuncio/846762/pdf"
+    },
+    {
+      "id": "MU-2026-6069",
+      "province": "Región de Murcia (BORM)",
+      "title": "Resolución del Rector de la Universidad de Murcia (R-1628/2026) de 2 de diciembre de 2026, por la que se modifica la Resolución (R-871/2025) de 24 de junio, por la que se convoca concurso público para la provisión de plazas de Profesorado Ayudante Doctor.",
+      "entity": "Consejería de Medio Ambiente, Industria, Universidades, Investigación y Mar Menor - Universidad de Murcia",
+      "date": "09/12/2026",
+      "bulletin": "283",
+      "type": "Plaza / oposición",
+      "url": "https://www.borm.es/services/anuncio/846753/pdf"
+    },
     {
       "id": "MU-2026-6063",
       "province": "Región de Murcia (BORM)",
@@ -633,36 +673,6 @@
       "bulletin": "260",
       "type": "Plaza / oposición",
       "url": "https://www.borm.es/services/anuncio/846174/pdf"
-    },
-    {
-      "id": "MU-2026-5473",
-      "province": "Región de Murcia (BORM)",
-      "title": "Resolución (R-1449/2026) de 5 de noviembre, del Rector de la Universidad de Murcia, por la que se corrige error material en la Resolución (R-1416/2026) de 29 de octubre, por la que se convoca concurso público para la provisión de plazas de Profesorado Asociado de Ciencias de la Salud.",
-      "entity": "Consejería de Medio Ambiente, Industria, Universidades, Investigación y Mar Menor - Universidad de Murcia",
-      "date": "09/11/2026",
-      "bulletin": "259",
-      "type": "Plaza / oposición",
-      "url": "https://www.borm.es/services/anuncio/846155/pdf"
-    },
-    {
-      "id": "MU-2026-5472",
-      "province": "Región de Murcia (BORM)",
-      "title": "Bases específicas de la convocatoria de pruebas selectivas para cubrir una plaza de Técnico de Gestión, Grupo B (A2), nivel 22, Jefe Unidad de Mantenimiento de la Asamblea Regional de Murcia, por el turno de acceso libre.",
-      "entity": "Asamblea Regional",
-      "date": "09/11/2026",
-      "bulletin": "259",
-      "type": "Plaza / oposición",
-      "url": "https://www.borm.es/services/anuncio/846154/pdf"
-    },
-    {
-      "id": "MU-2026-5471",
-      "province": "Región de Murcia (BORM)",
-      "title": "Bases específicas de la convocatoria de pruebas selectivas para cubrir tres plazas de Técnico de Gestión, Grupo B (A2), nivel 21, de la Asamblea Regional de Murcia, por el turno de acceso libre.",
-      "entity": "Asamblea Regional",
-      "date": "09/11/2026",
-      "bulletin": "259",
-      "type": "Plaza / oposición",
-      "url": "https://www.borm.es/services/anuncio/846153/pdf"
     }
   ]
 }
