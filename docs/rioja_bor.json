@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "La Rioja (BOR)",
   "source": "https://ias1.larioja.org/boletin/ExportarBoletinServlet",
-  "lastCheckedUTC": "2026-12-08T22:54:51.304625+00:00",
+  "lastCheckedUTC": "2026-12-09T01:44:00.704930+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "235",
+    "bulletin": "236",
     "pagesVisited": 20,
     "announcementsRead": 594,
-    "opportunities": 41
+    "opportunities": 39
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-09",
-    "rangeEnd": "2026-12-08",
+    "rangeStart": "2026-11-10",
+    "rangeEnd": "2026-12-09",
     "bulletins": [
-      "216",
       "217",
       "218",
       "219",
@@ -35,10 +34,10 @@
       "232",
       "233",
       "234",
-      "235"
+      "235",
+      "236"
     ],
     "publicationDates": [
-      "2026-11-09",
       "2026-11-10",
       "2026-11-11",
       "2026-11-12",
@@ -57,7 +56,8 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-09"
     ],
     "nonPublicationDates": [
       "2026-11-14",
@@ -73,7 +73,7 @@
     ],
     "issuesRead": 20,
     "announcementsRead": 594,
-    "opportunities": 41
+    "opportunities": 39
   },
   "notices": [
     {
@@ -542,30 +542,6 @@
       "type": "Plaza / oposición",
       "url": "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=43217181-1-PDF-580753",
       "officialHtml": "https://ias1.larioja.org/boletin/ExportarBoletinServlet?tipo=2&fecha=2026%2F11%2F10&referencia=43169082-4-HTML-580753-X",
-      "originalFormat": "pdf"
-    },
-    {
-      "id": "RI-2026-51df7b255a57bc1fde",
-      "province": "La Rioja (BOR)",
-      "title": "TRABAJADOR/A SOCIAL: convocatoria para la provisión mediante concurso de varios puestos de trabajo de la Escala de Administración Especial Grupo A Subgrupo A2. Expediente 825/2026",
-      "entity": "AYUNTAMIENTO DE LOGROÑO",
-      "date": "09/11/2026",
-      "bulletin": "216",
-      "type": "Plaza / oposición",
-      "url": "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=43196791-1-PDF-580728",
-      "officialHtml": "https://ias1.larioja.org/boletin/ExportarBoletinServlet?tipo=2&fecha=2026%2F11%2F09&referencia=43152793-6-HTML-580728-X",
-      "originalFormat": "pdf"
-    },
-    {
-      "id": "RI-2026-36258c8d954e101608",
-      "province": "La Rioja (BOR)",
-      "title": "Rectificación del Acuerdo por el que se aprueban las bases reguladoras para la concesión de varias autorizaciones para la instalación y explotación de la actividad de churrería en distintos puestos ubicados en la vía pública. Temporada 2026-2030",
-      "entity": "AYUNTAMIENTO DE LOGROÑO",
-      "date": "09/11/2026",
-      "bulletin": "216",
-      "type": "Plaza / oposición",
-      "url": "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=43196790-1-PDF-580703",
-      "officialHtml": "https://ias1.larioja.org/boletin/ExportarBoletinServlet?tipo=2&fecha=2026%2F11%2F09&referencia=43137531-3-HTML-580703-X",
       "originalFormat": "pdf"
     }
   ]

@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Lleida (BOP)",
   "source": "https://ebop.diputaciolleida.cat/bop/",
-  "lastCheckedUTC": "2026-12-08T22:49:55.849085+00:00",
+  "lastCheckedUTC": "2026-12-09T01:40:14.637678+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "234",
+    "bulletin": "235",
     "pagesVisited": 22,
-    "announcementsRead": 988,
-    "opportunities": 61
+    "announcementsRead": 981,
+    "opportunities": 60
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-09",
-    "rangeEnd": "2026-12-08",
+    "rangeStart": "2026-11-10",
+    "rangeEnd": "2026-12-09",
     "bulletins": [
-      "214",
       "215",
       "216",
       "217",
@@ -36,10 +35,10 @@
       "231",
       "232",
       "233",
-      "234"
+      "234",
+      "235"
     ],
     "publicationDates": [
-      "2026-11-09",
       "2026-11-10",
       "2026-11-11",
       "2026-11-12",
@@ -59,7 +58,8 @@
       "2026-12-02",
       "2026-12-03",
       "2026-12-04",
-      "2026-12-07"
+      "2026-12-07",
+      "2026-12-09"
     ],
     "nonPublicationDates": [
       "2026-11-14",
@@ -73,10 +73,30 @@
       "2026-12-08"
     ],
     "issuesRead": 21,
-    "announcementsRead": 988,
-    "opportunities": 61
+    "announcementsRead": 981,
+    "opportunities": 60
   },
   "notices": [
+    {
+      "id": "LE-2026235010454",
+      "province": "Lleida (BOP)",
+      "title": "Anunci bases de provisió no definitiva de llocs reservats",
+      "entity": "AJUNTAMENT DE CUBELLS (CUBELLS)",
+      "date": "09/12/2026",
+      "bulletin": "235",
+      "type": "Plaza / oposición",
+      "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/235/2026235010454.pdf"
+    },
+    {
+      "id": "LE-2026235010452",
+      "province": "Lleida (BOP)",
+      "title": "Edicte d'exposició pública de l'expedient d'aprovació del pressupost, les bases d'execució, plantilla municipal i relació de llocs de treball per a l'exercici 2027",
+      "entity": "AJUNTAMENT D'OLIUS (OLIUS)",
+      "date": "09/12/2026",
+      "bulletin": "235",
+      "type": "Plaza / oposición",
+      "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/235/2026235010452.pdf"
+    },
     {
       "id": "LE-2026234010392",
       "province": "Lleida (BOP)",
@@ -656,36 +676,6 @@
       "bulletin": "215",
       "type": "Plaza / oposición",
       "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/215/202621509445.pdf"
-    },
-    {
-      "id": "LE-202621409402",
-      "province": "Lleida (BOP)",
-      "title": "Bases reguladores i convocatòria d'una plaça de Tècnic auxiliar de serveis econòmics, subgrup C1, en règim de personal funcionari interí, pel sistema de concurs-oposició i constitució de borsa de treball",
-      "entity": "AJUNTAMENT DE TÀRREGA (TÀRREGA)",
-      "date": "09/11/2026",
-      "bulletin": "214",
-      "type": "Bolsa de trabajo",
-      "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/214/202621409402.pdf"
-    },
-    {
-      "id": "LE-202621409268",
-      "province": "Lleida (BOP)",
-      "title": "Bases i convocatòria per a la selecció d’una borsa de treball de tècnic/a a l’àrea de joventut",
-      "entity": "CONSELL COMARCAL DE L'ALT URGELL (SEU D'URGELL, LA)",
-      "date": "09/11/2026",
-      "bulletin": "214",
-      "type": "Bolsa de trabajo",
-      "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/214/202621409268.pdf"
-    },
-    {
-      "id": "LE-202621409249",
-      "province": "Lleida (BOP)",
-      "title": "CONVOCATÒRIA DEL PROCÉS SELECTIU PER A LA PROVISIÓ D’UNA PLAÇA D’AUXILIAR ADMINISTRATIU/IVA",
-      "entity": "AJUNTAMENT D'ESPOT (ESPOT)",
-      "date": "09/11/2026",
-      "bulletin": "214",
-      "type": "Plaza / oposición",
-      "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/214/202621409249.pdf"
     }
   ]
 }

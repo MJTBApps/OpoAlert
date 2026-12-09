@@ -2,22 +2,21 @@
   "schemaVersion": 1,
   "province": "Cantabria (BOC)",
   "source": "https://boc.cantabria.es/boces/",
-  "lastCheckedUTC": "2026-12-08T22:43:15.122421+00:00",
+  "lastCheckedUTC": "2026-12-09T01:34:30.929790+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "Ext. 35",
+    "bulletin": "235",
     "pagesVisited": 26,
-    "announcementsRead": 891,
-    "opportunities": 35,
+    "announcementsRead": 854,
+    "opportunities": 38,
     "announcementsReadMeaning": "anuncios (CVE) del sumario de cada BOC, ordinarios y extraordinarios, contrastados con el XML oficial del boletín"
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-09",
-    "rangeEnd": "2026-12-08",
+    "rangeStart": "2026-11-10",
+    "rangeEnd": "2026-12-09",
     "bulletins": [
-      "215",
       "216",
       "Ext. 30",
       "Ext. 31",
@@ -42,10 +41,10 @@
       "232",
       "233",
       "234",
-      "Ext. 35"
+      "Ext. 35",
+      "235"
     ],
     "publicationDates": [
-      "2026-11-09",
       "2026-11-10",
       "2026-11-10",
       "2026-11-10",
@@ -70,7 +69,8 @@
       "2026-12-02",
       "2026-12-03",
       "2026-12-04",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-09"
     ],
     "nonPublicationDates": [
       "2026-11-14",
@@ -85,10 +85,9 @@
       "2026-12-08"
     ],
     "issuesRead": 26,
-    "announcementsRead": 891,
-    "opportunities": 35,
+    "announcementsRead": 854,
+    "opportunities": 38,
     "regularBulletins": [
-      "215",
       "216",
       "217",
       "218",
@@ -107,7 +106,8 @@
       "231",
       "232",
       "233",
-      "234"
+      "234",
+      "235"
     ],
     "extraordinaryBulletins": [
       "Ext. 30",
@@ -118,7 +118,6 @@
       "Ext. 35"
     ],
     "officialIssueIds": [
-      47485,
       47486,
       47546,
       47565,
@@ -143,10 +142,41 @@
       47805,
       47825,
       47865,
-      47945
+      47945,
+      47885
     ]
   },
   "notices": [
+    {
+      "id": "CN-2026-9659",
+      "province": "Cantabria (BOC)",
+      "title": "Convocatoria del Plan Específico de Formación del Personal Funcionario al Servicio de la Administración de Justicia en la Comunidad Autónoma de Cantabria para el año 2027.",
+      "entity": "Instituto Cántabro de Administración Pública Rafael de la Sierra",
+      "date": "09/12/2026",
+      "bulletin": "235",
+      "type": "Plaza / oposición",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=444213"
+    },
+    {
+      "id": "CN-2026-9595",
+      "province": "Cantabria (BOC)",
+      "title": "Ampliación a cinco (5) el número de plazas de la convocatoria para proveer en propiedad, como Conserje, funcionario de carrera, mediante oposición libre. Expediente 2026/68S.",
+      "entity": "Ayuntamiento de Torrelavega",
+      "date": "09/12/2026",
+      "bulletin": "235",
+      "type": "Plaza / oposición",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=444133"
+    },
+    {
+      "id": "CN-2026-9590",
+      "province": "Cantabria (BOC)",
+      "title": "Ampliación a quince (15) el número de plazas de la convocatoria para proveer en propiedad, como Administrativo, funcionario de carrera, mediante oposición libre. Expediente 2023/6261X.",
+      "entity": "Ayuntamiento de Torrelavega",
+      "date": "09/12/2026",
+      "bulletin": "235",
+      "type": "Plaza / oposición",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=444145"
+    },
     {
       "id": "CN-2026-9735",
       "province": "Cantabria (BOC)",
