@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Ciudad Real",
   "source": "https://bop.dipucr.es/",
-  "lastCheckedUTC": "2026-12-08T22:31:00.086409+00:00",
+  "lastCheckedUTC": "2026-12-09T01:27:28.869190+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "236",
+    "bulletin": "237",
     "pagesVisited": 21,
-    "announcementsRead": 338,
-    "opportunities": 37
+    "announcementsRead": 330,
+    "opportunities": 36
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-09",
-    "rangeEnd": "2026-12-08",
+    "rangeStart": "2026-11-10",
+    "rangeEnd": "2026-12-09",
     "bulletins": [
-      "216",
       "217",
       "218",
       "219",
@@ -36,10 +35,10 @@
       "233",
       "234",
       "235",
-      "236"
+      "236",
+      "237"
     ],
     "publicationDates": [
-      "2026-11-09",
       "2026-11-10",
       "2026-11-11",
       "2026-11-12",
@@ -59,7 +58,8 @@
       "2026-12-02",
       "2026-12-03",
       "2026-12-04",
-      "2026-12-07"
+      "2026-12-07",
+      "2026-12-09"
     ],
     "nonPublicationDates": [
       "2026-11-14",
@@ -73,10 +73,30 @@
       "2026-12-08"
     ],
     "issuesRead": 21,
-    "announcementsRead": 338,
-    "opportunities": 37
+    "announcementsRead": 330,
+    "opportunities": 36
   },
   "notices": [
+    {
+      "id": "CR-2026-3954",
+      "province": "Ciudad Real",
+      "title": "Convocatoria y bases para la provisión de una plaza de Policía Local por el sistema de movilidad.",
+      "entity": "LA SOLANA",
+      "date": "09/12/2026",
+      "bulletin": "237",
+      "type": "Plaza / oposición",
+      "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7933845"
+    },
+    {
+      "id": "CR-2026-3950",
+      "province": "Ciudad Real",
+      "title": "Aprobación inicial de presupuesto general, bases de ejecución y Relación de Puestos de Trabajo de la plantilla de personal funcionario, laboral y eventual para el ejercicio económico 2027",
+      "entity": "ALDEA DEL REY",
+      "date": "09/12/2026",
+      "bulletin": "237",
+      "type": "Plaza / oposición",
+      "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7933841"
+    },
     {
       "id": "CR-2026-3949",
       "province": "Ciudad Real",
@@ -416,36 +436,6 @@
       "bulletin": "217",
       "type": "Plaza / oposición",
       "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7874477"
-    },
-    {
-      "id": "CR-2026-3628",
-      "province": "Ciudad Real",
-      "title": "Emplazamiento a interesados en el P.O. 56/2026, ante el Tribunal de Instancia, Sección de lo Social, Plaza nº 1 de Ciudad Real, en relación a proceso selectivo para provisión de una plaza de Encargado de Almacén.",
-      "entity": "CONSORCIO PARA EL SERVICIO CONTRA INCENDIOS Y DE SALVAMENTO DE LA PROVINCIA DE CIUDAD REAL",
-      "date": "09/11/2026",
-      "bulletin": "216",
-      "type": "Plaza / oposición",
-      "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7871440"
-    },
-    {
-      "id": "CR-2026-3626",
-      "province": "Ciudad Real",
-      "title": "Convocatoria para la provisión de una plaza de Guarda Rural como personal laboral fijo, mediante concurso-oposición libre, y constitución de bolsa de trabajo.",
-      "entity": "PUEBLA DE DON RODRIGO",
-      "date": "09/11/2026",
-      "bulletin": "216",
-      "type": "Bolsa de trabajo",
-      "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7871438"
-    },
-    {
-      "id": "CR-2026-3620",
-      "province": "Ciudad Real",
-      "title": "Bases para cubrir en propiedad una plaza de Operario/a de Servicios Múltiples, grupo OAP, mediante el sistema de concurso-oposición en turno libre.",
-      "entity": "CIUDAD REAL",
-      "date": "09/11/2026",
-      "bulletin": "216",
-      "type": "Plaza / oposición",
-      "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7871432"
     }
   ]
 }

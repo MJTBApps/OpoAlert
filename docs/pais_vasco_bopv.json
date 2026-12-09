@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "País Vasco (BOPV)",
   "source": "https://api.euskadi.eus/bopv/administrative-acts",
-  "lastCheckedUTC": "2026-12-08T22:36:28.727286+00:00",
+  "lastCheckedUTC": "2026-12-09T01:31:04.572531+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
     "bulletin": "234",
-    "pagesVisited": 21,
-    "announcementsRead": 265,
-    "opportunities": 20
+    "pagesVisited": 20,
+    "announcementsRead": 251,
+    "opportunities": 19
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-09",
-    "rangeEnd": "2026-12-08",
+    "rangeStart": "2026-11-10",
+    "rangeEnd": "2026-12-09",
     "bulletins": [
-      "214",
       "215",
       "216",
       "217",
@@ -39,7 +38,6 @@
       "234"
     ],
     "publicationDates": [
-      "2026-11-09",
       "2026-11-10",
       "2026-11-11",
       "2026-11-12",
@@ -70,11 +68,12 @@
       "2026-11-29",
       "2026-12-05",
       "2026-12-06",
-      "2026-12-08"
+      "2026-12-08",
+      "2026-12-09"
     ],
-    "issuesRead": 21,
-    "announcementsRead": 265,
-    "opportunities": 20
+    "issuesRead": 20,
+    "announcementsRead": 251,
+    "opportunities": 19
   },
   "notices": [
     {
@@ -266,16 +265,6 @@
       "bulletin": "216",
       "type": "Plaza / oposición",
       "url": "https://www.euskadi.eus/bopv2/datos/2026/11/2604773a.pdf"
-    },
-    {
-      "id": "PV-2026-4718",
-      "province": "País Vasco (BOPV)",
-      "title": "RESOLUCIÓN de 23 de octubre de 2026, del director general de la Agencia Vasca del Agua, por la que se convoca el proceso selectivo para la provisión del puesto de director de Área de Planificación y Obras de la Agencia Vasca del Agua.",
-      "entity": "Agencia Vasca del Agua",
-      "date": "09/11/2026",
-      "bulletin": "214",
-      "type": "Plaza / oposición",
-      "url": "https://www.euskadi.eus/bopv2/datos/2026/11/2604718a.pdf"
     }
   ]
 }
