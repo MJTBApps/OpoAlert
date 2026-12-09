@@ -2,20 +2,20 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Lleida",
-  "lastCheckedUTC": "2026-12-08T22:39:39.441581+00:00",
+  "lastCheckedUTC": "2026-12-09T19:27:38.124558+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 46,
-    "opportunities": 46,
+    "announcementsRead": 47,
+    "opportunities": 47,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-11-09",
-    "rangeEnd": "2026-12-08",
+    "rangeStart": "2026-11-10",
+    "rangeEnd": "2026-12-09",
     "publicationDates": [
       "2026-11-10",
       "2026-11-11",
@@ -25,14 +25,13 @@
       "2026-11-26",
       "2026-11-27",
       "2026-11-30",
-      "2026-12-01",
       "2026-12-02",
       "2026-12-03",
       "2026-12-04",
-      "2026-12-07"
+      "2026-12-07",
+      "2026-12-09"
     ],
     "nonPublicationDates": [
-      "2026-11-09",
       "2026-11-12",
       "2026-11-13",
       "2026-11-14",
@@ -46,21 +45,32 @@
       "2026-11-25",
       "2026-11-28",
       "2026-11-29",
+      "2026-12-01",
       "2026-12-05",
       "2026-12-06",
       "2026-12-08"
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 46,
-    "opportunities": 46
+    "announcementsRead": 47,
+    "opportunities": 47
   },
   "notices": [
+    {
+      "id": "CIDO7-22627281",
+      "title": "1 plaça de Secretari interventor",
+      "entity": "Ajuntament de la Portella",
+      "date": "09/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22627281"
+    },
     {
       "id": "CIDO7-22620760",
       "title": "1 plaça de Maquinista llevaneus",
       "entity": "Ajuntament de Naut Aran",
-      "date": "07/12/2026",
+      "date": "09/12/2026",
       "bulletin": "CIDO",
       "province": "Lleida",
       "type": "Plaza / oposición",
@@ -70,7 +80,7 @@
       "id": "CIDO7-22620757",
       "title": "1 plaça de Peó forestal",
       "entity": "Ajuntament de Naut Aran",
-      "date": "07/12/2026",
+      "date": "09/12/2026",
       "bulletin": "CIDO",
       "province": "Lleida",
       "type": "Plaza / oposición",
@@ -80,7 +90,7 @@
       "id": "CIDO7-22620746",
       "title": "2 places d'Administratiu",
       "entity": "Ajuntament de Naut Aran",
-      "date": "07/12/2026",
+      "date": "09/12/2026",
       "bulletin": "CIDO",
       "province": "Lleida",
       "type": "Plaza / oposición",
@@ -90,7 +100,7 @@
       "id": "CIDO7-22620741",
       "title": "1 plaça de Tècnic esportiu",
       "entity": "Ajuntament de Naut Aran",
-      "date": "07/12/2026",
+      "date": "09/12/2026",
       "bulletin": "CIDO",
       "province": "Lleida",
       "type": "Plaza / oposición",
@@ -100,11 +110,21 @@
       "id": "CIDO7-22604774",
       "title": "1 plaça de Tècnic d'administració general",
       "entity": "Ajuntament de Menàrguens",
-      "date": "07/12/2026",
+      "date": "09/12/2026",
       "bulletin": "CIDO",
       "province": "Lleida",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22604774"
+    },
+    {
+      "id": "CIDO7-21809890",
+      "title": "2 places de Tècnic mitjà de promoció econòmica",
+      "entity": "Consorci Grup d'Acció Local Noguera-Segrià Nord",
+      "date": "09/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/21809890"
     },
     {
       "id": "CIDO7-22420052",
@@ -355,16 +375,6 @@
       "province": "Lleida",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/22562087"
-    },
-    {
-      "id": "CIDO7-21809890",
-      "title": "2 places de Tècnic mitjà de promoció econòmica",
-      "entity": "Consorci Grup d'Acció Local Noguera-Segrià Nord",
-      "date": "01/12/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/21809890"
     },
     {
       "id": "CIDO7-22570697",

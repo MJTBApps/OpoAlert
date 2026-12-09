@@ -2,22 +2,21 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Girona",
-  "lastCheckedUTC": "2026-12-08T22:39:39.441581+00:00",
+  "lastCheckedUTC": "2026-12-09T19:27:38.124558+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 66,
-    "opportunities": 66,
+    "announcementsRead": 69,
+    "opportunities": 69,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-11-09",
-    "rangeEnd": "2026-12-08",
+    "rangeStart": "2026-11-10",
+    "rangeEnd": "2026-12-09",
     "publicationDates": [
-      "2026-11-09",
       "2026-11-11",
       "2026-11-12",
       "2026-11-13",
@@ -37,7 +36,8 @@
       "2026-12-03",
       "2026-12-04",
       "2026-12-05",
-      "2026-12-07"
+      "2026-12-07",
+      "2026-12-09"
     ],
     "nonPublicationDates": [
       "2026-11-10",
@@ -52,10 +52,70 @@
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 66,
-    "opportunities": 66
+    "announcementsRead": 69,
+    "opportunities": 69
   },
   "notices": [
+    {
+      "id": "CIDO6-22627152",
+      "title": "1 plaça d'Arquitecte",
+      "entity": "Ajuntament de Figueres",
+      "date": "09/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22627152"
+    },
+    {
+      "id": "CIDO6-22627074",
+      "title": "1 plaça de Tècnic de programa d'innovadors",
+      "entity": "Ajuntament de Blanes",
+      "date": "09/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22627074"
+    },
+    {
+      "id": "CIDO6-22627056",
+      "title": "1 plaça de Tècnic de suport a l'ocupació juvenil",
+      "entity": "Ajuntament de Blanes",
+      "date": "09/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22627056"
+    },
+    {
+      "id": "CIDO6-22626692",
+      "title": "Borsa de treball de places d'Educador social",
+      "entity": "Ajuntament de Banyoles",
+      "date": "09/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22626692"
+    },
+    {
+      "id": "CIDO6-22589141",
+      "title": "Borsa de treball de places de Tècnic d'ocupació laboral",
+      "entity": "Ajuntament de Banyoles",
+      "date": "09/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22589141"
+    },
+    {
+      "id": "CIDO6-22389617",
+      "title": "1 plaça d'Administratiu",
+      "entity": "Ajuntament de Bescanó",
+      "date": "09/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22389617"
+    },
     {
       "id": "CIDO6-22620617",
       "title": "1 plaça de Tècnic de gestió cultural",
@@ -237,16 +297,6 @@
       "url": "https://cido.diba.cat/oposicions/22589309"
     },
     {
-      "id": "CIDO6-22589141",
-      "title": "Borsa de treball de places de Tècnic d'ocupació laboral",
-      "entity": "Ajuntament de Banyoles",
-      "date": "01/12/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22589141"
-    },
-    {
       "id": "CIDO6-22570539",
       "title": "Borsa de treball de places d'Auxiliar de serveis",
       "entity": "Ajuntament de Castell d'Aro, Platja d'Aro i s'Agaró",
@@ -275,16 +325,6 @@
       "province": "Girona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22586455"
-    },
-    {
-      "id": "CIDO6-22389617",
-      "title": "1 plaça d'Administratiu",
-      "entity": "Ajuntament de Bescanó",
-      "date": "30/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22389617"
     },
     {
       "id": "CIDO6-22570655",
@@ -705,16 +745,6 @@
       "province": "Girona",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/22476326"
-    },
-    {
-      "id": "CIDO6-22447007",
-      "title": "1 plaça de Peó de brigada",
-      "entity": "Ajuntament de Brunyola i Sant Martí Sapresa",
-      "date": "09/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22447007"
     }
   ]
 }

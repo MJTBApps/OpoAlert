@@ -2,26 +2,25 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Tarragona",
-  "lastCheckedUTC": "2026-12-08T22:39:39.441581+00:00",
+  "lastCheckedUTC": "2026-12-09T19:27:38.124558+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 91,
-    "opportunities": 91,
+    "announcementsRead": 100,
+    "opportunities": 100,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-11-09",
-    "rangeEnd": "2026-12-08",
+    "rangeStart": "2026-11-10",
+    "rangeEnd": "2026-12-09",
     "publicationDates": [
       "2026-11-10",
       "2026-11-11",
       "2026-11-13",
       "2026-11-17",
-      "2026-11-18",
       "2026-11-19",
       "2026-11-20",
       "2026-11-23",
@@ -34,14 +33,15 @@
       "2026-12-02",
       "2026-12-03",
       "2026-12-04",
-      "2026-12-07"
+      "2026-12-07",
+      "2026-12-09"
     ],
     "nonPublicationDates": [
-      "2026-11-09",
       "2026-11-12",
       "2026-11-14",
       "2026-11-15",
       "2026-11-16",
+      "2026-11-18",
       "2026-11-21",
       "2026-11-22",
       "2026-11-28",
@@ -52,10 +52,140 @@
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 91,
-    "opportunities": 91
+    "announcementsRead": 100,
+    "opportunities": 100
   },
   "notices": [
+    {
+      "id": "CIDO8-22628837",
+      "title": "1 plaça d'Administratiu",
+      "entity": "Ajuntament de la Figuera",
+      "date": "09/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22628837"
+    },
+    {
+      "id": "CIDO8-22628805",
+      "title": "1 plaça de Tècnic mitjà",
+      "entity": "Ajuntament de Camarles",
+      "date": "09/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22628805"
+    },
+    {
+      "id": "CIDO8-22628802",
+      "title": "1 plaça de Psicòleg",
+      "entity": "Ajuntament de Camarles",
+      "date": "09/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22628802"
+    },
+    {
+      "id": "CIDO8-22628799",
+      "title": "1 plaça d'Infermer",
+      "entity": "Ajuntament de Camarles",
+      "date": "09/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22628799"
+    },
+    {
+      "id": "CIDO8-22628796",
+      "title": "1 plaça d'Auxiliar administratiu",
+      "entity": "Ajuntament de Camarles",
+      "date": "09/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22628796"
+    },
+    {
+      "id": "CIDO8-22628793",
+      "title": "2 places d'Auxiliar de gerontologia",
+      "entity": "Ajuntament de Camarles",
+      "date": "09/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22628793"
+    },
+    {
+      "id": "CIDO8-22628790",
+      "title": "3 places de Peó",
+      "entity": "Ajuntament de Camarles",
+      "date": "09/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22628790"
+    },
+    {
+      "id": "CIDO8-22628786",
+      "title": "2 places d'Agent de la Policia Local",
+      "entity": "Ajuntament de Camarles",
+      "date": "09/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22628786"
+    },
+    {
+      "id": "CIDO8-22627505",
+      "title": "Borsa de treball de places de Tècnic superior en l'àmbit de suport en la gestió",
+      "entity": "Ajuntament de Reus - Institut Municipal de Formació i Empresa Mas Carandell",
+      "date": "09/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22627505"
+    },
+    {
+      "id": "CIDO8-22627390",
+      "title": "1 plaça d'Administratiu",
+      "entity": "Ajuntament de la Secuita",
+      "date": "09/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22627390"
+    },
+    {
+      "id": "CIDO8-22582097",
+      "title": "Borsa de treball de places d'Administratiu de gestió",
+      "entity": "Ajuntament de la Sénia",
+      "date": "09/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22582097"
+    },
+    {
+      "id": "CIDO8-22329601",
+      "title": "6 places d'Agent de la Policia Local",
+      "entity": "Ajuntament de l'Ametlla de Mar",
+      "date": "09/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22329601"
+    },
+    {
+      "id": "CIDO8-18012454",
+      "title": "1 plaça de Tècnic mitjà d'arxiu",
+      "entity": "Ajuntament de Reus",
+      "date": "09/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/18012454"
+    },
     {
       "id": "CIDO8-22621093",
       "title": "Borsa de treball de places de Tècnic superior en l'àmbit d'ocupació",
@@ -427,16 +557,6 @@
       "url": "https://cido.diba.cat/oposicions/22421539"
     },
     {
-      "id": "CIDO8-22329601",
-      "title": "6 places d'Agent de la Policia Local",
-      "entity": "Ajuntament de l'Ametlla de Mar",
-      "date": "03/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22329601"
-    },
-    {
       "id": "CIDO8-16574739",
       "title": "1 plaça de Professor de música, especialitat de trompeta",
       "entity": "Entitat Municipal Descentralitzada de Jesús",
@@ -525,16 +645,6 @@
       "province": "Tarragona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/21030757"
-    },
-    {
-      "id": "CIDO8-22582097",
-      "title": "Borsa de treball de places d'Administratiu de gestió",
-      "entity": "Ajuntament de la Sénia",
-      "date": "30/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22582097"
     },
     {
       "id": "CIDO8-22570766",
@@ -807,16 +917,6 @@
       "url": "https://cido.diba.cat/oposicions/18012546"
     },
     {
-      "id": "CIDO8-22469386",
-      "title": "Borsa de treball de places de Docent de música, especialitat Cant",
-      "entity": "Ajuntament de Vila-seca - Patronat Municipal de Música",
-      "date": "18/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22469386"
-    },
-    {
       "id": "CIDO8-22508057",
       "title": "Borsa de treball de places de Secretari Interventor",
       "entity": "Ajuntament de la Nou de Gaià",
@@ -955,16 +1055,6 @@
       "province": "Tarragona",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/22420606"
-    },
-    {
-      "id": "CIDO8-21131872",
-      "title": "Borsa de treball de places de Tècnic de programes a l'Àrea de Promoció Econòmica",
-      "entity": "Ajuntament de Tortosa",
-      "date": "10/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/21131872"
     }
   ]
 }
