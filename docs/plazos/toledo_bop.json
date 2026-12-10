@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-10T08:08:48+00:00",
+ "updatedUTC": "2026-12-10T22:48:25+00:00",
  "items": {
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115204;0&insert_number=5220&insert_year=2026": {
    "days": 20,
@@ -111,6 +111,24 @@
    "kind": "hábiles",
    "text": "El plazo de presentación de solicitudes será de diez días hábiles a contar desde el anuncio de la presente convocatoria en el “Boletín Oficial” de la provincia de Toledo.",
    "page": 3
+  },
+  "https://bop.diputoledo.es/webEbop/DocGet?id=26125675;0&insert_number=5690&insert_year=2026": {
+   "days": 20,
+   "kind": "hábiles",
+   "text": "3.2.- Plazo de presentación.- El plazo de presentación de solicitudes será de veinte días hábiles contados a partir del siguiente al de la publicación de la convocatoria en el Boletín Oficial del Estado.",
+   "page": 2
+  },
+  "https://bop.diputoledo.es/webEbop/DocGet?id=26125674;0&insert_number=5689&insert_year=2026": {
+   "days": 20,
+   "kind": "hábiles",
+   "text": "El plazo de presentación de solicitudes será de veinte días hábiles contados a partir del siguiente al de la publicación de la convocatoria en el “Boletín Oficial del Estado”.",
+   "page": 2
+  },
+  "https://bop.diputoledo.es/webEbop/DocGet?id=26125672;0&insert_number=5686&insert_year=2026": {
+   "days": 10,
+   "kind": "hábiles",
+   "text": "3.2.- Plazo de presentación.- El plazo de presentación de solicitudes será de diez días hábiles contados a partir del siguiente al de la publicación de la convocatoria en el “Boletín Oficial” de la provincia de Toledo.",
+   "page": 2
   }
  },
  "none": [
@@ -127,7 +145,8 @@
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115498;0&insert_number=5506&insert_year=2026",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115504;0&insert_number=5521&insert_year=2026",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115532;0&insert_number=5546&insert_year=2026",
-  "https://bop.diputoledo.es/webEbop/DocGet?id=26125624;0&insert_number=5637&insert_year=2026"
+  "https://bop.diputoledo.es/webEbop/DocGet?id=26125624;0&insert_number=5637&insert_year=2026",
+  "https://bop.diputoledo.es/webEbop/DocGet?id=26125691;0&insert_number=5704&insert_year=2026"
  ],
  "tries": {},
  "sedes": {
@@ -144,7 +163,10 @@
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115467;0&insert_number=5484&insert_year=2026": "https://quintanardelaorden.sedelectronica.es/",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115481;0&insert_number=5491&insert_year=2026": "https://noves.sedelectronica.es/",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115499;0&insert_number=5515&insert_year=2026": "https://portillodetoledo.sedelectronica.es/",
-  "https://bop.diputoledo.es/webEbop/DocGet?id=26115532;0&insert_number=5546&insert_year=2026": "https://lagartera.sedelectronica.es/"
+  "https://bop.diputoledo.es/webEbop/DocGet?id=26115532;0&insert_number=5546&insert_year=2026": "https://lagartera.sedelectronica.es/",
+  "https://bop.diputoledo.es/webEbop/DocGet?id=26125672;0&insert_number=5686&insert_year=2026": "https://sede.toledo.es/",
+  "https://bop.diputoledo.es/webEbop/DocGet?id=26125674;0&insert_number=5689&insert_year=2026": "https://sede.toledo.es/",
+  "https://bop.diputoledo.es/webEbop/DocGet?id=26125675;0&insert_number=5690&insert_year=2026": "https://sede.toledo.es/"
  },
  "sedeRaw": {
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115144;0&insert_number=5160&insert_year=2026": [
@@ -189,6 +211,15 @@
   ],
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115532;0&insert_number=5546&insert_year=2026": [
    "https://lagartera.sedelectronica.es/"
+  ],
+  "https://bop.diputoledo.es/webEbop/DocGet?id=26125672;0&insert_number=5686&insert_year=2026": [
+   "https://sede.toledo.es/"
+  ],
+  "https://bop.diputoledo.es/webEbop/DocGet?id=26125674;0&insert_number=5689&insert_year=2026": [
+   "https://sede.toledo.es/"
+  ],
+  "https://bop.diputoledo.es/webEbop/DocGet?id=26125675;0&insert_number=5690&insert_year=2026": [
+   "https://sede.toledo.es/"
   ]
  },
  "sinSede": [
@@ -209,6 +240,7 @@
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115504;0&insert_number=5521&insert_year=2026",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115549;0&insert_number=5564&insert_year=2026",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26125624;0&insert_number=5637&insert_year=2026",
-  "https://bop.diputoledo.es/webEbop/DocGet?id=26125625;0&insert_number=5638&insert_year=2026"
+  "https://bop.diputoledo.es/webEbop/DocGet?id=26125625;0&insert_number=5638&insert_year=2026",
+  "https://bop.diputoledo.es/webEbop/DocGet?id=26125691;0&insert_number=5704&insert_year=2026"
  ]
 }
