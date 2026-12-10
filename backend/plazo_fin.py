@@ -7,9 +7,10 @@ Si cuenta desde el BOE, desde otro diario oficial o desde la «última publicaci
 estima nada.
 
 La estimación es **conservadora**: nunca da un día posterior al real.
-- Días hábiles (Ley 39/2015): se saltan sábados, domingos y solo las fiestas nacionales
-  que ninguna comunidad puede cambiar. Los festivos autonómicos y locales que no se
-  descuentan solo pueden alargar el plazo real.
+- Días hábiles (Ley 39/2015): se saltan sábados, domingos, las fiestas nacionales que
+  ninguna comunidad puede cambiar y, solo cuando se sabe con seguridad de qué comunidad
+  es el anuncio, las fiestas de esa comunidad publicadas en el BOE (ver REGIONAL_HOLIDAYS).
+  Los festivos locales e insulares no se descuentan: solo pueden alargar el plazo real.
 - Días naturales: se cuentan todos; si el último cae en día inhábil, el plazo real se
   alarga al siguiente hábil.
 Por eso la app la muestra como «como pronto» y recuerda comprobar el anuncio.
@@ -17,7 +18,10 @@ Por eso la app la muestra como «como pronto» y recuerda comprobar el anuncio.
 from __future__ import annotations
 
 import re
+import sys
 from datetime import date, timedelta
+from functools import lru_cache
+from pathlib import Path
 
 from plazos import fold
 
@@ -118,14 +122,96 @@ def easter(year: int) -> date:
     return date(year, month, day + 1)
 
 
+# Fiestas laborales de cada comunidad y de Ceuta y Melilla, copiadas del anexo de la
+# resolución anual de la Dirección General de Trabajo (fiestas nacionales, autonómicas y
+# de Ceuta y Melilla; los días que caen en domingo no figuran). Solo días que son fiesta
+# en TODA la comunidad:
+# - Canarias: no se incluyen las fiestas de cada isla (nota 1 de las resoluciones).
+# - Cataluña: en Arán, Sant Esteve (2026) y el Lunes de Pascua (2027) se sustituyen por el
+#   17 de junio (nota 2), así que esos días no se descuentan en ninguna parte.
+# Para cada año nuevo: copiar la resolución publicada en el BOE (octubre del año anterior).
+# Nunca escribir una fecha que no esté en ella.
+REGIONAL_SOURCES = {
+    # Resolución de 17 de octubre de 2025, de la Dirección General de Trabajo (BOE de 28/10/2025)
+    2026: "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667",
+    # Resolución de 8 de octubre de 2026, de la Dirección General de Trabajo (BOE de 13/10/2026)
+    2027: "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+}
+REGIONAL_HOLIDAYS: dict[int, dict[str, tuple[tuple[int, int], ...]]] = {
+    2026: {
+        "Andalucía": ((1, 1), (1, 6), (2, 28), (4, 2), (4, 3), (5, 1), (8, 15), (10, 12), (11, 2), (12, 7), (12, 8), (12, 25)),
+        "Aragón": ((1, 1), (1, 6), (4, 2), (4, 3), (4, 23), (5, 1), (8, 15), (10, 12), (11, 2), (12, 7), (12, 8), (12, 25)),
+        "Principado de Asturias": ((1, 1), (1, 6), (4, 2), (4, 3), (5, 1), (8, 15), (9, 8), (10, 12), (11, 2), (12, 7), (12, 8), (12, 25)),
+        "Illes Balears": ((1, 1), (1, 6), (3, 2), (4, 2), (4, 3), (4, 6), (5, 1), (8, 15), (10, 12), (12, 8), (12, 25), (12, 26)),
+        "Canarias": ((1, 1), (1, 6), (4, 2), (4, 3), (5, 1), (5, 30), (8, 15), (10, 12), (11, 2), (12, 8), (12, 25)),
+        "Cantabria": ((1, 1), (1, 6), (4, 2), (4, 3), (5, 1), (7, 28), (8, 15), (9, 15), (10, 12), (12, 7), (12, 8), (12, 25)),
+        "Castilla-La Mancha": ((1, 1), (1, 6), (4, 2), (4, 3), (4, 6), (5, 1), (6, 4), (8, 15), (10, 12), (11, 2), (12, 8), (12, 25)),
+        "Castilla y León": ((1, 1), (1, 6), (4, 2), (4, 3), (4, 23), (5, 1), (8, 15), (10, 12), (11, 2), (12, 7), (12, 8), (12, 25)),
+        # 26/12 (Sant Esteve) no: en Arán se sustituye.
+        "Cataluña": ((1, 1), (1, 6), (4, 3), (4, 6), (5, 1), (6, 24), (8, 15), (9, 11), (10, 12), (12, 8), (12, 25)),
+        "Extremadura": ((1, 1), (1, 6), (4, 2), (4, 3), (5, 1), (8, 15), (9, 8), (10, 12), (11, 2), (12, 7), (12, 8), (12, 25)),
+        "Galicia": ((1, 1), (1, 6), (3, 19), (4, 2), (4, 3), (5, 1), (6, 24), (7, 25), (8, 15), (10, 12), (12, 8), (12, 25)),
+        "Comunidad de Madrid": ((1, 1), (1, 6), (4, 2), (4, 3), (5, 1), (5, 2), (8, 15), (10, 12), (11, 2), (12, 7), (12, 8), (12, 25)),
+        "Región de Murcia": ((1, 1), (1, 6), (3, 19), (4, 2), (4, 3), (5, 1), (6, 9), (8, 15), (10, 12), (12, 7), (12, 8), (12, 25)),
+        "Comunidad Foral de Navarra": ((1, 1), (1, 6), (3, 19), (4, 2), (4, 3), (4, 6), (5, 1), (8, 15), (10, 12), (11, 2), (12, 8), (12, 25)),
+        "País Vasco": ((1, 1), (1, 6), (3, 19), (4, 2), (4, 3), (4, 6), (5, 1), (7, 25), (8, 15), (10, 12), (12, 8), (12, 25)),
+        "La Rioja": ((1, 1), (1, 6), (4, 2), (4, 3), (4, 6), (5, 1), (6, 9), (8, 15), (10, 12), (12, 7), (12, 8), (12, 25)),
+        "Comunidad Valenciana": ((1, 1), (1, 6), (3, 19), (4, 3), (4, 6), (5, 1), (6, 24), (8, 15), (10, 9), (10, 12), (12, 8), (12, 25)),
+        "Ciudad Autónoma de Ceuta": ((1, 1), (1, 6), (4, 2), (4, 3), (5, 1), (5, 27), (8, 5), (8, 15), (9, 2), (10, 12), (12, 8), (12, 25)),
+        "Ciudad Autónoma de Melilla": ((1, 1), (1, 6), (3, 20), (4, 2), (4, 3), (5, 1), (5, 27), (8, 15), (10, 12), (12, 7), (12, 8), (12, 25)),
+    },
+    2027: {
+        "Andalucía": ((1, 1), (1, 6), (3, 1), (3, 25), (3, 26), (5, 1), (8, 16), (10, 12), (11, 1), (12, 6), (12, 8), (12, 25)),
+        "Aragón": ((1, 1), (1, 6), (3, 25), (3, 26), (4, 23), (5, 1), (8, 16), (10, 12), (11, 1), (12, 6), (12, 8), (12, 25)),
+        "Principado de Asturias": ((1, 1), (1, 6), (3, 25), (3, 26), (5, 1), (8, 16), (9, 8), (10, 12), (11, 1), (12, 6), (12, 8), (12, 25)),
+        "Illes Balears": ((1, 1), (1, 6), (3, 1), (3, 25), (3, 26), (3, 29), (5, 1), (10, 12), (11, 1), (12, 6), (12, 8), (12, 25)),
+        "Canarias": ((1, 1), (1, 6), (3, 25), (3, 26), (5, 1), (8, 16), (10, 12), (11, 1), (12, 6), (12, 8), (12, 25)),
+        "Cantabria": ((1, 1), (1, 6), (3, 25), (3, 26), (5, 1), (7, 28), (9, 15), (10, 12), (11, 1), (12, 6), (12, 8), (12, 25)),
+        "Castilla-La Mancha": ((1, 1), (1, 6), (3, 25), (3, 26), (5, 1), (5, 27), (5, 31), (10, 12), (11, 1), (12, 6), (12, 8), (12, 25)),
+        "Castilla y León": ((1, 1), (1, 6), (3, 25), (3, 26), (4, 23), (5, 1), (8, 16), (10, 12), (11, 1), (12, 6), (12, 8), (12, 25)),
+        # 29/3 (Lunes de Pascua) no: en Arán se sustituye.
+        "Cataluña": ((1, 1), (1, 6), (3, 26), (5, 1), (6, 24), (9, 11), (10, 12), (11, 1), (12, 6), (12, 8), (12, 25)),
+        "Extremadura": ((1, 1), (1, 6), (3, 25), (3, 26), (5, 1), (9, 8), (10, 11), (10, 12), (11, 1), (12, 6), (12, 8), (12, 25)),
+        "Galicia": ((1, 1), (1, 6), (3, 19), (3, 25), (3, 26), (5, 1), (5, 17), (10, 12), (11, 1), (12, 6), (12, 8), (12, 25)),
+        "Comunidad de Madrid": ((1, 1), (1, 6), (3, 19), (3, 25), (3, 26), (5, 1), (8, 16), (10, 12), (11, 1), (12, 6), (12, 8), (12, 25)),
+        "Región de Murcia": ((1, 1), (1, 6), (3, 19), (3, 25), (3, 26), (5, 1), (6, 9), (10, 12), (11, 1), (12, 6), (12, 8), (12, 25)),
+        "Comunidad Foral de Navarra": ((1, 1), (1, 6), (3, 19), (3, 25), (3, 26), (3, 29), (5, 1), (10, 12), (11, 1), (12, 6), (12, 8), (12, 25)),
+        "País Vasco": ((1, 1), (1, 6), (3, 25), (3, 26), (3, 29), (5, 1), (10, 7), (10, 12), (11, 1), (12, 6), (12, 8), (12, 25)),
+        "La Rioja": ((1, 1), (1, 6), (3, 25), (3, 26), (3, 29), (5, 1), (6, 9), (10, 12), (11, 1), (12, 6), (12, 8), (12, 25)),
+        "Comunidad Valenciana": ((1, 1), (1, 6), (3, 19), (3, 26), (3, 29), (5, 1), (10, 9), (10, 12), (11, 1), (12, 6), (12, 8), (12, 25)),
+        "Ciudad Autónoma de Ceuta": ((1, 1), (1, 6), (3, 25), (3, 26), (5, 1), (5, 17), (8, 5), (10, 12), (11, 1), (12, 6), (12, 8), (12, 25)),
+        "Ciudad Autónoma de Melilla": ((1, 1), (1, 6), (3, 10), (3, 25), (3, 26), (5, 1), (5, 17), (10, 12), (11, 1), (12, 6), (12, 8), (12, 25)),
+    },
+}
+COMMUNITIES = tuple(REGIONAL_HOLIDAYS[2026])
+
+# Años para los que se ha pedido una comunidad sin calendario cargado (se avisa en el registro).
+MISSING_YEARS: set[int] = set()
+
+
 def national_holidays(year: int) -> set[date]:
     """Fiestas nacionales que ninguna comunidad sustituye (Viernes Santo incluido)."""
     fixed = [(1, 1), (5, 1), (8, 15), (10, 12), (11, 1), (12, 6), (12, 8), (12, 25)]
     return {date(year, m, d) for m, d in fixed} | {easter(year) - timedelta(days=2)}
 
 
-def estimate_end(published: date, days: int, kind: str) -> date | None:
-    """Último día del plazo como pronto, contando desde el día siguiente a «published»."""
+def holidays(year: int, community: str | None = None) -> set[date]:
+    """Días inhábiles (además de sábados y domingos) que se descuentan con seguridad."""
+    days = national_holidays(year)
+    if community is None:
+        return days
+    calendar = REGIONAL_HOLIDAYS.get(year)
+    if calendar is None:
+        MISSING_YEARS.add(year)
+        return days
+    return days | {date(year, m, d) for m, d in calendar[community]}
+
+
+def estimate_end(published: date, days: int, kind: str, community: str | None = None) -> date | None:
+    """Último día del plazo como pronto, contando desde el día siguiente a «published».
+
+    «community» (nombre de SourceCatalog.kt) solo si se sabe con seguridad; si no, solo
+    se descuentan las fiestas nacionales."""
     if not 1 <= days <= 90:
         return None
     if kind == "naturales":
@@ -135,7 +221,7 @@ def estimate_end(published: date, days: int, kind: str) -> date | None:
     day, left = published, days
     while left:
         day += timedelta(days=1)
-        if day.weekday() < 5 and day not in national_holidays(day.year):
+        if day.weekday() < 5 and day not in holidays(day.year, community):
             left -= 1
     return day
 
@@ -150,9 +236,130 @@ def parse_feed_date(value: object) -> date | None:
         return None
 
 
-def end_for(feed_name: str, item: dict, published: date | None) -> str | None:
+def end_for(feed_name: str, item: dict, published: date | None, community: str | None = None) -> str | None:
     """«AAAA-MM-DD» o None si no se puede estimar con seguridad."""
     if published is None or not starts_with_own_bulletin(feed_name, item.get("text", "")):
         return None
-    end = estimate_end(published, item.get("days", 0), item.get("kind", ""))
+    end = estimate_end(published, item.get("days", 0), item.get("kind", ""), community)
     return end.isoformat() if end else None
+
+
+# --- De qué comunidad es cada anuncio ---------------------------------------------------
+
+ROOT = Path(__file__).resolve().parents[1]
+KOTLIN = ROOT / "app" / "src" / "main" / "java" / "es" / "opoalert" / "app"
+
+
+@lru_cache(maxsize=None)
+def feed_communities() -> dict[str, str]:
+    """Feed («murcia_borm.json») → comunidad, leído de Province.kt y SourceCatalog.kt.
+
+    El BOE y los catálogos sin comunidad en SourceCatalog no aparecen."""
+    try:
+        provinces = (KOTLIN / "Province.kt").read_text(encoding="utf-8")
+        catalog = (KOTLIN / "SourceCatalog.kt").read_text(encoding="utf-8")
+    except OSError:
+        print("::warning::No se encuentran Province.kt / SourceCatalog.kt: solo fiestas nacionales")
+        return {}
+    feed_of = {m.group(1): m.group(2) for m in re.finditer(
+        r"\n    ([A-Z_]+)\(.*?mjtbapps\.github\.io/OpoAlert/([a-z0-9_]+\.json)", provinces, re.S)}
+    out = {}
+    for m in re.finditer(r"\n        ((?:Province\.[A-Z_]+(?:, )?)+) -> Territory\(\"([^\"]+)\"", catalog):
+        community = m.group(2)
+        for name in re.findall(r"Province\.([A-Z_]+)", m.group(1)):
+            if name in feed_of and community in COMMUNITIES:
+                out[feed_of[name]] = community
+    return out
+
+
+# Provincias tal como las escribe el BOE entre paréntesis (sin tildes y en minúsculas).
+PROVINCES = {
+    "Andalucía": ("almeria", "cadiz", "cordoba", "granada", "huelva", "jaen", "malaga", "sevilla"),
+    "Aragón": ("huesca", "teruel", "zaragoza"),
+    "Principado de Asturias": ("asturias",),
+    "Illes Balears": ("illes balears", "islas baleares", "baleares"),
+    "Canarias": ("las palmas", "santa cruz de tenerife"),
+    "Cantabria": ("cantabria",),
+    "Castilla-La Mancha": ("albacete", "ciudad real", "cuenca", "guadalajara", "toledo"),
+    "Castilla y León": ("avila", "burgos", "leon", "palencia", "salamanca", "segovia", "soria", "valladolid", "zamora"),
+    "Cataluña": ("barcelona", "girona", "gerona", "lleida", "lerida", "tarragona"),
+    "Extremadura": ("badajoz", "caceres"),
+    "Galicia": ("a coruna", "la coruna", "lugo", "ourense", "orense", "pontevedra"),
+    "Comunidad de Madrid": ("madrid",),
+    "Región de Murcia": ("murcia",),
+    "Comunidad Foral de Navarra": ("navarra",),
+    "País Vasco": ("araba", "alava", "bizkaia", "vizcaya", "gipuzkoa", "guipuzcoa"),
+    "La Rioja": ("la rioja",),
+    "Comunidad Valenciana": ("valencia", "alicante", "alacant", "castellon", "castello"),
+    "Ciudad Autónoma de Ceuta": ("ceuta",),
+    "Ciudad Autónoma de Melilla": ("melilla",),
+}
+_PROVINCE = {name: community for community, names in PROVINCES.items() for name in names}
+# Encabezados del BOE con los anuncios de cada gobierno autonómico («COMUNIDAD AUTÓNOMA DE ARAGÓN»).
+_HEADINGS = {
+    "andalucia": "Andalucía", "aragon": "Aragón", "principado de asturias": "Principado de Asturias",
+    "las illes balears": "Illes Balears", "illes balears": "Illes Balears", "canarias": "Canarias",
+    "cantabria": "Cantabria", "castilla-la mancha": "Castilla-La Mancha", "castilla y leon": "Castilla y León",
+    "cataluna": "Cataluña", "extremadura": "Extremadura", "galicia": "Galicia", "madrid": "Comunidad de Madrid",
+    "la region de murcia": "Región de Murcia", "region de murcia": "Región de Murcia",
+    "foral de navarra": "Comunidad Foral de Navarra", "pais vasco": "País Vasco", "la rioja": "La Rioja",
+}
+_ISLANDS = {
+    "gran canaria": "Canarias", "tenerife": "Canarias", "lanzarote": "Canarias", "fuerteventura": "Canarias",
+    "la palma": "Canarias", "la gomera": "Canarias", "el hierro": "Canarias",
+    "mallorca": "Illes Balears", "menorca": "Illes Balears", "eivissa": "Illes Balears", "ibiza": "Illes Balears",
+    "formentera": "Illes Balears",
+}
+
+
+def _province_community(text: str) -> str | None:
+    """«castellon/castello» → Comunidad Valenciana; None si alguna parte no es una provincia."""
+    found = {_PROVINCE.get(part.strip()) for part in text.split("/")}
+    return found.pop() if len(found) == 1 and None not in found else None
+
+
+def boe_community(entity: str) -> str | None:
+    """Comunidad de un anuncio del BOE, solo cuando el organismo la dice sin dudas.
+
+    - «Ayuntamiento de Fortuna (Murcia)»: la provincia entre paréntesis.
+    - «Diputación Provincial de Cádiz», «Cabildo Insular de Tenerife», «Consejo Insular de Mallorca».
+    - Encabezados autonómicos: «COMUNIDAD AUTÓNOMA DE ARAGÓN», «COMUNITAT VALENCIANA»…
+    Ministerios, universidades, ayuntamientos sin provincia, etc.: None (solo fiestas nacionales)."""
+    text = fold(re.sub(r"\s+", " ", entity or "").strip())
+    if not text:
+        return None
+    if text.count("(") + text.count(")") > 2:
+        return None  # varios organismos o varias provincias
+    m = re.search(r"\(([^()]+)\)$", text)
+    if m:
+        return _province_community(m.group(1))
+    if "(" in text or ")" in text:
+        return None
+    m = re.fullmatch(r"diputacion provincial de (.+)", text)
+    if m:
+        return _province_community(m.group(1))
+    m = re.fullmatch(r"(?:cabildo|consejo|consell) insular de (.+)", text)
+    if m:
+        return _ISLANDS.get(m.group(1))
+    if entity.isupper():
+        if text == "comunitat valenciana":
+            return "Comunidad Valenciana"
+        m = re.fullmatch(r"comunidad (?:autonoma )?(?:de |del )?(.+)", text)
+        if m:
+            return _HEADINGS.get(m.group(1))
+    return None
+
+
+def notice_community(feed_name: str, notice: dict) -> str | None:
+    """Comunidad del anuncio o None si no se sabe con seguridad."""
+    if feed_name == "boe.json":
+        return boe_community(str(notice.get("entity") or ""))
+    return feed_communities().get(feed_name)
+
+
+def warn_missing_years() -> None:
+    """Avisa en el registro del workflow de los años sin calendario autonómico."""
+    for year in sorted(MISSING_YEARS):
+        print(f"::warning::Sin calendario autonómico de {year} en plazo_fin.REGIONAL_HOLIDAYS: "
+              "solo se descuentan las fiestas nacionales. Copiar la resolución de fiestas laborales del BOE.",
+              file=sys.stdout)

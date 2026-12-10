@@ -369,13 +369,29 @@ def publication_dates(feed: dict) -> dict:
     return out
 
 
-def add_end_dates(feed_name: str, items: dict, dates: dict) -> None:
-    """Añade «hasta» (fecha orientativa, como pronto) cuando el plazo cuenta desde este boletín."""
+def notice_communities(feed_name: str, feed: dict) -> dict:
+    """Enlace del anuncio → comunidad (None si no se sabe con seguridad)."""
+    from plazo_fin import notice_community
+
+    out = {}
+    for value in feed.values():
+        if isinstance(value, list):
+            for item in value:
+                if isinstance(item, dict) and item.get("url"):
+                    out[str(item["url"])] = notice_community(feed_name, item)
+    return out
+
+
+def add_end_dates(feed_name: str, items: dict, dates: dict, communities: dict | None = None) -> None:
+    """Añade «hasta» (fecha orientativa, como pronto) cuando el plazo cuenta desde este boletín.
+
+    Se recalcula en cada ejecución para todos los anuncios ya leídos, sin descargar los PDF:
+    solo usa la cita guardada, la fecha del boletín y la comunidad del anuncio."""
     from plazo_fin import end_for
 
     for url, item in items.items():
         item.pop("hasta", None)
-        end = end_for(feed_name, item, dates.get(url))
+        end = end_for(feed_name, item, dates.get(url), (communities or {}).get(url))
         if end:
             item["hasta"] = end
 
@@ -437,6 +453,7 @@ def update(docs: Path, limit: int, workers: int = 6) -> dict:
     jobs = []
     states = {}
     dates: dict[str, dict] = {}
+    communities: dict[str, dict] = {}
     for feed_path in sorted(docs.glob("*.json")):
         if feed_path.name in NOT_FEEDS:
             continue
@@ -448,6 +465,7 @@ def update(docs: Path, limit: int, workers: int = 6) -> dict:
             continue
         urls = list(dict.fromkeys(candidate_notices(feed)))
         dates[feed_path.name] = publication_dates(feed)
+        communities[feed_path.name] = notice_communities(feed_path.name, feed)
         target = out_dir / feed_path.name
         old = json.loads(target.read_text(encoding="utf-8")) if target.exists() else {}
         # Se quedan solo los anuncios que siguen en el feed (ventana de 30 días).
@@ -506,7 +524,7 @@ def update(docs: Path, limit: int, workers: int = 6) -> dict:
 
     now = datetime.now(timezone.utc).replace(microsecond=0).isoformat()
     for name, (state, urls) in states.items():
-        add_end_dates(name, state["items"], dates.get(name, {}))
+        add_end_dates(name, state["items"], dates.get(name, {}), communities.get(name, {}))
         sedes = choose_sedes(state["sedeRaw"], urls)
         stats["con_sede"] += len(sedes)
         document = {"schemaVersion": 1, "updatedUTC": now, "items": state["items"],
@@ -519,6 +537,9 @@ def update(docs: Path, limit: int, workers: int = 6) -> dict:
             document["sinProveer"] = sorted(u for u, v in state["proveer"].items() if not v)
         validate(document, urls)
         (out_dir / name).write_text(json.dumps(document, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    from plazo_fin import warn_missing_years
+
+    warn_missing_years()
     # Archivos de fuentes que ya no existen.
     for stale in out_dir.glob("*.json"):
         if stale.name not in states:

@@ -1,8 +1,10 @@
 name: OpoAlert - Leer plazos de los anuncios
 
 # Lee el PDF de cada anuncio nuevo y guarda el plazo de presentación tal como lo
-# escribe el anuncio (días hábiles o naturales y la frase literal). No calcula
-# fechas. Un archivo por fuente en docs/plazos/; cada PDF se lee una sola vez.
+# escribe el anuncio (días hábiles o naturales y la frase literal). Un archivo por
+# fuente en docs/plazos/; cada PDF se lee una sola vez. La fecha orientativa «hasta»
+# (backend/plazo_fin.py) se recalcula en cada ejecución para todos los anuncios ya
+# leídos, sin volver a descargar los PDF.
 on:
   workflow_dispatch:
   schedule:
@@ -15,6 +17,7 @@ on:
     branches: [main]
     paths:
       - 'backend/plazos.py'
+      - 'backend/plazo_fin.py'
       - '.github/workflows/revisar-plazos.yml'
 
 concurrency:
@@ -43,7 +46,7 @@ jobs:
         run: python -m pip install requests pymupdf
       - name: Pruebas del lector de plazos
         working-directory: backend/tests
-        run: python -m unittest -q test_plazos
+        run: python -m unittest -q test_plazos test_plazo_fin
       - name: Leer los anuncios nuevos
         run: python -u backend/plazos.py update --docs docs --limit 1500
       - name: Guardar plazos en el repositorio
