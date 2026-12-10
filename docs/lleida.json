@@ -2,13 +2,13 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Lleida",
-  "lastCheckedUTC": "2026-12-10T05:58:24.216450+00:00",
+  "lastCheckedUTC": "2026-12-10T21:23:28.062235+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 45,
-    "opportunities": 45,
+    "announcementsRead": 44,
+    "opportunities": 44,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
@@ -19,7 +19,6 @@
     "publicationDates": [
       "2026-11-11",
       "2026-11-17",
-      "2026-11-19",
       "2026-11-24",
       "2026-11-26",
       "2026-11-27",
@@ -28,7 +27,8 @@
       "2026-12-03",
       "2026-12-04",
       "2026-12-07",
-      "2026-12-09"
+      "2026-12-09",
+      "2026-12-10"
     ],
     "nonPublicationDates": [
       "2026-11-12",
@@ -37,6 +37,7 @@
       "2026-11-15",
       "2026-11-16",
       "2026-11-18",
+      "2026-11-19",
       "2026-11-20",
       "2026-11-21",
       "2026-11-22",
@@ -47,15 +48,24 @@
       "2026-12-01",
       "2026-12-05",
       "2026-12-06",
-      "2026-12-08",
-      "2026-12-10"
+      "2026-12-08"
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 45,
-    "opportunities": 45
+    "announcementsRead": 44,
+    "opportunities": 44
   },
   "notices": [
+    {
+      "id": "CIDO7-22613080",
+      "title": "1 plaça de Peó",
+      "entity": "Ajuntament de Tírvia -  Distribució Elèctrica de Tírvia, SL",
+      "date": "10/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22613080"
+    },
     {
       "id": "CIDO7-22627281",
       "title": "1 plaça de Secretari interventor",
@@ -145,16 +155,6 @@
       "province": "Lleida",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22613264"
-    },
-    {
-      "id": "CIDO7-22613080",
-      "title": "1 plaça de Peó",
-      "entity": "Ajuntament de Tírvia",
-      "date": "04/12/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22613080"
     },
     {
       "id": "CIDO7-22612891",
@@ -465,16 +465,6 @@
       "province": "Lleida",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/19970364"
-    },
-    {
-      "id": "CIDO7-22267222",
-      "title": "1 plaça de Tècnic d'educació infantil",
-      "entity": "Ajuntament de Bellpuig",
-      "date": "19/11/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22267222"
     },
     {
       "id": "CIDO7-22437600",
