@@ -29,7 +29,8 @@ MIN_ISSUES=15
 CONTROL_DAYS=7
 # The publisher occasionally prints a 4-digit number (BOP-SA-20251230-0025).
 CVE_RE=re.compile(r"\bBOP-SA-(\d{7,8})\s*-\s*(0?\d{3})\b",re.I)
-ISSUE_RE=re.compile(r"N\.\s*[ºo]\s*(\d{1,3})\s*[•·]\s*(?:lunes|martes|miercoles|miércoles|jueves|viernes|sabado|sábado|domingo)",re.I)
+# El día de la semana no se comprueba: la cabecera trae erratas («Miécoles», BOP 236 del 09/12/2026).
+ISSUE_RE=re.compile(r"N\.\s*[ºo]\s*(\d{1,3})\s*[•·]\s*[a-záéíóú]{4,10}\b",re.I)
 threadlocal=threading.local()
 
 def bad(msg):raise ProvincialCoverageError("BOP Salamanca: "+str(msg))

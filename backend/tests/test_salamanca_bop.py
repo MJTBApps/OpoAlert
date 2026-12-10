@@ -20,6 +20,11 @@ class SalamancaTest(unittest.TestCase):
   text=("CVE: BOP-SA-20251218-000\nUno.\nCVE: BOP-SA-20251218-001\n"
         "Dos.\nCVE: BOP-SA-20251216-002\nTres.\nCVE: BOP-SA-20251218-0003\n")
   self.assertEqual(sa.extract_entry_info(text,day),[1,2,3])
+ def test_cabecera_con_errata_en_el_dia(self):
+  # BOP 236 del 09/12/2026: «Miécoles» en la cabecera del PDF.
+  for head,num in (("N.º 236 • Miécoles 9 de diciembre de 2026",236),("N.º 237 • Jueves 10 de diciembre de 2026",237)):
+   self.assertEqual(int(sa.ISSUE_RE.search(sa.fold(head))[1]),num)
+  self.assertIsNone(sa.ISSUE_RE.search(sa.fold("N.º 236 de diciembre")))
  def test_gap_or_duplicate_rejected(self):
   day=date(2026,10,30)
   with self.assertRaises(ProvincialCoverageError):

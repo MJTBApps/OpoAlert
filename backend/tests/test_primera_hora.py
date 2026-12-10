@@ -80,3 +80,33 @@ class HuescaSinNumerar(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class BoePrimeraHora(unittest.TestCase):
+    """10/12/2026: a la 1:14, 4:28 y 7:21 el sumario de hoy aún daba 404."""
+
+    def setUp(self):
+        import boe_nacional
+        self.boe = boe_nacional
+
+    def fetcher(self, error=None):
+        def fetch(day):
+            if error:
+                raise self.boe.BoeCoverageError(f"BOE {day}: respuesta oficial no verificable: {error}")
+            return {}
+        return fetch
+
+    def at(self, hour):
+        from datetime import datetime, timezone
+        # 10/12/2026 es jueves; en invierno Madrid = UTC+1.
+        return datetime(2026, 12, 10, hour - 1, 20, tzinfo=timezone.utc)
+
+    def test_404_de_madrugada_es_pendiente(self):
+        self.assertTrue(self.boe.today_pending(self.at(7), self.fetcher("HTTP Error 404: Not Found")))
+
+    def test_404_a_mediodia_es_fallo(self):
+        self.assertFalse(self.boe.today_pending(self.at(13), self.fetcher("HTTP Error 404: Not Found")))
+
+    def test_otros_errores_o_publicado_no_son_pendiente(self):
+        self.assertFalse(self.boe.today_pending(self.at(7), self.fetcher("HTTP Error 500")))
+        self.assertFalse(self.boe.today_pending(self.at(7), self.fetcher()))

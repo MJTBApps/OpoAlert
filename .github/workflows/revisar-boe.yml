@@ -51,10 +51,13 @@ jobs:
           python -m unittest discover -s backend/tests -p test_boe_nacional.py -q
           python -m unittest discover -s backend/tests -p test_catalogo_espana.py -q
       - name: Leer completos 30 dias del sumario BOE II.B
+        id: leer
         run: python -u backend/boe_nacional.py --days 30 --output out_boe/boe.json
       - name: Verificar calendario, datos, contadores y URLs oficiales
+        if: steps.leer.outputs.pendiente != '1'
         run: python backend/validar_boe.py --file out_boe/boe.json --require-today
       - name: Publicar solo con 30 dias auditados
+        if: steps.leer.outputs.pendiente != '1'
         run: |
           set -eu
           cp out_boe/boe.json docs/boe.json

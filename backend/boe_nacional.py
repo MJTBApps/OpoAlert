@@ -14,7 +14,10 @@ from urllib.parse import urlsplit
 from urllib.request import Request, urlopen
 import json
 import re
+import os
+import sys
 import time
+from zoneinfo import ZoneInfo
 
 from provincial_common import classify, fold
 
@@ -265,12 +268,37 @@ def build_history(days: int = 30, until: date | None = None, fetcher=fetch_daily
     }
 
 
+# Primera ronda del día: el sumario de hoy aparece hacia las 7:30 (hora de Madrid).
+# Antes de esta hora, un 404 del día de hoy no es una avería: se conserva el feed.
+TODAY_PENDING_UNTIL_HOUR = 12
+
+
+def today_pending(now: datetime, fetcher=fetch_daily) -> bool:
+    """True si el BOE de hoy aún no está publicado y es pronto para considerarlo un fallo."""
+    local = now.astimezone(ZoneInfo("Europe/Madrid"))
+    day = local.date()
+    if day.weekday() == 6 or local.hour >= TODAY_PENDING_UNTIL_HOUR:
+        return False
+    try:
+        fetcher(day)
+    except BoeCoverageError as error:
+        return "404" in str(error)
+    return False
+
+
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument("--output",type=Path,required=True)
     parser.add_argument("--days",type=int,default=30)
     parser.add_argument("--until",type=date.fromisoformat,default=None)
     args=parser.parse_args()
+    if args.until is None and today_pending(datetime.now(timezone.utc)):
+        print(f"BOE_PENDIENTE: el sumario de {date.today()} aun no esta publicado; "
+              "se conserva el feed anterior y entra en la siguiente ronda",flush=True)
+        if os.environ.get("GITHUB_OUTPUT"):
+            with open(os.environ["GITHUB_OUTPUT"],"a",encoding="utf-8") as out:
+                out.write("pendiente=1\n")
+        sys.exit(0)
     result=build_history(args.days,args.until)
     args.output.parent.mkdir(parents=True,exist_ok=True)
     args.output.write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
