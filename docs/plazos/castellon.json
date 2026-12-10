@@ -1,13 +1,7 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-10T00:14:41+00:00",
+ "updatedUTC": "2026-12-10T03:11:37+00:00",
  "items": {
-  "https://bop.dipcas.es/PortalBOP/api/descargarAnuncio/es/WFfSAA3Aez": {
-   "days": 20,
-   "kind": "hábiles",
-   "text": "Asimismo, el anuncio de la convocatoria fue publicado en el Boletín Oficial del Estado número 247, de 05/10/2026, abriéndose un plazo de 20 días hábiles para la presentación de instancias.",
-   "page": 1
-  },
   "https://bop.dipcas.es/PortalBOP/api/descargarAnuncio/es/G4tvW6e94w": {
    "days": 20,
    "kind": "hábiles",
@@ -117,6 +111,7 @@
  "none": [
   "https://bop.dipcas.es/PortalBOP/api/descargarAnuncio/es/B4BON3zLBB",
   "https://bop.dipcas.es/PortalBOP/api/descargarAnuncio/es/BQ2BpFlM7f",
+  "https://bop.dipcas.es/PortalBOP/api/descargarAnuncio/es/C46jC6lqgc",
   "https://bop.dipcas.es/PortalBOP/api/descargarAnuncio/es/IFg9uCzeov",
   "https://bop.dipcas.es/PortalBOP/api/descargarAnuncio/es/IWugHYK8TW",
   "https://bop.dipcas.es/PortalBOP/api/descargarAnuncio/es/J1J9c0By6R",
@@ -124,12 +119,14 @@
   "https://bop.dipcas.es/PortalBOP/api/descargarAnuncio/es/NtuuojnktQ",
   "https://bop.dipcas.es/PortalBOP/api/descargarAnuncio/es/NxVOnsj7NY",
   "https://bop.dipcas.es/PortalBOP/api/descargarAnuncio/es/QGTMiLYdeo",
+  "https://bop.dipcas.es/PortalBOP/api/descargarAnuncio/es/Td8yGt5GZp",
   "https://bop.dipcas.es/PortalBOP/api/descargarAnuncio/es/TwlpBYslcK",
   "https://bop.dipcas.es/PortalBOP/api/descargarAnuncio/es/UhjHwe9vfe",
   "https://bop.dipcas.es/PortalBOP/api/descargarAnuncio/es/etJVC4jnFO"
  ],
  "tries": {},
  "sedes": {
+  "https://bop.dipcas.es/PortalBOP/api/descargarAnuncio/es/C46jC6lqgc": "https://www.nules.org/",
   "https://bop.dipcas.es/PortalBOP/api/descargarAnuncio/es/FeQrHB7DKq": "https://sede.peniscola.org/",
   "https://bop.dipcas.es/PortalBOP/api/descargarAnuncio/es/IWugHYK8TW": "https://seuelectronica.vila-real.es/",
   "https://bop.dipcas.es/PortalBOP/api/descargarAnuncio/es/J1J9c0By6R": "https://altopalancia.sedelectronica.es/",
@@ -139,6 +136,9 @@
   "https://bop.dipcas.es/PortalBOP/api/descargarAnuncio/es/RQe9QuVkKw": "https://chpcs.sedelectronica.es/"
  },
  "sedeRaw": {
+  "https://bop.dipcas.es/PortalBOP/api/descargarAnuncio/es/C46jC6lqgc": [
+   "https://www.nules.org/"
+  ],
   "https://bop.dipcas.es/PortalBOP/api/descargarAnuncio/es/FeQrHB7DKq": [
    "https://sede.peniscola.org/"
   ],
@@ -178,11 +178,11 @@
   "https://bop.dipcas.es/PortalBOP/api/descargarAnuncio/es/PQqUQbMFhw",
   "https://bop.dipcas.es/PortalBOP/api/descargarAnuncio/es/RK1L6w4BMF",
   "https://bop.dipcas.es/PortalBOP/api/descargarAnuncio/es/TZJ4fImlPQ",
+  "https://bop.dipcas.es/PortalBOP/api/descargarAnuncio/es/Td8yGt5GZp",
   "https://bop.dipcas.es/PortalBOP/api/descargarAnuncio/es/TwlpBYslcK",
   "https://bop.dipcas.es/PortalBOP/api/descargarAnuncio/es/U7rl1JaQAy",
   "https://bop.dipcas.es/PortalBOP/api/descargarAnuncio/es/UhjHwe9vfe",
   "https://bop.dipcas.es/PortalBOP/api/descargarAnuncio/es/W9tsU5v86w",
-  "https://bop.dipcas.es/PortalBOP/api/descargarAnuncio/es/WFfSAA3Aez",
   "https://bop.dipcas.es/PortalBOP/api/descargarAnuncio/es/etJVC4jnFO",
   "https://bop.dipcas.es/PortalBOP/api/descargarAnuncio/es/fjSJZbI22D"
  ]

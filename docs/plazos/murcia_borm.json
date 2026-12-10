@@ -1,20 +1,7 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-10T00:14:41+00:00",
+ "updatedUTC": "2026-12-10T03:11:37+00:00",
  "items": {
-  "https://www.borm.es/services/anuncio/846177/pdf": {
-   "days": 15,
-   "kind": "hábiles",
-   "text": "El plazo de presentación de solicitudes será de quince días hábiles, contados a partir del siguiente a la publicación de la presente convocatoria en el Boletín Oficial de la Comunidad Autónoma de la Región de Murcia.",
-   "page": 2
-  },
-  "https://www.borm.es/services/anuncio/846175/pdf": {
-   "days": 20,
-   "kind": "hábiles",
-   "text": "3.2.- El plazo de presentación de solicitudes será de 20 días hábiles a partir del día siguiente al de la publicación de la presente Orden en el Boletín Oficial de la Región de Murcia.",
-   "page": 4,
-   "hasta": "2026-12-09"
-  },
   "https://www.borm.es/services/anuncio/846305/pdf": {
    "days": 20,
    "kind": "hábiles",
@@ -87,10 +74,16 @@
    "text": "El plazo de presentación de solicitudes será de diez días hábiles, contados desde el día siguiente al de la publicación del presente anuncio en el Boletín Oficial de la Región de Murcia.",
    "page": 1,
    "hasta": "2026-12-21"
+  },
+  "https://www.borm.es/services/anuncio/846779/pdf": {
+   "days": 15,
+   "kind": "hábiles",
+   "text": "3.1.- El plazo para la presentación de solicitudes será de quince días hábiles y computará desde el día siguiente al de la publicación de la presente convocatoria en el Boletín Oficial de la Región de Murcia.",
+   "page": 2,
+   "hasta": "2027-01-04"
   }
  },
  "none": [
-  "https://www.borm.es/services/anuncio/846174/pdf",
   "https://www.borm.es/services/anuncio/846220/pdf",
   "https://www.borm.es/services/anuncio/846221/pdf",
   "https://www.borm.es/services/anuncio/846222/pdf",
@@ -147,7 +140,8 @@
   "https://www.borm.es/services/anuncio/846668/pdf": "https://sedeelectronica.molinadesegura.es/",
   "https://www.borm.es/services/anuncio/846695/pdf": "https://sede.torrepacheco.es/",
   "https://www.borm.es/services/anuncio/846722/pdf": "https://www.lorca.es/",
-  "https://www.borm.es/services/anuncio/846768/pdf": "https://sedeelectronica.molinadesegura.es/"
+  "https://www.borm.es/services/anuncio/846768/pdf": "https://sedeelectronica.molinadesegura.es/",
+  "https://www.borm.es/services/anuncio/846779/pdf": "https://sede.um.es/"
  },
  "sedeRaw": {
   "https://www.borm.es/services/anuncio/846423/pdf": [
@@ -177,12 +171,12 @@
   ],
   "https://www.borm.es/services/anuncio/846768/pdf": [
    "https://sedeelectronica.molinadesegura.es/"
+  ],
+  "https://www.borm.es/services/anuncio/846779/pdf": [
+   "https://sede.um.es/"
   ]
  },
  "sinSede": [
-  "https://www.borm.es/services/anuncio/846174/pdf",
-  "https://www.borm.es/services/anuncio/846175/pdf",
-  "https://www.borm.es/services/anuncio/846177/pdf",
   "https://www.borm.es/services/anuncio/846220/pdf",
   "https://www.borm.es/services/anuncio/846221/pdf",
   "https://www.borm.es/services/anuncio/846222/pdf",

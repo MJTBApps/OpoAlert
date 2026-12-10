@@ -1,20 +1,7 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-10T00:14:41+00:00",
+ "updatedUTC": "2026-12-10T03:11:37+00:00",
  "items": {
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13555&lang=es": {
-   "days": 10,
-   "kind": "hábiles",
-   "text": "VER ANEXO El plazo de presentación de solicitudes es de 10 días hábiles contados desde el día siguiente en la publicación del extracto de la presente convocatoria en el Boletín Oficial del Estado.",
-   "page": 1
-  },
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13554&lang=es": {
-   "days": 20,
-   "kind": "hábiles",
-   "text": "El termini per a la presentació de sol·licituds de participació en el procés de selecció i constitució d'esta borsa és de 20 dies hàbils comptadors a partir de l'endemà de la publicació de la convocatòria en Butlletí Oficial de la Província de València.",
-   "page": 1,
-   "hasta": "2026-12-09"
-  },
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13810&lang=es": {
    "days": 10,
    "kind": "hábiles",
@@ -310,7 +297,6 @@
   }
  },
  "none": [
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13589&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13819&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13918&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13919&lang=es",
@@ -345,8 +331,6 @@
  ],
  "tries": {},
  "sedes": {
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13554&lang=es": "https://manra.sede.dival.es/",
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13555&lang=es": "https://lolleria.convoca.online/",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13742&lang=es": "https://manises.sedipualba.es/",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13774&lang=es": "https://guadassequies.sedelectronica.es/",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13810&lang=es": "https://www.dival.es/",
@@ -392,13 +376,6 @@
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14767&lang=es": "https://sede.paterna.es/"
  },
  "sedeRaw": {
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13554&lang=es": [
-   "https://manra.sede.dival.es/"
-  ],
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13555&lang=es": [
-   "https://lolleria.convoca.online/",
-   "https://lolleria.sede.dival.es/"
-  ],
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13669&lang=es": [
    "https://bop.dival.es/"
   ],
@@ -541,7 +518,6 @@
   ]
  },
  "sinSede": [
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13589&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13728&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13819&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13922&lang=es",
