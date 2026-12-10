@@ -2,25 +2,24 @@
   "schemaVersion": 1,
   "source": "https://bop.dipcas.es/PortalBOP/",
   "province": "Castellón",
-  "lastCheckedUTC": "2026-12-09T23:43:41.593425+00:00",
+  "lastCheckedUTC": "2026-12-10T01:43:30.768923+00:00",
   "coverage": {
     "complete": true,
-    "bulletin": "148",
+    "bulletin": "149",
     "pagesVisited": 13,
-    "announcementsRead": 523,
-    "opportunities": 30,
+    "announcementsRead": 491,
+    "opportunities": 31,
     "status": "complete"
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-10",
-    "rangeEnd": "2026-12-09",
+    "rangeStart": "2026-11-11",
+    "rangeEnd": "2026-12-10",
     "issuesRead": 13,
     "pagesVisited": 13,
-    "announcementsRead": 523,
-    "opportunities": 30,
+    "announcementsRead": 491,
+    "opportunities": 31,
     "bulletins": [
-      "136",
       "137",
       "138",
       "139",
@@ -32,10 +31,10 @@
       "145",
       "146",
       "147",
-      "148"
+      "148",
+      "149"
     ],
     "publicationDates": [
-      "2026-11-10",
       "2026-11-12",
       "2026-11-14",
       "2026-11-17",
@@ -47,7 +46,8 @@
       "2026-12-01",
       "2026-12-03",
       "2026-12-05",
-      "2026-12-08"
+      "2026-12-08",
+      "2026-12-10"
     ],
     "nonPublicationDates": [
       "2026-11-11",
@@ -70,6 +70,26 @@
     ]
   },
   "notices": [
+    {
+      "id": "CS-401122370362517813",
+      "province": "Castellón",
+      "title": "Convocatoria constitución bolsa de trabajo temporal de músico/a Tuba",
+      "entity": "AJUNTAMENT DE CASTELLÓ DE LA PLANA",
+      "date": "10/12/2026",
+      "bulletin": "149",
+      "type": "Bolsa de trabajo",
+      "url": "https://bop.dipcas.es/PortalBOP/api/descargarAnuncio/es/Td8yGt5GZp"
+    },
+    {
+      "id": "CS-163342095769396682",
+      "province": "Castellón",
+      "title": "Convocatoria provisión temporal puesto Interventor/a",
+      "entity": "AJUNTAMENT DE NULES",
+      "date": "10/12/2026",
+      "bulletin": "149",
+      "type": "Plaza / oposición",
+      "url": "https://bop.dipcas.es/PortalBOP/api/descargarAnuncio/es/C46jC6lqgc"
+    },
     {
       "id": "CS-56912553578443495",
       "province": "Castellón",
@@ -359,16 +379,6 @@
       "bulletin": "138",
       "type": "Plaza / oposición",
       "url": "https://bop.dipcas.es/PortalBOP/api/descargarAnuncio/es/G4tvW6e94w"
-    },
-    {
-      "id": "CS-436607856979505629",
-      "province": "Castellón",
-      "title": "LISTADO DEFINITIVO ASPIRANTES OPOSICIÓN POLICIA LOCAL",
-      "entity": "AJUNTAMENT DE LA VILAVELLA",
-      "date": "10/11/2026",
-      "bulletin": "136",
-      "type": "Plaza / oposición",
-      "url": "https://bop.dipcas.es/PortalBOP/api/descargarAnuncio/es/WFfSAA3Aez"
     }
   ]
 }
