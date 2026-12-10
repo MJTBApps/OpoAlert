@@ -2,22 +2,20 @@
   "schemaVersion": 1,
   "province": "Salamanca",
   "source": "https://www.lasalina.es/documentacion/bop/",
-  "lastCheckedUTC": "2026-12-08T22:37:19.012926+00:00",
+  "lastCheckedUTC": "2026-12-10T07:56:29.309842+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "235",
+    "bulletin": "237",
     "pagesVisited": 20,
-    "announcementsRead": 325,
-    "opportunities": 11
+    "announcementsRead": 315,
+    "opportunities": 13
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-09",
-    "rangeEnd": "2026-12-08",
+    "rangeStart": "2026-11-11",
+    "rangeEnd": "2026-12-10",
     "bulletins": [
-      "216",
-      "217",
       "218",
       "219",
       "220",
@@ -35,11 +33,11 @@
       "232",
       "233",
       "234",
-      "235"
+      "235",
+      "236",
+      "237"
     ],
     "publicationDates": [
-      "2026-11-09",
-      "2026-11-10",
       "2026-11-11",
       "2026-11-12",
       "2026-11-13",
@@ -57,7 +55,9 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-09",
+      "2026-12-10"
     ],
     "nonPublicationDates": [
       "2026-11-14",
@@ -72,11 +72,9 @@
       "2026-12-08"
     ],
     "issuesRead": 20,
-    "announcementsRead": 325,
-    "opportunities": 11,
+    "announcementsRead": 315,
+    "opportunities": 13,
     "summaryPDFs": [
-      "https://www.lasalina.es/documentacion/bop/2026/20261109/BOP-SA-20261109-000.pdf",
-      "https://www.lasalina.es/documentacion/bop/2026/20261110/BOP-SA-20261110-000.pdf",
       "https://www.lasalina.es/documentacion/bop/2026/20261111/BOP-SA-20261111-000.pdf",
       "https://www.lasalina.es/documentacion/bop/2026/20261112/BOP-SA-20261112-000.pdf",
       "https://www.lasalina.es/documentacion/bop/2026/20261113/BOP-SA-20261113-000.pdf",
@@ -94,11 +92,11 @@
       "https://www.lasalina.es/documentacion/bop/2026/20261201/BOP-SA-20261201-000.pdf",
       "https://www.lasalina.es/documentacion/bop/2026/20261202/BOP-SA-20261202-000.pdf",
       "https://www.lasalina.es/documentacion/bop/2026/20261203/BOP-SA-20261203-000.pdf",
-      "https://www.lasalina.es/documentacion/bop/2026/20261204/BOP-SA-20261204-000.pdf"
+      "https://www.lasalina.es/documentacion/bop/2026/20261204/BOP-SA-20261204-000.pdf",
+      "https://www.lasalina.es/documentacion/bop/2026/20261209/BOP-SA-20261209-000.pdf",
+      "https://www.lasalina.es/documentacion/bop/2026/20261210/BOP-SA-20261210-000.pdf"
     ],
     "CVECounts": [
-      13,
-      28,
       27,
       12,
       12,
@@ -116,11 +114,33 @@
       12,
       9,
       10,
-      11
+      11,
+      18,
+      13
     ],
-    "originalPDFsChecked": 325
+    "originalPDFsChecked": 315
   },
   "notices": [
+    {
+      "id": "SA-20261210-006",
+      "province": "Salamanca",
+      "title": "Anuncio de convocatoria, bases y programa para la selección, mediante el sistema de concurso-oposición, por turno libre, de una plaza de Conserje de edifi cios reservada para personas con discapacidad, como personal laboral fi jo del Ayuntamiento de Guijuelo (Salamanca)",
+      "entity": "Ayuntamiento de Guijuelo",
+      "date": "10/12/2026",
+      "bulletin": "237",
+      "type": "Plaza / oposición",
+      "url": "https://www.lasalina.es/documentacion/bop/2026/20261210/BOP-SA-20261210-006.pdf"
+    },
+    {
+      "id": "SA-20261209-005",
+      "province": "Salamanca",
+      "title": "Carbajosa de la Sagrada Anuncio. Bases y la convocatoria para cubrir tres plazas de administrativo",
+      "entity": "Ayuntamientos de Salamanca",
+      "date": "09/12/2026",
+      "bulletin": "236",
+      "type": "Plaza / oposición",
+      "url": "https://www.lasalina.es/documentacion/bop/2026/20261209/BOP-SA-20261209-005.pdf"
+    },
     {
       "id": "SA-20261201-004",
       "province": "Salamanca",
