@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "La Rioja (BOR)",
   "source": "https://ias1.larioja.org/boletin/ExportarBoletinServlet",
-  "lastCheckedUTC": "2026-12-09T19:44:23.808324+00:00",
+  "lastCheckedUTC": "2026-12-10T00:00:35.675664+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "236",
+    "bulletin": "237",
     "pagesVisited": 20,
-    "announcementsRead": 594,
-    "opportunities": 39
+    "announcementsRead": 580,
+    "opportunities": 37
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-10",
-    "rangeEnd": "2026-12-09",
+    "rangeStart": "2026-11-11",
+    "rangeEnd": "2026-12-10",
     "bulletins": [
-      "217",
       "218",
       "219",
       "220",
@@ -35,10 +34,10 @@
       "233",
       "234",
       "235",
-      "236"
+      "236",
+      "237"
     ],
     "publicationDates": [
-      "2026-11-10",
       "2026-11-11",
       "2026-11-12",
       "2026-11-13",
@@ -57,7 +56,8 @@
       "2026-12-02",
       "2026-12-03",
       "2026-12-04",
-      "2026-12-09"
+      "2026-12-09",
+      "2026-12-10"
     ],
     "nonPublicationDates": [
       "2026-11-14",
@@ -72,10 +72,22 @@
       "2026-12-08"
     ],
     "issuesRead": 20,
-    "announcementsRead": 594,
-    "opportunities": 39
+    "announcementsRead": 580,
+    "opportunities": 37
   },
   "notices": [
+    {
+      "id": "RI-2026-2f78628ea22d5d3414",
+      "province": "La Rioja (BOR)",
+      "title": "ADMINISTRATIVO/A: desistimiento del proceso selectivo convocado para cubrir el puesto de la agrupación de municipios de Bañares y Cirueña",
+      "entity": "AYUNTAMIENTO DE BAÑARES",
+      "date": "10/12/2026",
+      "bulletin": "237",
+      "type": "Plaza / oposición",
+      "url": "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=43806775-1-PDF-581405",
+      "officialHtml": "https://ias1.larioja.org/boletin/ExportarBoletinServlet?tipo=2&fecha=2026%2F12%2F10&referencia=43763309-4-HTML-581405-X",
+      "originalFormat": "pdf"
+    },
     {
       "id": "RI-2026-26eddf351e344615d3",
       "province": "La Rioja (BOR)",
@@ -506,42 +518,6 @@
       "type": "Plaza / oposición",
       "url": "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=43245522-1-PDF-580831",
       "officialHtml": "https://ias1.larioja.org/boletin/ExportarBoletinServlet?tipo=2&fecha=2026%2F11%2F12&referencia=43227198-3-HTML-580831-X",
-      "originalFormat": "pdf"
-    },
-    {
-      "id": "RI-2026-62386b43fcdb5a6ab4",
-      "province": "La Rioja (BOR)",
-      "title": "OPERARIO/A: modificación de las bases y convocatoria para la provisión en propiedad de 23 plazas. OEP 2022, 2023, 2024 y 2025",
-      "entity": "AYUNTAMIENTO DE LOGROÑO",
-      "date": "10/11/2026",
-      "bulletin": "217",
-      "type": "Plaza / oposición",
-      "url": "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=43217174-1-PDF-580723",
-      "officialHtml": "https://ias1.larioja.org/boletin/ExportarBoletinServlet?tipo=2&fecha=2026%2F11%2F10&referencia=43168251-3-HTML-580723-X",
-      "originalFormat": "pdf"
-    },
-    {
-      "id": "RI-2026-2353dfa0c5989c3164",
-      "province": "La Rioja (BOR)",
-      "title": "TÉCNICO: convocatoria para la contratación como personal indefinido con cargo a financiación externa de carácter finalista del Proyecto 08-01-ID26, titulado: Percepción de la igualdad de género en el alumnado universitario: implicaciones para el diseño de políticas educativas y estrategias coeducativas",
-      "entity": "UNIVERSIDAD DE LA RIOJA",
-      "date": "10/11/2026",
-      "bulletin": "217",
-      "type": "Plaza / oposición",
-      "url": "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=43217157-1-PDF-580750",
-      "officialHtml": "https://ias1.larioja.org/boletin/ExportarBoletinServlet?tipo=2&fecha=2026%2F11%2F10&referencia=43168870-5-HTML-580750-X",
-      "originalFormat": "pdf"
-    },
-    {
-      "id": "RI-2026-1a82fc77409fe4e9f8",
-      "province": "La Rioja (BOR)",
-      "title": "OFICIAL/A (plantas depuradoras): aprobación de las bases de la convocatoria para la provisión mediante personal funcionario de una plaza. Turno Libre. OEP 2024",
-      "entity": "AYUNTAMIENTO DE LOGROÑO",
-      "date": "10/11/2026",
-      "bulletin": "217",
-      "type": "Plaza / oposición",
-      "url": "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=43217181-1-PDF-580753",
-      "officialHtml": "https://ias1.larioja.org/boletin/ExportarBoletinServlet?tipo=2&fecha=2026%2F11%2F10&referencia=43169082-4-HTML-580753-X",
       "originalFormat": "pdf"
     }
   ]

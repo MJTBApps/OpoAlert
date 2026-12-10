@@ -2,24 +2,21 @@
   "schemaVersion": 1,
   "province": "Cantabria (BOC)",
   "source": "https://boc.cantabria.es/boces/",
-  "lastCheckedUTC": "2026-12-09T19:35:51.275016+00:00",
+  "lastCheckedUTC": "2026-12-09T23:49:43.541480+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "235",
-    "pagesVisited": 26,
-    "announcementsRead": 854,
-    "opportunities": 38,
+    "bulletin": "236",
+    "pagesVisited": 24,
+    "announcementsRead": 837,
+    "opportunities": 43,
     "announcementsReadMeaning": "anuncios (CVE) del sumario de cada BOC, ordinarios y extraordinarios, contrastados con el XML oficial del boletín"
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-10",
-    "rangeEnd": "2026-12-09",
+    "rangeStart": "2026-11-11",
+    "rangeEnd": "2026-12-10",
     "bulletins": [
-      "216",
-      "Ext. 30",
-      "Ext. 31",
       "217",
       "Ext. 32",
       "218",
@@ -42,12 +39,10 @@
       "233",
       "234",
       "Ext. 35",
-      "235"
+      "235",
+      "236"
     ],
     "publicationDates": [
-      "2026-11-10",
-      "2026-11-10",
-      "2026-11-10",
       "2026-11-11",
       "2026-11-11",
       "2026-11-12",
@@ -70,7 +65,8 @@
       "2026-12-03",
       "2026-12-04",
       "2026-12-04",
-      "2026-12-09"
+      "2026-12-09",
+      "2026-12-10"
     ],
     "nonPublicationDates": [
       "2026-11-14",
@@ -84,11 +80,10 @@
       "2026-12-07",
       "2026-12-08"
     ],
-    "issuesRead": 26,
-    "announcementsRead": 854,
-    "opportunities": 38,
+    "issuesRead": 24,
+    "announcementsRead": 837,
+    "opportunities": 43,
     "regularBulletins": [
-      "216",
       "217",
       "218",
       "219",
@@ -107,20 +102,16 @@
       "232",
       "233",
       "234",
-      "235"
+      "235",
+      "236"
     ],
     "extraordinaryBulletins": [
-      "Ext. 30",
-      "Ext. 31",
       "Ext. 32",
       "Ext. 33",
       "Ext. 34",
       "Ext. 35"
     ],
     "officialIssueIds": [
-      47486,
-      47546,
-      47565,
       47505,
       47570,
       47525,
@@ -143,10 +134,61 @@
       47825,
       47865,
       47945,
-      47885
+      47885,
+      47905
     ]
   },
   "notices": [
+    {
+      "id": "CN-2026-9646",
+      "province": "Cantabria (BOC)",
+      "title": "Resolución de 18 de noviembre de 2026, conjunta de la Universidad de Cantabria y la Consejería de Salud del Gobierno de Cantabria, por la que se convoca concurso de acceso a plazas de cuerpos de funcionarios docentes universitarios vinculadas a plazas de instituciones sanitarias (Concursos 1v/26 a 4v/26).",
+      "entity": "Universidad de Cantabria",
+      "date": "10/12/2026",
+      "bulletin": "236",
+      "type": "Plaza / oposición",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=444198"
+    },
+    {
+      "id": "CN-2026-9645",
+      "province": "Cantabria (BOC)",
+      "title": "Resolución Rectoral (R.R.1507/26), por la que se convoca concurso-oposición restringido para cubrir una plaza de PTGAS Laboral de la escala A, grupo profesional Titulado/a Universidario. Técnico/a de Cooperación al Desarrollo, vacante en la Oficina de Cooperación Internacional al Desarrollo, Vicerrectorado de Relaciones y Estrategia Internacional de la Universidad de Cantabria.",
+      "entity": "Universidad de Cantabria",
+      "date": "10/12/2026",
+      "bulletin": "236",
+      "type": "Plaza / oposición",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=444215"
+    },
+    {
+      "id": "CN-2026-9638",
+      "province": "Cantabria (BOC)",
+      "title": "Resolución Rectoral (R.R.1504/26), por la que se convoca concurso-oposición restringido para cubrir dos plazas de PTGAS Laboral de la escala B, grupo profesional Servicios Auxiliares, Auxiliar de Deportes, vacantes en el servicio de Actividades Físico-Deportivas de la Universidad de Cantabria.",
+      "entity": "Universidad de Cantabria",
+      "date": "10/12/2026",
+      "bulletin": "236",
+      "type": "Plaza / oposición",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=444211"
+    },
+    {
+      "id": "CN-2026-9631",
+      "province": "Cantabria (BOC)",
+      "title": "Bases reguladoras y convocatoria del proceso selectivo para la provisión de una plaza de Oficial de Mantenimiento y Cometidos Múltiples, de personal laboral fijo, correspondiente a la OPE de 2026. Expediente 4051/2026.",
+      "entity": "Ayuntamiento de Comillas",
+      "date": "10/12/2026",
+      "bulletin": "236",
+      "type": "Plaza / oposición",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=444189"
+    },
+    {
+      "id": "CN-2026-9628",
+      "province": "Cantabria (BOC)",
+      "title": "Bases reguladoras y convocatoria del proceso selectivo para la provisión de una plaza de Operario de Mantenimiento y Cometidos Múltiples, de personal laboral fijo, correspondiente a la OPE de 2026.Expediente 4063/2026.",
+      "entity": "Ayuntamiento de Comillas",
+      "date": "10/12/2026",
+      "bulletin": "236",
+      "type": "Plaza / oposición",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=444187"
+    },
     {
       "id": "CN-2026-9659",
       "province": "Cantabria (BOC)",

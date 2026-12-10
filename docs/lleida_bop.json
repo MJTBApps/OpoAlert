@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Lleida (BOP)",
   "source": "https://ebop.diputaciolleida.cat/bop/",
-  "lastCheckedUTC": "2026-12-09T19:40:29.775439+00:00",
+  "lastCheckedUTC": "2026-12-09T23:55:44.167899+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "235",
+    "bulletin": "236",
     "pagesVisited": 22,
-    "announcementsRead": 981,
+    "announcementsRead": 949,
     "opportunities": 60
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-10",
-    "rangeEnd": "2026-12-09",
+    "rangeStart": "2026-11-11",
+    "rangeEnd": "2026-12-10",
     "bulletins": [
-      "215",
       "216",
       "217",
       "218",
@@ -36,10 +35,10 @@
       "232",
       "233",
       "234",
-      "235"
+      "235",
+      "236"
     ],
     "publicationDates": [
-      "2026-11-10",
       "2026-11-11",
       "2026-11-12",
       "2026-11-13",
@@ -59,7 +58,8 @@
       "2026-12-03",
       "2026-12-04",
       "2026-12-07",
-      "2026-12-09"
+      "2026-12-09",
+      "2026-12-10"
     ],
     "nonPublicationDates": [
       "2026-11-14",
@@ -73,10 +73,30 @@
       "2026-12-08"
     ],
     "issuesRead": 21,
-    "announcementsRead": 981,
+    "announcementsRead": 949,
     "opportunities": 60
   },
   "notices": [
+    {
+      "id": "LE-2026236010473",
+      "province": "Lleida (BOP)",
+      "title": "Aprovació inicial del pressupost general, la plantilla de personal i les bases d'execució del pressupost de la Paeria de Cervera per a l'exercici 2027",
+      "entity": "PAERIA DE CERVERA",
+      "date": "10/12/2026",
+      "bulletin": "236",
+      "type": "Plaza / oposición",
+      "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/236/2026236010473.pdf"
+    },
+    {
+      "id": "LE-2026236010463",
+      "province": "Lleida (BOP)",
+      "title": "ANUNCI del Consell Comarcal de les Garrigues, sobre l’aprovació de les bases reguladores per a la selecció mitjançant concurs de mèrits d’un/a agent d’ocupació i desenvolupament local (AODL), com a personal funcionari interí per a l’execució del programa temporal “Garrigues arrela. serveis, ocupació i governança”, així com la seva convocatòria",
+      "entity": "CONSELL COMARCAL DE LES GARRIGUES",
+      "date": "10/12/2026",
+      "bulletin": "236",
+      "type": "Plaza / oposición",
+      "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/236/2026236010463.pdf"
+    },
     {
       "id": "LE-2026235010454",
       "province": "Lleida (BOP)",
@@ -656,26 +676,6 @@
       "bulletin": "216",
       "type": "Bolsa de trabajo",
       "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/216/202621609498.pdf"
-    },
-    {
-      "id": "LE-202621509458",
-      "province": "Lleida (BOP)",
-      "title": "Anunci de les bases i la convocatòria procés selectiu per cobrir, per concurs-oposició, una plaça de personal laboral fix de peó de brigada i creació de borsa de treball de l'Ajuntament de l'Albi",
-      "entity": "AJUNTAMENT DE L'ALBI",
-      "date": "10/11/2026",
-      "bulletin": "215",
-      "type": "Bolsa de trabajo",
-      "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/215/202621509458.pdf"
-    },
-    {
-      "id": "LE-202621509445",
-      "province": "Lleida (BOP)",
-      "title": "Bases i convocatòria places reservades a la promoció interna de personal laboral o funcionari",
-      "entity": "AJUNTAMENT DE BELLPUIG (BELLPUIG)",
-      "date": "10/11/2026",
-      "bulletin": "215",
-      "type": "Plaza / oposición",
-      "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/215/202621509445.pdf"
     }
   ]
 }
