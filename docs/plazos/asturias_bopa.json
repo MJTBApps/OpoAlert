@@ -1,14 +1,7 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-09T21:02:35+00:00",
+ "updatedUTC": "2026-12-10T00:14:41+00:00",
  "items": {
-  "https://www.asturias.es/bopa/2026/11/10/2026-09154.pdf": {
-   "days": 12,
-   "kind": "hábiles",
-   "text": "Se abre un plazo de 12 días hábiles para la presentación de solicitudes a contar desde el día siguiente a la publicación de las bases en el Boletín Oficial del Principado de Asturias.",
-   "page": 3,
-   "hasta": "2026-11-26"
-  },
   "https://www.asturias.es/bopa/2026/11/11/2026-09215.pdf": {
    "days": 20,
    "kind": "hábiles",
@@ -233,12 +226,22 @@
    "text": "El plazo de presentación de solicitudes será de veinte días hábiles, a contar desde el siguiente al de publicación de la presente resolución en el Boletín Oficial del Principado de Asturias.",
    "page": 3,
    "hasta": "2027-01-08"
+  },
+  "https://www.asturias.es/bopa/2026/12/10/2026-09974.pdf": {
+   "days": 10,
+   "kind": "hábiles",
+   "text": "El plazo de presentación de solicitudes será de diez días hábiles, comenzando su cómputo a partir del día siguiente al de la publicación de la presente convocatoria en el Boletín Oficial del Principado de Asturias.",
+   "page": 1,
+   "hasta": "2026-12-24"
+  },
+  "https://www.asturias.es/bopa/2026/12/10/2026-09916.pdf": {
+   "days": 20,
+   "kind": "hábiles",
+   "text": "…la convocatoria en el BOE que abrirá el plazo de 20 días hábiles para la presentación de instancias, debiendo los aspirantes acceder a las mismas y a la tramita­ ción telemática de la solicitud utilizando al efecto la plataforma de ofertas públicas del Ayuntamiento de Langreo obrante en la dirección:…",
+   "page": 2
   }
  },
  "none": [
-  "https://www.asturias.es/bopa/2026/11/10/2026-08963.pdf",
-  "https://www.asturias.es/bopa/2026/11/10/2026-08985.pdf",
-  "https://www.asturias.es/bopa/2026/11/10/2026-09097.pdf",
   "https://www.asturias.es/bopa/2026/11/11/2026-09197.pdf",
   "https://www.asturias.es/bopa/2026/11/11/2026-09199.pdf",
   "https://www.asturias.es/bopa/2026/11/11/2026-09214.pdf",
@@ -266,11 +269,11 @@
   "https://www.asturias.es/bopa/2026/12/04/2026-09850.pdf",
   "https://www.asturias.es/bopa/2026/12/04/2026-09857.pdf",
   "https://www.asturias.es/bopa/2026/12/04/2026-09865.pdf",
-  "https://www.asturias.es/bopa/2026/12/09/2026-09898.pdf"
+  "https://www.asturias.es/bopa/2026/12/09/2026-09898.pdf",
+  "https://www.asturias.es/bopa/2026/12/10/2026-09934.pdf"
  ],
  "tries": {},
  "sedes": {
-  "https://www.asturias.es/bopa/2026/11/10/2026-09154.pdf": "https://murosdenalon.sedelectronica.e-ayuntamiento.es/",
   "https://www.asturias.es/bopa/2026/11/11/2026-09084.pdf": "https://sedeelectronica.consorcioaa.com/",
   "https://www.asturias.es/bopa/2026/11/12/2026-09135.pdf": "https://miprincipado.asturias.es/",
   "https://www.asturias.es/bopa/2026/11/12/2026-09228.pdf": "https://www.castropol.es/",
@@ -288,12 +291,10 @@
   "https://www.asturias.es/bopa/2026/12/04/2026-09859.pdf": "https://colunga.sedelectronica.e-ayuntamiento.es/",
   "https://www.asturias.es/bopa/2026/12/04/2026-09865.pdf": "https://sotodelbarco.sede.e-ayuntamiento.es/",
   "https://www.asturias.es/bopa/2026/12/09/2026-09894.pdf": "https://coana.sedelectronica.e-ayuntamiento.es/",
-  "https://www.asturias.es/bopa/2026/12/09/2026-09898.pdf": "https://sedeelectronica.aviles.es/"
+  "https://www.asturias.es/bopa/2026/12/09/2026-09898.pdf": "https://sedeelectronica.aviles.es/",
+  "https://www.asturias.es/bopa/2026/12/10/2026-09916.pdf": "https://langreo.convoca.online/"
  },
  "sedeRaw": {
-  "https://www.asturias.es/bopa/2026/11/10/2026-09154.pdf": [
-   "https://murosdenalon.sedelectronica.e-ayuntamiento.es/"
-  ],
   "https://www.asturias.es/bopa/2026/11/11/2026-09084.pdf": [
    "https://sedeelectronica.consorcioaa.com/"
   ],
@@ -349,12 +350,12 @@
   ],
   "https://www.asturias.es/bopa/2026/12/09/2026-09898.pdf": [
    "https://sedeelectronica.aviles.es/"
+  ],
+  "https://www.asturias.es/bopa/2026/12/10/2026-09916.pdf": [
+   "https://langreo.convoca.online/"
   ]
  },
  "sinSede": [
-  "https://www.asturias.es/bopa/2026/11/10/2026-08963.pdf",
-  "https://www.asturias.es/bopa/2026/11/10/2026-08985.pdf",
-  "https://www.asturias.es/bopa/2026/11/10/2026-09097.pdf",
   "https://www.asturias.es/bopa/2026/11/11/2026-09197.pdf",
   "https://www.asturias.es/bopa/2026/11/11/2026-09199.pdf",
   "https://www.asturias.es/bopa/2026/11/11/2026-09214.pdf",
@@ -398,6 +399,8 @@
   "https://www.asturias.es/bopa/2026/12/03/2026-09866.pdf",
   "https://www.asturias.es/bopa/2026/12/04/2026-09846.pdf",
   "https://www.asturias.es/bopa/2026/12/04/2026-09857.pdf",
-  "https://www.asturias.es/bopa/2026/12/09/2026-09886.pdf"
+  "https://www.asturias.es/bopa/2026/12/09/2026-09886.pdf",
+  "https://www.asturias.es/bopa/2026/12/10/2026-09934.pdf",
+  "https://www.asturias.es/bopa/2026/12/10/2026-09974.pdf"
  ]
 }
