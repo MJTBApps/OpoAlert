@@ -2,22 +2,20 @@
   "schemaVersion": 1,
   "province": "Región de Murcia (BORM)",
   "source": "https://transparencia.carm.es/rest-services/services/restFile/BORMIndice.json",
-  "lastCheckedUTC": "2026-12-09T23:44:23.350672+00:00",
+  "lastCheckedUTC": "2026-12-10T01:43:10.693752+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "283",
-    "pagesVisited": 26,
-    "announcementsRead": 601,
-    "opportunities": 59
+    "bulletin": "284",
+    "pagesVisited": 25,
+    "announcementsRead": 614,
+    "opportunities": 57
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-10",
-    "rangeEnd": "2026-12-09",
+    "rangeStart": "2026-11-11",
+    "rangeEnd": "2026-12-10",
     "bulletins": [
-      "260",
-      "8E",
       "261",
       "262",
       "263",
@@ -41,11 +39,10 @@
       "280",
       "281",
       "282",
-      "283"
+      "283",
+      "284"
     ],
     "publicationDates": [
-      "2026-11-10",
-      "2026-11-10",
       "2026-11-11",
       "2026-11-12",
       "2026-11-13",
@@ -69,7 +66,8 @@
       "2026-12-03",
       "2026-12-04",
       "2026-12-05",
-      "2026-12-09"
+      "2026-12-09",
+      "2026-12-10"
     ],
     "nonPublicationDates": [
       "2026-11-15",
@@ -79,11 +77,21 @@
       "2026-12-07",
       "2026-12-08"
     ],
-    "issuesRead": 26,
-    "announcementsRead": 601,
-    "opportunities": 59
+    "issuesRead": 25,
+    "announcementsRead": 614,
+    "opportunities": 57
   },
   "notices": [
+    {
+      "id": "MU-2026-6095",
+      "province": "Región de Murcia (BORM)",
+      "title": "Resolución del Rector de la Universidad de Murcia (R-1635/2026) de 3 de diciembre de 2026, por la que se convoca concurso público para la provisión de plazas de profesorado Ayudante Doctor.",
+      "entity": "Consejería de Medio Ambiente, Industria, Universidades, Investigación y Mar Menor - Universidad de Murcia",
+      "date": "10/12/2026",
+      "bulletin": "284",
+      "type": "Plaza / oposición",
+      "url": "https://www.borm.es/services/anuncio/846779/pdf"
+    },
     {
       "id": "MU-2026-6084",
       "province": "Región de Murcia (BORM)",
@@ -643,36 +651,6 @@
       "bulletin": "261",
       "type": "Plaza / oposición",
       "url": "https://www.borm.es/services/anuncio/846220/pdf"
-    },
-    {
-      "id": "MU-2026-5495",
-      "province": "Región de Murcia (BORM)",
-      "title": "Resolución del Rector de la Universidad de Murcia (R-1460/2026) de 6 de noviembre, por la que se convoca concurso-oposición para la provisión de plazas de Profesorado Permanente Laboral.",
-      "entity": "Consejería de Medio Ambiente, Industria, Universidades, Investigación y Mar Menor - Universidad de Murcia",
-      "date": "10/11/2026",
-      "bulletin": "260",
-      "type": "Plaza / oposición",
-      "url": "https://www.borm.es/services/anuncio/846177/pdf"
-    },
-    {
-      "id": "MU-2026-5493",
-      "province": "Región de Murcia (BORM)",
-      "title": "Orden de 1 de noviembre de 2026 de la Consejería de Economía, Hacienda, Portavocía, Fondos Europeos y Transformación Digital, por la que se convocan pruebas selectivas para cubrir, mediante promoción interna, 90 plazas del Cuerpo de Auxiliares Administrativos de la Administración Pública Regional (código DGX00P24-3).",
-      "entity": "Consejería de Economía, Hacienda, Portavocía, Fondos Europeos y Transformación Digital",
-      "date": "10/11/2026",
-      "bulletin": "260",
-      "type": "Plaza / oposición",
-      "url": "https://www.borm.es/services/anuncio/846175/pdf"
-    },
-    {
-      "id": "MU-2026-5492",
-      "province": "Región de Murcia (BORM)",
-      "title": "Orden de 1 de noviembre de 2026 de la Consejería de Economía, Hacienda, Portavocía, Fondos Europeos y Transformación Digital, por la que se convocan pruebas selectivas para cubrir, mediante promoción interna 4 plazas del Cuerpo de Técnicos Auxiliares, opción Biblioteca de la Administración Pública Regional (código DFX38P24-3).",
-      "entity": "Consejería de Economía, Hacienda, Portavocía, Fondos Europeos y Transformación Digital",
-      "date": "10/11/2026",
-      "bulletin": "260",
-      "type": "Plaza / oposición",
-      "url": "https://www.borm.es/services/anuncio/846174/pdf"
     }
   ]
 }

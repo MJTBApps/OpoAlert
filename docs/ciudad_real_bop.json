@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Ciudad Real",
   "source": "https://bop.dipucr.es/",
-  "lastCheckedUTC": "2026-12-09T23:39:41.246143+00:00",
+  "lastCheckedUTC": "2026-12-10T01:38:02.925135+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "237",
+    "bulletin": "238",
     "pagesVisited": 21,
-    "announcementsRead": 330,
-    "opportunities": 36
+    "announcementsRead": 314,
+    "opportunities": 37
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-10",
-    "rangeEnd": "2026-12-09",
+    "rangeStart": "2026-11-11",
+    "rangeEnd": "2026-12-10",
     "bulletins": [
-      "217",
       "218",
       "219",
       "220",
@@ -36,10 +35,10 @@
       "234",
       "235",
       "236",
-      "237"
+      "237",
+      "238"
     ],
     "publicationDates": [
-      "2026-11-10",
       "2026-11-11",
       "2026-11-12",
       "2026-11-13",
@@ -59,7 +58,8 @@
       "2026-12-03",
       "2026-12-04",
       "2026-12-07",
-      "2026-12-09"
+      "2026-12-09",
+      "2026-12-10"
     ],
     "nonPublicationDates": [
       "2026-11-14",
@@ -73,10 +73,30 @@
       "2026-12-08"
     ],
     "issuesRead": 21,
-    "announcementsRead": 330,
-    "opportunities": 36
+    "announcementsRead": 314,
+    "opportunities": 37
   },
   "notices": [
+    {
+      "id": "CR-2026-3965",
+      "province": "Ciudad Real",
+      "title": "Modificación de bases de la convocatoria del proceso selectivo para la provisión de una plaza de Técnico/a de RRHH, publicadas en el BOP nº 215 de 6 de noviembre de 2026.",
+      "entity": "LA SOLANA",
+      "date": "10/12/2026",
+      "bulletin": "238",
+      "type": "Plaza / oposición",
+      "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7936622"
+    },
+    {
+      "id": "CR-2026-3963",
+      "province": "Ciudad Real",
+      "title": "Aprobación inicial del presupuesto municipal, bases de ejecución y plantilla de personal modificada para el ejercicio económico 2027.",
+      "entity": "CAÑADA DE CALATRAVA",
+      "date": "10/12/2026",
+      "bulletin": "238",
+      "type": "Plaza / oposición",
+      "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7936620"
+    },
     {
       "id": "CR-2026-3954",
       "province": "Ciudad Real",
@@ -426,16 +446,6 @@
       "bulletin": "218",
       "type": "Plaza / oposición",
       "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7878005"
-    },
-    {
-      "id": "CR-2026-3642",
-      "province": "Ciudad Real",
-      "title": "Bases para la cobertura en propiedad de una plaza de Ayudante de Instalaciones Deportivas, mediante concurso-oposición, en turno libre.",
-      "entity": "CIUDAD REAL - PATRONATO MUNICIPAL DE DEPORTES",
-      "date": "10/11/2026",
-      "bulletin": "217",
-      "type": "Plaza / oposición",
-      "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7874477"
     }
   ]
 }
