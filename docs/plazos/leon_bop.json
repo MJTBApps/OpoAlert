@@ -1,13 +1,7 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-10T03:11:37+00:00",
+ "updatedUTC": "2026-12-10T06:17:46+00:00",
  "items": {
-  "https://bop.dipuleon.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1794289557216-final-e63da54.pdf": {
-   "days": 15,
-   "kind": "hábiles",
-   "text": "La fecha de publicación del extracto en BOE abrirá el plazo, de 15 días hábiles, para la presentación de instancias.",
-   "page": 3
-  },
   "https://bop.dipuleon.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1794375969813-final-5da911bd.pdf": {
    "days": 15,
    "kind": "hábiles",
@@ -86,6 +80,12 @@
    "kind": "hábiles",
    "text": "El plazo de presentación de instancias será de veinte días hábiles contados a partir del siguiente al de la publicación del anuncio de la convocatoria en el \"Boletín Oficial del Estado\".",
    "page": 6
+  },
+  "https://bop.dipuleon.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1796881532822-final-7537ba7e.pdf": {
+   "days": 20,
+   "kind": "hábiles",
+   "text": "La fecha de publicación del anuncio en el BOE abrirá el plazo, de 20 días hábiles, para la presentación de instancias.",
+   "page": 2
   }
  },
  "none": [
@@ -113,7 +113,6 @@
  ],
  "tries": {},
  "sedes": {
-  "https://bop.dipuleon.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1794289557216-final-e63da54.pdf": "https://sede.dipuleon.es/",
   "https://bop.dipuleon.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1794375980526-final-22de1633.pdf": "https://www.villaquilambre.es/",
   "https://bop.dipuleon.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1794462342858-final-2965a29f.pdf": "https://sede.dipuleon.es/",
   "https://bop.dipuleon.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1794564099256-final-2254aacb.pdf": "https://valenciadedonjuan.sedelectronica.es/",
@@ -136,12 +135,10 @@
   "https://bop.dipuleon.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1796276734024-final-7e265ade.pdf": "https://sede.dipuleon.es/",
   "https://bop.dipuleon.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1796363131239-final-6ba788f2.pdf": "https://sede.dipuleon.es/",
   "https://bop.dipuleon.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1796363136989-final-297ad54f.pdf": "https://quintanaycongosto.sedelectronica.es/",
-  "https://bop.dipuleon.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1796363141587-final-3aa72e53.pdf": "https://ayuntamientovillagatonbranuelas.sedelectronica.es/"
+  "https://bop.dipuleon.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1796363141587-final-3aa72e53.pdf": "https://ayuntamientovillagatonbranuelas.sedelectronica.es/",
+  "https://bop.dipuleon.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1796881532822-final-7537ba7e.pdf": "https://sede.dipuleon.es/"
  },
  "sedeRaw": {
-  "https://bop.dipuleon.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1794289557216-final-e63da54.pdf": [
-   "https://sede.dipuleon.es/"
-  ],
   "https://bop.dipuleon.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1794375980526-final-22de1633.pdf": [
    "https://villaquilambre.sedelectronica.es/",
    "https://www.villaquilambre.es/"
@@ -232,6 +229,9 @@
   ],
   "https://bop.dipuleon.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1796363141587-final-3aa72e53.pdf": [
    "https://ayuntamientovillagatonbranuelas.sedelectronica.es/"
+  ],
+  "https://bop.dipuleon.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1796881532822-final-7537ba7e.pdf": [
+   "https://sede.dipuleon.es/"
   ]
  },
  "sinSede": [

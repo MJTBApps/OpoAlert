@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-10T03:11:37+00:00",
+ "updatedUTC": "2026-12-10T06:17:46+00:00",
  "items": {
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13810&lang=es": {
    "days": 10,
@@ -294,6 +294,13 @@
    "kind": "hábiles",
    "text": "…número 14784, se ha dispuesto aperturar nuevo plazo de presentación de solicitudes de 10 días hábiles para el personal aspirante que desee participar en el proceso selectivo de la convocatoria 53/23 para la selección de tres plazas de Oficial/a de Taller Ocupacional por el sistema de promoción interna (Oferta de…",
    "page": 1
+  },
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15003&lang=es": {
+   "days": 10,
+   "kind": "hábiles",
+   "text": "El termini de presentació serà de 10 dies hàbils, comptats des de l'endemà de la publicació del present anunci en el Butlletí Oficial de la Província de València.",
+   "page": 1,
+   "hasta": "2026-12-24"
   }
  },
  "none": [
@@ -327,7 +334,8 @@
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14906&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14907&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15073&lang=es",
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15092&lang=es"
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15092&lang=es",
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15190&lang=es"
  ],
  "tries": {},
  "sedes": {
@@ -373,7 +381,8 @@
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14602&lang=es": "https://www.bunyol.es/",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14670&lang=es": "https://www.benetusser.es/",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14732&lang=es": "https://requena.sedipualba.es/",
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14767&lang=es": "https://sede.paterna.es/"
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14767&lang=es": "https://sede.paterna.es/",
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15003&lang=es": "https://mancomunitatriberabaixa.sedelectronica.es/"
  },
  "sedeRaw": {
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13669&lang=es": [
@@ -513,6 +522,9 @@
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14767&lang=es": [
    "https://sede.paterna.es/"
   ],
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15003&lang=es": [
+   "https://mancomunitatriberabaixa.sedelectronica.es/"
+  ],
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15092&lang=es": [
    "https://bop.dival.es/"
   ]
@@ -548,6 +560,7 @@
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14906&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14907&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15073&lang=es",
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15190&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15225&lang=es"
  ]
 }
