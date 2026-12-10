@@ -2,22 +2,21 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Barcelona",
-  "lastCheckedUTC": "2026-12-09T19:27:38.124558+00:00",
+  "lastCheckedUTC": "2026-12-10T01:51:06.825779+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 318,
-    "opportunities": 318,
+    "announcementsRead": 307,
+    "opportunities": 307,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-11-10",
-    "rangeEnd": "2026-12-09",
+    "rangeStart": "2026-11-11",
+    "rangeEnd": "2026-12-10",
     "publicationDates": [
-      "2026-11-10",
       "2026-11-11",
       "2026-11-12",
       "2026-11-13",
@@ -48,12 +47,13 @@
       "2026-11-28",
       "2026-11-29",
       "2026-12-05",
-      "2026-12-06"
+      "2026-12-06",
+      "2026-12-10"
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 318,
-    "opportunities": 318
+    "announcementsRead": 307,
+    "opportunities": 307
   },
   "notices": [
     {
@@ -3125,116 +3125,6 @@
       "province": "Barcelona",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/22293829"
-    },
-    {
-      "id": "CIDO5-22460753",
-      "title": "1 plaça de Treballador social",
-      "entity": "Ajuntament de Begues",
-      "date": "10/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22460753"
-    },
-    {
-      "id": "CIDO5-22460750",
-      "title": "1 plaça de Tècnic auxiliar de serveis i manteniment",
-      "entity": "Ajuntament de Begues",
-      "date": "10/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22460750"
-    },
-    {
-      "id": "CIDO5-22460741",
-      "title": "1 plaça d'Administratiu",
-      "entity": "Ajuntament de Begues",
-      "date": "10/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22460741"
-    },
-    {
-      "id": "CIDO5-22208830",
-      "title": "2 places de Tècnic mitjà de comunicació",
-      "entity": "Ajuntament del Prat de Llobregat",
-      "date": "10/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22208830"
-    },
-    {
-      "id": "CIDO5-21996476",
-      "title": "1 plaça de Tècnic mitjà de turisme",
-      "entity": "Ajuntament del Prat de Llobregat",
-      "date": "10/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/21996476"
-    },
-    {
-      "id": "CIDO5-21939282",
-      "title": "1 plaça de Tècnic mitjà de cultura",
-      "entity": "Ajuntament del Prat de Llobregat",
-      "date": "10/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/21939282"
-    },
-    {
-      "id": "CIDO5-20864546",
-      "title": "1 plaça d'Educador social",
-      "entity": "Ajuntament del Prat de Llobregat",
-      "date": "10/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/20864546"
-    },
-    {
-      "id": "CIDO5-16773104",
-      "title": "7 places d'Educador social",
-      "entity": "Ajuntament del Prat de Llobregat",
-      "date": "10/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/16773104"
-    },
-    {
-      "id": "CIDO5-16773097",
-      "title": "2 places d'Educador escola bressol",
-      "entity": "Ajuntament del Prat de Llobregat",
-      "date": "10/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/16773097"
-    },
-    {
-      "id": "CIDO5-16723226",
-      "title": "1 plaça de Tècnic especialista dinamització",
-      "entity": "Ajuntament de Viladecans",
-      "date": "10/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/16723226"
-    },
-    {
-      "id": "CIDO5-16723214",
-      "title": "2 places d'Inspector municipal",
-      "entity": "Ajuntament de Viladecans",
-      "date": "10/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/16723214"
     }
   ]
 }

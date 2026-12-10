@@ -2,22 +2,21 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Lleida",
-  "lastCheckedUTC": "2026-12-09T19:27:38.124558+00:00",
+  "lastCheckedUTC": "2026-12-10T01:51:06.825779+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 47,
-    "opportunities": 47,
+    "announcementsRead": 45,
+    "opportunities": 45,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-11-10",
-    "rangeEnd": "2026-12-09",
+    "rangeStart": "2026-11-11",
+    "rangeEnd": "2026-12-10",
     "publicationDates": [
-      "2026-11-10",
       "2026-11-11",
       "2026-11-17",
       "2026-11-19",
@@ -48,12 +47,13 @@
       "2026-12-01",
       "2026-12-05",
       "2026-12-06",
-      "2026-12-08"
+      "2026-12-08",
+      "2026-12-10"
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 47,
-    "opportunities": 47
+    "announcementsRead": 45,
+    "opportunities": 45
   },
   "notices": [
     {
@@ -505,26 +505,6 @@
       "province": "Lleida",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22474119"
-    },
-    {
-      "id": "CIDO7-22459892",
-      "title": "1 plaça de Tècnic en gestió econòmica",
-      "entity": "Ajuntament de Seròs",
-      "date": "10/11/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22459892"
-    },
-    {
-      "id": "CIDO7-22382165",
-      "title": "1 plaça d'Auxiliar administratiu",
-      "entity": "Ajuntament d'Espot",
-      "date": "10/11/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22382165"
     }
   ]
 }
