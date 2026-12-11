@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Cuenca",
   "source": "https://www.dipucuenca.es/boletin1",
-  "lastCheckedUTC": "2026-12-10T06:03:24.429730+00:00",
+  "lastCheckedUTC": "2026-12-11T22:31:28.639766+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "141",
+    "bulletin": "142",
     "pagesVisited": 13,
-    "announcementsRead": 365,
-    "opportunities": 23
+    "announcementsRead": 362,
+    "opportunities": 24
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-11",
-    "rangeEnd": "2026-12-10",
+    "rangeStart": "2026-11-12",
+    "rangeEnd": "2026-12-11",
     "bulletins": [
-      "129",
       "130",
       "131",
       "132",
@@ -28,10 +27,10 @@
       "138",
       "139",
       "140",
-      "141"
+      "141",
+      "142"
     ],
     "publicationDates": [
-      "2026-11-11",
       "2026-11-13",
       "2026-11-16",
       "2026-11-18",
@@ -43,7 +42,8 @@
       "2026-12-02",
       "2026-12-04",
       "2026-12-07",
-      "2026-12-09"
+      "2026-12-09",
+      "2026-12-11"
     ],
     "nonPublicationDates": [
       "2026-11-12",
@@ -65,10 +65,30 @@
       "2026-12-10"
     ],
     "issuesRead": 13,
-    "announcementsRead": 365,
-    "opportunities": 23
+    "announcementsRead": 362,
+    "opportunities": 24
   },
   "notices": [
+    {
+      "id": "CU-2026-3051",
+      "province": "Cuenca",
+      "title": "Bases y convocatoria por sistema de concurso, constitución de bolsa de trabajo auxiliar administrativo.",
+      "entity": "Ayuntamiento de Leganiel",
+      "date": "11/12/2026",
+      "bulletin": "142",
+      "type": "Bolsa de trabajo",
+      "url": "https://www.dipucuenca.es/documents/34525/2289021/27.pdf/bd930b03-7ca3-5b77-ac10-7165d4f8e4c5"
+    },
+    {
+      "id": "CU-2026-3040",
+      "province": "Cuenca",
+      "title": "Aprobación definitiva constitución bolsa de trabajo por concurso 1 plaza técnico auxiliar de biblioteca.",
+      "entity": "Ayuntamiento de Casas de Benítez",
+      "date": "11/12/2026",
+      "bulletin": "142",
+      "type": "Bolsa de trabajo",
+      "url": "https://www.dipucuenca.es/documents/34525/2289021/19.pdf/d8b6e4a5-67bf-60d6-c686-0f4c1b0d4c9a"
+    },
     {
       "id": "CU-2026-3004",
       "province": "Cuenca",
@@ -288,16 +308,6 @@
       "bulletin": "130",
       "type": "Bolsa de trabajo",
       "url": "https://www.dipucuenca.es/documents/34525/2261658/28.pdf/6522106d-39d0-e557-3673-a27c398c4ea2"
-    },
-    {
-      "id": "CU-2026-2667",
-      "province": "Cuenca",
-      "title": "Corrección errores bases y convocatoria bolsa de trabajo por concurso,1 plaza de auxiliar de biblioteca.",
-      "entity": "Ayuntamiento de Casas de Benítez",
-      "date": "11/11/2026",
-      "bulletin": "129",
-      "type": "Bolsa de trabajo",
-      "url": "https://www.dipucuenca.es/documents/34525/2259807/22.pdf/42db8caf-259c-3cd2-f3c1-5753d010ff38"
     }
   ]
 }
