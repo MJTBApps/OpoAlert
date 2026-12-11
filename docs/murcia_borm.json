@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Región de Murcia (BORM)",
   "source": "https://transparencia.carm.es/rest-services/services/restFile/BORMIndice.json",
-  "lastCheckedUTC": "2026-12-10T21:13:08.469909+00:00",
+  "lastCheckedUTC": "2026-12-11T01:56:38.313669+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "284",
+    "bulletin": "285",
     "pagesVisited": 25,
-    "announcementsRead": 614,
-    "opportunities": 57
+    "announcementsRead": 611,
+    "opportunities": 56
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-11",
-    "rangeEnd": "2026-12-10",
+    "rangeStart": "2026-11-12",
+    "rangeEnd": "2026-12-11",
     "bulletins": [
-      "261",
       "262",
       "263",
       "264",
@@ -40,10 +39,10 @@
       "281",
       "282",
       "283",
-      "284"
+      "284",
+      "285"
     ],
     "publicationDates": [
-      "2026-11-11",
       "2026-11-12",
       "2026-11-13",
       "2026-11-14",
@@ -67,7 +66,8 @@
       "2026-12-04",
       "2026-12-05",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
     ],
     "nonPublicationDates": [
       "2026-11-15",
@@ -78,10 +78,40 @@
       "2026-12-08"
     ],
     "issuesRead": 25,
-    "announcementsRead": 614,
-    "opportunities": 57
+    "announcementsRead": 611,
+    "opportunities": 56
   },
   "notices": [
+    {
+      "id": "MU-2026-6133",
+      "province": "Región de Murcia (BORM)",
+      "title": "Anuncio de la Resolución del Rector de la Universidad de Murcia R-1626/2026 de 2 de diciembre, referente a la convocatoria para proveer una plaza de Investigador/a Licenciado/a de la misma.",
+      "entity": "Consejería de Medio Ambiente, Industria, Universidades, Investigación y Mar Menor - Universidad de Murcia",
+      "date": "11/12/2026",
+      "bulletin": "285",
+      "type": "Plaza / oposición",
+      "url": "https://www.borm.es/services/anuncio/846817/pdf"
+    },
+    {
+      "id": "MU-2026-6132",
+      "province": "Región de Murcia (BORM)",
+      "title": "Anuncio de la Resolución del Rector de la Universidad de Murcia R-1625/2026 de 2 de diciembre, referente a la convocatoria para proveer una plaza de Técnico/a Especialista de la misma.",
+      "entity": "Consejería de Medio Ambiente, Industria, Universidades, Investigación y Mar Menor - Universidad de Murcia",
+      "date": "11/12/2026",
+      "bulletin": "285",
+      "type": "Plaza / oposición",
+      "url": "https://www.borm.es/services/anuncio/846816/pdf"
+    },
+    {
+      "id": "MU-2026-6131",
+      "province": "Región de Murcia (BORM)",
+      "title": "Anuncio de la Resolución del Rector de la Universidad de Murcia R-1623/2026 de 2 de diciembre, referente a la convocatoria para proveer una plaza de Investigador/a Licenciado/a de la misma.",
+      "entity": "Consejería de Medio Ambiente, Industria, Universidades, Investigación y Mar Menor - Universidad de Murcia",
+      "date": "11/12/2026",
+      "bulletin": "285",
+      "type": "Plaza / oposición",
+      "url": "https://www.borm.es/services/anuncio/846815/pdf"
+    },
     {
       "id": "MU-2026-6095",
       "province": "Región de Murcia (BORM)",
@@ -611,46 +641,6 @@
       "bulletin": "264",
       "type": "Plaza / oposición",
       "url": "https://www.borm.es/services/anuncio/846305/pdf"
-    },
-    {
-      "id": "MU-2026-5543",
-      "province": "Región de Murcia (BORM)",
-      "title": "Edicto de convocatoria para constitución de una bolsa de trabajo extraordinaria, mediante oposición libre de la categoría de Profesor de Percusión del Conservatorio Municipal.",
-      "entity": "Molina de Segura",
-      "date": "11/11/2026",
-      "bulletin": "261",
-      "type": "Bolsa de trabajo",
-      "url": "https://www.borm.es/services/anuncio/846225/pdf"
-    },
-    {
-      "id": "MU-2026-5540",
-      "province": "Región de Murcia (BORM)",
-      "title": "Convocatoria y bases específicas del proceso selectivo para la cobertura de una plaza de Inspector de Policía. Promoción interna.",
-      "entity": "Jumilla",
-      "date": "11/11/2026",
-      "bulletin": "261",
-      "type": "Plaza / oposición",
-      "url": "https://www.borm.es/services/anuncio/846222/pdf"
-    },
-    {
-      "id": "MU-2026-5539",
-      "province": "Región de Murcia (BORM)",
-      "title": "Convocatoria y bases especificas. Proceso selectivo para la cobertura de varias plazas de Administrativo/a. Libre y promoción interna.",
-      "entity": "Jumilla",
-      "date": "11/11/2026",
-      "bulletin": "261",
-      "type": "Plaza / oposición",
-      "url": "https://www.borm.es/services/anuncio/846221/pdf"
-    },
-    {
-      "id": "MU-2026-5538",
-      "province": "Región de Murcia (BORM)",
-      "title": "Convocatoria y bases específicas del proceso selectivo para la cobertura de una plaza de Arquitecto.",
-      "entity": "Jumilla",
-      "date": "11/11/2026",
-      "bulletin": "261",
-      "type": "Plaza / oposición",
-      "url": "https://www.borm.es/services/anuncio/846220/pdf"
     }
   ]
 }

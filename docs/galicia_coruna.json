@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "A Coruña",
   "source": "https://bop.dacoruna.gal/bopportal/ultimoBoletin",
-  "lastCheckedUTC": "2026-12-10T21:08:29.816345+00:00",
+  "lastCheckedUTC": "2026-12-11T01:50:41.586218+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "236",
+    "bulletin": "237",
     "pagesVisited": 21,
-    "announcementsRead": 731,
-    "opportunities": 54
+    "announcementsRead": 709,
+    "opportunities": 55
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-11",
-    "rangeEnd": "2026-12-10",
+    "rangeStart": "2026-11-12",
+    "rangeEnd": "2026-12-11",
     "bulletins": [
-      "216",
       "217",
       "218",
       "219",
@@ -36,10 +35,10 @@
       "233",
       "234",
       "235",
-      "236"
+      "236",
+      "237"
     ],
     "publicationDates": [
-      "2026-11-11",
       "2026-11-12",
       "2026-11-13",
       "2026-11-16",
@@ -59,7 +58,8 @@
       "2026-12-04",
       "2026-12-07",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
     ],
     "nonPublicationDates": [
       "2026-11-14",
@@ -73,10 +73,30 @@
       "2026-12-08"
     ],
     "issuesRead": 21,
-    "announcementsRead": 731,
-    "opportunities": 54
+    "announcementsRead": 709,
+    "opportunities": 55
   },
   "notices": [
+    {
+      "id": "AC-2026-8051",
+      "province": "A Coruña",
+      "title": "Aprobación da Oferta de Emprego Público para o ano 2026",
+      "entity": "Ordes",
+      "date": "11/12/2026",
+      "bulletin": "237",
+      "type": "Plaza / oposición",
+      "url": "https://bop.dacoruna.gal/bopportal/publicado/2026/12/11/2026_0000008051.pdf"
+    },
+    {
+      "id": "AC-2026-8038",
+      "province": "A Coruña",
+      "title": "Resolución que declara as persoas aspirantes que aprobaron o proceso selectivo polo sistema de concurso-oposición, quenda de promoción interna, cobertura de dez prazas de técnico/a de xestión, escala de administración xeral, subescala xestión (A2)",
+      "entity": "Persoal",
+      "date": "11/12/2026",
+      "bulletin": "237",
+      "type": "Plaza / oposición",
+      "url": "https://bop.dacoruna.gal/bopportal/publicado/2026/12/11/2026_0000008038.pdf"
+    },
     {
       "id": "AC-2026-8026",
       "province": "A Coruña",
@@ -606,16 +626,6 @@
       "bulletin": "218",
       "type": "Plaza / oposición",
       "url": "https://bop.dacoruna.gal/bopportal/publicado/2026/11/13/2026_0000007343.pdf"
-    },
-    {
-      "id": "AC-2026-7281",
-      "province": "A Coruña",
-      "title": "Convocatoria e bases reguladoras das bolsas de comedor escolar baseadas na renda familiar para o curso 2026/2027",
-      "entity": "Alcaldía",
-      "date": "11/11/2026",
-      "bulletin": "216",
-      "type": "Bolsa de trabajo",
-      "url": "https://bop.dacoruna.gal/bopportal/publicado/2026/11/11/2026_0000007281.pdf"
     }
   ]
 }

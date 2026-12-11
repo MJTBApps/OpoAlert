@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Ciudad Real",
   "source": "https://bop.dipucr.es/",
-  "lastCheckedUTC": "2026-12-10T21:09:04.919893+00:00",
+  "lastCheckedUTC": "2026-12-11T01:51:28.261492+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "238",
+    "bulletin": "239",
     "pagesVisited": 21,
-    "announcementsRead": 314,
-    "opportunities": 37
+    "announcementsRead": 303,
+    "opportunities": 30
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-11",
-    "rangeEnd": "2026-12-10",
+    "rangeStart": "2026-11-12",
+    "rangeEnd": "2026-12-11",
     "bulletins": [
-      "218",
       "219",
       "220",
       "221",
@@ -36,10 +35,10 @@
       "235",
       "236",
       "237",
-      "238"
+      "238",
+      "239"
     ],
     "publicationDates": [
-      "2026-11-11",
       "2026-11-12",
       "2026-11-13",
       "2026-11-16",
@@ -59,7 +58,8 @@
       "2026-12-04",
       "2026-12-07",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
     ],
     "nonPublicationDates": [
       "2026-11-14",
@@ -73,10 +73,30 @@
       "2026-12-08"
     ],
     "issuesRead": 21,
-    "announcementsRead": 314,
-    "opportunities": 37
+    "announcementsRead": 303,
+    "opportunities": 30
   },
   "notices": [
+    {
+      "id": "CR-2026-3982",
+      "province": "Ciudad Real",
+      "title": "Relación de aprobados en la convocatoria de una plaza vacante de Monitor/a de Gimnasio y Deportivo, proceso de estabilización de empleo temporal.",
+      "entity": "VILLAHERMOSA",
+      "date": "11/12/2026",
+      "bulletin": "239",
+      "type": "Plaza / oposición",
+      "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7939054"
+    },
+    {
+      "id": "CR-2026-3981",
+      "province": "Ciudad Real",
+      "title": "Aprobación inicial del presupuesto municipal, bases de ejecución y plantilla del personal funcionario y laboral, para el ejercicio económico de 2027.",
+      "entity": "SOLANA DEL PINO",
+      "date": "11/12/2026",
+      "bulletin": "239",
+      "type": "Plaza / oposición",
+      "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7939053"
+    },
     {
       "id": "CR-2026-3965",
       "province": "Ciudad Real",
@@ -356,96 +376,6 @@
       "bulletin": "221",
       "type": "Bolsa de trabajo",
       "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7887305"
-    },
-    {
-      "id": "CR-2026-3664",
-      "province": "Ciudad Real",
-      "title": "Convocatoria y bases del proceso selectivo para la cobertura, mediante procedimiento de concurso-oposición y sistema general de acceso libre, de dos plazas de Economista.",
-      "entity": "SERVICIO DE PERSONAL",
-      "date": "11/11/2026",
-      "bulletin": "218",
-      "type": "Plaza / oposición",
-      "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7878013"
-    },
-    {
-      "id": "CR-2026-3663",
-      "province": "Ciudad Real",
-      "title": "Convocatoria y bases del proceso selectivo para la cobertura, mediante procedimiento de concurso-oposición y sistema de promoción interna, de dos plazas de Mecánico-Conductor.",
-      "entity": "SERVICIO DE PERSONAL",
-      "date": "11/11/2026",
-      "bulletin": "218",
-      "type": "Plaza / oposición",
-      "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7878012"
-    },
-    {
-      "id": "CR-2026-3662",
-      "province": "Ciudad Real",
-      "title": "Convocatoria y bases del proceso selectivo para la cobertura, mediante procedimiento de concurso-oposición y sistema de promoción interna, de una plaza de Técnico/a Medio/a (en Competencias Digitales).",
-      "entity": "SERVICIO DE PERSONAL",
-      "date": "11/11/2026",
-      "bulletin": "218",
-      "type": "Plaza / oposición",
-      "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7878011"
-    },
-    {
-      "id": "CR-2026-3661",
-      "province": "Ciudad Real",
-      "title": "Convocatoria y bases del proceso selectivo para la cobertura, mediante procedimiento de concurso-oposición y sistema de promoción interna, de una (1) plaza de Técnico/a Superior de Informática (Analista de Desarrollo de Aplicaciones de RRHH)",
-      "entity": "SERVICIO DE PERSONAL",
-      "date": "11/11/2026",
-      "bulletin": "218",
-      "type": "Plaza / oposición",
-      "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7878010"
-    },
-    {
-      "id": "CR-2026-3660",
-      "province": "Ciudad Real",
-      "title": "Convocatoria y bases del proceso selectivo para la cobertura, mediante concurso-oposición y sistema de promoción interna directa en el puesto, de una plaza de Técnico/a Superior de Informática (Analista de desarrollo web externas y redes sociales)",
-      "entity": "SERVICIO DE PERSONAL",
-      "date": "11/11/2026",
-      "bulletin": "218",
-      "type": "Plaza / oposición",
-      "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7878009"
-    },
-    {
-      "id": "CR-2026-3659",
-      "province": "Ciudad Real",
-      "title": "Convocatoria y bases del proceso selectivo para la cubrir, por concurso-oposición y sistema de promoción interna, de cuatro plazas de Técnico/a Superior de Informática (Analista de Aplicaciones de Admón. Electrónica)",
-      "entity": "SERVICIO DE PERSONAL",
-      "date": "11/11/2026",
-      "bulletin": "218",
-      "type": "Plaza / oposición",
-      "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7878008"
-    },
-    {
-      "id": "CR-2026-3658",
-      "province": "Ciudad Real",
-      "title": "Convocatoria y bases del proceso selectivo para la cobertura, mediante procedimiento de concurso-oposición y sistema de promoción interna, de una plaza de Arquitecto/a Superior.",
-      "entity": "SERVICIO DE PERSONAL",
-      "date": "11/11/2026",
-      "bulletin": "218",
-      "type": "Plaza / oposición",
-      "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7878007"
-    },
-    {
-      "id": "CR-2026-3657",
-      "province": "Ciudad Real",
-      "title": "Convocatoria y bases del proceso selectivo para la cobertura, mediante procedimiento de concurso-oposición y sistema de promoción interna, de una plaza de Ingeniero/a de Caminos, Canales y Puertos.",
-      "entity": "SERVICIO DE PERSONAL",
-      "date": "11/11/2026",
-      "bulletin": "218",
-      "type": "Plaza / oposición",
-      "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7878006"
-    },
-    {
-      "id": "CR-2026-3656",
-      "province": "Ciudad Real",
-      "title": "Convocatoria y bases del proceso selectivo para la cobertura, mediante procedimiento de concurso-oposición y sistema de promoción interna, de cuatro plazas de Encargado/a de Imprenta.",
-      "entity": "SERVICIO DE PERSONAL",
-      "date": "11/11/2026",
-      "bulletin": "218",
-      "type": "Plaza / oposición",
-      "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7878005"
     }
   ]
 }

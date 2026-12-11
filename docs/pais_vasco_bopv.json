@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "País Vasco (BOPV)",
   "source": "https://api.euskadi.eus/bopv/administrative-acts",
-  "lastCheckedUTC": "2026-12-10T21:13:36.320225+00:00",
+  "lastCheckedUTC": "2026-12-11T01:57:13.504870+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
     "bulletin": "236",
-    "pagesVisited": 21,
-    "announcementsRead": 261,
-    "opportunities": 20
+    "pagesVisited": 20,
+    "announcementsRead": 243,
+    "opportunities": 18
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-11",
-    "rangeEnd": "2026-12-10",
+    "rangeStart": "2026-11-12",
+    "rangeEnd": "2026-12-11",
     "bulletins": [
-      "216",
       "217",
       "218",
       "219",
@@ -39,7 +38,6 @@
       "236"
     ],
     "publicationDates": [
-      "2026-11-11",
       "2026-11-12",
       "2026-11-13",
       "2026-11-16",
@@ -70,11 +68,12 @@
       "2026-11-29",
       "2026-12-05",
       "2026-12-06",
-      "2026-12-08"
+      "2026-12-08",
+      "2026-12-11"
     ],
-    "issuesRead": 21,
-    "announcementsRead": 261,
-    "opportunities": 20
+    "issuesRead": 20,
+    "announcementsRead": 243,
+    "opportunities": 18
   },
   "notices": [
     {
@@ -256,26 +255,6 @@
       "bulletin": "218",
       "type": "Plaza / oposición",
       "url": "https://www.euskadi.eus/bopv2/datos/2026/11/2604834a.pdf"
-    },
-    {
-      "id": "PV-2026-4774",
-      "province": "País Vasco (BOPV)",
-      "title": "ORDEN de 28 de octubre de 2026, del consejero de Industria, Transición Energética y Sostenibilidad, por la que se anuncia la convocatoria pública para la provisión, por el sistema de libre designación, del puesto de trabajo «secretario/a alto cargo», código 520010, dotación 64, en la Viceconsejería de Tecnología, Innovación y Transformación Digital.",
-      "entity": "Industria, Transición Energética y Sostenibilidad",
-      "date": "11/11/2026",
-      "bulletin": "216",
-      "type": "Plaza / oposición",
-      "url": "https://www.euskadi.eus/bopv2/datos/2026/11/2604774a.pdf"
-    },
-    {
-      "id": "PV-2026-4773",
-      "province": "País Vasco (BOPV)",
-      "title": "ORDEN de 30 de octubre de 2026, de la consejera de Gobernanza, Administración Digital y Autogobierno, por la que se anuncia la convocatoria pública para la provisión, por el sistema de libre designación, del puesto de trabajo de secretario/a alto cargo para la Dirección de Estrategia Digital.",
-      "entity": "Gobernanza, Administración Digital y Autogobierno",
-      "date": "11/11/2026",
-      "bulletin": "216",
-      "type": "Plaza / oposición",
-      "url": "https://www.euskadi.eus/bopv2/datos/2026/11/2604773a.pdf"
     }
   ]
 }
