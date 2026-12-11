@@ -2,22 +2,21 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Tarragona",
-  "lastCheckedUTC": "2026-12-10T21:23:28.062235+00:00",
+  "lastCheckedUTC": "2026-12-11T02:03:09.927147+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 113,
-    "opportunities": 113,
+    "announcementsRead": 111,
+    "opportunities": 111,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-11-11",
-    "rangeEnd": "2026-12-10",
+    "rangeStart": "2026-11-12",
+    "rangeEnd": "2026-12-11",
     "publicationDates": [
-      "2026-11-11",
       "2026-11-13",
       "2026-11-17",
       "2026-11-19",
@@ -48,12 +47,13 @@
       "2026-11-29",
       "2026-12-05",
       "2026-12-06",
-      "2026-12-08"
+      "2026-12-08",
+      "2026-12-11"
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 113,
-    "opportunities": 113
+    "announcementsRead": 111,
+    "opportunities": 111
   },
   "notices": [
     {
@@ -1165,26 +1165,6 @@
       "province": "Tarragona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/16511262"
-    },
-    {
-      "id": "CIDO8-22474592",
-      "title": "1 plaça d'Operari de serveis múltiples",
-      "entity": "Ajuntament de Rocafort de Queralt",
-      "date": "11/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22474592"
-    },
-    {
-      "id": "CIDO8-13791629",
-      "title": "Bases generals reguladores dels processos de selecció",
-      "entity": "Diputació de Tarragona",
-      "date": "11/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/13791629"
     }
   ]
 }

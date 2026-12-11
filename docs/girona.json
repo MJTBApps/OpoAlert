@@ -2,22 +2,21 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Girona",
-  "lastCheckedUTC": "2026-12-10T21:23:28.062235+00:00",
+  "lastCheckedUTC": "2026-12-11T02:03:09.927147+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 70,
-    "opportunities": 70,
+    "announcementsRead": 68,
+    "opportunities": 68,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-11-11",
-    "rangeEnd": "2026-12-10",
+    "rangeStart": "2026-11-12",
+    "rangeEnd": "2026-12-11",
     "publicationDates": [
-      "2026-11-11",
       "2026-11-12",
       "2026-11-13",
       "2026-11-16",
@@ -48,12 +47,13 @@
       "2026-11-28",
       "2026-11-29",
       "2026-12-06",
-      "2026-12-08"
+      "2026-12-08",
+      "2026-12-11"
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 70,
-    "opportunities": 70
+    "announcementsRead": 68,
+    "opportunities": 68
   },
   "notices": [
     {
@@ -735,26 +735,6 @@
       "province": "Girona",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/22487277"
-    },
-    {
-      "id": "CIDO6-22476331",
-      "title": "2 places d'Administratiu",
-      "entity": "Ajuntament de Salt",
-      "date": "11/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22476331"
-    },
-    {
-      "id": "CIDO6-22476326",
-      "title": "2 places de Tècnic de gestió administració general",
-      "entity": "Ajuntament de Salt",
-      "date": "11/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22476326"
     }
   ]
 }

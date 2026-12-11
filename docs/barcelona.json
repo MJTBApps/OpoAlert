@@ -2,22 +2,21 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Barcelona",
-  "lastCheckedUTC": "2026-12-10T21:23:28.062235+00:00",
+  "lastCheckedUTC": "2026-12-11T02:03:09.927147+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 315,
-    "opportunities": 315,
+    "announcementsRead": 309,
+    "opportunities": 309,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-11-11",
-    "rangeEnd": "2026-12-10",
+    "rangeStart": "2026-11-12",
+    "rangeEnd": "2026-12-11",
     "publicationDates": [
-      "2026-11-11",
       "2026-11-12",
       "2026-11-13",
       "2026-11-14",
@@ -48,12 +47,13 @@
       "2026-11-28",
       "2026-11-29",
       "2026-12-05",
-      "2026-12-06"
+      "2026-12-06",
+      "2026-12-11"
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 315,
-    "opportunities": 315
+    "announcementsRead": 309,
+    "opportunities": 309
   },
   "notices": [
     {
@@ -3145,66 +3145,6 @@
       "province": "Barcelona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/13040011"
-    },
-    {
-      "id": "CIDO5-22473203",
-      "title": "Borsa de treball de places d'Educador social",
-      "entity": "Ajuntament de Santa Coloma de Gramenet",
-      "date": "11/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22473203"
-    },
-    {
-      "id": "CIDO5-22473198",
-      "title": "Borsa de treball de places de Treballador social",
-      "entity": "Ajuntament de Santa Coloma de Gramenet",
-      "date": "11/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22473198"
-    },
-    {
-      "id": "CIDO5-22473132",
-      "title": "1 plaça d'Auxiliar de manteniment per a la Residència d'avis l'Atzavara",
-      "entity": "Ajuntament de Sant Joan de Vilatorrada",
-      "date": "11/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22473132"
-    },
-    {
-      "id": "CIDO5-22428509",
-      "title": "1 plaça de Tècnic mitjà de gestió - tècnic de participació i ciutadania",
-      "entity": "Ajuntament de Vic",
-      "date": "11/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22428509"
-    },
-    {
-      "id": "CIDO5-22428414",
-      "title": "Borsa de treball de places de Tècnic mitjà - Enginyer",
-      "entity": "Ajuntament de Sitges",
-      "date": "11/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22428414"
-    },
-    {
-      "id": "CIDO5-22293829",
-      "title": "1 plaça de Tècnic superior - Tècnic d'Arxiu",
-      "entity": "Ajuntament de Mollet del Vallès",
-      "date": "11/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22293829"
     }
   ]
 }
