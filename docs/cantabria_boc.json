@@ -2,23 +2,21 @@
   "schemaVersion": 1,
   "province": "Cantabria (BOC)",
   "source": "https://boc.cantabria.es/boces/",
-  "lastCheckedUTC": "2026-12-10T21:29:40.481319+00:00",
+  "lastCheckedUTC": "2026-12-11T02:07:32.572102+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "236",
-    "pagesVisited": 24,
-    "announcementsRead": 837,
-    "opportunities": 43,
+    "bulletin": "237",
+    "pagesVisited": 23,
+    "announcementsRead": 849,
+    "opportunities": 46,
     "announcementsReadMeaning": "anuncios (CVE) del sumario de cada BOC, ordinarios y extraordinarios, contrastados con el XML oficial del boletín"
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-11",
-    "rangeEnd": "2026-12-10",
+    "rangeStart": "2026-11-12",
+    "rangeEnd": "2026-12-11",
     "bulletins": [
-      "217",
-      "Ext. 32",
       "218",
       "Ext. 33",
       "219",
@@ -40,11 +38,10 @@
       "234",
       "Ext. 35",
       "235",
-      "236"
+      "236",
+      "237"
     ],
     "publicationDates": [
-      "2026-11-11",
-      "2026-11-11",
       "2026-11-12",
       "2026-11-12",
       "2026-11-13",
@@ -66,7 +63,8 @@
       "2026-12-04",
       "2026-12-04",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
     ],
     "nonPublicationDates": [
       "2026-11-14",
@@ -80,11 +78,10 @@
       "2026-12-07",
       "2026-12-08"
     ],
-    "issuesRead": 24,
-    "announcementsRead": 837,
-    "opportunities": 43,
+    "issuesRead": 23,
+    "announcementsRead": 849,
+    "opportunities": 46,
     "regularBulletins": [
-      "217",
       "218",
       "219",
       "220",
@@ -103,17 +100,15 @@
       "233",
       "234",
       "235",
-      "236"
+      "236",
+      "237"
     ],
     "extraordinaryBulletins": [
-      "Ext. 32",
       "Ext. 33",
       "Ext. 34",
       "Ext. 35"
     ],
     "officialIssueIds": [
-      47505,
-      47570,
       47525,
       47585,
       47545,
@@ -135,10 +130,61 @@
       47865,
       47945,
       47885,
-      47905
+      47905,
+      47925
     ]
   },
   "notices": [
+    {
+      "id": "CN-2026-9708",
+      "province": "Cantabria (BOC)",
+      "title": "Resolución por la que se convoca proceso selectivo de constitución de una lista abierta y permanente para la contratación temporal en la categoría de Administrativo. FMV/CONV 7/2026.",
+      "entity": "Fundación Marqués de Valdecilla",
+      "date": "11/12/2026",
+      "bulletin": "237",
+      "type": "Plaza / oposición",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=444333"
+    },
+    {
+      "id": "CN-2026-9696",
+      "province": "Cantabria (BOC)",
+      "title": "Resolución por la que se convoca proceso selectivo de constitución de una lista abierta y permanente para la contratación temporal en la categoría de Técnico Superior (Derecho). FMV/CONV 5/2026.",
+      "entity": "Fundación Marqués de Valdecilla",
+      "date": "11/12/2026",
+      "bulletin": "237",
+      "type": "Plaza / oposición",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=444324"
+    },
+    {
+      "id": "CN-2026-9693",
+      "province": "Cantabria (BOC)",
+      "title": "Resolución por la que se convoca proceso selectivo de constitución de una lista abierta y permanente para la contratación temporal en la categoría de Técnico Superior (Economista). FMV/CONV 06/2026.",
+      "entity": "Fundación Marqués de Valdecilla",
+      "date": "11/12/2026",
+      "bulletin": "237",
+      "type": "Plaza / oposición",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=444308"
+    },
+    {
+      "id": "CN-2026-9689",
+      "province": "Cantabria (BOC)",
+      "title": "Bases reguladoras del proceso selectivo para proveer en propiedad, como personal laboral fijo, contrato de relevo, mediante oposición libre, una (1) plaza de Administrativo. Expediente 2026/13534W.",
+      "entity": "Ayuntamiento de Torrelavega",
+      "date": "11/12/2026",
+      "bulletin": "237",
+      "type": "Plaza / oposición",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=444305"
+    },
+    {
+      "id": "CN-2026-9687",
+      "province": "Cantabria (BOC)",
+      "title": "Bases reguladoras del proceso selectivo para proveer en propiedad, como personal laboral fijo, contrato de relevo, mediante oposición libre, dos (2) plazas de Auxiliar Administrativo. Expediente 2026/13537M.",
+      "entity": "Ayuntamiento de Torrelavega",
+      "date": "11/12/2026",
+      "bulletin": "237",
+      "type": "Plaza / oposición",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=444302"
+    },
     {
       "id": "CN-2026-9646",
       "province": "Cantabria (BOC)",
@@ -548,26 +594,6 @@
       "bulletin": "218",
       "type": "Bolsa de trabajo",
       "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=442932"
-    },
-    {
-      "id": "CN-2026-8910",
-      "province": "Cantabria (BOC)",
-      "title": "Resolución de 9 de noviembre de 2026, por la que se convoca la constitución de bolsas de trabajo para Cuerpos de funcionarios al servicio de la Administración de Justicia.",
-      "entity": "Consejería de Presidencia, Justicia, Seguridad y Simplificación Administrativa. Dirección General de Justicia y Victimas del Terrorismo",
-      "date": "11/11/2026",
-      "bulletin": "Ext. 32",
-      "type": "Bolsa de trabajo",
-      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=443004"
-    },
-    {
-      "id": "CN-2026-8821",
-      "province": "Cantabria (BOC)",
-      "title": "Resolución Rectoral (R.R. 1406/26), por la que se convoca concurso-oposición libre para cubrir dos plazas de Personal Técnico, de Gestión y de Administración y Servicios, laboral de la Escala A, Grupo Profesional Titulado/a Universitario/a. Técnico de Proyecto EUNICE, en el Vicerrectorado de Transformación Universitaria.",
-      "entity": "Universidad de Cantabria",
-      "date": "11/11/2026",
-      "bulletin": "217",
-      "type": "Plaza / oposición",
-      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=442867"
     }
   ]
 }

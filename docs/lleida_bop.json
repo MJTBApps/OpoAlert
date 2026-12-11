@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Lleida (BOP)",
   "source": "https://ebop.diputaciolleida.cat/bop/",
-  "lastCheckedUTC": "2026-12-10T21:34:59.193880+00:00",
+  "lastCheckedUTC": "2026-12-11T02:15:00.018377+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "236",
+    "bulletin": "237",
     "pagesVisited": 22,
-    "announcementsRead": 949,
-    "opportunities": 60
+    "announcementsRead": 936,
+    "opportunities": 59
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-11",
-    "rangeEnd": "2026-12-10",
+    "rangeStart": "2026-11-12",
+    "rangeEnd": "2026-12-11",
     "bulletins": [
-      "216",
       "217",
       "218",
       "219",
@@ -36,10 +35,10 @@
       "233",
       "234",
       "235",
-      "236"
+      "236",
+      "237"
     ],
     "publicationDates": [
-      "2026-11-11",
       "2026-11-12",
       "2026-11-13",
       "2026-11-16",
@@ -59,7 +58,8 @@
       "2026-12-04",
       "2026-12-07",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
     ],
     "nonPublicationDates": [
       "2026-11-14",
@@ -73,10 +73,30 @@
       "2026-12-08"
     ],
     "issuesRead": 21,
-    "announcementsRead": 949,
-    "opportunities": 60
+    "announcementsRead": 936,
+    "opportunities": 59
   },
   "notices": [
+    {
+      "id": "LE-2026237010535",
+      "province": "Lleida (BOP)",
+      "title": "Convocatòria del procés de selecció mitjançant concurs de mèrits i per procediment d’urgència, per a la contractació d’un/a agent d’ocupació de desenvolupament local",
+      "entity": "AJUNTAMENT DE BALAGUER (BALAGUER)",
+      "date": "11/12/2026",
+      "bulletin": "237",
+      "type": "Plaza / oposición",
+      "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/237/2026237010535.pdf"
+    },
+    {
+      "id": "LE-2026237010525",
+      "province": "Lleida (BOP)",
+      "title": "Anunci referent a la convocatòria i les bases del procés selectiu per a la constitució d'una borsa de treball de personal tècnic/a ensenyament i patrimoni",
+      "entity": "AJUNTAMENT D'ALCARRÀS (ALCARRÀS)",
+      "date": "11/12/2026",
+      "bulletin": "237",
+      "type": "Bolsa de trabajo",
+      "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/237/2026237010525.pdf"
+    },
     {
       "id": "LE-2026236010473",
       "province": "Lleida (BOP)",
@@ -646,36 +666,6 @@
       "bulletin": "217",
       "type": "Bolsa de trabajo",
       "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/217/202621709451.pdf"
-    },
-    {
-      "id": "LE-202621609525",
-      "province": "Lleida (BOP)",
-      "title": "Anunci aprovació bases i convocatòria procés selectiu per cobrir 1 plaça de Tècnic auxiliar de música, especialitat funcional guitarra, C1 a l'Ajuntament d'Almacelles. Expedient 1632/2026",
-      "entity": "AJUNTAMENT D'ALMACELLES (ALMACELLES)",
-      "date": "11/11/2026",
-      "bulletin": "216",
-      "type": "Plaza / oposición",
-      "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/216/202621609525.pdf"
-    },
-    {
-      "id": "LE-202621609524",
-      "province": "Lleida (BOP)",
-      "title": "Anunci aprovació bases i convocatòria procés selectiu per cobrir 1 plaça de Tècnic auxiliar de música, especialitat funcional bateria, C1 a l'Ajuntament d'Almacelles. Expedient 1632/2026",
-      "entity": "AJUNTAMENT D'ALMACELLES (ALMACELLES)",
-      "date": "11/11/2026",
-      "bulletin": "216",
-      "type": "Plaza / oposición",
-      "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/216/202621609524.pdf"
-    },
-    {
-      "id": "LE-202621609498",
-      "province": "Lleida (BOP)",
-      "title": "Anunci d’aprovació de les bases reguladores i la convocatòria, amb tramitació urgent, per a la constitució d’una borsa de treball d’educador/a de la llar d’infants municipal de l’Ajuntament de Sarroca de Lleida, mitjançant concurs de mèrits.",
-      "entity": "AJUNTAMENT DE SARROCA DE LLEIDA (SARROCA DE LLEIDA)",
-      "date": "11/11/2026",
-      "bulletin": "216",
-      "type": "Bolsa de trabajo",
-      "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/216/202621609498.pdf"
     }
   ]
 }
