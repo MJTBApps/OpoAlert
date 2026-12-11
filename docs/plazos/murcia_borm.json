@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-10T22:48:25+00:00",
+ "updatedUTC": "2026-12-11T02:47:24+00:00",
  "items": {
   "https://www.borm.es/services/anuncio/846305/pdf": {
    "days": 20,
@@ -81,13 +81,23 @@
    "text": "3.1.- El plazo para la presentación de solicitudes será de quince días hábiles y computará desde el día siguiente al de la publicación de la presente convocatoria en el Boletín Oficial de la Región de Murcia.",
    "page": 2,
    "hasta": "2027-01-04"
+  },
+  "https://www.borm.es/services/anuncio/846817/pdf": {
+   "days": 10,
+   "kind": "hábiles",
+   "text": "El plazo de presentación de solicitudes será de 10 días hábiles a partir del siguiente al de la publicación de este anuncio en el “Boletín Oficial de la Región de Murcia”.",
+   "page": 1,
+   "hasta": "2026-12-28"
+  },
+  "https://www.borm.es/services/anuncio/846816/pdf": {
+   "days": 10,
+   "kind": "hábiles",
+   "text": "El plazo de presentación de solicitudes será de 10 días hábiles a partir del siguiente al de la publicación de este anuncio en el “Boletín Oficial de la Región de Murcia”.",
+   "page": 1,
+   "hasta": "2026-12-28"
   }
  },
  "none": [
-  "https://www.borm.es/services/anuncio/846220/pdf",
-  "https://www.borm.es/services/anuncio/846221/pdf",
-  "https://www.borm.es/services/anuncio/846222/pdf",
-  "https://www.borm.es/services/anuncio/846225/pdf",
   "https://www.borm.es/services/anuncio/846338/pdf",
   "https://www.borm.es/services/anuncio/846345/pdf",
   "https://www.borm.es/services/anuncio/846350/pdf",
@@ -128,7 +138,8 @@
   "https://www.borm.es/services/anuncio/846753/pdf",
   "https://www.borm.es/services/anuncio/846762/pdf",
   "https://www.borm.es/services/anuncio/846767/pdf",
-  "https://www.borm.es/services/anuncio/846768/pdf"
+  "https://www.borm.es/services/anuncio/846768/pdf",
+  "https://www.borm.es/services/anuncio/846815/pdf"
  ],
  "tries": {},
  "sedes": {
@@ -177,10 +188,6 @@
   ]
  },
  "sinSede": [
-  "https://www.borm.es/services/anuncio/846220/pdf",
-  "https://www.borm.es/services/anuncio/846221/pdf",
-  "https://www.borm.es/services/anuncio/846222/pdf",
-  "https://www.borm.es/services/anuncio/846225/pdf",
   "https://www.borm.es/services/anuncio/846305/pdf",
   "https://www.borm.es/services/anuncio/846338/pdf",
   "https://www.borm.es/services/anuncio/846345/pdf",
@@ -223,6 +230,9 @@
   "https://www.borm.es/services/anuncio/846745/pdf",
   "https://www.borm.es/services/anuncio/846753/pdf",
   "https://www.borm.es/services/anuncio/846762/pdf",
-  "https://www.borm.es/services/anuncio/846767/pdf"
+  "https://www.borm.es/services/anuncio/846767/pdf",
+  "https://www.borm.es/services/anuncio/846815/pdf",
+  "https://www.borm.es/services/anuncio/846816/pdf",
+  "https://www.borm.es/services/anuncio/846817/pdf"
  ]
 }

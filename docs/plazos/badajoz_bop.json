@@ -1,14 +1,7 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-10T22:48:25+00:00",
+ "updatedUTC": "2026-12-11T02:47:24+00:00",
  "items": {
-  "https://www.dip-badajoz.es/ficheros/bop/bopedictos/2026-11-11000000_4456.pdf": {
-   "days": 10,
-   "kind": "hábiles",
-   "text": "El plazo para presentar la solicitud será de 10 días hábiles, contados a partir del día siguiente al de la publicación de esta convocatoria en el Boletín Oficial de la Provincia de Badajoz (BOP).",
-   "page": 4,
-   "hasta": "2026-11-25"
-  },
   "https://www.dip-badajoz.es/ficheros/bop/bopedictos/2026-11-16000000_4530.pdf": {
    "days": 5,
    "kind": "hábiles",
@@ -118,10 +111,15 @@
    "kind": "hábiles",
    "text": "El plazo de presentación de solicitudes será de quince días hábiles, contados a partir del siguiente al de la publicación de un extracto de esta convocatoria en el Boletín Oficial del Estado.",
    "page": 3
+  },
+  "https://www.dip-badajoz.es/ficheros/bop/bopedictos/2026-12-11000000_4899.pdf": {
+   "days": 10,
+   "kind": "hábiles",
+   "text": "3.º.- El plazo de presentación de solicitudes será de diez (10) días hábiles contados a partir del siguiente al de la publicación de las bases de la convocatoria en el Boletín Oficial de la Provincia (BOP) de Badajoz, atendiendo al principio de celeridad y por la necesidad de atender razones expresamente justificadas…",
+   "page": 5
   }
  },
  "none": [
-  "https://www.dip-badajoz.es/ficheros/bop/bopedictos/2026-11-11000000_4441.pdf",
   "https://www.dip-badajoz.es/ficheros/bop/bopedictos/2026-11-12000000_4483.pdf",
   "https://www.dip-badajoz.es/ficheros/bop/bopedictos/2026-11-16000000_4517.pdf",
   "https://www.dip-badajoz.es/ficheros/bop/bopedictos/2026-11-16000000_4518.pdf",
@@ -142,20 +140,16 @@
  ],
  "tries": {},
  "sedes": {
-  "https://www.dip-badajoz.es/ficheros/bop/bopedictos/2026-11-11000000_4456.pdf": "https://esede.dip-badajoz.es/",
   "https://www.dip-badajoz.es/ficheros/bop/bopedictos/2026-11-16000000_4522.pdf": "https://www.villafrancadelosbarros.es/",
   "https://www.dip-badajoz.es/ficheros/bop/bopedictos/2026-11-18000000_4590.pdf": "https://montijo.sedelectronica.es/",
   "https://www.dip-badajoz.es/ficheros/bop/bopedictos/2026-11-26000000_4685.pdf": "https://esede.dip-badajoz.es/",
   "https://www.dip-badajoz.es/ficheros/bop/bopedictos/2026-11-30000000_4714.pdf": "https://riberadelfresno.sedelectronica.es/",
   "https://www.dip-badajoz.es/ficheros/bop/bopedictos/2026-12-03000000_4800.pdf": "https://manllerena.sedelectronica.es/",
   "https://www.dip-badajoz.es/ficheros/bop/bopedictos/2026-12-03000000_4802.pdf": "https://manllerena.sedelectronica.es/",
-  "https://www.dip-badajoz.es/ficheros/bop/bopedictos/2026-12-09000000_4842.pdf": "https://sede.valledesantaana.es/"
+  "https://www.dip-badajoz.es/ficheros/bop/bopedictos/2026-12-09000000_4842.pdf": "https://sede.valledesantaana.es/",
+  "https://www.dip-badajoz.es/ficheros/bop/bopedictos/2026-12-11000000_4899.pdf": "https://sede.llerena.es/"
  },
  "sedeRaw": {
-  "https://www.dip-badajoz.es/ficheros/bop/bopedictos/2026-11-11000000_4456.pdf": [
-   "https://sede.dip-badajoz.es/",
-   "https://esede.dip-badajoz.es/"
-  ],
   "https://www.dip-badajoz.es/ficheros/bop/bopedictos/2026-11-16000000_4522.pdf": [
    "https://www.villafrancadelosbarros.es/"
   ],
@@ -201,10 +195,12 @@
   ],
   "https://www.dip-badajoz.es/ficheros/bop/bopedictos/2026-12-09000000_4873.pdf": [
    "https://sede.dip-badajoz.es/"
+  ],
+  "https://www.dip-badajoz.es/ficheros/bop/bopedictos/2026-12-11000000_4899.pdf": [
+   "https://sede.llerena.es/"
   ]
  },
  "sinSede": [
-  "https://www.dip-badajoz.es/ficheros/bop/bopedictos/2026-11-11000000_4441.pdf",
   "https://www.dip-badajoz.es/ficheros/bop/bopedictos/2026-11-12000000_4483.pdf",
   "https://www.dip-badajoz.es/ficheros/bop/bopedictos/2026-11-16000000_4517.pdf",
   "https://www.dip-badajoz.es/ficheros/bop/bopedictos/2026-11-16000000_4518.pdf",

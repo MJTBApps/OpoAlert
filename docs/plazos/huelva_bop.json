@@ -1,20 +1,7 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-10T22:48:25+00:00",
+ "updatedUTC": "2026-12-11T02:47:24+00:00",
  "items": {
-  "https://s2.diphuelva.es/portalweb/bope/anuncios/Anuncio_383498_BOP-217_2026.pdf": {
-   "days": 20,
-   "kind": "hábiles",
-   "text": "Las instancias solicitando tomar parte en el proceso de selección se presentarán a través de la sede electrónica, durante el plazo de 20 días hábiles, contados a partir del siguiente a la publicación del extracto de la convocatoria en el Boletín O昀椀cial del Estado.",
-   "page": 4
-  },
-  "https://s2.diphuelva.es/portalweb/bope/anuncios/Anuncio_382823_BOP-217_2026.pdf": {
-   "days": 20,
-   "kind": "hábiles",
-   "text": "El plazo de presentación de solicitudes, que será de veinte (20) días hábiles a contar desde el día siguiente a la publicación de este anuncio en el Boletín o昀椀cial del Estado.",
-   "page": 1,
-   "hasta": "2026-12-11"
-  },
   "https://s2.diphuelva.es/portalweb/bope/anuncios/Anuncio_384143_BOP-219_2026.pdf": {
    "days": 10,
    "kind": "hábiles",
@@ -103,6 +90,13 @@
    "text": "El plazo de presentación de solicitudes será de DIEZ DÍAS HÁBILES a contar desde el día siguiente a la publicación de este anuncio.",
    "page": 1,
    "hasta": "2026-12-23"
+  },
+  "https://s2.diphuelva.es/portalweb/bope/anuncios/Anuncio_386712_BOP-237_2026.pdf": {
+   "days": 10,
+   "kind": "hábiles",
+   "text": "…del Ayuntamiento de Ayamonte durante el plazo de 10 DÍAS HÁBILES a contar desde el día siguiente al de la publicación del anuncio de esta convocatoria en el BOP de Huelva, declarando reunir los requisitos exigidos para la plaza.",
+   "page": 5,
+   "hasta": "2026-12-28"
   }
  },
  "none": [
@@ -132,8 +126,6 @@
  ],
  "tries": {},
  "sedes": {
-  "https://s2.diphuelva.es/portalweb/bope/anuncios/Anuncio_382823_BOP-217_2026.pdf": "https://hinojos.sedelectronica.es/",
-  "https://s2.diphuelva.es/portalweb/bope/anuncios/Anuncio_383498_BOP-217_2026.pdf": "https://elcampillo.sedelectronica.es/",
   "https://s2.diphuelva.es/portalweb/bope/anuncios/Anuncio_384143_BOP-219_2026.pdf": "https://islantilla.sedelectronica.es/",
   "https://s2.diphuelva.es/portalweb/bope/anuncios/Anuncio_384570_BOP-224_2026.pdf": "https://hinojos.sedelectronica.es/",
   "https://s2.diphuelva.es/portalweb/bope/anuncios/Anuncio_384779_BOP-222_2026.pdf": "https://higueradelasierra.sedelectronica.es/",
@@ -160,6 +152,7 @@
   "https://s2.diphuelva.es/portalweb/bope/anuncios/Anuncio_386654_BOP-227_2026.pdf": "https://lucenadelpuerto.sedelectronica.es/",
   "https://s2.diphuelva.es/portalweb/bope/anuncios/Anuncio_386672_BOP-232_2026.pdf": "https://almonasterlareal.sedelectronica.es/",
   "https://s2.diphuelva.es/portalweb/bope/anuncios/Anuncio_386680_BOP-232_2026.pdf": "https://almonasterlareal.sedelectronica.es/",
+  "https://s2.diphuelva.es/portalweb/bope/anuncios/Anuncio_386712_BOP-237_2026.pdf": "https://ayamonte.sedelectronica.es/",
   "https://s2.diphuelva.es/portalweb/bope/anuncios/Anuncio_386766_BOP-232_2026.pdf": "https://ayamonte.sedelectronica.es/",
   "https://s2.diphuelva.es/portalweb/bope/anuncios/Anuncio_386917_BOP-225_2026.pdf": "https://bonares.sedelectronica.es/",
   "https://s2.diphuelva.es/portalweb/bope/anuncios/Anuncio_387132_BOP-227_2026.pdf": "https://lepe.sedelectronica.es/",
@@ -170,12 +163,6 @@
   "https://s2.diphuelva.es/portalweb/bope/anuncios/Anuncio_388709_BOP-235_2026.pdf": "https://lucenadelpuerto.sedelectronica.es/"
  },
  "sedeRaw": {
-  "https://s2.diphuelva.es/portalweb/bope/anuncios/Anuncio_382823_BOP-217_2026.pdf": [
-   "https://hinojos.sedelectronica.es/"
-  ],
-  "https://s2.diphuelva.es/portalweb/bope/anuncios/Anuncio_383498_BOP-217_2026.pdf": [
-   "https://elcampillo.sedelectronica.es/"
-  ],
   "https://s2.diphuelva.es/portalweb/bope/anuncios/Anuncio_384143_BOP-219_2026.pdf": [
    "https://islantilla.sedelectronica.es/"
   ],
@@ -253,6 +240,9 @@
   ],
   "https://s2.diphuelva.es/portalweb/bope/anuncios/Anuncio_386680_BOP-232_2026.pdf": [
    "https://almonasterlareal.sedelectronica.es/"
+  ],
+  "https://s2.diphuelva.es/portalweb/bope/anuncios/Anuncio_386712_BOP-237_2026.pdf": [
+   "https://ayamonte.sedelectronica.es/"
   ],
   "https://s2.diphuelva.es/portalweb/bope/anuncios/Anuncio_386766_BOP-232_2026.pdf": [
    "https://ayamonte.sedelectronica.es/"

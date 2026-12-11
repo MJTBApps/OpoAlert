@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-10T22:48:25+00:00",
+ "updatedUTC": "2026-12-11T02:47:24+00:00",
  "items": {
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3134/anuncio.pdf": {
    "days": 7,
@@ -136,6 +136,13 @@
    "kind": "hábiles",
    "text": "…términos previstos en las bases, se abre el plazo de presentación de solicitudes, que será de veinte días hábiles, a contar desde el día siguiente al de la publicación del anuncio de la convocatoria en el Boletín Oficial del Estado.",
    "page": 1
+  },
+  "https://app.dipalme.org/bop/services/manager/edicto/2026/3447/anuncio.pdf": {
+   "days": 10,
+   "kind": "hábiles",
+   "text": "…artículo 10.1 .d) de TREBEP, se abre el plazo de presentación de solicitudes, que será de diez días hábiles a contar desde el día siguiente a la publicación de este anuncio en el Boletín Oficial de la Provincia.",
+   "page": 1,
+   "hasta": "2026-12-24"
   }
  },
  "none": [
@@ -199,7 +206,8 @@
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3289/anuncio.pdf": "https://sede.elejido.es/",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3290/anuncio.pdf": "https://sede.elejido.es/",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3307/anuncio.pdf": "https://www.canjayar.es/",
-  "https://app.dipalme.org/bop/services/manager/edicto/2026/3315/anuncio.pdf": "https://sede.dalias.es/"
+  "https://app.dipalme.org/bop/services/manager/edicto/2026/3315/anuncio.pdf": "https://sede.dalias.es/",
+  "https://app.dipalme.org/bop/services/manager/edicto/2026/3447/anuncio.pdf": "https://www.sede.turre.es/"
  },
  "sedeRaw": {
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3099/anuncio.pdf": [
@@ -274,6 +282,9 @@
   ],
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3315/anuncio.pdf": [
    "https://sede.dalias.es/"
+  ],
+  "https://app.dipalme.org/bop/services/manager/edicto/2026/3447/anuncio.pdf": [
+   "https://www.sede.turre.es/"
   ]
  },
  "sinSede": [
