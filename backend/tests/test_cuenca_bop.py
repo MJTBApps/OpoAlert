@@ -66,6 +66,14 @@ class ParseTest(unittest.TestCase):
         self.assertEqual([(d,n) for d,n,_ in rows],[(self.D,"125"),(date(2026,6,29),"73-1")])
         self.assertEqual(cu.main_number("73-1"),(73,1))
         self.assertEqual(cu.main_number("125"),(125,0))
+    def test_listing_new_detail_path(self):
+        # Desde el 11/12/2026 el buscador enlaza las fichas en /es/boletin.
+        h=listing([card(self.D,"141",1)]).replace("dipucuenca.es/boletin1?","dipucuenca.es/es/boletin?")
+        rows=cu.parse_listing(h)
+        self.assertEqual(urlsplit(rows[0][2]).path,"/es/boletin")
+        for bad in ("dipucuenca.es/en/boletin?","dipucuenca.es/es/boletin2?","otro.es/es/boletin?"):
+            with self.assertRaises(ProvincialCoverageError):
+                cu.parse_listing(listing([card(self.D,"141",1)]).replace("dipucuenca.es/boletin1?",bad))
     def test_listing_must_be_complete(self):
         with self.assertRaises(ProvincialCoverageError):
             cu.parse_listing(listing([card(self.D,"125",1)],total=2))

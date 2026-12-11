@@ -31,6 +31,8 @@ SOURCE=HOME+"/boletin1"
 HOST={"www.dipucuenca.es"}
 BULLETINS="_as_asac_bulletins_web_BulletinsWebPortlet_INSTANCE_LuthFM11tPwH"
 PAGE_SIZE=60
+# Ruta de la ficha de un boletín: «/boletin1» y, desde el 11/12/2026, «/es/boletin».
+DETAIL_PATHS={"/boletin1","/es/boletin"}
 NOTICE_PDF=re.compile(r"^/documents/34525/(\d{1,12})/(\d{1,4})(?:\+|%20)?\.pdf/[0-9a-f-]{36}$")
 RESULTS=re.compile(r"Mostrando el intervalo\s+(\d+)\s*-\s*(\d+)\s+de\s+(\d+)\s+resultados",re.I)
 SUBTITLE=re.compile(r"^\w+,\s*(\d{1,2})\s+de\s+([a-zñ]+)\s+(\d{4})$",re.I)
@@ -106,7 +108,7 @@ def parse_listing(html):
         url=urljoin(SOURCE,link["href"])
         u=urlsplit(url)
         q=parse_qs(u.query)
-        if (u.hostname not in HOST or u.path!="/boletin1"
+        if (u.hostname not in HOST or u.path not in DETAIL_PATHS
             or not q.get(BULLETINS+"_articleId",[""])[0].isdigit()):
             invalid("Cuenca: enlace de ficha fuera del portal")
         out.append((day,n,url))
