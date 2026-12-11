@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-11T02:47:24+00:00",
+ "updatedUTC": "2026-12-11T05:57:02+00:00",
  "items": {
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14006&lang=es": {
    "days": 10,
@@ -289,6 +289,12 @@
    "text": "El termini de presentació serà de 10 dies hàbils, comptats des de l'endemà de la publicació del present anunci en el Butlletí Oficial de la Província de València.",
    "page": 1,
    "hasta": "2026-12-24"
+  },
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15038&lang=es": {
+   "days": 20,
+   "kind": "hábiles",
+   "text": "…se inserta a continuación: VER ANEXO El plazo de presentación de solicitudes será de veinte días hábiles, contados a partir del día siguiente al de la publicación del anuncio en el Boletín Oficial del Estado.",
+   "page": 1
   }
  },
  "none": [
@@ -322,7 +328,8 @@
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14907&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15073&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15092&lang=es",
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15190&lang=es"
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15190&lang=es",
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15405&lang=es"
  ],
  "tries": {},
  "sedes": {
@@ -368,7 +375,8 @@
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14670&lang=es": "https://www.benetusser.es/",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14732&lang=es": "https://requena.sedipualba.es/",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14767&lang=es": "https://sede.paterna.es/",
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15003&lang=es": "https://mancomunitatriberabaixa.sedelectronica.es/"
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15003&lang=es": "https://mancomunitatriberabaixa.sedelectronica.es/",
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15038&lang=es": "https://ribarroja.convoca.online/"
  },
  "sedeRaw": {
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F13742&lang=es": [
@@ -505,6 +513,9 @@
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15003&lang=es": [
    "https://mancomunitatriberabaixa.sedelectronica.es/"
   ],
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15038&lang=es": [
+   "https://ribarroja.convoca.online/"
+  ],
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15092&lang=es": [
    "https://bop.dival.es/"
   ]
@@ -540,6 +551,7 @@
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14907&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15073&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15190&lang=es",
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15225&lang=es"
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15225&lang=es",
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15405&lang=es"
  ]
 }
