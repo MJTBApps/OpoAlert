@@ -2,13 +2,13 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Girona",
-  "lastCheckedUTC": "2026-12-11T04:47:37.371744+00:00",
+  "lastCheckedUTC": "2026-12-11T22:26:55.004508+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 68,
-    "opportunities": 68,
+    "announcementsRead": 67,
+    "opportunities": 67,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
@@ -29,7 +29,6 @@
       "2026-11-25",
       "2026-11-26",
       "2026-11-27",
-      "2026-11-30",
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
@@ -46,14 +45,15 @@
       "2026-11-22",
       "2026-11-28",
       "2026-11-29",
+      "2026-11-30",
       "2026-12-06",
       "2026-12-08",
       "2026-12-11"
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 68,
-    "opportunities": 68
+    "announcementsRead": 67,
+    "opportunities": 67
   },
   "notices": [
     {
@@ -325,16 +325,6 @@
       "province": "Girona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/18390714"
-    },
-    {
-      "id": "CIDO6-22586455",
-      "title": "Borsa de treball de places de Tècnic de biblioteca",
-      "entity": "Ajuntament de Garriguella",
-      "date": "30/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22586455"
     },
     {
       "id": "CIDO6-22570655",
