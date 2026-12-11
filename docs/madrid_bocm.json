@@ -2,23 +2,23 @@
   "schemaVersion": 1,
   "source": "https://www.bocm.es/listado-de-boletines",
   "province": "Madrid",
-  "lastCheckedUTC": "2026-12-11T05:01:26.720346+00:00",
+  "lastCheckedUTC": "2026-12-11T07:52:59.356934+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "296",
-    "pagesVisited": 25,
-    "announcementsRead": 1735,
-    "opportunities": 228
+    "bulletin": "297",
+    "pagesVisited": 26,
+    "announcementsRead": 1840,
+    "opportunities": 248
   },
   "historyCoverage": {
     "complete": true,
     "rangeStart": "2026-11-12",
     "rangeEnd": "2026-12-11",
-    "issuesRead": 25,
-    "pagesVisited": 25,
-    "announcementsRead": 1735,
-    "opportunities": 228,
+    "issuesRead": 26,
+    "pagesVisited": 26,
+    "announcementsRead": 1840,
+    "opportunities": 248,
     "bulletins": [
       "272",
       "273",
@@ -44,7 +44,8 @@
       "293",
       "294",
       "295",
-      "296"
+      "296",
+      "297"
     ],
     "publicationDates": [
       "2026-11-12",
@@ -71,14 +72,14 @@
       "2026-12-07",
       "2026-12-08",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
     ],
     "nonPublicationDates": [
       "2026-11-15",
       "2026-11-22",
       "2026-11-29",
-      "2026-12-06",
-      "2026-12-11"
+      "2026-12-06"
     ],
     "editionPDFs": [
       "https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/11/12/27200.PDF",
@@ -105,9 +106,11 @@
       "https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/12/07/29300.PDF",
       "https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/12/08/29400.PDF",
       "https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/12/09/29500.PDF",
-      "https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/12/10/29600.PDF"
+      "https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/12/10/29600.PDF",
+      "https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/12/11/29700.PDF"
     ],
     "parseMethods": [
+      "xml",
       "xml",
       "xml",
       "xml",
@@ -136,6 +139,206 @@
     ]
   },
   "notices": [
+    {
+      "id": "MD-20261211-68",
+      "province": "Madrid",
+      "title": "– Fuenlabrada. Ofertas de empleo. Proceso selectivo",
+      "entity": "Fuenlabrada",
+      "date": "11/12/2026",
+      "bulletin": "297",
+      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/11/BOCM-20261211-68.PDF",
+      "type": "Plaza / oposición"
+    },
+    {
+      "id": "MD-20261211-63",
+      "province": "Madrid",
+      "title": "– Colmenar Viejo. Ofertas de empleo. Proceso selectivo",
+      "entity": "Colmenar Viejo",
+      "date": "11/12/2026",
+      "bulletin": "297",
+      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/11/BOCM-20261211-63.PDF",
+      "type": "Plaza / oposición"
+    },
+    {
+      "id": "MD-20261211-62",
+      "province": "Madrid",
+      "title": "– Colmenarejo. Ofertas de empleo. Proceso selectivo",
+      "entity": "Colmenarejo",
+      "date": "11/12/2026",
+      "bulletin": "297",
+      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/11/BOCM-20261211-62.PDF",
+      "type": "Plaza / oposición"
+    },
+    {
+      "id": "MD-20261211-60",
+      "province": "Madrid",
+      "title": "– Boadilla del Monte. Ofertas de empleo. Proceso selectivo",
+      "entity": "Boadilla del Monte",
+      "date": "11/12/2026",
+      "bulletin": "297",
+      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/11/BOCM-20261211-60.PDF",
+      "type": "Plaza / oposición"
+    },
+    {
+      "id": "MD-20261211-59",
+      "province": "Madrid",
+      "title": "– Arganda del Rey. Ofertas de empleo. Proceso selectivo",
+      "entity": "Arganda del Rey",
+      "date": "11/12/2026",
+      "bulletin": "297",
+      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/11/BOCM-20261211-59.PDF",
+      "type": "Plaza / oposición"
+    },
+    {
+      "id": "MD-20261211-56",
+      "province": "Madrid",
+      "title": "– Alcobendas. Ofertas de empleo. Proceso selectivo",
+      "entity": "Alcobendas",
+      "date": "11/12/2026",
+      "bulletin": "297",
+      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/11/BOCM-20261211-56.PDF",
+      "type": "Plaza / oposición"
+    },
+    {
+      "id": "MD-20261211-55",
+      "province": "Madrid",
+      "title": "– Alcobendas. Ofertas de empleo. Proceso selectivo",
+      "entity": "Alcobendas",
+      "date": "11/12/2026",
+      "bulletin": "297",
+      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/11/BOCM-20261211-55.PDF",
+      "type": "Plaza / oposición"
+    },
+    {
+      "id": "MD-20261211-54",
+      "province": "Madrid",
+      "title": "– Alcobendas. Ofertas de empleo. Proceso selectivo",
+      "entity": "Alcobendas",
+      "date": "11/12/2026",
+      "bulletin": "297",
+      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/11/BOCM-20261211-54.PDF",
+      "type": "Plaza / oposición"
+    },
+    {
+      "id": "MD-20261211-20",
+      "province": "Madrid",
+      "title": "Concurso cuerpos docentes – Resolución de 25 de noviembre de 2026, de la Universidad Complutense de Madrid, por la que se convoca concurso de acceso a plazas de cuerpos docentes universitarios",
+      "entity": "UNIVERSIDAD COMPLUTENSE DE MADRID",
+      "date": "11/12/2026",
+      "bulletin": "297",
+      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/11/BOCM-20261211-20.PDF",
+      "type": "Plaza / oposición"
+    },
+    {
+      "id": "MD-20261211-18",
+      "province": "Madrid",
+      "title": "Concurso específico – Resolución de 30 de noviembre de 2026, del Presidente de la Cámara de Cuentas de la Comunidad de Madrid, por la que se hace público el Acuerdo del Consejo, de 30 de noviembre de 2026, por el que se aprueba convocatoria pública de puestos de trabajo para su provisión por el sistema de concurso específico",
+      "entity": "CÁMARA DE CUENTAS DE LA COMUNIDAD DE MADRID",
+      "date": "11/12/2026",
+      "bulletin": "297",
+      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/11/BOCM-20261211-18.PDF",
+      "type": "Plaza / oposición"
+    },
+    {
+      "id": "MD-20261211-17",
+      "province": "Madrid",
+      "title": "Puesto libre designación – Resolución de 30 de noviembre de 2026, del presidente de la Cámara de Cuentas de la Comunidad de Madrid, por la que se hace público el Acuerdo del Consejo de 30 de noviembre de 2026, por el que se resuelve parcialmente la convocatoria para la provisión de puestos de trabajo por el sistema de Libre Designación, aprobada por Acuerdo del Consejo de 30 de junio de 2026 (BOLETÍN OFICIAL DE LA COMUNIDAD DE MADRID de 15 de septiembre de 2026)",
+      "entity": "CÁMARA DE CUENTAS DE LA COMUNIDAD DE MADRID",
+      "date": "11/12/2026",
+      "bulletin": "297",
+      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/11/BOCM-20261211-17.PDF",
+      "type": "Plaza / oposición"
+    },
+    {
+      "id": "MD-20261211-16",
+      "province": "Madrid",
+      "title": "Concurso de méritos – Orden de 1 de diciembre de 2026, de la Consejería de Familia, Juventud y Asuntos Sociales, por la que se aprueba convocatoria pública para la provisión de puestos de trabajo vacantes en la Consejería de Familia, Juventud y Asuntos Sociales, por el procedimiento de Concurso de Méritos",
+      "entity": "CONSEJERÍA DE FAMILIA, JUVENTUD  Y ASUNTOS SOCIALES",
+      "date": "11/12/2026",
+      "bulletin": "297",
+      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/11/BOCM-20261211-16.PDF",
+      "type": "Plaza / oposición"
+    },
+    {
+      "id": "MD-20261211-15",
+      "province": "Madrid",
+      "title": "Concurso de méritos – Orden de 1 de diciembre de 2026, de la Consejería de Familia, Juventud y Asuntos Sociales, por la que se aprueba convocatoria pública para la provisión de puestos de trabajo vacantes en la Consejería de Familia, Juventud y Asuntos Sociales por el procedimiento de Concurso de Méritos",
+      "entity": "CONSEJERÍA DE FAMILIA, JUVENTUD  Y ASUNTOS SOCIALES",
+      "date": "11/12/2026",
+      "bulletin": "297",
+      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/11/BOCM-20261211-15.PDF",
+      "type": "Plaza / oposición"
+    },
+    {
+      "id": "MD-20261211-14",
+      "province": "Madrid",
+      "title": "Ejecución sentencia – Resolución de 24 de noviembre de 2026, de la Dirección General de Recursos Humanos y Relaciones Laborales del Servicio Madrileño de Salud, por la que en ejecución de sentencia se modifica la puntuación de D. José María Encinas Cañizares de la fase de concurso del proceso selectivo para el acceso a la condición de personal estatutario fijo en la categoría de Pinche del Servicio Madrileño de Salud",
+      "entity": "CONSEJERÍA DE SANIDAD",
+      "date": "11/12/2026",
+      "bulletin": "297",
+      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/11/BOCM-20261211-14.PDF",
+      "type": "Plaza / oposición"
+    },
+    {
+      "id": "MD-20261211-11",
+      "province": "Madrid",
+      "title": "Resolución proceso selectivo – Resolución de 30 de noviembre de 2026, de la Dirección General de Función Pública, mediante la que se publica relación complementaria de personas aspirantes aprobadas del proceso selectivo para el acceso, por el sistema general de acceso libre, a plazas de carácter laboral de la categoría profesional de Diplomado en Enfermería Especialista, Especialidad Enfermería del Trabajo (Grupo II, Nivel 8, Área D) de la Comunidad de Madrid, y se procede al requerimiento de acreditación de cumplimiento de requisitos y elección de destinos",
+      "entity": "CONSEJERÍA DE ECONOMÍA, HACIENDA Y EMPLEO",
+      "date": "11/12/2026",
+      "bulletin": "297",
+      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/11/BOCM-20261211-11.PDF",
+      "type": "Plaza / oposición"
+    },
+    {
+      "id": "MD-20261211-10",
+      "province": "Madrid",
+      "title": "Concurso de méritos – Orden de 2 de diciembre de 2026, de la Consejera de Economía, Hacienda y Empleo, por la que se aprueba convocatoria pública para la provisión de puestos de trabajo vacantes en la Consejería Economía, Hacienda y Empleo por el procedimiento de Concurso de Méritos",
+      "entity": "CONSEJERÍA DE ECONOMÍA, HACIENDA Y EMPLEO",
+      "date": "11/12/2026",
+      "bulletin": "297",
+      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/11/BOCM-20261211-10.PDF",
+      "type": "Plaza / oposición"
+    },
+    {
+      "id": "MD-20261211-7",
+      "province": "Madrid",
+      "title": "Concurso de méritos – Orden de 1 de diciembre de 2026, de la Consejera de Economía, Hacienda y Empleo, por la que se aprueba convocatoria pública para la provisión de un puesto de trabajo vacante en la Consejería de Economía, Hacienda y Empleo por el procedimiento de Concurso de Méritos",
+      "entity": "CONSEJERÍA DE ECONOMÍA, HACIENDA Y EMPLEO",
+      "date": "11/12/2026",
+      "bulletin": "297",
+      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/11/BOCM-20261211-7.PDF",
+      "type": "Plaza / oposición"
+    },
+    {
+      "id": "MD-20261211-6",
+      "province": "Madrid",
+      "title": "Puesto libre designación – Orden de 30 de noviembre de 2026, de la Consejera de Economía, Hacienda y Empleo, por la que se aprueba convocatoria pública para la provisión de un puesto de trabajo vacante en la Consejería de Familia, Juventud y Asuntos Sociales (Organismo Autónomo Agencia Madrileña de Atención Social), de conformidad con el artículo 55 de la Ley 1/1986, de 10 de abril, de la Función Pública de la Comunidad de Madrid, por el procedimiento de Libre Designación",
+      "entity": "CONSEJERÍA DE ECONOMÍA, HACIENDA Y EMPLEO",
+      "date": "11/12/2026",
+      "bulletin": "297",
+      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/11/BOCM-20261211-6.PDF",
+      "type": "Plaza / oposición"
+    },
+    {
+      "id": "MD-20261211-5",
+      "province": "Madrid",
+      "title": "Puesto libre designación – Orden de 30 de noviembre de 2026, de la Consejera de Economía, Hacienda y Empleo, por la que se aprueba convocatoria pública para la provisión de un puesto de trabajo vacante en la Consejería de Sanidad, de conformidad con el artículo 55 de la Ley 1/1986, de 10 de abril, de la Función Pública de la Comunidad de Madrid, por el procedimiento de Libre Designación",
+      "entity": "CONSEJERÍA DE ECONOMÍA, HACIENDA Y EMPLEO",
+      "date": "11/12/2026",
+      "bulletin": "297",
+      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/11/BOCM-20261211-5.PDF",
+      "type": "Plaza / oposición"
+    },
+    {
+      "id": "MD-20261211-2",
+      "province": "Madrid",
+      "title": "Puesto libre designación – Orden de 9 de diciembre de 2026, del Consejero de Presidencia, Justicia y Administración Local, por la que se aprueba convocatoria pública para la provisión de un puesto de trabajo vacante en la Consejería de Presidencia, Justicia y Administración Local (Organismo Autónomo Boletín Oficial de la Comunidad de Madrid), por el procedimiento de Libre Designación",
+      "entity": "CONSEJERÍA DE PRESIDENCIA, JUSTICIA  Y ADMINISTRACIÓN LOCAL",
+      "date": "11/12/2026",
+      "bulletin": "297",
+      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/11/BOCM-20261211-2.PDF",
+      "type": "Plaza / oposición"
+    },
     {
       "id": "MD-20261210-60",
       "province": "Madrid",

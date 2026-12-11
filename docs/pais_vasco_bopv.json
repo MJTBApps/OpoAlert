@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "province": "País Vasco (BOPV)",
   "source": "https://api.euskadi.eus/bopv/administrative-acts",
-  "lastCheckedUTC": "2026-12-11T04:37:43.041858+00:00",
+  "lastCheckedUTC": "2026-12-11T07:50:48.334369+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "236",
-    "pagesVisited": 20,
-    "announcementsRead": 243,
-    "opportunities": 18
+    "bulletin": "237",
+    "pagesVisited": 21,
+    "announcementsRead": 257,
+    "opportunities": 21
   },
   "historyCoverage": {
     "complete": true,
@@ -35,7 +35,8 @@
       "233",
       "234",
       "235",
-      "236"
+      "236",
+      "237"
     ],
     "publicationDates": [
       "2026-11-12",
@@ -57,7 +58,8 @@
       "2026-12-04",
       "2026-12-07",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
     ],
     "nonPublicationDates": [
       "2026-11-14",
@@ -68,14 +70,43 @@
       "2026-11-29",
       "2026-12-05",
       "2026-12-06",
-      "2026-12-08",
-      "2026-12-11"
+      "2026-12-08"
     ],
-    "issuesRead": 20,
-    "announcementsRead": 243,
-    "opportunities": 18
+    "issuesRead": 21,
+    "announcementsRead": 257,
+    "opportunities": 21
   },
   "notices": [
+    {
+      "id": "PV-2026-5279",
+      "province": "País Vasco (BOPV)",
+      "title": "ORDEN de 23 de octubre de 2026, de la consejera de Movilidad Sostenible, por la que se resuelve la convocatoria pública para la provisión, por el sistema de libre designación, del puesto de trabajo de secretario/a de alto cargo de la Viceconsejería de Infraestructuras y Movilidad Sostenible.",
+      "entity": "Emisor: consultar anuncio oficial (BOPV)",
+      "date": "11/12/2026",
+      "bulletin": "237",
+      "type": "Plaza / oposición",
+      "url": "https://www.euskadi.eus/bopv2/datos/2026/12/2605279a.pdf"
+    },
+    {
+      "id": "PV-2026-5278",
+      "province": "País Vasco (BOPV)",
+      "title": "ORDEN de 1 de diciembre de 2026, de la consejera de Educación, por la que se anuncia la convocatoria pública para la provisión, por el sistema de libre designación, del puesto de trabajo de secretario/a de alto cargo (520010/78).",
+      "entity": "Emisor: consultar anuncio oficial (BOPV)",
+      "date": "11/12/2026",
+      "bulletin": "237",
+      "type": "Plaza / oposición",
+      "url": "https://www.euskadi.eus/bopv2/datos/2026/12/2605278a.pdf"
+    },
+    {
+      "id": "PV-2026-5277",
+      "province": "País Vasco (BOPV)",
+      "title": "ORDEN de 2 de diciembre de 2026, de la consejera de Gobernanza, Administración Digital y Autogobierno, por la que se modifica la Orden de 30 de julio de 2026, por la que se convoca proceso selectivo de acceso a la Escala de Ayudantes en Ejecución Penal de la Administración penitenciaria de la Comunidad Autónoma de Euskadi y se aprueban sus bases.",
+      "entity": "Emisor: consultar anuncio oficial (BOPV)",
+      "date": "11/12/2026",
+      "bulletin": "237",
+      "type": "Plaza / oposición",
+      "url": "https://www.euskadi.eus/bopv2/datos/2026/12/2605277a.pdf"
+    },
     {
       "id": "PV-2026-5235",
       "province": "País Vasco (BOPV)",
