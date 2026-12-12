@@ -2,22 +2,21 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Barcelona",
-  "lastCheckedUTC": "2026-12-11T22:26:55.004508+00:00",
+  "lastCheckedUTC": "2026-12-12T04:32:32.830411+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 306,
-    "opportunities": 306,
+    "announcementsRead": 287,
+    "opportunities": 287,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-11-12",
-    "rangeEnd": "2026-12-11",
+    "rangeStart": "2026-11-13",
+    "rangeEnd": "2026-12-12",
     "publicationDates": [
-      "2026-11-12",
       "2026-11-13",
       "2026-11-14",
       "2026-11-16",
@@ -48,12 +47,13 @@
       "2026-11-29",
       "2026-12-05",
       "2026-12-06",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-12"
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 306,
-    "opportunities": 306
+    "announcementsRead": 287,
+    "opportunities": 287
   },
   "notices": [
     {
@@ -2925,196 +2925,6 @@
       "province": "Barcelona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/21114029"
-    },
-    {
-      "id": "CIDO5-22489164",
-      "title": "1 plaça de Tècnic especialista en organització",
-      "entity": "Ajuntament de Barcelona - Barcelona de Serveis Municipals, SA",
-      "date": "12/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22489164"
-    },
-    {
-      "id": "CIDO5-22483651",
-      "title": "2 places d'Operari de neteja",
-      "entity": "Ajuntament de Caldes d'Estrac",
-      "date": "12/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22483651"
-    },
-    {
-      "id": "CIDO5-22472959",
-      "title": "1 plaça d'Arquitecte",
-      "entity": "Ajuntament de la Pobla de Claramunt",
-      "date": "12/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22472959"
-    },
-    {
-      "id": "CIDO5-22472956",
-      "title": "2 places d'Auxiliar administratiu",
-      "entity": "Ajuntament de la Pobla de Claramunt",
-      "date": "12/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22472956"
-    },
-    {
-      "id": "CIDO5-22456478",
-      "title": "4 places d'Oficial especialista",
-      "entity": "Ajuntament de Vilanova i la Geltrú",
-      "date": "12/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22456478"
-    },
-    {
-      "id": "CIDO5-22456468",
-      "title": "1 plaça de Tècnic auxiliar",
-      "entity": "Ajuntament de Vilanova i la Geltrú",
-      "date": "12/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22456468"
-    },
-    {
-      "id": "CIDO5-22456447",
-      "title": "3 places de Tècnic mitjà",
-      "entity": "Ajuntament de Vilanova i la Geltrú",
-      "date": "12/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22456447"
-    },
-    {
-      "id": "CIDO5-22456427",
-      "title": "1 plaça d'Enginyer",
-      "entity": "Ajuntament de Vilanova i la Geltrú",
-      "date": "12/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22456427"
-    },
-    {
-      "id": "CIDO5-22456285",
-      "title": "1 plaça d'Inspector",
-      "entity": "Ajuntament de Vilanova i la Geltrú",
-      "date": "12/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22456285"
-    },
-    {
-      "id": "CIDO5-22456097",
-      "title": "1 plaça de Professor d'escola d'art",
-      "entity": "Ajuntament de Vilanova i la Geltrú",
-      "date": "12/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22456097"
-    },
-    {
-      "id": "CIDO5-22456093",
-      "title": "3 places de Tècnic superior",
-      "entity": "Ajuntament de Vilanova i la Geltrú",
-      "date": "12/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22456093"
-    },
-    {
-      "id": "CIDO5-22367455",
-      "title": "1 plaça de Tècnic superior economista",
-      "entity": "Ajuntament de Sant Antoni de Vilamajor",
-      "date": "12/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22367455"
-    },
-    {
-      "id": "CIDO5-21590568",
-      "title": "10 places d'Auxiliar administratiu",
-      "entity": "Ajuntament de Vilanova i la Geltrú",
-      "date": "12/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/21590568"
-    },
-    {
-      "id": "CIDO5-21511059",
-      "title": "1 plaça d'Oficial 1a (paleta) de la brigada d'obres",
-      "entity": "Ajuntament de Vilanova del Camí",
-      "date": "12/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/21511059"
-    },
-    {
-      "id": "CIDO5-20922643",
-      "title": "2 places de Conserge - Vigilant per a l'Àrea de Cultura i Educació",
-      "entity": "Ajuntament d'Olot",
-      "date": "12/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/20922643"
-    },
-    {
-      "id": "CIDO5-20921615",
-      "title": "2 places de Tècnic superior Àrea de Serveis Econòmics",
-      "entity": "Ajuntament d'Olot",
-      "date": "12/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/20921615"
-    },
-    {
-      "id": "CIDO5-20921600",
-      "title": "3 places d'Auxiliar administratiu",
-      "entity": "Ajuntament d'Olot",
-      "date": "12/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/20921600"
-    },
-    {
-      "id": "CIDO5-19270978",
-      "title": "2 places d'Oficial 1a",
-      "entity": "Ajuntament d'Olot",
-      "date": "12/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/19270978"
-    },
-    {
-      "id": "CIDO5-13040011",
-      "title": "1 plaça de Tècnic superior a l'Escola de Música-Conservatori",
-      "entity": "Ajuntament de Terrassa",
-      "date": "12/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/13040011"
     }
   ]
 }

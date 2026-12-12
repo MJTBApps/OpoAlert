@@ -2,22 +2,21 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Girona",
-  "lastCheckedUTC": "2026-12-11T22:26:55.004508+00:00",
+  "lastCheckedUTC": "2026-12-12T04:32:32.830411+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 67,
-    "opportunities": 67,
+    "announcementsRead": 65,
+    "opportunities": 65,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-11-12",
-    "rangeEnd": "2026-12-11",
+    "rangeStart": "2026-11-13",
+    "rangeEnd": "2026-12-12",
     "publicationDates": [
-      "2026-11-12",
       "2026-11-13",
       "2026-11-16",
       "2026-11-17",
@@ -48,12 +47,13 @@
       "2026-11-30",
       "2026-12-06",
       "2026-12-08",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-12"
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 67,
-    "opportunities": 67
+    "announcementsRead": 65,
+    "opportunities": 65
   },
   "notices": [
     {
@@ -705,26 +705,6 @@
       "province": "Girona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/19106869"
-    },
-    {
-      "id": "CIDO6-22487283",
-      "title": "1 plaça de Tècnic superior Àrea de Govern Obert i Administració Digital",
-      "entity": "Ajuntament d'Olot",
-      "date": "12/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22487283"
-    },
-    {
-      "id": "CIDO6-22487277",
-      "title": "1 plaça de Recepcionista a l'Oficina d'Atenció Ciutadana",
-      "entity": "Ajuntament d'Olot",
-      "date": "12/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22487277"
     }
   ]
 }
