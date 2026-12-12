@@ -2,23 +2,22 @@
   "schemaVersion": 1,
   "province": "Jaén",
   "source": "https://bop.dipujaen.es/",
-  "lastCheckedUTC": "2026-12-11T22:33:53.012301+00:00",
+  "lastCheckedUTC": "2026-12-12T02:01:49.355580+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
     "bulletin": "239",
-    "pagesVisited": 19,
-    "announcementsRead": 477,
-    "opportunities": 30,
+    "pagesVisited": 18,
+    "announcementsRead": 457,
+    "opportunities": 28,
     "announcementsReadMeaning": "edictos del sumario de cada BOP (web y sumario PDF coinciden)",
-    "pdfLinksVerified": 30
+    "pdfLinksVerified": 28
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-12",
-    "rangeEnd": "2026-12-11",
+    "rangeStart": "2026-11-13",
+    "rangeEnd": "2026-12-12",
     "bulletins": [
-      "221",
       "222",
       "223",
       "224",
@@ -39,7 +38,6 @@
       "239"
     ],
     "publicationDates": [
-      "2026-11-12",
       "2026-11-13",
       "2026-11-16",
       "2026-11-17",
@@ -70,15 +68,16 @@
       "2026-12-05",
       "2026-12-06",
       "2026-12-07",
-      "2026-12-08"
+      "2026-12-08",
+      "2026-12-12"
     ],
-    "issuesRead": 19,
-    "announcementsRead": 477,
-    "opportunities": 30,
+    "issuesRead": 18,
+    "announcementsRead": 457,
+    "opportunities": 28,
     "daysRequested": 30,
     "previousBulletin": {
-      "number": "220",
-      "date": "2026-11-11"
+      "number": "221",
+      "date": "2026-11-12"
     }
   },
   "notices": [
@@ -361,26 +360,6 @@
       "bulletin": "223",
       "type": "Plaza / oposición",
       "url": "https://bop.dipujaen.es/descargarws.dip?fechaBoletin=2026-11-16&numeroEdicto=5389&boletinSuplemento=0&ejercicioBop=2026&tipo=bop&anioExpedienteEdicto=2026"
-    },
-    {
-      "id": "JA-2026-5337",
-      "province": "Jaén",
-      "title": "Aprobación de las bases reguladoras del procedimiento de selección de una plaza en régimen de interinidad Auxiliar Administrativo y creación de una bolsa de empleo.",
-      "entity": "AYUNTAMIENTO DE LAHIGUERA (JAÉN)",
-      "date": "12/11/2026",
-      "bulletin": "221",
-      "type": "Bolsa de trabajo",
-      "url": "https://bop.dipujaen.es/descargarws.dip?fechaBoletin=2026-11-12&numeroEdicto=5337&boletinSuplemento=0&ejercicioBop=2026&tipo=bop&anioExpedienteEdicto=2026"
-    },
-    {
-      "id": "JA-2026-5078",
-      "province": "Jaén",
-      "title": "Aprobación de las Bases y convocatoria de una plaza de Policía Local.",
-      "entity": "AYUNTAMIENTO DE POZO ALCÓN (JAÉN)",
-      "date": "12/11/2026",
-      "bulletin": "221",
-      "type": "Plaza / oposición",
-      "url": "https://bop.dipujaen.es/descargarws.dip?fechaBoletin=2026-11-12&numeroEdicto=5078&boletinSuplemento=0&ejercicioBop=2026&tipo=bop&anioExpedienteEdicto=2026"
     }
   ]
 }

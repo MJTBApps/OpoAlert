@@ -2,23 +2,21 @@
   "schemaVersion": 1,
   "province": "Cantabria (BOC)",
   "source": "https://boc.cantabria.es/boces/",
-  "lastCheckedUTC": "2026-12-11T22:31:01.874716+00:00",
+  "lastCheckedUTC": "2026-12-12T01:58:55.713950+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
     "bulletin": "Ext. 36",
-    "pagesVisited": 24,
-    "announcementsRead": 853,
-    "opportunities": 46,
+    "pagesVisited": 22,
+    "announcementsRead": 810,
+    "opportunities": 43,
     "announcementsReadMeaning": "anuncios (CVE) del sumario de cada BOC, ordinarios y extraordinarios, contrastados con el XML oficial del boletín"
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-12",
-    "rangeEnd": "2026-12-11",
+    "rangeStart": "2026-11-13",
+    "rangeEnd": "2026-12-12",
     "bulletins": [
-      "218",
-      "Ext. 33",
       "219",
       "Ext. 34",
       "220",
@@ -43,8 +41,6 @@
       "Ext. 36"
     ],
     "publicationDates": [
-      "2026-11-12",
-      "2026-11-12",
       "2026-11-13",
       "2026-11-13",
       "2026-11-16",
@@ -78,13 +74,13 @@
       "2026-12-05",
       "2026-12-06",
       "2026-12-07",
-      "2026-12-08"
+      "2026-12-08",
+      "2026-12-12"
     ],
-    "issuesRead": 24,
-    "announcementsRead": 853,
-    "opportunities": 46,
+    "issuesRead": 22,
+    "announcementsRead": 810,
+    "opportunities": 43,
     "regularBulletins": [
-      "218",
       "219",
       "220",
       "221",
@@ -106,14 +102,11 @@
       "237"
     ],
     "extraordinaryBulletins": [
-      "Ext. 33",
       "Ext. 34",
       "Ext. 35",
       "Ext. 36"
     ],
     "officialIssueIds": [
-      47525,
-      47585,
       47545,
       47605,
       47566,
@@ -568,36 +561,6 @@
       "bulletin": "221",
       "type": "Plaza / oposición",
       "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=443029"
-    },
-    {
-      "id": "CN-2026-8876",
-      "province": "Cantabria (BOC)",
-      "title": "Convocatoria de proceso selectivo, para cubrir una necesidad urgente mediante contratación de un/a Técnico/a Jurídico, un/a Trabajador/a Social, un/a Administrativo/a de Gestión y dos Auxiliares Administrativos, todos de duración determinada por circunstancias de la producción.",
-      "entity": "Gestión de Viviendas e Infraestructuras de Cantabria S.L.",
-      "date": "12/11/2026",
-      "bulletin": "218",
-      "type": "Plaza / oposición",
-      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=442949"
-    },
-    {
-      "id": "CN-2026-8872",
-      "province": "Cantabria (BOC)",
-      "title": "Bases reguladoras y convocatoria para la cobertura, de forma interina, de la plaza de Secretario/a-Interventor/a, mediante el sistema de concurso. Expediente 575/2026.",
-      "entity": "Ayuntamiento de Potes",
-      "date": "12/11/2026",
-      "bulletin": "218",
-      "type": "Plaza / oposición",
-      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=442946"
-    },
-    {
-      "id": "CN-2026-8850",
-      "province": "Cantabria (BOC)",
-      "title": "Bases reguladoras y convocatoria para la creación de una bolsa de trabajo temporal de Técnico de Aula de Dos Años, para atender eventuales necesidades de personal. Expediente 2333/2026.",
-      "entity": "Ayuntamiento de Noja",
-      "date": "12/11/2026",
-      "bulletin": "218",
-      "type": "Bolsa de trabajo",
-      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=442932"
     }
   ]
 }

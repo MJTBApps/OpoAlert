@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Lleida (BOP)",
   "source": "https://ebop.diputaciolleida.cat/bop/",
-  "lastCheckedUTC": "2026-12-11T22:34:18.810686+00:00",
+  "lastCheckedUTC": "2026-12-12T02:02:21.685410+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
     "bulletin": "237",
-    "pagesVisited": 22,
-    "announcementsRead": 936,
-    "opportunities": 59
+    "pagesVisited": 21,
+    "announcementsRead": 894,
+    "opportunities": 56
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-12",
-    "rangeEnd": "2026-12-11",
+    "rangeStart": "2026-11-13",
+    "rangeEnd": "2026-12-12",
     "bulletins": [
-      "217",
       "218",
       "219",
       "220",
@@ -39,7 +38,6 @@
       "237"
     ],
     "publicationDates": [
-      "2026-11-12",
       "2026-11-13",
       "2026-11-16",
       "2026-11-17",
@@ -70,11 +68,12 @@
       "2026-11-29",
       "2026-12-05",
       "2026-12-06",
-      "2026-12-08"
+      "2026-12-08",
+      "2026-12-12"
     ],
-    "issuesRead": 21,
-    "announcementsRead": 936,
-    "opportunities": 59
+    "issuesRead": 20,
+    "announcementsRead": 894,
+    "opportunities": 56
   },
   "notices": [
     {
@@ -636,36 +635,6 @@
       "bulletin": "218",
       "type": "Plaza / oposición",
       "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/218/202621809623.pdf"
-    },
-    {
-      "id": "LE-202621709552",
-      "province": "Lleida (BOP)",
-      "title": "Anunci aprovació bases del procés selectiu, mitjançant el sistema de concurs-oposició i torn restringit de promoció interna, per a la provisió definitiva d’una plaça d’Administratiu/va de serveis generals de l’Ajuntament d’Almatret.",
-      "entity": "AJUNTAMENT D'ALMATRET (ALMATRET)",
-      "date": "12/11/2026",
-      "bulletin": "217",
-      "type": "Plaza / oposición",
-      "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/217/202621709552.pdf"
-    },
-    {
-      "id": "LE-202621709460",
-      "province": "Lleida (BOP)",
-      "title": "Bases i convocatòria de la plaça de tècnic/a del Projecte Nodes d’Energia Territorial (NET) i creació de borsa",
-      "entity": "CONSELL COMARCAL DE L'ALT URGELL (SEU D'URGELL, LA)",
-      "date": "12/11/2026",
-      "bulletin": "217",
-      "type": "Plaza / oposición",
-      "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/217/202621709460.pdf"
-    },
-    {
-      "id": "LE-202621709451",
-      "province": "Lleida (BOP)",
-      "title": "Anunci bases específiques i convocatòria concurs oposició lliure per a la contractació amb caràcter laboral indefinit fix d’un netejador/a de l’Ajuntament de la Pobla de Segur i creació de borsa de treball.",
-      "entity": "AJUNTAMENT DE LA POBLA DE SEGUR (POBLA DE SEGUR, LA)",
-      "date": "12/11/2026",
-      "bulletin": "217",
-      "type": "Bolsa de trabajo",
-      "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/217/202621709451.pdf"
     }
   ]
 }
