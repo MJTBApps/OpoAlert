@@ -2,25 +2,24 @@
   "schemaVersion": 1,
   "source": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI",
   "province": "Zaragoza",
-  "lastCheckedUTC": "2026-12-11T23:27:17.813644+00:00",
+  "lastCheckedUTC": "2026-12-12T02:31:41.818157+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "284",
+    "bulletin": "285",
     "pagesVisited": 2,
-    "announcementsRead": 811,
-    "opportunities": 117
+    "announcementsRead": 821,
+    "opportunities": 120
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-12",
-    "rangeEnd": "2026-12-11",
+    "rangeStart": "2026-11-13",
+    "rangeEnd": "2026-12-12",
     "issuesRead": 24,
     "pagesVisited": 2,
-    "announcementsRead": 811,
-    "opportunities": 117,
+    "announcementsRead": 821,
+    "opportunities": 120,
     "bulletins": [
-      "261",
       "262",
       "263",
       "264",
@@ -43,10 +42,10 @@
       "281",
       "282",
       "283",
-      "284"
+      "284",
+      "285"
     ],
     "publicationDates": [
-      "2026-11-12",
       "2026-11-13",
       "2026-11-14",
       "2026-11-16",
@@ -69,10 +68,10 @@
       "2026-12-05",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-12"
     ],
     "issuePublicationDates": [
-      "2026-11-12",
       "2026-11-13",
       "2026-11-14",
       "2026-11-16",
@@ -95,7 +94,8 @@
       "2026-12-05",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-12"
     ],
     "nonPublicationDates": [
       "2026-11-15",
@@ -106,18 +106,109 @@
       "2026-12-08"
     ],
     "sectionsRead": {
-      "SECCIÓN TERCERA": 29,
-      "SECCIÓN QUINTA": 129,
-      "SECCIÓN SEXTA": 622,
-      "PARTE NO OFICIAL": 17,
+      "SECCIÓN TERCERA": 27,
+      "SECCIÓN QUINTA": 128,
+      "SECCIÓN SEXTA": 629,
+      "PARTE NO OFICIAL": 19,
       "ELECCIONES A CORTES GENERALES DEL 29 DE NOVIEMBRE DE 2026": 3,
-      "SECCIÓN SEGUNDA": 5,
+      "SECCIÓN SEGUNDA": 6,
       "ELECCIONES A CORTES GENERALES DE 29 DE NOVIEMBRE DE 2026": 5,
-      "SECCIÓN SEPTIMA": 1
+      "SECCIÓN SEPTIMA": 1,
+      "SECCIÓN PRIMERA": 3
     },
-    "documentsVerified": 138
+    "documentsVerified": 142
   },
   "notices": [
+    {
+      "id": "ZA-000345947",
+      "province": "Zaragoza",
+      "title": "El Pleno de la Corporación, en sesión celebrada el día 26 de noviembre de 2026, ha aprobado inicialmente el presupuesto general de la Comarca Central para el ejercicio 2027, cuyo estado de gastos consolidado…",
+      "entity": "COMARCA CENTRAL",
+      "date": "12/12/2026",
+      "bulletin": "285",
+      "type": "Plaza / oposición",
+      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478890701717"
+    },
+    {
+      "id": "ZA-000345943",
+      "province": "Zaragoza",
+      "title": "ANUNCIO de aprobación provisional del presupuesto general para el ejercicio 2027.",
+      "entity": "AYUNTAMIENTO DE VAL DE SAN MARTÍN",
+      "date": "12/12/2026",
+      "bulletin": "285",
+      "type": "Plaza / oposición",
+      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478886661515"
+    },
+    {
+      "id": "ZA-000345933",
+      "province": "Zaragoza",
+      "title": "El Pleno del Ayuntamiento de Sabiñán, en su sesión extraordinaria de 2 de diciembre de 2026, ha aprobado inicialmente el presupuesto general del Ayuntamiento de Sabiñán para el ejercicio 2027, cuyo estado de…",
+      "entity": "AYUNTAMIENTO DE SABIÑÁN",
+      "date": "12/12/2026",
+      "bulletin": "285",
+      "type": "Plaza / oposición",
+      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478876571212"
+    },
+    {
+      "id": "ZA-000345930",
+      "province": "Zaragoza",
+      "title": "ANUNCIO relativo a la aprobación definitiva del presupuesto general para el",
+      "entity": "AYUNTAMIENTO DE NOVALLAS",
+      "date": "12/12/2026",
+      "bulletin": "285",
+      "type": "Plaza / oposición",
+      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478873541111"
+    },
+    {
+      "id": "ZA-000345929",
+      "province": "Zaragoza",
+      "title": "Anuncio de aprobación provisional del presupuesto general para el ejercicio 2027.",
+      "entity": "AYUNTAMIENTO DE NOMBREVILLA",
+      "date": "12/12/2026",
+      "bulletin": "285",
+      "type": "Plaza / oposición",
+      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478872531111"
+    },
+    {
+      "id": "ZA-000345923",
+      "province": "Zaragoza",
+      "title": "Habiéndose aprobado definitivamente el expediente de aprobación del presupuesto general del ejercicio 2027, junto con sus bases de ejecución y la plantilla de personal integrada en el mismo, al no haberse…",
+      "entity": "AYUNTAMIENTO DE MALÓN",
+      "date": "12/12/2026",
+      "bulletin": "285",
+      "type": "Plaza / oposición",
+      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478866470909"
+    },
+    {
+      "id": "ZA-000345916",
+      "province": "Zaragoza",
+      "title": "ANUNCIO de aprobación provisional del presupuesto general para el ejercicio 2027.",
+      "entity": "AYUNTAMIENTO DE CODOS",
+      "date": "12/12/2026",
+      "bulletin": "285",
+      "type": "Plaza / oposición",
+      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478859400606"
+    },
+    {
+      "id": "ZA-000345915",
+      "province": "Zaragoza",
+      "title": "Anuncio de aprobación provisional del presupuesto general para el ejercicio 2027.",
+      "entity": "AYUNTAMIENTO DE CHODES",
+      "date": "12/12/2026",
+      "bulletin": "285",
+      "type": "Plaza / oposición",
+      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478858390606"
+    },
+    {
+      "id": "ZA-000345909",
+      "province": "Zaragoza",
+      "title": "ANUNCIO relativo a la aprobación definitiva del presupuesto general para el",
+      "entity": "AYUNTAMIENTO DE ALARBA",
+      "date": "12/12/2026",
+      "bulletin": "285",
+      "type": "Plaza / oposición",
+      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478852330404"
+    },
     {
       "id": "ZA-000345900",
       "province": "Zaragoza",
@@ -1227,66 +1318,6 @@
       "bulletin": "262",
       "type": "Plaza / oposición",
       "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1474845860909"
-    },
-    {
-      "id": "ZA-000345129",
-      "province": "Zaragoza",
-      "title": "ANUNCIO de aprobación definitiva del presupuesto general para el ejercicio 2027.",
-      "entity": "MANCOMUNIDAD AGUA DE MONEGROS",
-      "date": "12/11/2026",
-      "bulletin": "261",
-      "type": "Plaza / oposición",
-      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1474672421616"
-    },
-    {
-      "id": "ZA-000345120",
-      "province": "Zaragoza",
-      "title": "ANUNCIO de aprobación provisional del presupuesto general para el ejercicio 2027.",
-      "entity": "AYUNTAMIENTO DE MORÉS",
-      "date": "12/11/2026",
-      "bulletin": "261",
-      "type": "Plaza / oposición",
-      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1474663331212"
-    },
-    {
-      "id": "ZA-000345102",
-      "province": "Zaragoza",
-      "title": "Por acuerdo de la Junta de Gobierno Local, de fecha 26 de octubre de 2026 se ha aprobado la convocatoria de las pruebas selectivas para la provisión en propiedad de una plaza de educador/a de adultos…",
-      "entity": "AYUNTAMIENTO DE EJEA DE LOS CABALLEROS",
-      "date": "12/11/2026",
-      "bulletin": "261",
-      "type": "Plaza / oposición",
-      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1474645150606"
-    },
-    {
-      "id": "ZA-000345100",
-      "province": "Zaragoza",
-      "title": "Anuncio de aprobación provisional del presupuesto general para el ejercicio 2027.",
-      "entity": "AYUNTAMIENTO DE CASTEJÓN DE ALARBA",
-      "date": "12/11/2026",
-      "bulletin": "261",
-      "type": "Plaza / oposición",
-      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1474643130505"
-    },
-    {
-      "id": "ZA-000345099",
-      "province": "Zaragoza",
-      "title": "Resolución de Alcaldía núm. 2026-367 de fecha 6 de noviembre de 2026 del Ayuntamiento de Cadrete por la que se aprueban las bases y la convocatoria para la cobertura, mediante el sistema de concurso-oposición,…",
-      "entity": "AYUNTAMIENTO DE CADRETE",
-      "date": "12/11/2026",
-      "bulletin": "261",
-      "type": "Plaza / oposición",
-      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1474642120505"
-    },
-    {
-      "id": "ZA-000345091",
-      "province": "Zaragoza",
-      "title": "Anuncio relativo a la aprobación de la convocatoria y bases que han de regir el proceso selectivo para la cobertura, por oposición en turno libre, de una plaza de oficial 1.ª Vías y Obras.",
-      "entity": "EXCMA. DIPUTACIÓN PROVINCIAL DE ZARAGOZA. ÁREA DE PRESIDENCIA",
-      "date": "12/11/2026",
-      "bulletin": "261",
-      "type": "Plaza / oposición",
-      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1474634040202"
     }
   ]
 }
