@@ -1,19 +1,7 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-11T23:32:41+00:00",
+ "updatedUTC": "2026-12-12T02:37:05+00:00",
  "items": {
-  "https://bop.diputoledo.es/webEbop/DocGet?id=26115233;0&insert_number=5250&insert_year=2026": {
-   "days": 15,
-   "kind": "hábiles",
-   "text": "3.2 Plazo de presentación.- El plazo de presentación de solicitudes será de quince días hábiles a partir del siguiente al de la publicación del anuncio de esta convocatoria en el Diaro Oficial de Castilla La Mancha.",
-   "page": 2
-  },
-  "https://bop.diputoledo.es/webEbop/DocGet?id=26115166;0&insert_number=5190&insert_year=2026": {
-   "days": 20,
-   "kind": "hábiles",
-   "text": "Las solicitudes de participación se dirigirán a la Alcaldía del Ayuntamiento de Ontígola, en modelo normalizado que figura como Anexo II en las presentes Bases, en el plazo de veinte días hábiles contados a partir del día siguiente al de la fecha de publicación de esta convocatoria en el «Boletín Oficial del Estado».",
-   "page": 2
-  },
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115231;0&insert_number=5248&insert_year=2026": {
    "days": 20,
    "kind": "hábiles",
@@ -120,7 +108,6 @@
   }
  },
  "none": [
-  "https://bop.diputoledo.es/webEbop/DocGet?id=26115137;0&insert_number=5153&insert_year=2026",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115202;0&insert_number=5219&insert_year=2026",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115348;0&insert_number=5363&insert_year=2026",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115367;0&insert_number=5380&insert_year=2026",
@@ -138,9 +125,7 @@
  ],
  "tries": {},
  "sedes": {
-  "https://bop.diputoledo.es/webEbop/DocGet?id=26115166;0&insert_number=5190&insert_year=2026": "https://ontigola.sedelectronica.es/",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115231;0&insert_number=5248&insert_year=2026": "https://sede.elvisodesanjuan.es/",
-  "https://bop.diputoledo.es/webEbop/DocGet?id=26115233;0&insert_number=5250&insert_year=2026": "https://sede.fuensalida.com/",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115316;0&insert_number=5332&insert_year=2026": "https://arges.sedelectronica.es/",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115348;0&insert_number=5363&insert_year=2026": "https://www.fuensalida.com/",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115391;0&insert_number=5400&insert_year=2026": "https://www.latorredestebanhambran.es/",
@@ -156,14 +141,8 @@
   "https://bop.diputoledo.es/webEbop/DocGet?id=26125675;0&insert_number=5690&insert_year=2026": "https://sede.toledo.es/"
  },
  "sedeRaw": {
-  "https://bop.diputoledo.es/webEbop/DocGet?id=26115166;0&insert_number=5190&insert_year=2026": [
-   "https://ontigola.sedelectronica.es/"
-  ],
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115231;0&insert_number=5248&insert_year=2026": [
    "https://sede.elvisodesanjuan.es/"
-  ],
-  "https://bop.diputoledo.es/webEbop/DocGet?id=26115233;0&insert_number=5250&insert_year=2026": [
-   "https://sede.fuensalida.com/"
   ],
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115316;0&insert_number=5332&insert_year=2026": [
    "https://arges.sedelectronica.es/"
@@ -206,7 +185,6 @@
   ]
  },
  "sinSede": [
-  "https://bop.diputoledo.es/webEbop/DocGet?id=26115137;0&insert_number=5153&insert_year=2026",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115202;0&insert_number=5219&insert_year=2026",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115260;0&insert_number=5277&insert_year=2026",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115279;0&insert_number=5292&insert_year=2026",
