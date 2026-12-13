@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "País Vasco (BOPV)",
   "source": "https://api.euskadi.eus/bopv/administrative-acts",
-  "lastCheckedUTC": "2026-12-12T21:02:09.377167+00:00",
+  "lastCheckedUTC": "2026-12-13T00:32:18.760278+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
     "bulletin": "237",
-    "pagesVisited": 20,
-    "announcementsRead": 236,
-    "opportunities": 21
+    "pagesVisited": 19,
+    "announcementsRead": 217,
+    "opportunities": 20
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-13",
-    "rangeEnd": "2026-12-12",
+    "rangeStart": "2026-11-14",
+    "rangeEnd": "2026-12-13",
     "bulletins": [
-      "218",
       "219",
       "220",
       "221",
@@ -38,7 +37,6 @@
       "237"
     ],
     "publicationDates": [
-      "2026-11-13",
       "2026-11-16",
       "2026-11-17",
       "2026-11-18",
@@ -69,11 +67,12 @@
       "2026-12-05",
       "2026-12-06",
       "2026-12-08",
-      "2026-12-12"
+      "2026-12-12",
+      "2026-12-13"
     ],
-    "issuesRead": 20,
-    "announcementsRead": 236,
-    "opportunities": 21
+    "issuesRead": 19,
+    "announcementsRead": 217,
+    "opportunities": 20
   },
   "notices": [
     {
@@ -275,16 +274,6 @@
       "bulletin": "219",
       "type": "Plaza / oposición",
       "url": "https://www.euskadi.eus/bopv2/datos/2026/11/2604871a.pdf"
-    },
-    {
-      "id": "PV-2026-4834",
-      "province": "País Vasco (BOPV)",
-      "title": "RESOLUCIÓN de 30 de octubre de 2026, del viceconsejero de Seguridad, por la que se anuncia la fecha de colocación, en el portal Gurenet, de la Resolución de 30 de octubre de 2026, dictada en el procedimiento de provisión de puestos de trabajo, por los sistemas de libre designación y de concurso de méritos específicos y generales de la Ertzaintza.",
-      "entity": "Seguridad",
-      "date": "13/11/2026",
-      "bulletin": "218",
-      "type": "Plaza / oposición",
-      "url": "https://www.euskadi.eus/bopv2/datos/2026/11/2604834a.pdf"
     }
   ]
 }

@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Ourense",
   "source": "https://bop.depourense.es/portalapi/api/boletin/getFecha",
-  "lastCheckedUTC": "2026-12-12T21:00:46.876472+00:00",
+  "lastCheckedUTC": "2026-12-13T00:31:00.861186+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
     "bulletin": "237",
-    "pagesVisited": 20,
-    "announcementsRead": 233,
-    "opportunities": 11
+    "pagesVisited": 19,
+    "announcementsRead": 218,
+    "opportunities": 8
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-13",
-    "rangeEnd": "2026-12-12",
+    "rangeStart": "2026-11-14",
+    "rangeEnd": "2026-12-13",
     "bulletins": [
-      "218",
       "219",
       "220",
       "221",
@@ -38,7 +37,6 @@
       "237"
     ],
     "publicationDates": [
-      "2026-11-13",
       "2026-11-16",
       "2026-11-17",
       "2026-11-18",
@@ -69,11 +67,12 @@
       "2026-12-05",
       "2026-12-06",
       "2026-12-08",
-      "2026-12-12"
+      "2026-12-12",
+      "2026-12-13"
     ],
-    "issuesRead": 20,
-    "announcementsRead": 233,
-    "opportunities": 11
+    "issuesRead": 19,
+    "announcementsRead": 218,
+    "opportunities": 8
   },
   "notices": [
     {
@@ -155,36 +154,6 @@
       "bulletin": "221",
       "type": "Bolsa de trabajo",
       "url": "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353250/idioma/gl"
-    },
-    {
-      "id": "OU-2026-353268",
-      "province": "Ourense",
-      "title": "Aprobación de la ampliación de la Oferta de Empleo Público del Ayuntamiento de Ourense correspondiente al ejercicio 2026 (plazas de acceso libre).",
-      "entity": "CONCELLO DE OURENSE - Servizo de Persoal e Recursos Humanos",
-      "date": "13/11/2026",
-      "bulletin": "218",
-      "type": "Plaza / oposición",
-      "url": "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353268/idioma/gl"
-    },
-    {
-      "id": "OU-2026-353152",
-      "province": "Ourense",
-      "title": "Resolver el proceso selectivo para la cobertura por el sistema de concurso de una (1) plaza de Graduado en Ciencias Políticas y de la Administración. Escala de Administración Especial, Subescala Técnica, Clase Técnico Superior. Subgrupo A1, incluída en la oferta de empleo público extraordinaria para la estabilización del empleo temporal correspondente al ejercicio 2022",
-      "entity": "CONCELLO DE OURENSE - Servizo de Persoal e Recursos Humanos",
-      "date": "13/11/2026",
-      "bulletin": "218",
-      "type": "Plaza / oposición",
-      "url": "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353152/idioma/gl"
-    },
-    {
-      "id": "OU-2026-353151",
-      "province": "Ourense",
-      "title": "Resolver el proceso selectivo para la cobertura por el sistema de concurso de una (1) plaza de Asesor/a Jurídico/a del Centro de Información Municipal de la Mujer, Escala de Administración Especial, Subescala Técnica, Clase Técnico Superior, Categoría: Asesor/a jurídico/a del Centro de Información Municipal de la Mujer. Subgrupo A1. Personal funcionario, incluida en la oferta de empleo público extraordinaria para la estabilización del empleo temporal correspondiente el ejercicio 2022",
-      "entity": "CONCELLO DE OURENSE - Servizo de Persoal e Recursos Humanos",
-      "date": "13/11/2026",
-      "bulletin": "218",
-      "type": "Plaza / oposición",
-      "url": "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353151/idioma/gl"
     }
   ]
 }
