@@ -2,25 +2,24 @@
   "schemaVersion": 1,
   "source": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI",
   "province": "Zaragoza",
-  "lastCheckedUTC": "2026-12-12T22:10:22.030751+00:00",
+  "lastCheckedUTC": "2026-12-13T01:14:17.884382+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
     "bulletin": "285",
     "pagesVisited": 2,
-    "announcementsRead": 821,
-    "opportunities": 120
+    "announcementsRead": 781,
+    "opportunities": 119
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-13",
-    "rangeEnd": "2026-12-12",
-    "issuesRead": 24,
+    "rangeStart": "2026-11-14",
+    "rangeEnd": "2026-12-13",
+    "issuesRead": 23,
     "pagesVisited": 2,
-    "announcementsRead": 821,
-    "opportunities": 120,
+    "announcementsRead": 781,
+    "opportunities": 119,
     "bulletins": [
-      "262",
       "263",
       "264",
       "265",
@@ -46,7 +45,6 @@
       "285"
     ],
     "publicationDates": [
-      "2026-11-13",
       "2026-11-14",
       "2026-11-16",
       "2026-11-17",
@@ -72,7 +70,6 @@
       "2026-12-12"
     ],
     "issuePublicationDates": [
-      "2026-11-13",
       "2026-11-14",
       "2026-11-16",
       "2026-11-17",
@@ -103,20 +100,21 @@
       "2026-11-29",
       "2026-12-06",
       "2026-12-07",
-      "2026-12-08"
+      "2026-12-08",
+      "2026-12-13"
     ],
     "sectionsRead": {
-      "SECCIÓN TERCERA": 27,
-      "SECCIÓN QUINTA": 128,
-      "SECCIÓN SEXTA": 629,
-      "PARTE NO OFICIAL": 19,
+      "SECCIÓN TERCERA": 26,
+      "SECCIÓN QUINTA": 119,
+      "SECCIÓN SEXTA": 601,
       "ELECCIONES A CORTES GENERALES DEL 29 DE NOVIEMBRE DE 2026": 3,
       "SECCIÓN SEGUNDA": 6,
+      "PARTE NO OFICIAL": 17,
       "ELECCIONES A CORTES GENERALES DE 29 DE NOVIEMBRE DE 2026": 5,
       "SECCIÓN SEPTIMA": 1,
       "SECCIÓN PRIMERA": 3
     },
-    "documentsVerified": 142
+    "documentsVerified": 140
   },
   "notices": [
     {
@@ -1308,16 +1306,6 @@
       "bulletin": "264",
       "type": "Plaza / oposición",
       "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1475083644242"
-    },
-    {
-      "id": "ZA-000345156",
-      "province": "Zaragoza",
-      "title": "ANUNCIO de aprobación definitiva del presupuesto general para el ejercicio 2027.",
-      "entity": "AYUNTAMIENTO DE NUÉVALOS",
-      "date": "13/11/2026",
-      "bulletin": "262",
-      "type": "Plaza / oposición",
-      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1474845860909"
     }
   ]
 }
