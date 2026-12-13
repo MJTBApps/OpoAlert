@@ -1,13 +1,7 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-12T22:13:06+00:00",
+ "updatedUTC": "2026-12-13T01:19:50+00:00",
  "items": {
-  "https://bop.diputoledo.es/webEbop/DocGet?id=26115231;0&insert_number=5248&insert_year=2026": {
-   "days": 20,
-   "kind": "hábiles",
-   "text": "Plazo: El plazo de presentación de solicitudes, conforme lo que establece el artículo 30.2 de la Ley 39/2015, de 1 de octubre, de Procedimiento Administrativo Común de las Administraciones Públicas, será de veinte días hábiles, contados a partir del día siguiente al de la fecha de publicación del correspondiente…",
-   "page": 2
-  },
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115279;0&insert_number=5292&insert_year=2026": {
    "days": 10,
    "kind": "hábiles",
@@ -108,7 +102,6 @@
   }
  },
  "none": [
-  "https://bop.diputoledo.es/webEbop/DocGet?id=26115202;0&insert_number=5219&insert_year=2026",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115348;0&insert_number=5363&insert_year=2026",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115367;0&insert_number=5380&insert_year=2026",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115373;0&insert_number=5389&insert_year=2026",
@@ -125,7 +118,6 @@
  ],
  "tries": {},
  "sedes": {
-  "https://bop.diputoledo.es/webEbop/DocGet?id=26115231;0&insert_number=5248&insert_year=2026": "https://sede.elvisodesanjuan.es/",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115316;0&insert_number=5332&insert_year=2026": "https://arges.sedelectronica.es/",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115348;0&insert_number=5363&insert_year=2026": "https://www.fuensalida.com/",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115391;0&insert_number=5400&insert_year=2026": "https://www.latorredestebanhambran.es/",
@@ -141,9 +133,6 @@
   "https://bop.diputoledo.es/webEbop/DocGet?id=26125675;0&insert_number=5690&insert_year=2026": "https://sede.toledo.es/"
  },
  "sedeRaw": {
-  "https://bop.diputoledo.es/webEbop/DocGet?id=26115231;0&insert_number=5248&insert_year=2026": [
-   "https://sede.elvisodesanjuan.es/"
-  ],
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115316;0&insert_number=5332&insert_year=2026": [
    "https://arges.sedelectronica.es/"
   ],
@@ -185,7 +174,6 @@
   ]
  },
  "sinSede": [
-  "https://bop.diputoledo.es/webEbop/DocGet?id=26115202;0&insert_number=5219&insert_year=2026",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115260;0&insert_number=5277&insert_year=2026",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115279;0&insert_number=5292&insert_year=2026",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115286;0&insert_number=5302&insert_year=2026",
