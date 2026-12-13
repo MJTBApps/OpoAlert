@@ -2,22 +2,21 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Tarragona",
-  "lastCheckedUTC": "2026-12-12T21:04:14.491707+00:00",
+  "lastCheckedUTC": "2026-12-13T00:35:51.803673+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 109,
-    "opportunities": 109,
+    "announcementsRead": 103,
+    "opportunities": 103,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-11-13",
-    "rangeEnd": "2026-12-12",
+    "rangeStart": "2026-11-14",
+    "rangeEnd": "2026-12-13",
     "publicationDates": [
-      "2026-11-13",
       "2026-11-17",
       "2026-11-19",
       "2026-11-20",
@@ -48,12 +47,13 @@
       "2026-12-06",
       "2026-12-08",
       "2026-12-11",
-      "2026-12-12"
+      "2026-12-12",
+      "2026-12-13"
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 109,
-    "opportunities": 109
+    "announcementsRead": 103,
+    "opportunities": 103
   },
   "notices": [
     {
@@ -1085,66 +1085,6 @@
       "province": "Tarragona",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/22474607"
-    },
-    {
-      "id": "CIDO8-22491747",
-      "title": "1 plaça de Gerent",
-      "entity": "Ajuntament de Tarragona - Agrupació d'Empreses Municipals de Tarragona AIE",
-      "date": "13/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22491747"
-    },
-    {
-      "id": "CIDO8-22489732",
-      "title": "Borsa de treball de places d'Oficial 2a",
-      "entity": "Ajuntament de Tortosa",
-      "date": "13/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22489732"
-    },
-    {
-      "id": "CIDO8-22489729",
-      "title": "Borsa de treball de places d'Operari",
-      "entity": "Ajuntament de Tortosa",
-      "date": "13/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22489729"
-    },
-    {
-      "id": "CIDO8-22489720",
-      "title": "Borsa de treball de places d'Oficial 1a",
-      "entity": "Ajuntament de Tortosa",
-      "date": "13/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22489720"
-    },
-    {
-      "id": "CIDO8-16522604",
-      "title": "1 plaça d'Auxiliar administratiu",
-      "entity": "Ajuntament de l'Argentera",
-      "date": "13/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/16522604"
-    },
-    {
-      "id": "CIDO8-16511262",
-      "title": "1 plaça de Monitor de menjador",
-      "entity": "Ajuntament de Duesaigües",
-      "date": "13/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/16511262"
     }
   ]
 }

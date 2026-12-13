@@ -2,22 +2,21 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Barcelona",
-  "lastCheckedUTC": "2026-12-12T21:04:14.491707+00:00",
+  "lastCheckedUTC": "2026-12-13T00:35:51.803673+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 287,
-    "opportunities": 287,
+    "announcementsRead": 282,
+    "opportunities": 282,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-11-13",
-    "rangeEnd": "2026-12-12",
+    "rangeStart": "2026-11-14",
+    "rangeEnd": "2026-12-13",
     "publicationDates": [
-      "2026-11-13",
       "2026-11-14",
       "2026-11-16",
       "2026-11-17",
@@ -48,12 +47,13 @@
       "2026-12-05",
       "2026-12-06",
       "2026-12-11",
-      "2026-12-12"
+      "2026-12-12",
+      "2026-12-13"
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 287,
-    "opportunities": 287
+    "announcementsRead": 282,
+    "opportunities": 282
   },
   "notices": [
     {
@@ -2875,56 +2875,6 @@
       "province": "Barcelona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22452786"
-    },
-    {
-      "id": "CIDO5-22488173",
-      "title": "Borsa de treball de places d'Educador social (EBAS)",
-      "entity": "Ajuntament d'Abrera",
-      "date": "13/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22488173"
-    },
-    {
-      "id": "CIDO5-22449849",
-      "title": "3 places d'Administratiu - Operador de sala",
-      "entity": "Ajuntament de Mollet del Vallès",
-      "date": "13/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22449849"
-    },
-    {
-      "id": "CIDO5-22436894",
-      "title": "1 plaça d'Operari maquinista de la brigada municipal",
-      "entity": "Ajuntament de Mediona",
-      "date": "13/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22436894"
-    },
-    {
-      "id": "CIDO5-22276756",
-      "title": "2 places de Treballador social a l'ABSS",
-      "entity": "Mancomunitat de Municipis de la Comarca del Lluçanès",
-      "date": "13/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22276756"
-    },
-    {
-      "id": "CIDO5-21114029",
-      "title": "1 plaça d'Auxiliar administratiu",
-      "entity": "Ajuntament del Bruc",
-      "date": "13/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/21114029"
     }
   ]
 }
