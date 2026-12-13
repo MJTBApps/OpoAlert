@@ -77,6 +77,13 @@ def read_day_once(day):
  pos=text.find(headers[0])
  sub=text[pos:pos+180]
  date_match=re.search(r"\b(\d{1,2}) de (\w+) de (\d{4})\b",sub,re.I)
+ # 13/12/2026: para el 11/12/2026 el portal sirve el boletín del 11/12/2025 (mismo día
+ # y mes de un año anterior). No es la edición de ese día: se trata como día sin
+ # boletín. Si escondiera un boletín real, la numeración seguida (numbering_ok) falla.
+ if (date_match and int(date_match[1])==day.day and MONTHS.get(date_match[2].lower())==day.month
+     and int(date_match[3])<day.year):
+  print("PONTEVEDRA",day,f"el portal sirve el boletín de {date_match[3]}: sin boletín ese día",flush=True)
+  return None
  if (not date_match or int(date_match[1])!=day.day or MONTHS.get(date_match[2].lower())!=day.month
      or int(date_match[3])!=day.year):
   invalid(f"Pontevedra {day}: fecha impresa no coincide: {sub[:130]}")
