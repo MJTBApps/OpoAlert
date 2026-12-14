@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "province": "Región de Murcia (BORM)",
   "source": "https://transparencia.carm.es/rest-services/services/restFile/BORMIndice.json",
-  "lastCheckedUTC": "2026-12-14T00:06:06.320337+00:00",
+  "lastCheckedUTC": "2026-12-14T02:40:01.713459+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "286",
-    "pagesVisited": 23,
-    "announcementsRead": 536,
-    "opportunities": 55
+    "bulletin": "287",
+    "pagesVisited": 24,
+    "announcementsRead": 565,
+    "opportunities": 57
   },
   "historyCoverage": {
     "complete": true,
@@ -38,7 +38,8 @@
       "283",
       "284",
       "285",
-      "286"
+      "286",
+      "287"
     ],
     "publicationDates": [
       "2026-11-16",
@@ -63,7 +64,8 @@
       "2026-12-09",
       "2026-12-10",
       "2026-12-11",
-      "2026-12-12"
+      "2026-12-12",
+      "2026-12-14"
     ],
     "nonPublicationDates": [
       "2026-11-15",
@@ -72,14 +74,33 @@
       "2026-12-06",
       "2026-12-07",
       "2026-12-08",
-      "2026-12-13",
-      "2026-12-14"
+      "2026-12-13"
     ],
-    "issuesRead": 23,
-    "announcementsRead": 536,
-    "opportunities": 55
+    "issuesRead": 24,
+    "announcementsRead": 565,
+    "opportunities": 57
   },
   "notices": [
+    {
+      "id": "MU-2026-6195",
+      "province": "Región de Murcia (BORM)",
+      "title": "Anuncio de rectificación de error en las bases para la provisión en propiedad de una plaza de Técnico responsable de Actividades, Mantenimiento y Riegos Laborales.",
+      "entity": "Bullas",
+      "date": "14/12/2026",
+      "bulletin": "287",
+      "type": "Plaza / oposición",
+      "url": "https://www.borm.es/services/anuncio/846879/pdf"
+    },
+    {
+      "id": "MU-2026-6194",
+      "province": "Región de Murcia (BORM)",
+      "title": "Anuncio de bases reguladoras del proceso selectivo para la funcionarización, mediante el sistema de concurso-oposición por promoción interna, del personal laboral fijo del Excmo. Ayuntamiento de Blanca.",
+      "entity": "Blanca",
+      "date": "14/12/2026",
+      "bulletin": "287",
+      "type": "Plaza / oposición",
+      "url": "https://www.borm.es/services/anuncio/846878/pdf"
+    },
     {
       "id": "MU-2026-6133",
       "province": "Región de Murcia (BORM)",
