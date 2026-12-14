@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-14T01:07:36+00:00",
+ "updatedUTC": "2026-12-14T03:48:51+00:00",
  "items": {
   "https://www.borm.es/services/anuncio/846357/pdf": {
    "days": 10,
@@ -89,6 +89,12 @@
    "text": "El plazo de presentación de solicitudes será de 10 días hábiles a partir del siguiente al de la publicación de este anuncio en el “Boletín Oficial de la Región de Murcia”.",
    "page": 1,
    "hasta": "2026-12-28"
+  },
+  "https://www.borm.es/services/anuncio/846878/pdf": {
+   "days": 20,
+   "kind": "hábiles",
+   "text": "El plazo de presentación será de veinte días hábiles, contados a partir del día siguiente al de la publicación del anuncio de la convocatoria en el Boletín Oficial del Estado.",
+   "page": 2
   }
  },
  "none": [
@@ -133,7 +139,8 @@
   "https://www.borm.es/services/anuncio/846762/pdf",
   "https://www.borm.es/services/anuncio/846767/pdf",
   "https://www.borm.es/services/anuncio/846768/pdf",
-  "https://www.borm.es/services/anuncio/846815/pdf"
+  "https://www.borm.es/services/anuncio/846815/pdf",
+  "https://www.borm.es/services/anuncio/846879/pdf"
  ],
  "tries": {},
  "sedes": {
@@ -146,7 +153,8 @@
   "https://www.borm.es/services/anuncio/846695/pdf": "https://sede.torrepacheco.es/",
   "https://www.borm.es/services/anuncio/846722/pdf": "https://www.lorca.es/",
   "https://www.borm.es/services/anuncio/846768/pdf": "https://sedeelectronica.molinadesegura.es/",
-  "https://www.borm.es/services/anuncio/846779/pdf": "https://sede.um.es/"
+  "https://www.borm.es/services/anuncio/846779/pdf": "https://sede.um.es/",
+  "https://www.borm.es/services/anuncio/846878/pdf": "https://sede.blanca.regiondemurcia.es/"
  },
  "sedeRaw": {
   "https://www.borm.es/services/anuncio/846423/pdf": [
@@ -179,6 +187,9 @@
   ],
   "https://www.borm.es/services/anuncio/846779/pdf": [
    "https://sede.um.es/"
+  ],
+  "https://www.borm.es/services/anuncio/846878/pdf": [
+   "https://sede.blanca.regiondemurcia.es/"
   ]
  },
  "sinSede": [
@@ -226,6 +237,7 @@
   "https://www.borm.es/services/anuncio/846767/pdf",
   "https://www.borm.es/services/anuncio/846815/pdf",
   "https://www.borm.es/services/anuncio/846816/pdf",
-  "https://www.borm.es/services/anuncio/846817/pdf"
+  "https://www.borm.es/services/anuncio/846817/pdf",
+  "https://www.borm.es/services/anuncio/846879/pdf"
  ]
 }
