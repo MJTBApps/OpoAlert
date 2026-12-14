@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "province": "Ourense",
   "source": "https://bop.depourense.es/portalapi/api/boletin/getFecha",
-  "lastCheckedUTC": "2026-12-13T21:08:59.693006+00:00",
+  "lastCheckedUTC": "2026-12-14T00:05:11.040302+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "237",
-    "pagesVisited": 19,
-    "announcementsRead": 218,
-    "opportunities": 8
+    "bulletin": "238",
+    "pagesVisited": 20,
+    "announcementsRead": 226,
+    "opportunities": 9
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-14",
-    "rangeEnd": "2026-12-13",
+    "rangeStart": "2026-11-15",
+    "rangeEnd": "2026-12-14",
     "bulletins": [
       "219",
       "220",
@@ -34,7 +34,8 @@
       "234",
       "235",
       "236",
-      "237"
+      "237",
+      "238"
     ],
     "publicationDates": [
       "2026-11-16",
@@ -55,10 +56,10 @@
       "2026-12-07",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14"
     ],
     "nonPublicationDates": [
-      "2026-11-14",
       "2026-11-15",
       "2026-11-21",
       "2026-11-22",
@@ -70,11 +71,21 @@
       "2026-12-12",
       "2026-12-13"
     ],
-    "issuesRead": 19,
-    "announcementsRead": 218,
-    "opportunities": 8
+    "issuesRead": 20,
+    "announcementsRead": 226,
+    "opportunities": 9
   },
   "notices": [
+    {
+      "id": "OU-2026-353696",
+      "province": "Ourense",
+      "title": "Resolución de Alcaldía n.º 0429 de 09 de diciembre de 2026 por la que se aprueban las bases reguladoras y la convocatoria para la constitución de una bolsa de trabajo para la cobertura de posibles vacantes para el puesto de limpiador/a de edificios municipales.",
+      "entity": "CONCELLO DE MELÓN",
+      "date": "14/12/2026",
+      "bulletin": "238",
+      "type": "Bolsa de trabajo",
+      "url": "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353696/idioma/gl"
+    },
     {
       "id": "OU-2026-353486",
       "province": "Ourense",

@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Región de Murcia (BORM)",
   "source": "https://transparencia.carm.es/rest-services/services/restFile/BORMIndice.json",
-  "lastCheckedUTC": "2026-12-13T21:09:52.838697+00:00",
+  "lastCheckedUTC": "2026-12-14T00:06:06.320337+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
     "bulletin": "286",
-    "pagesVisited": 24,
-    "announcementsRead": 559,
-    "opportunities": 56
+    "pagesVisited": 23,
+    "announcementsRead": 536,
+    "opportunities": 55
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-14",
-    "rangeEnd": "2026-12-13",
+    "rangeStart": "2026-11-15",
+    "rangeEnd": "2026-12-14",
     "bulletins": [
-      "264",
       "265",
       "266",
       "267",
@@ -42,7 +41,6 @@
       "286"
     ],
     "publicationDates": [
-      "2026-11-14",
       "2026-11-16",
       "2026-11-17",
       "2026-11-18",
@@ -74,11 +72,12 @@
       "2026-12-06",
       "2026-12-07",
       "2026-12-08",
-      "2026-12-13"
+      "2026-12-13",
+      "2026-12-14"
     ],
-    "issuesRead": 24,
-    "announcementsRead": 559,
-    "opportunities": 56
+    "issuesRead": 23,
+    "announcementsRead": 536,
+    "opportunities": 55
   },
   "notices": [
     {
@@ -630,16 +629,6 @@
       "bulletin": "265",
       "type": "Plaza / oposición",
       "url": "https://www.borm.es/services/anuncio/846338/pdf"
-    },
-    {
-      "id": "MU-2026-5623",
-      "province": "Región de Murcia (BORM)",
-      "title": "Resolución R-151/26 de 6 de noviembre de 2026, del Director del Centro Universitario de la Defensa ubicado en la Academia General del Aire y del Espacio, por la que se convoca concurso de contratación de personal docente e investigador en la modalidad de Profesor Ayudante Doctor (CPD_04/2026).",
-      "entity": "Ministerio de Defensa - Centro Universitario de la Defensa en la Academia General del Aire y del Espacio de San Javier",
-      "date": "14/11/2026",
-      "bulletin": "264",
-      "type": "Plaza / oposición",
-      "url": "https://www.borm.es/services/anuncio/846305/pdf"
     }
   ]
 }
