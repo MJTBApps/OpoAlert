@@ -2,22 +2,21 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Barcelona",
-  "lastCheckedUTC": "2026-12-13T20:24:12.898075+00:00",
+  "lastCheckedUTC": "2026-12-14T00:21:16.733519+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 282,
-    "opportunities": 282,
+    "announcementsRead": 281,
+    "opportunities": 281,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-11-14",
-    "rangeEnd": "2026-12-13",
+    "rangeStart": "2026-11-15",
+    "rangeEnd": "2026-12-14",
     "publicationDates": [
-      "2026-11-14",
       "2026-11-16",
       "2026-11-17",
       "2026-11-18",
@@ -48,12 +47,13 @@
       "2026-12-06",
       "2026-12-11",
       "2026-12-12",
-      "2026-12-13"
+      "2026-12-13",
+      "2026-12-14"
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 282,
-    "opportunities": 282
+    "announcementsRead": 281,
+    "opportunities": 281
   },
   "notices": [
     {
@@ -2865,16 +2865,6 @@
       "province": "Barcelona",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/22465774"
-    },
-    {
-      "id": "CIDO5-22452786",
-      "title": "1 plaça d'Enginyer tècnic",
-      "entity": "Ajuntament de Sentmenat",
-      "date": "14/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22452786"
     }
   ]
 }
