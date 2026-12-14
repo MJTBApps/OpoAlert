@@ -2,13 +2,13 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Girona",
-  "lastCheckedUTC": "2026-12-14T05:54:57.744021+00:00",
+  "lastCheckedUTC": "2026-12-14T23:29:14.990973+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 62,
-    "opportunities": 62,
+    "announcementsRead": 66,
+    "opportunities": 66,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
@@ -34,7 +34,9 @@
       "2026-12-05",
       "2026-12-07",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14"
     ],
     "nonPublicationDates": [
       "2026-11-15",
@@ -45,17 +47,65 @@
       "2026-11-30",
       "2026-12-06",
       "2026-12-08",
-      "2026-12-11",
       "2026-12-12",
-      "2026-12-13",
-      "2026-12-14"
+      "2026-12-13"
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 62,
-    "opportunities": 62
+    "announcementsRead": 66,
+    "opportunities": 66
   },
   "notices": [
+    {
+      "id": "CIDO6-22648287",
+      "title": "Borsa de treball de places de Conserge d'equipaments esportius",
+      "entity": "Ajuntament de Santa Coloma de Farners",
+      "date": "14/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22648287"
+    },
+    {
+      "id": "CIDO6-18650625",
+      "title": "1 plaça d'Administratiu",
+      "entity": "Ajuntament de Pontós",
+      "date": "14/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/18650625"
+    },
+    {
+      "id": "CIDO6-22644252",
+      "title": "Borsa de treball de places de Tècnic del Servei d'Informació i Atenció a les Dones (SIAD)",
+      "entity": "Ajuntament de Sant Feliu de Guíxols",
+      "date": "11/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22644252"
+    },
+    {
+      "id": "CIDO6-22644101",
+      "title": "Borsa de treball de places de Tècnic del Servei d'Atenció Integral (SAI)",
+      "entity": "Ajuntament de Sant Feliu de Guíxols",
+      "date": "11/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22644101"
+    },
+    {
+      "id": "CIDO6-22643973",
+      "title": "1 plaça de Director d'Arts Escèniques",
+      "entity": "Ajuntament de Girona",
+      "date": "11/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22643973"
+    },
     {
       "id": "CIDO6-22612413",
       "title": "Borsa de treball de places d'Administratiu",
@@ -505,16 +555,6 @@
       "province": "Girona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22547279"
-    },
-    {
-      "id": "CIDO6-22538524",
-      "title": "Borsa de treball de places d'Auxiliar administratiu",
-      "entity": "Entitat Municipal Descentralitzada de l'Estartit",
-      "date": "23/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22538524"
     },
     {
       "id": "CIDO6-22500135",

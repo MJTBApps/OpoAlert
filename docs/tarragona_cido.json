@@ -2,13 +2,13 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Tarragona",
-  "lastCheckedUTC": "2026-12-14T05:54:57.744021+00:00",
+  "lastCheckedUTC": "2026-12-14T23:29:14.990973+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 103,
-    "opportunities": 103,
+    "announcementsRead": 140,
+    "opportunities": 140,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
@@ -31,7 +31,9 @@
       "2026-12-04",
       "2026-12-07",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14"
     ],
     "nonPublicationDates": [
       "2026-11-15",
@@ -45,22 +47,390 @@
       "2026-12-05",
       "2026-12-06",
       "2026-12-08",
-      "2026-12-11",
       "2026-12-12",
-      "2026-12-13",
-      "2026-12-14"
+      "2026-12-13"
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 103,
-    "opportunities": 103
+    "announcementsRead": 140,
+    "opportunities": 140
   },
   "notices": [
+    {
+      "id": "CIDO8-22649368",
+      "title": "Borsa de treball de places de Professor de procediments pictòrics",
+      "entity": "Diputació de Tarragona",
+      "date": "14/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22649368"
+    },
+    {
+      "id": "CIDO8-22649308",
+      "title": "Borsa de treball de places d'Administratiu",
+      "entity": "Ajuntament de Capafonts",
+      "date": "14/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22649308"
+    },
+    {
+      "id": "CIDO8-22649294",
+      "title": "Borsa de treball de places de Secretaria - Intervenció",
+      "entity": "Agrupació de Municipis de Capafonts i Mont-ral",
+      "date": "14/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22649294"
+    },
+    {
+      "id": "CIDO8-22649237",
+      "title": "2 places de Gerocultor",
+      "entity": "Ajuntament de Benifallet",
+      "date": "14/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22649237"
+    },
+    {
+      "id": "CIDO8-22645697",
+      "title": "Borsa de treball de places de Tècnic de suport a l'orientació juvenil",
+      "entity": "Ajuntament de Tarragona",
+      "date": "14/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22645697"
+    },
+    {
+      "id": "CIDO8-22645509",
+      "title": "Borsa de treball de places d'Arquitecte",
+      "entity": "Ajuntament de Tarragona",
+      "date": "14/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22645509"
+    },
+    {
+      "id": "CIDO8-22607701",
+      "title": "Borsa de treball de places d'Oficial 2a d'il·luminació i so",
+      "entity": "Ajuntament de Tarragona",
+      "date": "14/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22607701"
+    },
+    {
+      "id": "CIDO8-16758598",
+      "title": "1 plaça de Professor de llenguatge musical",
+      "entity": "Ajuntament del Vendrell",
+      "date": "14/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/16758598"
+    },
+    {
+      "id": "CIDO8-16758593",
+      "title": "1 plaça de Professor de guitarra",
+      "entity": "Ajuntament del Vendrell",
+      "date": "14/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/16758593"
+    },
+    {
+      "id": "CIDO8-22647662",
+      "title": "1 plaça d'Auxiliar de museu",
+      "entity": "Ajuntament de Cambrils - Museu d'Història",
+      "date": "11/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22647662"
+    },
+    {
+      "id": "CIDO8-22647644",
+      "title": "1 plaça de Director",
+      "entity": "Ajuntament de Cambrils - Patronat Municipal de Turisme",
+      "date": "11/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22647644"
+    },
+    {
+      "id": "CIDO8-22647636",
+      "title": "1 plaça de Conserge",
+      "entity": "Ajuntament de Cambrils - Escola Municipal de Música",
+      "date": "11/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22647636"
+    },
+    {
+      "id": "CIDO8-22647619",
+      "title": "2 places de Professor de l'Escola de Música",
+      "entity": "Ajuntament de Cambrils - Escola Municipal de Música",
+      "date": "11/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22647619"
+    },
+    {
+      "id": "CIDO8-22647606",
+      "title": "1 plaça de Conserge",
+      "entity": "Ajuntament de Cambrils",
+      "date": "11/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22647606"
+    },
+    {
+      "id": "CIDO8-22647602",
+      "title": "1 plaça de Peó (jardineria)",
+      "entity": "Ajuntament de Cambrils",
+      "date": "11/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22647602"
+    },
+    {
+      "id": "CIDO8-22647596",
+      "title": "1 plaça d'Ajudant d'oficis (paleta)",
+      "entity": "Ajuntament de Cambrils",
+      "date": "11/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22647596"
+    },
+    {
+      "id": "CIDO8-22647584",
+      "title": "1 plaça d'Ajudant d'oficis (esports)",
+      "entity": "Ajuntament de Cambrils",
+      "date": "11/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22647584"
+    },
+    {
+      "id": "CIDO8-22647562",
+      "title": "1 plaça d'Oficial 1a (electricista)",
+      "entity": "Ajuntament de Cambrils",
+      "date": "11/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22647562"
+    },
+    {
+      "id": "CIDO8-22647450",
+      "title": "1 plaça d'Auxiliar d'informàtica",
+      "entity": "Ajuntament de Cambrils",
+      "date": "11/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22647450"
+    },
+    {
+      "id": "CIDO8-22647327",
+      "title": "1 plaça de Professor de l'Escola d'Adults",
+      "entity": "Ajuntament de Cambrils",
+      "date": "11/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22647327"
+    },
+    {
+      "id": "CIDO8-22647110",
+      "title": "2 places de Periodista Ràdio",
+      "entity": "Ajuntament de Cambrils",
+      "date": "11/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22647110"
+    },
+    {
+      "id": "CIDO8-22646921",
+      "title": "1 plaça d'Educador social",
+      "entity": "Ajuntament de Cambrils",
+      "date": "11/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22646921"
+    },
+    {
+      "id": "CIDO8-22646694",
+      "title": "2 places de Treballador social",
+      "entity": "Ajuntament de Cambrils",
+      "date": "11/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22646694"
+    },
+    {
+      "id": "CIDO8-22646481",
+      "title": "1 plaça de Conserge",
+      "entity": "Ajuntament de Cambrils",
+      "date": "11/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22646481"
+    },
+    {
+      "id": "CIDO8-22646327",
+      "title": "18 places d'Auxiliar administratiu",
+      "entity": "Ajuntament de Cambrils",
+      "date": "11/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22646327"
+    },
+    {
+      "id": "CIDO8-22646299",
+      "title": "1 plaça d'Administratiu",
+      "entity": "Ajuntament de Cambrils",
+      "date": "11/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22646299"
+    },
+    {
+      "id": "CIDO8-22646288",
+      "title": "1 plaça d'Inspector de la via pública",
+      "entity": "Ajuntament de Cambrils",
+      "date": "11/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22646288"
+    },
+    {
+      "id": "CIDO8-22646272",
+      "title": "1 plaça de Delineant",
+      "entity": "Ajuntament de Cambrils",
+      "date": "11/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22646272"
+    },
+    {
+      "id": "CIDO8-22646238",
+      "title": "1 plaça de Tècnic mitjà en inclusió",
+      "entity": "Ajuntament de Cambrils",
+      "date": "11/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22646238"
+    },
+    {
+      "id": "CIDO8-22646210",
+      "title": "1 plaça de Tècnic mitjà en polítiques d'igualtat i SAI",
+      "entity": "Ajuntament de Cambrils",
+      "date": "11/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22646210"
+    },
+    {
+      "id": "CIDO8-22646195",
+      "title": "1 plaça de Tècnic mitjà en educació i PAO",
+      "entity": "Ajuntament de Cambrils",
+      "date": "11/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22646195"
+    },
+    {
+      "id": "CIDO8-22646179",
+      "title": "1 plaça de Tècnic mitjà en diversitat i acollida",
+      "entity": "Ajuntament de Cambrils",
+      "date": "11/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22646179"
+    },
+    {
+      "id": "CIDO8-22646154",
+      "title": "2 places de Tècnic superior en Administració General (TAG)",
+      "entity": "Ajuntament de Cambrils",
+      "date": "11/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22646154"
+    },
+    {
+      "id": "CIDO8-22646135",
+      "title": "1 plaça de Tècnic superior en educació i PAO",
+      "entity": "Ajuntament de Cambrils",
+      "date": "11/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22646135"
+    },
+    {
+      "id": "CIDO8-22646130",
+      "title": "7 places d'Agent de la Policia Local",
+      "entity": "Ajuntament de Cambrils",
+      "date": "11/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22646130"
+    },
+    {
+      "id": "CIDO8-22645429",
+      "title": "Borsa de treball de places de Professor de música de les especialitats de piano/llenguatge musical, violí i bateria",
+      "entity": "Ajuntament de Constantí",
+      "date": "11/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22645429"
+    },
+    {
+      "id": "CIDO8-22645327",
+      "title": "Borsa de treball de places de Treballador social",
+      "entity": "Ajuntament d'Amposta",
+      "date": "11/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22645327"
+    },
     {
       "id": "CIDO8-22635520",
       "title": "1 plaça d'Oficial de 2a",
       "entity": "Ajuntament d'Alcanar",
-      "date": "10/12/2026",
+      "date": "11/12/2026",
       "bulletin": "CIDO",
       "province": "Tarragona",
       "type": "Plaza / oposición",
@@ -70,7 +440,7 @@
       "id": "CIDO8-22635497",
       "title": "1 plaça d'Oficial de 1a",
       "entity": "Ajuntament d'Alcanar",
-      "date": "10/12/2026",
+      "date": "11/12/2026",
       "bulletin": "CIDO",
       "province": "Tarragona",
       "type": "Plaza / oposición",
@@ -80,7 +450,7 @@
       "id": "CIDO8-22635482",
       "title": "1 plaça d'Auxiliar de muntatge i so",
       "entity": "Ajuntament d'Alcanar",
-      "date": "10/12/2026",
+      "date": "11/12/2026",
       "bulletin": "CIDO",
       "province": "Tarragona",
       "type": "Plaza / oposición",
@@ -90,7 +460,7 @@
       "id": "CIDO8-22635471",
       "title": "1 plaça de Tècnica auxiliar d'equipaments culturals",
       "entity": "Ajuntament d'Alcanar",
-      "date": "10/12/2026",
+      "date": "11/12/2026",
       "bulletin": "CIDO",
       "province": "Tarragona",
       "type": "Plaza / oposición",
@@ -100,7 +470,7 @@
       "id": "CIDO8-22635437",
       "title": "1 plaça d'Auxiliar administratiu",
       "entity": "Ajuntament d'Alcanar",
-      "date": "10/12/2026",
+      "date": "11/12/2026",
       "bulletin": "CIDO",
       "province": "Tarragona",
       "type": "Plaza / oposición",
@@ -110,7 +480,7 @@
       "id": "CIDO8-22635434",
       "title": "1 plaça de Tècnic auxiliar d'informàtica",
       "entity": "Ajuntament d'Alcanar",
-      "date": "10/12/2026",
+      "date": "11/12/2026",
       "bulletin": "CIDO",
       "province": "Tarragona",
       "type": "Plaza / oposición",
@@ -118,9 +488,9 @@
     },
     {
       "id": "CIDO8-22635431",
-      "title": "2 places d'Agent de la Policia",
+      "title": "2 places d'Agent de la Policia Local",
       "entity": "Ajuntament d'Alcanar",
-      "date": "10/12/2026",
+      "date": "11/12/2026",
       "bulletin": "CIDO",
       "province": "Tarragona",
       "type": "Plaza / oposición",
@@ -128,9 +498,9 @@
     },
     {
       "id": "CIDO8-22635428",
-      "title": "1 plaça de Tècnic d'Administració Especial (Urbanisme)",
+      "title": "1 plaça de Tècnic d'administració especial (urbanisme)",
       "entity": "Ajuntament d'Alcanar",
-      "date": "10/12/2026",
+      "date": "11/12/2026",
       "bulletin": "CIDO",
       "province": "Tarragona",
       "type": "Plaza / oposición",
@@ -138,13 +508,43 @@
     },
     {
       "id": "CIDO8-22635416",
-      "title": "1 plaça de Tècnic d'Administració Especial (Economia)",
+      "title": "1 plaça de Tècnic d'administració especial (economia)",
       "entity": "Ajuntament d'Alcanar",
-      "date": "10/12/2026",
+      "date": "11/12/2026",
       "bulletin": "CIDO",
       "province": "Tarragona",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/22635416"
+    },
+    {
+      "id": "CIDO8-18684507",
+      "title": "2 places d'Administratiu",
+      "entity": "Ajuntament de Banyeres del Penedès",
+      "date": "11/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/18684507"
+    },
+    {
+      "id": "CIDO8-17153552",
+      "title": "1 plaça de Tècnic de cultura i biblioteca",
+      "entity": "Ajuntament de la Bisbal del Penedès",
+      "date": "11/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/17153552"
+    },
+    {
+      "id": "CIDO8-22644724",
+      "title": "Borsa de treball de places d'Inspector de mercats, mercats de venda no sedentària i fires",
+      "entity": "Ajuntament de Tarragona - Mercats de Tarragona, SA",
+      "date": "10/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22644724"
     },
     {
       "id": "CIDO8-22634919",
@@ -395,16 +795,6 @@
       "province": "Tarragona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22620897"
-    },
-    {
-      "id": "CIDO8-17153552",
-      "title": "1 plaça de Tècnic de cultura i biblioteca",
-      "entity": "Ajuntament de la Bisbal del Penedès",
-      "date": "07/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/17153552"
     },
     {
       "id": "CIDO8-22613894",
@@ -727,16 +1117,6 @@
       "url": "https://cido.diba.cat/oposicions/16574739"
     },
     {
-      "id": "CIDO8-22607701",
-      "title": "Borsa de treball de places d'Oficial 2a d'il·luminació i so",
-      "entity": "Ajuntament de Tarragona",
-      "date": "02/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22607701"
-    },
-    {
       "id": "CIDO8-22596693",
       "title": "Borsa de treball de places d'Auxiliar administratiu",
       "entity": "Ajuntament de Camarles",
@@ -905,16 +1285,6 @@
       "province": "Tarragona",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/22547468"
-    },
-    {
-      "id": "CIDO8-22466718",
-      "title": "9 places de Personal de manteniment, neteja i jardineria. Línia ACOL del Programa Treball i Formació",
-      "entity": "Ajuntament de Tarragona",
-      "date": "24/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22466718"
     },
     {
       "id": "CIDO8-17959571",

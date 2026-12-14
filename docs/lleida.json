@@ -2,13 +2,13 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Lleida",
-  "lastCheckedUTC": "2026-12-14T05:54:57.744021+00:00",
+  "lastCheckedUTC": "2026-12-14T23:29:14.990973+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 42,
-    "opportunities": 42,
+    "announcementsRead": 51,
+    "opportunities": 51,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
@@ -27,7 +27,9 @@
       "2026-12-04",
       "2026-12-07",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14"
     ],
     "nonPublicationDates": [
       "2026-11-15",
@@ -45,17 +47,135 @@
       "2026-12-05",
       "2026-12-06",
       "2026-12-08",
-      "2026-12-11",
       "2026-12-12",
-      "2026-12-13",
-      "2026-12-14"
+      "2026-12-13"
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 42,
-    "opportunities": 42
+    "announcementsRead": 51,
+    "opportunities": 51
   },
   "notices": [
+    {
+      "id": "CIDO7-22648803",
+      "title": "1 plaça d'Administratiu",
+      "entity": "Ajuntament d'Esterri d'Àneu",
+      "date": "14/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22648803"
+    },
+    {
+      "id": "CIDO7-22648614",
+      "title": "Borsa de treball de places de Netejador i suport de cuina",
+      "entity": "Ajuntament d'Agramunt - Residència Geriàtrica Mas Vell",
+      "date": "14/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22648614"
+    },
+    {
+      "id": "CIDO7-22644364",
+      "title": "Borsa de treball de places de Tècnic d'ensenyament i patrimoni històric",
+      "entity": "Ajuntament d'Alcarràs",
+      "date": "14/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22644364"
+    },
+    {
+      "id": "CIDO7-22604752",
+      "title": "1 plaça de Secretari - Interventor",
+      "entity": "Ajuntament de Gimenells i el Pla de la Font",
+      "date": "14/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22604752"
+    },
+    {
+      "id": "CIDO7-21396928",
+      "title": "1 plaça de Director de l'Espai Ermengol",
+      "entity": "Ajuntament de la Seu d'Urgell",
+      "date": "14/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/21396928"
+    },
+    {
+      "id": "CIDO7-20881923",
+      "title": "1 plaça d'Operari de neteja d'equipaments",
+      "entity": "Ajuntament de Tàrrega",
+      "date": "14/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/20881923"
+    },
+    {
+      "id": "CIDO7-22645213",
+      "title": "1 plaça de Tècnic d'administració",
+      "entity": "Consell Comarcal de la Segarra - Gestió d'Aigües de la Segarra",
+      "date": "11/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22645213"
+    },
+    {
+      "id": "CIDO7-22644674",
+      "title": "1 plaça d'Agent d'Ocupació de Desenvolupament Local (AODL)",
+      "entity": "Ajuntament de Balaguer",
+      "date": "11/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22644674"
+    },
+    {
+      "id": "CIDO7-22612891",
+      "title": "1 plaça de Netejador",
+      "entity": "Ajuntament d'Albesa",
+      "date": "11/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22612891"
+    },
+    {
+      "id": "CIDO7-22089026",
+      "title": "1 plaça d'Agent de la Policia Local",
+      "entity": "Ajuntament de Solsona",
+      "date": "11/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22089026"
+    },
+    {
+      "id": "CIDO7-21269404",
+      "title": "1 plaça de Tècnic mitjà",
+      "entity": "Ajuntament de Solsona",
+      "date": "11/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/21269404"
+    },
+    {
+      "id": "CIDO7-21009755",
+      "title": "1 plaça de Tècnic d'intervenció i recursos humans",
+      "entity": "Ajuntament de les Borges Blanques",
+      "date": "11/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/21009755"
+    },
     {
       "id": "CIDO7-22613080",
       "title": "1 plaça de Peó",
@@ -157,16 +277,6 @@
       "url": "https://cido.diba.cat/oposicions/22613264"
     },
     {
-      "id": "CIDO7-22612891",
-      "title": "1 plaça de Netejador",
-      "entity": "Ajuntament d'Albesa",
-      "date": "04/12/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22612891"
-    },
-    {
       "id": "CIDO7-22612873",
       "title": "1 plaça d'Arquitecte",
       "entity": "Ajuntament d'Alpicat",
@@ -185,16 +295,6 @@
       "province": "Lleida",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22612701"
-    },
-    {
-      "id": "CIDO7-21009755",
-      "title": "1 plaça de Tècnic d'intervenció i recursos humans",
-      "entity": "Ajuntament de les Borges Blanques",
-      "date": "04/12/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/21009755"
     },
     {
       "id": "CIDO7-16724684",
@@ -305,16 +405,6 @@
       "province": "Lleida",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/13773988"
-    },
-    {
-      "id": "CIDO7-22604752",
-      "title": "1 plaça de Secretari - Interventor",
-      "entity": "Ajuntament de Gimenells i el Pla de la Font",
-      "date": "03/12/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22604752"
     },
     {
       "id": "CIDO7-22604730",
