@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "province": "Cataluña (DOGC)",
   "source": "https://portaldogc.gencat.cat/eadop-rest/api/dogc/summaryDOGC",
-  "lastCheckedUTC": "2026-12-14T05:56:08.391175+00:00",
+  "lastCheckedUTC": "2026-12-14T23:08:37.053456+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
     "bulletin": "9814SN",
-    "pagesVisited": 39,
-    "announcementsRead": 2101,
+    "pagesVisited": 40,
+    "announcementsRead": 2102,
     "opportunities": 495
   },
   "historyCoverage": {
@@ -54,6 +54,7 @@
       "9813",
       "9813SN",
       "9814",
+      "9814A",
       "9814SN"
     ],
     "publicationDates": [
@@ -95,6 +96,7 @@
       "2026-12-11",
       "2026-12-11",
       "2026-12-14",
+      "2026-12-14",
       "2026-12-14"
     ],
     "nonPublicationDates": [
@@ -109,8 +111,8 @@
       "2026-12-12",
       "2026-12-13"
     ],
-    "issuesRead": 39,
-    "announcementsRead": 2101,
+    "issuesRead": 40,
+    "announcementsRead": 2102,
     "opportunities": 495,
     "calendarEvidence": [
       {
@@ -2523,10 +2525,12 @@
         "date": "2026-12-14",
         "main": "9814",
         "editions": [
-          "9814"
+          "9814",
+          "9814A"
         ],
         "counts": [
-          108
+          108,
+          1
         ],
         "originalIds": [
           "1061562",
@@ -2636,7 +2640,8 @@
           "1061530",
           "1061518",
           "1061563",
-          "1061500"
+          "1061500",
+          "1061593"
         ],
         "supplement": "9814SN",
         "supplementCount": 10,
@@ -6618,7 +6623,7 @@
     ],
     "originalCandidateDocumentsVerified": 495,
     "mainIssues": 20,
-    "annexIssues": 0,
+    "annexIssues": 1,
     "supplementsAudited": 19
   },
   "notices": [
