@@ -2,22 +2,22 @@
   "schemaVersion": 1,
   "province": "Ceuta (BOCCE)",
   "source": "https://www.ceuta.es/ceuta/bocce",
-  "lastCheckedUTC": "2026-12-14T05:56:40.889165+00:00",
+  "lastCheckedUTC": "2026-12-15T05:47:33.729292+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "6677",
-    "pagesVisited": 13,
-    "announcementsRead": 78,
-    "opportunities": 13,
+    "bulletin": "6678",
+    "pagesVisited": 15,
+    "announcementsRead": 94,
+    "opportunities": 14,
     "announcementsReadMeaning": "edictos del sumario de cada BOCCE (ordinarios y extraordinarios), todos localizados en el PDF completo",
-    "originalFullPdfIssues": 13,
-    "pdfPagesRead": 401
+    "originalFullPdfIssues": 15,
+    "pdfPagesRead": 461
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-15",
-    "rangeEnd": "2026-12-14",
+    "rangeStart": "2026-11-16",
+    "rangeEnd": "2026-12-15",
     "bulletins": [
       "6670",
       "EXTRA55",
@@ -31,7 +31,9 @@
       "6674",
       "6675",
       "6676",
-      "6677"
+      "6677",
+      "EXTRA60",
+      "6678"
     ],
     "publicationDates": [
       "2026-11-17",
@@ -46,10 +48,11 @@
       "2026-12-01",
       "2026-12-04",
       "2026-12-08",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15"
     ],
     "nonPublicationDates": [
-      "2026-11-15",
       "2026-11-16",
       "2026-11-18",
       "2026-11-21",
@@ -67,12 +70,11 @@
       "2026-12-09",
       "2026-12-10",
       "2026-12-12",
-      "2026-12-13",
-      "2026-12-14"
+      "2026-12-13"
     ],
-    "issuesRead": 13,
-    "announcementsRead": 78,
-    "opportunities": 13,
+    "issuesRead": 15,
+    "announcementsRead": 94,
+    "opportunities": 14,
     "regularBulletins": [
       "6670",
       "6671",
@@ -81,14 +83,16 @@
       "6674",
       "6675",
       "6676",
-      "6677"
+      "6677",
+      "6678"
     ],
     "extraordinaryBulletins": [
       "EXTRA55",
       "EXTRA56",
       "EXTRA57",
       "EXTRA58",
-      "EXTRA59"
+      "EXTRA59",
+      "EXTRA60"
     ],
     "pdfEvidence": [
       {
@@ -246,10 +250,45 @@
           821,
           829
         ]
+      },
+      {
+        "number": "EXTRA60",
+        "date": "2026-12-14",
+        "url": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1984-diciembre/23350-bocce-extra60-14-12-2026?Itemid=534",
+        "sha256": "b4f6942a283c03d9eca478cdfa7feb99e86eed3a60beaaaa4a4c0e8eb7bc4224",
+        "bytes": 3692865,
+        "pages": 4,
+        "edicts": [
+          119,
+          119
+        ]
+      },
+      {
+        "number": "6678",
+        "date": "2026-12-15",
+        "url": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1984-diciembre/23349-bocce-6678-15-12-2026?Itemid=534",
+        "sha256": "be2de872c564dadaeaa0d2558844b08268ca5a6cae88e29317b981d2825ef975",
+        "bytes": 6564785,
+        "pages": 56,
+        "edicts": [
+          830,
+          844
+        ]
       }
     ]
   },
   "notices": [
+    {
+      "id": "CE-2026-844",
+      "province": "Ceuta (BOCCE)",
+      "title": "Decreto del Consejero de Presidencia y Gobernación, D. Alberto Ramón Gaitán Rodríguez, por el que se constituye una bolsa de empleo temporal con los aspirantes que ha superado el primer ejercicio de la convocatoria para la provisión de 2 plazas de Ayudante de Biblioteca, mediante el sistema de oposición libre.",
+      "entity": "Ciudad Autónoma de Ceuta",
+      "date": "15/12/2026",
+      "bulletin": "6678",
+      "type": "Bolsa de trabajo",
+      "url": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1984-diciembre/23349-bocce-6678-15-12-2026?Itemid=534",
+      "publisherArticle": "844"
+    },
     {
       "id": "CE-2026-829",
       "province": "Ceuta (BOCCE)",
