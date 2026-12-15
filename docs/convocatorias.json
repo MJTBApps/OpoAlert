@@ -1,18 +1,27 @@
 {
   "schemaVersion": 1,
   "source": "https://bop.dival.es/bop/xhtml/portal.xhtml",
-  "lastCheckedUTC": "2026-12-14T23:27:57.600561+00:00",
+  "lastCheckedUTC": "2026-12-15T05:38:35.020246+00:00",
   "coverage": {
-    "bulletin": "239",
-    "pagesVisited": 4,
-    "announcementsRead": 83,
-    "opportunities": 2,
+    "bulletin": "240",
+    "pagesVisited": 3,
+    "announcementsRead": 69,
+    "opportunities": 1,
     "complete": true,
     "status": "paginator_last_page",
     "details": "Se alcanzo la ultima pagina del paginador visible."
   },
-  "countNewBulletin": 2,
+  "countNewBulletin": 1,
   "notices": [
+    {
+      "id": "2026/15206",
+      "title": "Anuncio del Ayuntamiento de Ontinyent sobre la aprobación de las bases de la convocatoria del proceso selectivo para la cobertura de una plaza de técnico/a medio de administración especial (arquitecto/a técnico/a).",
+      "entity": "Ayuntamiento de Ontinyent",
+      "date": "15/12/2026",
+      "bulletin": "240",
+      "type": "Plaza / oposición",
+      "url": "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15206&lang=es"
+    },
     {
       "id": "2026/15538",
       "title": "Anuncio de la Diputación Provincial de Valencia sobre la publicación para general conocimiento de emplazamiento a las personas interesadas en el procedimiento abreviado número 542/2026 de la Sección de lo Contencioso Administrativo del Tribunal de Instancia de Valencia plaza numero 8, contra la calificación definitiva de la convocatoria 03/26, oposición libre para la provisión de 66 plazas de administrativo/a, incluidas en las ofertas de empleo público de los ejercicios 2023, 2024, 2025 y 2026 de la Diputación de Valencia (sector no sanitario), publicadas en el BOP número 72, de 17 de abril de 2026.",
@@ -692,11 +701,11 @@
   "warning": "Verifica siempre el anuncio oficial. Los plazos pueden abrirse en el BOE.",
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-15",
-    "rangeEnd": "2026-12-14",
-    "pagesVisited": 53,
-    "announcementsRead": 1246,
-    "opportunities": 75,
+    "rangeStart": "2026-11-16",
+    "rangeEnd": "2026-12-15",
+    "pagesVisited": 56,
+    "announcementsRead": 1315,
+    "opportunities": 76,
     "bulletins": [
       "220",
       "221",
@@ -717,99 +726,83 @@
       "236",
       "237",
       "238",
-      "239"
+      "239",
+      "240"
     ],
     "status": "windows_ajax_verified",
-    "verifiedUTC": "2026-12-14T23:27:57.600575+00:00",
+    "verifiedUTC": "2026-12-15T05:38:35.020259+00:00",
     "chunks": [
       {
         "start": "2026-11-16",
-        "end": "2026-11-19",
-        "requestedStart": "2026-11-15",
-        "requestedEnd": "2026-11-19",
+        "end": "2026-11-20",
+        "requestedStart": "2026-11-16",
+        "requestedEnd": "2026-11-20",
         "publishedDates": [
           "2026-11-16",
           "2026-11-17",
           "2026-11-18",
-          "2026-11-19"
+          "2026-11-19",
+          "2026-11-20"
         ],
-        "nonPublicationDates": [
-          "2026-11-15"
-        ],
-        "pagesVisited": 13,
-        "announcementsRead": 307,
+        "nonPublicationDates": [],
+        "pagesVisited": 15,
+        "announcementsRead": 351,
         "bulletins": [
           "220",
           "221",
           "222",
-          "223"
+          "223",
+          "224"
         ],
-        "opportunities": 21,
+        "opportunities": 26,
         "complete": true
       },
       {
-        "start": "2026-11-20",
-        "end": "2026-11-24",
-        "requestedStart": "2026-11-20",
-        "requestedEnd": "2026-11-24",
+        "start": "2026-11-23",
+        "end": "2026-11-25",
+        "requestedStart": "2026-11-21",
+        "requestedEnd": "2026-11-25",
         "publishedDates": [
-          "2026-11-20",
           "2026-11-23",
-          "2026-11-24"
+          "2026-11-24",
+          "2026-11-25"
         ],
         "nonPublicationDates": [
           "2026-11-21",
           "2026-11-22"
         ],
-        "pagesVisited": 7,
-        "announcementsRead": 173,
+        "pagesVisited": 8,
+        "announcementsRead": 196,
         "bulletins": [
-          "224",
           "225",
-          "226"
+          "226",
+          "227"
         ],
-        "opportunities": 18,
+        "opportunities": 17,
         "complete": true
       },
       {
-        "start": "2026-11-25",
-        "end": "2026-11-27",
-        "requestedStart": "2026-11-25",
-        "requestedEnd": "2026-11-29",
+        "start": "2026-11-26",
+        "end": "2026-11-30",
+        "requestedStart": "2026-11-26",
+        "requestedEnd": "2026-11-30",
         "publishedDates": [
-          "2026-11-25",
           "2026-11-26",
-          "2026-11-27"
+          "2026-11-27",
+          "2026-11-30"
         ],
         "nonPublicationDates": [
           "2026-11-28",
           "2026-11-29"
         ],
-        "pagesVisited": 8,
-        "announcementsRead": 180,
+        "pagesVisited": 7,
+        "announcementsRead": 157,
         "bulletins": [
-          "227",
           "228",
-          "229"
-        ],
-        "opportunities": 10,
-        "complete": true
-      },
-      {
-        "start": "2026-11-30",
-        "end": "2026-11-30",
-        "requestedStart": "2026-11-30",
-        "requestedEnd": "2026-11-30",
-        "publishedDates": [
-          "2026-11-30"
-        ],
-        "nonPublicationDates": [],
-        "pagesVisited": 2,
-        "announcementsRead": 44,
-        "bulletins": [
+          "229",
           "230"
         ],
-        "opportunities": 4,
+        "opportunities": 10,
         "complete": true
       },
       {
@@ -863,24 +856,26 @@
       },
       {
         "start": "2026-12-11",
-        "end": "2026-12-14",
+        "end": "2026-12-15",
         "requestedStart": "2026-12-11",
-        "requestedEnd": "2026-12-14",
+        "requestedEnd": "2026-12-15",
         "publishedDates": [
           "2026-12-11",
-          "2026-12-14"
+          "2026-12-14",
+          "2026-12-15"
         ],
         "nonPublicationDates": [
           "2026-12-12",
           "2026-12-13"
         ],
-        "pagesVisited": 6,
-        "announcementsRead": 138,
+        "pagesVisited": 9,
+        "announcementsRead": 207,
         "bulletins": [
           "238",
-          "239"
+          "239",
+          "240"
         ],
-        "opportunities": 4,
+        "opportunities": 5,
         "complete": true
       }
     ]
