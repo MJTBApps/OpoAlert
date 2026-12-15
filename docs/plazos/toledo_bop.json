@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-14T06:28:04+00:00",
+ "updatedUTC": "2026-12-15T01:47:18+00:00",
  "items": {
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115279;0&insert_number=5292&insert_year=2026": {
    "days": 10,
@@ -116,7 +116,10 @@
   "https://bop.diputoledo.es/webEbop/DocGet?id=26125624;0&insert_number=5637&insert_year=2026",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26125691;0&insert_number=5704&insert_year=2026"
  ],
- "tries": {},
+ "tries": {
+  "https://bop.diputoledo.es/webEbop/DocGet?id=26125806;0&insert_number=5810&insert_year=2026": 1,
+  "https://bop.diputoledo.es/webEbop/DocGet?id=26125723;0&insert_number=5735&insert_year=2026": 1
+ },
  "sedes": {
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115316;0&insert_number=5332&insert_year=2026": "https://arges.sedelectronica.es/",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115348;0&insert_number=5363&insert_year=2026": "https://www.fuensalida.com/",
