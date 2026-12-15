@@ -2,13 +2,13 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Barcelona",
-  "lastCheckedUTC": "2026-12-15T05:41:26.189548+00:00",
+  "lastCheckedUTC": "2026-12-15T08:59:39.099442+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 299,
-    "opportunities": 299,
+    "announcementsRead": 302,
+    "opportunities": 302,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
@@ -38,7 +38,8 @@
       "2026-12-09",
       "2026-12-10",
       "2026-12-11",
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-15"
     ],
     "nonPublicationDates": [
       "2026-11-22",
@@ -47,15 +48,104 @@
       "2026-12-05",
       "2026-12-06",
       "2026-12-12",
-      "2026-12-13",
-      "2026-12-15"
+      "2026-12-13"
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 299,
-    "opportunities": 299
+    "announcementsRead": 302,
+    "opportunities": 302
   },
   "notices": [
+    {
+      "id": "CIDO5-22654552",
+      "title": "5 places de Tècnic superior en Dret",
+      "entity": "Ajuntament de Sabadell",
+      "date": "15/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22654552"
+    },
+    {
+      "id": "CIDO5-22654315",
+      "title": "1 plaça d'Oficial de la brigada municipal",
+      "entity": "Ajuntament de Martorell",
+      "date": "15/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22654315"
+    },
+    {
+      "id": "CIDO5-22654193",
+      "title": "6 places de Tècnic auxiliar de biblioteca",
+      "entity": "Ajuntament de Santa Coloma de Gramenet",
+      "date": "15/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22654193"
+    },
+    {
+      "id": "CIDO5-22654070",
+      "title": "Borsa de treball de places de professor de l'Escola de Música Mestre Montserrat",
+      "entity": "Ajuntament de Vilanova i la Geltrú",
+      "date": "15/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22654070"
+    },
+    {
+      "id": "CIDO5-22654035",
+      "title": "Borsa de treball de places de Tècnic superior d'esports",
+      "entity": "Ajuntament de Vilanova i la Geltrú",
+      "date": "15/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22654035"
+    },
+    {
+      "id": "CIDO5-22375675",
+      "title": "1 plaça de Cap d'Oficina de Sancions",
+      "entity": "Ajuntament de l'Hospitalet de Llobregat",
+      "date": "15/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22375675"
+    },
+    {
+      "id": "CIDO5-21887088",
+      "title": "2 places d'Agent de la Policia",
+      "entity": "Ajuntament de Montcada i Reixac",
+      "date": "15/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/21887088"
+    },
+    {
+      "id": "CIDO5-22654345",
+      "title": "1 plaça d'Agent d'Ocupació i Desenvolupament Local (AODL) d'innovació, urbanisme comercial i competitivitat del comerç urbà",
+      "entity": "Ajuntament de Vilanova i la Geltrú",
+      "date": "14/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22654345"
+    },
+    {
+      "id": "CIDO5-22654259",
+      "title": "1 plaça d'Agent d'Ocupació i Desenvolupament Local (AODL) per al suport al desenvolupament del turisme relacionat amb l'economia blava",
+      "entity": "Ajuntament de Vilanova i la Geltrú",
+      "date": "14/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22654259"
+    },
     {
       "id": "CIDO5-22648685",
       "title": "Borsa de treball de places de Xofer al Servei de recollida de residus",
@@ -395,6 +485,16 @@
       "province": "Barcelona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/16096151"
+    },
+    {
+      "id": "CIDO5-22653886",
+      "title": "Borsa de treball de places d'Operari de brigada",
+      "entity": "Ajuntament de Teià",
+      "date": "10/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22653886"
     },
     {
       "id": "CIDO5-22645492",
@@ -1195,16 +1295,6 @@
       "province": "Barcelona",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/22610205"
-    },
-    {
-      "id": "CIDO5-22609967",
-      "title": "1 plaça d'Agent de la Policia Local",
-      "entity": "Ajuntament de Palau-solità i Plegamans",
-      "date": "04/12/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22609967"
     },
     {
       "id": "CIDO5-22605389",
@@ -2097,36 +2187,6 @@
       "url": "https://cido.diba.cat/oposicions/22580786"
     },
     {
-      "id": "CIDO5-22570340",
-      "title": "Borsa de treball de places de Tècnic mitjà de sistemes d'informació",
-      "entity": "Ajuntament de Sant Vicenç dels Horts",
-      "date": "27/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22570340"
-    },
-    {
-      "id": "CIDO5-22569755",
-      "title": "6 places d'Agent comunitari antiracista i intercultural. Línia ACOL - Programa Treball i Formació 2026",
-      "entity": "Ajuntament de Sant Vicenç dels Horts",
-      "date": "27/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22569755"
-    },
-    {
-      "id": "CIDO5-22568898",
-      "title": "Borsa de treball de places de Pianista repertorista de cant",
-      "entity": "Ajuntament de Badalona - Patronat de la Música de Badalona",
-      "date": "27/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22568898"
-    },
-    {
       "id": "CIDO5-22552081",
       "title": "1 plaça de Tècnic d'Administració General (TAG)",
       "entity": "Ajuntament d'Igualada",
@@ -2567,26 +2627,6 @@
       "url": "https://cido.diba.cat/oposicions/22547900"
     },
     {
-      "id": "CIDO5-22545695",
-      "title": "1 plaça d'Oficial 1a de jardineria",
-      "entity": "Ajuntament de Viladecavalls",
-      "date": "24/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22545695"
-    },
-    {
-      "id": "CIDO5-22545607",
-      "title": "1 plaça de Tècnic de serveis jurídics",
-      "entity": "Ajuntament de Santa Perpètua de Mogoda",
-      "date": "24/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22545607"
-    },
-    {
       "id": "CIDO5-22545401",
       "title": "Borsa de treball de places d'Auxiliar tècnic d'equipaments",
       "entity": "Ajuntament de Manresa",
@@ -2595,16 +2635,6 @@
       "province": "Barcelona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22545401"
-    },
-    {
-      "id": "CIDO5-22544984",
-      "title": "1 plaça de Tècnic superior en dret",
-      "entity": "Ajuntament d'Olesa de Montserrat",
-      "date": "24/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22544984"
     },
     {
       "id": "CIDO5-22459444",
