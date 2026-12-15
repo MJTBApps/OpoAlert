@@ -2,25 +2,24 @@
   "schemaVersion": 1,
   "source": "https://www.ddgi.cat/bop/",
   "province": "Girona (BOP)",
-  "lastCheckedUTC": "2026-12-12T04:57:25.470494+00:00",
+  "lastCheckedUTC": "2026-12-15T05:44:58.696878+00:00",
   "coverage": {
     "complete": true,
-    "bulletin": "238",
-    "pagesVisited": 20,
-    "announcementsRead": 962,
-    "opportunities": 91,
+    "bulletin": "240",
+    "pagesVisited": 21,
+    "announcementsRead": 1005,
+    "opportunities": 100,
     "status": "complete"
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-13",
-    "rangeEnd": "2026-12-12",
-    "issuesRead": 20,
-    "pagesVisited": 20,
-    "announcementsRead": 962,
-    "opportunities": 91,
+    "rangeStart": "2026-11-16",
+    "rangeEnd": "2026-12-15",
+    "issuesRead": 21,
+    "pagesVisited": 21,
+    "announcementsRead": 1005,
+    "opportunities": 100,
     "bulletins": [
-      "219",
       "220",
       "221",
       "222",
@@ -39,10 +38,11 @@
       "235",
       "236",
       "237",
-      "238"
+      "238",
+      "239",
+      "240"
     ],
     "publicationDates": [
-      "2026-11-13",
       "2026-11-16",
       "2026-11-17",
       "2026-11-18",
@@ -61,11 +61,11 @@
       "2026-12-07",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15"
     ],
     "nonPublicationDates": [
-      "2026-11-14",
-      "2026-11-15",
       "2026-11-21",
       "2026-11-22",
       "2026-11-28",
@@ -73,10 +73,111 @@
       "2026-12-05",
       "2026-12-06",
       "2026-12-08",
-      "2026-12-12"
+      "2026-12-12",
+      "2026-12-13"
     ]
   },
   "notices": [
+    {
+      "id": "GI-2026-240-10931",
+      "title": "Aprovació de les bases i la convocatòria d'una borsa de treball d'operaris i operàries de neteja",
+      "entity": "AJUNTAMENT DE LES PRESES",
+      "date": "15/12/2026",
+      "bulletin": "240",
+      "province": "Girona (BOP)",
+      "type": "Bolsa de trabajo",
+      "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/240/2026240010931.pdf"
+    },
+    {
+      "id": "GI-2026-240-10844",
+      "title": "Aprovació de les bases específiques i la convocatòria per a la provisió definitiva, mitjançant concurs oposició, d'una plaça de tècnic /a d'administració general serveis tècnics i creació d'una borsa de treball",
+      "entity": "AJUNTAMENT DE RIBES DE FRESER",
+      "date": "15/12/2026",
+      "bulletin": "240",
+      "province": "Girona (BOP)",
+      "type": "Bolsa de trabajo",
+      "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/240/2026240010844.pdf"
+    },
+    {
+      "id": "GI-2026-240-10829",
+      "title": "Aprovació de les bases reguladores i la convocatòria del procés selectiu, mitjançant oposició, per a la creació d'una borsa de treball temporal d'encarregat/da de deixalleries",
+      "entity": "CONSELL COMARCAL DEL BAIX EMPORDÀ",
+      "date": "15/12/2026",
+      "bulletin": "240",
+      "province": "Girona (BOP)",
+      "type": "Bolsa de trabajo",
+      "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/240/2026240010829.pdf"
+    },
+    {
+      "id": "GI-2026-240-10767",
+      "title": "Aprovació definitiva del pressupost general, les bases d'execució i la plantilla de personal per a l'exercici 2027",
+      "entity": "AJUNTAMENT DEL FAR D'EMPORDÀ",
+      "date": "15/12/2026",
+      "bulletin": "240",
+      "province": "Girona (BOP)",
+      "type": "Plaza / oposición",
+      "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/240/2026240010767.pdf"
+    },
+    {
+      "id": "GI-2026-240-10729",
+      "title": "Decret pel qual es deixen sense efecte les bases i la convocatòria del procés selectiu d'una plaça funcionarial d'auxiliar administratiu, aprovades per decret d'Alcaldia 2022DECR000183, de data 23 de desembre de 2022",
+      "entity": "AJUNTAMENT DE PALOL DE REVARDIT",
+      "date": "15/12/2026",
+      "bulletin": "240",
+      "province": "Girona (BOP)",
+      "type": "Plaza / oposición",
+      "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/240/2026240010729.pdf"
+    },
+    {
+      "id": "GI-2026-239-10863",
+      "title": "Aprovació de les bases reguladores i la convocatòria per proveir de forma no definitiva amb FHN el lloc de treball de secretari/ària de l'Ajuntament de Llagostera",
+      "entity": "AJUNTAMENT DE LLAGOSTERA",
+      "date": "14/12/2026",
+      "bulletin": "239",
+      "province": "Girona (BOP)",
+      "type": "Plaza / oposición",
+      "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/239/2026239010863.pdf"
+    },
+    {
+      "id": "GI-2026-239-10858",
+      "title": "Aprovació de les bases reguladores i la convocatòria del procés selectiu per a la creació d'una borsa de treball de conserges d'equipaments esportius",
+      "entity": "AJUNTAMENT DE SANTA COLOMA DE FARNERS",
+      "date": "14/12/2026",
+      "bulletin": "239",
+      "province": "Girona (BOP)",
+      "type": "Bolsa de trabajo",
+      "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/239/2026239010858.pdf"
+    },
+    {
+      "id": "GI-2026-239-10706",
+      "title": "Convocatòria del procés de selecció pel sistema de concurs oposició, d'una plaça d'administratiu/va, subgrup C1, vacant a la plantilla de personal funcionari de l'Ajuntament de Pontós, en execució de l'oferta pública de l'any 2024 i constitució d'una borsa de treball",
+      "entity": "AJUNTAMENT DE PONTÓS",
+      "date": "14/12/2026",
+      "bulletin": "239",
+      "province": "Girona (BOP)",
+      "type": "Bolsa de trabajo",
+      "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/239/2026239010706.pdf"
+    },
+    {
+      "id": "GI-2026-239-10684",
+      "title": "Aprovació de les bases i la convocatòria que regiran el procediment per a la creació d'una borsa de treball de tècnic/a d'equitat, subgrup A2, en règim de funcionari interí, mitjançant concurs oposició",
+      "entity": "CONSELL COMARCAL DE LA GARROTXA",
+      "date": "14/12/2026",
+      "bulletin": "239",
+      "province": "Girona (BOP)",
+      "type": "Bolsa de trabajo",
+      "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/239/2026239010684.pdf"
+    },
+    {
+      "id": "GI-2026-239-10681",
+      "title": "Convocatòria de dues borses de treball de personal tècnic en l'àmbit de l'administració electrònica, grup A2",
+      "entity": "DIPUTACIÓ DE GIRONA",
+      "date": "14/12/2026",
+      "bulletin": "239",
+      "province": "Girona (BOP)",
+      "type": "Plaza / oposición",
+      "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/239/2026239010681.pdf"
+    },
     {
       "id": "GI-2026-238-10821",
       "title": "Aprovació de les bases i la convocatòria per a la cobertura, mitjançant el sistema de concurs, del lloc de treball de director/a d'Arts Escèniques de l'Ajuntament de Girona",
@@ -976,16 +1077,6 @@
       "province": "Girona (BOP)",
       "type": "Bolsa de trabajo",
       "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/220/202622009737.pdf"
-    },
-    {
-      "id": "GI-2026-219-09824",
-      "title": "Aprovació de la convocatòria i les bases del procés selectiu, mitjançant concurs oposició, per constituir una borsa de treball de personal laboral de la categoria auxiliar administratiu/va, grup C2, amb la finalitat de realitzar substitucions de places vacants a l'Oficina municipal de Turisme de l'Ajuntament de Peralada",
-      "entity": "AJUNTAMENT DE PERALADA",
-      "date": "13/11/2026",
-      "bulletin": "219",
-      "province": "Girona (BOP)",
-      "type": "Bolsa de trabajo",
-      "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/219/202621909824.pdf"
     }
   ]
 }
