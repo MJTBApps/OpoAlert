@@ -2,13 +2,13 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Barcelona",
-  "lastCheckedUTC": "2026-12-15T08:59:39.099442+00:00",
+  "lastCheckedUTC": "2026-12-15T12:13:23.563905+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 302,
-    "opportunities": 302,
+    "announcementsRead": 308,
+    "opportunities": 308,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
@@ -52,10 +52,40 @@
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 302,
-    "opportunities": 302
+    "announcementsRead": 308,
+    "opportunities": 308
   },
   "notices": [
+    {
+      "id": "CIDO5-22656618",
+      "title": "1 plaça d'Administratiu - Inspector",
+      "entity": "Ajuntament de Sabadell",
+      "date": "15/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22656618"
+    },
+    {
+      "id": "CIDO5-22656345",
+      "title": "3 places de Tècnic auxiliar - Inspector",
+      "entity": "Ajuntament de Sabadell",
+      "date": "15/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22656345"
+    },
+    {
+      "id": "CIDO5-22656167",
+      "title": "2 places de Tècnic mitjà de medi ambient",
+      "entity": "Ajuntament de Sabadell",
+      "date": "15/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22656167"
+    },
     {
       "id": "CIDO5-22654552",
       "title": "5 places de Tècnic superior en Dret",
@@ -88,7 +118,7 @@
     },
     {
       "id": "CIDO5-22654070",
-      "title": "Borsa de treball de places de professor de l'Escola de Música Mestre Montserrat",
+      "title": "Borsa de treball de places de Professor de l'Escola de Música Mestre Montserrat",
       "entity": "Ajuntament de Vilanova i la Geltrú",
       "date": "15/12/2026",
       "bulletin": "CIDO",
@@ -105,6 +135,46 @@
       "province": "Barcelona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22654035"
+    },
+    {
+      "id": "CIDO5-22629005",
+      "title": "1 plaça d'Auxiliar d'administració vinculat al lloc d'informador juvenil",
+      "entity": "Ajuntament de Sabadell",
+      "date": "15/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22629005"
+    },
+    {
+      "id": "CIDO5-22620135",
+      "title": "Borsa de treball de places de Tècnic prospector empresarial de l'àmbit de foment de l'ocupació",
+      "entity": "Ajuntament de Sant Boi de Llobregat",
+      "date": "15/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22620135"
+    },
+    {
+      "id": "CIDO5-22620100",
+      "title": "Borsa de treball de places de Tècnic orientador de l'àmbit de foment de l'ocupació",
+      "entity": "Ajuntament de Sant Boi de Llobregat",
+      "date": "15/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22620100"
+    },
+    {
+      "id": "CIDO5-22619932",
+      "title": "Borsa de treball de places d'Administratiu",
+      "entity": "Ajuntament de Gelida",
+      "date": "15/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22619932"
     },
     {
       "id": "CIDO5-22375675",
@@ -125,6 +195,36 @@
       "province": "Barcelona",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/21887088"
+    },
+    {
+      "id": "CIDO5-22657105",
+      "title": "1 plaça de Tècnic superior d'empresa, emprenedoria i economia social i d'impacte",
+      "entity": "Ajuntament de Barcelona - Barcelona Activa, SA",
+      "date": "14/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22657105"
+    },
+    {
+      "id": "CIDO5-22656134",
+      "title": "Borsa de treball de places d'Operari de neteja",
+      "entity": "Ajuntament de Cervelló",
+      "date": "14/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22656134"
+    },
+    {
+      "id": "CIDO5-22656118",
+      "title": "1 plaça de Conductor de grua",
+      "entity": "Ajuntament de Badalona - Ens de Gestió Urbanística, SA (ENGESTUR, SA)",
+      "date": "14/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22656118"
     },
     {
       "id": "CIDO5-22654345",
@@ -203,7 +303,7 @@
       "date": "14/12/2026",
       "bulletin": "CIDO",
       "province": "Barcelona",
-      "type": "Plaza / oposición",
+      "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22646346"
     },
     {
@@ -737,16 +837,6 @@
       "url": "https://cido.diba.cat/oposicions/22629431"
     },
     {
-      "id": "CIDO5-22629005",
-      "title": "1 plaça d'Auxiliar d'administració vinculat al lloc d'informador juvenil",
-      "entity": "Ajuntament de Sabadell",
-      "date": "09/12/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22629005"
-    },
-    {
       "id": "CIDO5-22628380",
       "title": "Borsa de treball de places del perfil de Tècnic en Ciberseguretat dins el Programa temporal Mataró Talent: Construïm els serveis públics del futur 2027-2029",
       "entity": "Ajuntament de Mataró",
@@ -1107,26 +1197,6 @@
       "url": "https://cido.diba.cat/oposicions/22620179"
     },
     {
-      "id": "CIDO5-22620135",
-      "title": "Borsa de treball de places de Tècnic prospector empresarial de l'àmbit de foment de l'ocupació",
-      "entity": "Ajuntament de Sant Boi de Llobregat",
-      "date": "07/12/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22620135"
-    },
-    {
-      "id": "CIDO5-22620100",
-      "title": "Borsa de treball de places de Tècnic orientador de l'àmbit de foment de l'ocupació",
-      "entity": "Ajuntament de Sant Boi de Llobregat",
-      "date": "07/12/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22620100"
-    },
-    {
       "id": "CIDO5-22620043",
       "title": "Borsa de treball de places de Tècnic orientador formador de l'àmbit de foment de l'ocupació",
       "entity": "Ajuntament de Sant Boi de Llobregat",
@@ -1155,16 +1225,6 @@
       "province": "Barcelona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22619956"
-    },
-    {
-      "id": "CIDO5-22619932",
-      "title": "Borsa de treball de places d'Administratiu",
-      "entity": "Ajuntament de Gelida",
-      "date": "07/12/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22619932"
     },
     {
       "id": "CIDO5-22619825",

@@ -2,13 +2,13 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Lleida",
-  "lastCheckedUTC": "2026-12-15T08:59:39.099442+00:00",
+  "lastCheckedUTC": "2026-12-15T12:13:23.563905+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 51,
-    "opportunities": 51,
+    "announcementsRead": 53,
+    "opportunities": 53,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
@@ -25,11 +25,11 @@
       "2026-12-02",
       "2026-12-03",
       "2026-12-04",
-      "2026-12-07",
       "2026-12-09",
       "2026-12-10",
       "2026-12-11",
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-15"
     ],
     "nonPublicationDates": [
       "2026-11-16",
@@ -45,17 +45,47 @@
       "2026-12-01",
       "2026-12-05",
       "2026-12-06",
+      "2026-12-07",
       "2026-12-08",
       "2026-12-12",
-      "2026-12-13",
-      "2026-12-15"
+      "2026-12-13"
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 51,
-    "opportunities": 51
+    "announcementsRead": 53,
+    "opportunities": 53
   },
   "notices": [
+    {
+      "id": "CIDO7-22657302",
+      "title": "1 plaça de Tècnic auxiliar de promoció local",
+      "entity": "Ajuntament de Tremp",
+      "date": "15/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22657302"
+    },
+    {
+      "id": "CIDO7-22657241",
+      "title": "1 plaça de Secretari Intervenció",
+      "entity": "Ajuntament de Penelles",
+      "date": "15/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22657241"
+    },
+    {
+      "id": "CIDO7-22420052",
+      "title": "1 plaça de Responsable (director) de la biblioteca",
+      "entity": "Ajuntament de Bellver de Cerdanya",
+      "date": "15/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22420052"
+    },
     {
       "id": "CIDO7-22648803",
       "title": "1 plaça d'Administratiu",
@@ -255,16 +285,6 @@
       "province": "Lleida",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/21809890"
-    },
-    {
-      "id": "CIDO7-22420052",
-      "title": "1 plaça de Responsable (director) de la biblioteca",
-      "entity": "Ajuntament de Bellver de Cerdanya",
-      "date": "07/12/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22420052"
     },
     {
       "id": "CIDO7-22613264",

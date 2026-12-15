@@ -2,13 +2,13 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Girona",
-  "lastCheckedUTC": "2026-12-15T08:59:39.099442+00:00",
+  "lastCheckedUTC": "2026-12-15T12:13:23.563905+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 62,
-    "opportunities": 62,
+    "announcementsRead": 63,
+    "opportunities": 63,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
@@ -20,7 +20,6 @@
       "2026-11-16",
       "2026-11-17",
       "2026-11-18",
-      "2026-11-19",
       "2026-11-20",
       "2026-11-23",
       "2026-11-24",
@@ -35,9 +34,11 @@
       "2026-12-09",
       "2026-12-10",
       "2026-12-11",
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-15"
     ],
     "nonPublicationDates": [
+      "2026-11-19",
       "2026-11-21",
       "2026-11-22",
       "2026-11-28",
@@ -47,15 +48,54 @@
       "2026-12-06",
       "2026-12-08",
       "2026-12-12",
-      "2026-12-13",
-      "2026-12-15"
+      "2026-12-13"
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 62,
-    "opportunities": 62
+    "announcementsRead": 63,
+    "opportunities": 63
   },
   "notices": [
+    {
+      "id": "CIDO6-22656815",
+      "title": "Borsa de treball de places d'Operari de neteja",
+      "entity": "Ajuntament de les Preses",
+      "date": "15/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22656815"
+    },
+    {
+      "id": "CIDO6-22627152",
+      "title": "1 plaça d'Arquitecte",
+      "entity": "Ajuntament de Figueres",
+      "date": "15/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22627152"
+    },
+    {
+      "id": "CIDO6-22484134",
+      "title": "1 plaça de Tècnic d'Administració General Serveis Tècnics",
+      "entity": "Ajuntament de Ribes de Freser",
+      "date": "15/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22484134"
+    },
+    {
+      "id": "CIDO6-21038940",
+      "title": "1 plaça d'Agent de la Policia Local",
+      "entity": "Ajuntament de Riells i Viabrea",
+      "date": "15/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/21038940"
+    },
     {
       "id": "CIDO6-22648287",
       "title": "Borsa de treball de places de Conserge d'equipaments esportius",
@@ -127,16 +167,6 @@
       "url": "https://cido.diba.cat/oposicions/22229757"
     },
     {
-      "id": "CIDO6-22627152",
-      "title": "1 plaça d'Arquitecte",
-      "entity": "Ajuntament de Figueres",
-      "date": "09/12/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22627152"
-    },
-    {
       "id": "CIDO6-22626692",
       "title": "Borsa de treball de places d'Educador social",
       "entity": "Ajuntament de Banyoles",
@@ -195,16 +225,6 @@
       "province": "Girona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22561934"
-    },
-    {
-      "id": "CIDO6-21038940",
-      "title": "1 plaça d'Agent de la Policia Local",
-      "entity": "Ajuntament de Riells i Viabrea",
-      "date": "07/12/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/21038940"
     },
     {
       "id": "CIDO6-22612575",
@@ -605,16 +625,6 @@
       "province": "Girona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/21398767"
-    },
-    {
-      "id": "CIDO6-22484134",
-      "title": "1 plaça de Tècnic d'Administració General Serveis Tècnics",
-      "entity": "Ajuntament de Ribes de Freser",
-      "date": "19/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22484134"
     },
     {
       "id": "CIDO6-22445926",
