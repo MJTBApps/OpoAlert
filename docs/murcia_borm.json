@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "province": "Región de Murcia (BORM)",
   "source": "https://transparencia.carm.es/rest-services/services/restFile/BORMIndice.json",
-  "lastCheckedUTC": "2026-12-14T23:09:02.887134+00:00",
+  "lastCheckedUTC": "2026-12-15T05:35:20.757624+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "287",
-    "pagesVisited": 24,
-    "announcementsRead": 565,
-    "opportunities": 57
+    "bulletin": "288",
+    "pagesVisited": 25,
+    "announcementsRead": 596,
+    "opportunities": 64
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-15",
-    "rangeEnd": "2026-12-14",
+    "rangeStart": "2026-11-16",
+    "rangeEnd": "2026-12-15",
     "bulletins": [
       "265",
       "266",
@@ -39,7 +39,8 @@
       "284",
       "285",
       "286",
-      "287"
+      "287",
+      "288"
     ],
     "publicationDates": [
       "2026-11-16",
@@ -65,10 +66,10 @@
       "2026-12-10",
       "2026-12-11",
       "2026-12-12",
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-15"
     ],
     "nonPublicationDates": [
-      "2026-11-15",
       "2026-11-22",
       "2026-11-29",
       "2026-12-06",
@@ -76,11 +77,81 @@
       "2026-12-08",
       "2026-12-13"
     ],
-    "issuesRead": 24,
-    "announcementsRead": 565,
-    "opportunities": 57
+    "issuesRead": 25,
+    "announcementsRead": 596,
+    "opportunities": 64
   },
   "notices": [
+    {
+      "id": "MU-2026-6233",
+      "province": "Región de Murcia (BORM)",
+      "title": "Convocatoria y bases para la cobertura, mediante contratación laboral fija, a través del sistema de concurso-oposición, de tres (3) plazas de Conserje-Operario (expte. 1340353C).",
+      "entity": "Yecla",
+      "date": "15/12/2026",
+      "bulletin": "288",
+      "type": "Plaza / oposición",
+      "url": "https://www.borm.es/services/anuncio/846917/pdf"
+    },
+    {
+      "id": "MU-2026-6229",
+      "province": "Región de Murcia (BORM)",
+      "title": "Convocatoria para la provisión, por el sistema de libre designación, del puesto de Jefatura de Servicio de Contratación, Suministros y Responsabilidad Patrimonial. (Expediente 2026/01303/000239).",
+      "entity": "Murcia",
+      "date": "15/12/2026",
+      "bulletin": "288",
+      "type": "Plaza / oposición",
+      "url": "https://www.borm.es/services/anuncio/846913/pdf"
+    },
+    {
+      "id": "MU-2026-6228",
+      "province": "Región de Murcia (BORM)",
+      "title": "Corrección en convocatoria de plazas de acceso libre incluida en la oferta de empleo público 2025 del Excmo. Ayuntamiento de Murcia. (Expediente 2026/01303/000031).",
+      "entity": "Murcia",
+      "date": "15/12/2026",
+      "bulletin": "288",
+      "type": "Plaza / oposición",
+      "url": "https://www.borm.es/services/anuncio/846912/pdf"
+    },
+    {
+      "id": "MU-2026-6223",
+      "province": "Región de Murcia (BORM)",
+      "title": "Bases proceso de selección de 2 plazas de funcionario/a de carrera y constitución de bolsa de trabajo de Operario/a Obras y Servicios Múltiples.",
+      "entity": "Ceutí",
+      "date": "15/12/2026",
+      "bulletin": "288",
+      "type": "Bolsa de trabajo",
+      "url": "https://www.borm.es/services/anuncio/846907/pdf"
+    },
+    {
+      "id": "MU-2026-6222",
+      "province": "Región de Murcia (BORM)",
+      "title": "Por Resolución de Alcaldía n.º 326 de fecha 2 de diciembre de 2026, de este Ayuntamiento, se aprobó la oferta de empleo público correspondiente a las plazas que a continuación se reseñan para el año 2026. (Expte. 1420/2026).",
+      "entity": "Campos del Río",
+      "date": "15/12/2026",
+      "bulletin": "288",
+      "type": "Plaza / oposición",
+      "url": "https://www.borm.es/services/anuncio/846906/pdf"
+    },
+    {
+      "id": "MU-2026-6212",
+      "province": "Región de Murcia (BORM)",
+      "title": "Extracto de la Resolución de 10 de diciembre de 2026, del Director del Instituto de Fomento de la Región de Murcia, por delegación, por la que se modifica el crédito y el plazo de presentación de solicitudes de la convocatoria plurianual de las ayudas dirigidas a la internacionalización de las empresas de la Región de Murcia.",
+      "entity": "Consejería de Empresa, Empleo y Economía Social - Instituto de Fomento de la Región de Murcia",
+      "date": "15/12/2026",
+      "bulletin": "288",
+      "type": "Plaza / oposición",
+      "url": "https://www.borm.es/services/anuncio/846896/pdf"
+    },
+    {
+      "id": "MU-2026-6206",
+      "province": "Región de Murcia (BORM)",
+      "title": "Resolución Rectoral de la Universidad Politécnica de Cartagena por la que se convoca concurso público para la provisión de una plaza de personal docente e investigador contratado.",
+      "entity": "Consejería de Medio Ambiente, Industria, Universidades, Investigación y Mar Menor - Universidad Politécnica de Cartagena",
+      "date": "15/12/2026",
+      "bulletin": "288",
+      "type": "Plaza / oposición",
+      "url": "https://www.borm.es/services/anuncio/846890/pdf"
+    },
     {
       "id": "MU-2026-6195",
       "province": "Región de Murcia (BORM)",
