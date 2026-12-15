@@ -16,6 +16,7 @@ MONTHS={"enero":1,"xaneiro":1,"febrero":2,"febreiro":2,"marzo":3,"abril":4,"mayo
 "junio":6,"xuño":6,"julio":7,"xullo":7,"agosto":8,"septiembre":9,"setembro":9,"octubre":10,"outubro":10,
 "noviembre":11,"novembro":11,"diciembre":12,"decembro":12}
 S=threading.local()
+OTHER_YEAR="el portal sirve el boletín de otro año"
 def same_notice(folder,file):
  """El PDF se llama con el número del anuncio; desde el 13/11/2026 algunos
  llevan además un sufijo de 19 cifras (2026078647 -> 20260786471507798201515392787)."""
@@ -50,6 +51,14 @@ def read_day(day):
  for attempt in range(4):
   try:return read_day_once(day)
   except Exception as ex:
+   if OTHER_YEAR in str(ex):
+    # 15/12/2026: el portal sirve unas veces el boletín de otro año y otras el
+    # del día pedido. Solo tras varios intentos se trata como día sin boletín;
+    # si escondiera uno real, la numeración seguida (numbering_ok) falla.
+    if attempt==3:
+     print("PONTEVEDRA",day,"el portal sirve el boletín de otro año: sin boletín ese día",flush=True)
+     return None
+    time.sleep(2*(attempt+1));continue
    if "fecha impresa no coincide" not in str(ex):raise
    if attempt==3:
     # El BOPPO no sale en fin de semana: ese día el portal puede mostrar un boletín
@@ -78,12 +87,10 @@ def read_day_once(day):
  sub=text[pos:pos+180]
  date_match=re.search(r"\b(\d{1,2}) de (\w+) de (\d{4})\b",sub,re.I)
  # 13/12/2026: para el 11/12/2026 el portal sirve el boletín del 11/12/2025 (mismo día
- # y mes de un año anterior). No es la edición de ese día: se trata como día sin
- # boletín. Si escondiera un boletín real, la numeración seguida (numbering_ok) falla.
+ # y mes de un año anterior). No es la edición de ese día: read_day reintenta.
  if (date_match and int(date_match[1])==day.day and MONTHS.get(date_match[2].lower())==day.month
      and int(date_match[3])<day.year):
-  print("PONTEVEDRA",day,f"el portal sirve el boletín de {date_match[3]}: sin boletín ese día",flush=True)
-  return None
+  invalid(f"Pontevedra {day}: {OTHER_YEAR} ({date_match[3]})")
  if (not date_match or int(date_match[1])!=day.day or MONTHS.get(date_match[2].lower())!=day.month
      or int(date_match[3])!=day.year):
   invalid(f"Pontevedra {day}: fecha impresa no coincide: {sub[:130]}")
