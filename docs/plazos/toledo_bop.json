@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-15T01:47:18+00:00",
+ "updatedUTC": "2026-12-15T06:51:49+00:00",
  "items": {
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115279;0&insert_number=5292&insert_year=2026": {
    "days": 10,
@@ -99,6 +99,19 @@
    "kind": "hábiles",
    "text": "3.2.- Plazo de presentación.- El plazo de presentación de solicitudes será de diez días hábiles contados a partir del siguiente al de la publicación de la convocatoria en el “Boletín Oficial” de la provincia de Toledo.",
    "page": 2
+  },
+  "https://bop.diputoledo.es/webEbop/DocGet?id=26125806;0&insert_number=5810&insert_year=2026": {
+   "days": 5,
+   "kind": "hábiles",
+   "text": "Las solicitudes se presentarán en un plazo de cinco días hábiles, contados a partir del siguiente a la publicación de este anuncio en el Boletín Oficial de la Provincia de Toledo.",
+   "page": 2,
+   "hasta": "2026-12-21"
+  },
+  "https://bop.diputoledo.es/webEbop/DocGet?id=26125723;0&insert_number=5735&insert_year=2026": {
+   "days": 20,
+   "kind": "hábiles",
+   "text": "…de las Administraciones Públicas, en el plazo de veinte días hábiles contados a partir del día siguiente al de la publicación del anuncio de la convocatoria en el Boletín Oficial del Estado.",
+   "page": 2
   }
  },
  "none": [
@@ -116,10 +129,7 @@
   "https://bop.diputoledo.es/webEbop/DocGet?id=26125624;0&insert_number=5637&insert_year=2026",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26125691;0&insert_number=5704&insert_year=2026"
  ],
- "tries": {
-  "https://bop.diputoledo.es/webEbop/DocGet?id=26125806;0&insert_number=5810&insert_year=2026": 1,
-  "https://bop.diputoledo.es/webEbop/DocGet?id=26125723;0&insert_number=5735&insert_year=2026": 1
- },
+ "tries": {},
  "sedes": {
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115316;0&insert_number=5332&insert_year=2026": "https://arges.sedelectronica.es/",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115348;0&insert_number=5363&insert_year=2026": "https://www.fuensalida.com/",
@@ -192,6 +202,8 @@
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115549;0&insert_number=5564&insert_year=2026",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26125624;0&insert_number=5637&insert_year=2026",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26125625;0&insert_number=5638&insert_year=2026",
-  "https://bop.diputoledo.es/webEbop/DocGet?id=26125691;0&insert_number=5704&insert_year=2026"
+  "https://bop.diputoledo.es/webEbop/DocGet?id=26125691;0&insert_number=5704&insert_year=2026",
+  "https://bop.diputoledo.es/webEbop/DocGet?id=26125723;0&insert_number=5735&insert_year=2026",
+  "https://bop.diputoledo.es/webEbop/DocGet?id=26125806;0&insert_number=5810&insert_year=2026"
  ]
 }

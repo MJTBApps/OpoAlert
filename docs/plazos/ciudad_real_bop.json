@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-15T01:47:18+00:00",
+ "updatedUTC": "2026-12-15T06:51:49+00:00",
  "items": {
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7890882": {
    "days": 15,
@@ -80,6 +80,18 @@
    "kind": "hábiles",
    "text": "CUARTO.- Publicar el texto íntegro de la modificación en el Boletín Oficial de la Provincia de Ciudad Real, página web municipal y tablón de anuncios, así como un extracto en el Boletín Oficial de Estado abriendo nuevo plazo íntegro de veinte días hábiles para la presentación de solicitudes.",
    "page": 2
+  },
+  "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7944856": {
+   "days": 20,
+   "kind": "hábiles",
+   "text": "El plazo de presentación de solicitudes será de veinte días hábiles, contados desde el día siguiente al de la publicación del anuncio de la convocatoria en el Boletín Oficial del Estado, en los tér - minos establecidos en las Bases.",
+   "page": 1
+  },
+  "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7944855": {
+   "days": 20,
+   "kind": "hábiles",
+   "text": "El plazo de presentación de solicitudes será de veinte días hábiles, contados desde el día siguiente al de la publicación del anuncio de la convocatoria en el Boletín Oficial del Estado, en los tér - minos establecidos en las Bases.",
+   "page": 1
   }
  },
  "none": [
@@ -115,7 +127,9 @@
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7920204": "https://puebladedonrodrigo.sedelectronica.es/",
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7932218": "https://sedescr.dipucr.es/",
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7932223": "https://valdepenas.sedelectronica.es/",
-  "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7939053": "https://sedescr.dipucr.es/"
+  "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7939053": "https://sedescr.dipucr.es/",
+  "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7944855": "https://www.daimiel.es/",
+  "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7944856": "https://www.daimiel.es/"
  },
  "sedeRaw": {
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7887305": [
@@ -150,6 +164,12 @@
   ],
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7939053": [
    "https://sedescr.dipucr.es/"
+  ],
+  "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7944855": [
+   "https://www.daimiel.es/"
+  ],
+  "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7944856": [
+   "https://www.daimiel.es/"
   ]
  },
  "sinSede": [

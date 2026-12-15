@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-15T01:47:18+00:00",
+ "updatedUTC": "2026-12-15T06:51:49+00:00",
  "items": {
   "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1475144330505": {
    "days": 5,
@@ -141,6 +141,45 @@
    "kind": "hábiles",
    "text": "…Ley 39/2015, de 1 de octubre, durante el plazo de veinte días hábiles contados a partir del siguiente al de la publicación del extracto de esta convocatoria en el \"Boletín Oficial del Estado\".",
    "page": 4
+  },
+  "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1479135140707": {
+   "days": 20,
+   "kind": "naturales",
+   "text": "El plazo de presentación de solicitudes será de veinte días naturales, contados a partir del día siguiente a la fecha de publicación de la convocatoria en el \"Boletín Oficial del Estado\".",
+   "page": 3
+  },
+  "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1479133120606": {
+   "days": 20,
+   "kind": "naturales",
+   "text": "El plazo de presentación de solicitudes será de veinte días naturales, contados a partir del día siguiente a la fecha de publicación de la convocatoria en el \"Boletín Oficial del Estado\".",
+   "page": 3
+  },
+  "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1479131100606": {
+   "days": 20,
+   "kind": "hábiles",
+   "text": "El plazo para presentar las solicitudes será de veinte días hábiles a contar desde el día siguiente a la publicación de la presente convocatoria en el “Boletín Oficial de Aragón”.",
+   "page": 6,
+   "hasta": "2027-01-15"
+  },
+  "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1479129080606": {
+   "days": 20,
+   "kind": "hábiles",
+   "text": "El plazo para presentar las solicitudes será de veinte días hábiles a contar desde el día siguiente a la publicación de la presente convocatoria en el “Boletín Oficial de Aragón”.",
+   "page": 6,
+   "hasta": "2027-01-15"
+  },
+  "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1479125040505": {
+   "days": 15,
+   "kind": "hábiles",
+   "text": "El plazo de presentación de solicitudes será de quince días hábiles, a partir del día siguiente al de la publicación de la presente convocatoria en el “Boletín Oficial de Aragón”.",
+   "page": 4,
+   "hasta": "2027-01-08"
+  },
+  "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1479117960404": {
+   "days": 10,
+   "kind": "hábiles",
+   "text": "Las solicitudes deberán presentarse en el plazo de diez días hábiles siguientes al de la publicación de la presente convocatoria en el \"Boletín Oficial del Estado\" o Boletín Oficial de la Comunidad Autónoma simultáneamente y dirigidas a la Dirección General de Justicia del Departamento de Presidencia, Justicia,…",
+   "page": 3
   }
  },
  "none": [
@@ -261,7 +300,11 @@
   "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1477975460707": "https://sede.unizar.es/",
   "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1477977480707": "https://sede.unizar.es/",
   "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478222520808": "https://sabinanigo.sedipualba.es/",
-  "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478224540808": "https://sabinanigo.sedipualba.es/"
+  "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478224540808": "https://sabinanigo.sedipualba.es/",
+  "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1479129080606": "https://www.aragon.es/",
+  "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1479131100606": "https://www.aragon.es/",
+  "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1479133120606": "https://sede.unizar.es/",
+  "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1479135140707": "https://sede.unizar.es/"
  },
  "sedeRaw": {
   "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1475164530909": [
@@ -294,6 +337,18 @@
   ],
   "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478224540808": [
    "https://sabinanigo.sedipualba.es/"
+  ],
+  "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1479129080606": [
+   "https://www.aragon.es/"
+  ],
+  "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1479131100606": [
+   "https://www.aragon.es/"
+  ],
+  "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1479133120606": [
+   "https://sede.unizar.es/"
+  ],
+  "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1479135140707": [
+   "https://sede.unizar.es/"
   ]
  },
  "sinSede": [
@@ -414,6 +469,8 @@
   "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478903040505",
   "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478905060505",
   "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478907080606",
-  "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478925260909"
+  "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478925260909",
+  "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1479117960404",
+  "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1479125040505"
  ]
 }
