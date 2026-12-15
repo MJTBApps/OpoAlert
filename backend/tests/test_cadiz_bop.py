@@ -76,6 +76,17 @@ class CadizTests(unittest.TestCase):
         with self.assertRaises(ProvincialCoverageError):
             parse_issue(html().replace("<h2>Calendario",annul.replace("BOP208_28-10-26","BOP207_27-10-26")+"<h2>Calendario"),2026,208)
 
+    def test_accepts_notice_number_with_year_suffix(self):
+        # BOP 238 del 14/12/2026: «108.730/23.- Consejería de ...».
+        row=("<p><a href=\"/export/sites/default/.boletines_pdf/2026/10_octubre/BOP208_28-10-26.pdf\">"
+             "<strong>108.730/23.- Consejería de Sostenibilidad.</strong> Cádiz. Expediente de vías pecuarias.</a></p>")
+        x=parse_issue(html().replace("<h2>Calendario",row+"<h2>Calendario"),2026,208)
+        self.assertEqual(x["count"],3)
+        # Cualquier otro sufijo sigue sin reconocerse.
+        for bad in ("108.730/2023.-","108.730/AB.-","108.730-23.-"):
+            with self.assertRaises(ProvincialCoverageError):
+                parse_issue(html().replace("<h2>Calendario",row.replace("108.730/23.-",bad)+"<h2>Calendario"),2026,208)
+
     def test_rejects_mismatched_edition_and_dates(self):
         with self.assertRaises(ProvincialCoverageError):
             parse_issue(html(),2026,207)

@@ -19,7 +19,8 @@ ISSUE_RE=re.compile(r"/boletin/Boletin-numero-(\d{1,4})-del-ano-(\d{4})/?")
 TITLE_RE=re.compile(r"Bolet[ií]n n[uú]mero\s+(\d{1,4}) del a[nñ]o\s+(\d{4})",re.I)
 SUM_RE=re.compile(r"^SU-(\d{1,4})_(\d{2})-(\d{2})-(\d{2})\.pdf$",re.I)
 PDF_RE=re.compile(r"^BOP(\d{1,4})_(\d{2})-(\d{2})-(\d{2})\.pdf$",re.I)
-ID_RE=re.compile(r"^\s*(\d{1,3})\s*\.\s*(\d{3})\s*\.\s*-\s*")
+# Algunos anuncios de registros anteriores llevan el año: «108.730/23.-».
+ID_RE=re.compile(r"^\s*(\d{1,3})\s*\.\s*(\d{3})(?:/\d{2})?\s*\.\s*-\s*")
 PAGE_RE=re.compile(r"page=(\d{1,5})")
 # Fe de anulación de un anuncio anterior (BOP 229/2026): no lleva número de registro
 # propio ni organismo en negrita. No es un anuncio nuevo y no se cuenta como tal.
