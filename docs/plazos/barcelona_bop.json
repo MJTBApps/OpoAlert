@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-16T02:22:28+00:00",
+ "updatedUTC": "2026-12-16T04:25:54+00:00",
  "items": {
   "https://bop.diba.cat/anunci/descarrega-pdf/4017041": {
    "days": 20,
@@ -1322,6 +1322,18 @@
    "kind": "hábiles",
    "text": "…fa públic el present anunci i s’obre el termini de presentació de sol·licituds, que serà de 10 dies hàbils comptats a partir de l’endemà de la publicació d’aquest anunci en el Diari Oficial de la Generalitat de Catalunya: Bases específiques que regiran el procés de selecció, mitjançant concurs, d’un/a tècnic/a de…",
    "page": 1
+  },
+  "https://bop.diba.cat/anunci/descarrega-pdf/4028967": {
+   "days": 20,
+   "kind": "hábiles",
+   "text": "El termini de presentació de sol·licituds serà de vint dies hàbils comptadors a partir de l’endemà de la publicació de la convocatòria al DOGC.",
+   "page": 6
+  },
+  "https://bop.diba.cat/anunci/descarrega-pdf/4028973": {
+   "days": 20,
+   "kind": "hábiles",
+   "text": "4.4 El termini de presentació de sol·licituds serà de vint dies hàbils comptadors a partir de l’endemà de la publicació de la convocatòria al DOGC.",
+   "page": 5
   }
  },
  "none": [
@@ -1416,14 +1428,11 @@
   "https://bop.diba.cat/anunci/descarrega-pdf/4027512",
   "https://bop.diba.cat/anunci/descarrega-pdf/4027652",
   "https://bop.diba.cat/anunci/descarrega-pdf/4028876",
-  "https://bop.diba.cat/anunci/descarrega-pdf/4028942"
+  "https://bop.diba.cat/anunci/descarrega-pdf/4028942",
+  "https://bop.diba.cat/anunci/descarrega-pdf/4029056",
+  "https://bop.diba.cat/anunci/descarrega-pdf/4029058"
  ],
- "tries": {
-  "https://bop.diba.cat/anunci/descarrega-pdf/4029056": 1,
-  "https://bop.diba.cat/anunci/descarrega-pdf/4029058": 1,
-  "https://bop.diba.cat/anunci/descarrega-pdf/4028967": 1,
-  "https://bop.diba.cat/anunci/descarrega-pdf/4028973": 1
- },
+ "tries": {},
  "sedes": {
   "https://bop.diba.cat/anunci/descarrega-pdf/4014235": "https://sitges.convoca.online/",
   "https://bop.diba.cat/anunci/descarrega-pdf/4015027": "https://www.lagarriga.cat/",
@@ -1540,7 +1549,9 @@
   "https://bop.diba.cat/anunci/descarrega-pdf/4027629": "https://santfost.cat/",
   "https://bop.diba.cat/anunci/descarrega-pdf/4027632": "https://santfost.cat/",
   "https://bop.diba.cat/anunci/descarrega-pdf/4028876": "https://www.ajuntamentabrera.cat/",
-  "https://bop.diba.cat/anunci/descarrega-pdf/4028942": "https://saldes.cat/"
+  "https://bop.diba.cat/anunci/descarrega-pdf/4028942": "https://saldes.cat/",
+  "https://bop.diba.cat/anunci/descarrega-pdf/4028967": "https://caldetes.cat/",
+  "https://bop.diba.cat/anunci/descarrega-pdf/4028973": "https://caldetes.cat/"
  },
  "sedeRaw": {
   "https://bop.diba.cat/anunci/descarrega-pdf/4014235": [
@@ -1908,6 +1919,12 @@
   ],
   "https://bop.diba.cat/anunci/descarrega-pdf/4028942": [
    "https://saldes.cat/"
+  ],
+  "https://bop.diba.cat/anunci/descarrega-pdf/4028967": [
+   "https://caldetes.cat/"
+  ],
+  "https://bop.diba.cat/anunci/descarrega-pdf/4028973": [
+   "https://caldetes.cat/"
   ]
  },
  "sinSede": [
@@ -2097,6 +2114,8 @@
   "https://bop.diba.cat/anunci/descarrega-pdf/4027652",
   "https://bop.diba.cat/anunci/descarrega-pdf/4028415",
   "https://bop.diba.cat/anunci/descarrega-pdf/4028420",
-  "https://bop.diba.cat/anunci/descarrega-pdf/4028430"
+  "https://bop.diba.cat/anunci/descarrega-pdf/4028430",
+  "https://bop.diba.cat/anunci/descarrega-pdf/4029056",
+  "https://bop.diba.cat/anunci/descarrega-pdf/4029058"
  ]
 }
