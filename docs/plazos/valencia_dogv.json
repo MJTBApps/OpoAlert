@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-16T04:25:54+00:00",
+ "updatedUTC": "2026-12-16T05:59:02+00:00",
  "items": {
   "https://dogv.gva.es/datos/2026/11/17/pdf/2026_36002_es.pdf": {
    "days": 10,
@@ -809,6 +809,46 @@
    "text": "3.3 El plazo de presentación de solicitudes de participación será de 10 días hábiles, contados a partir del día siguiente a la publicación de esta convocatoria en el Diari Oficial de la Generalitat Valenciana (DOGV).",
    "page": 4,
    "hasta": "2026-12-30"
+  },
+  "https://dogv.gva.es/datos/2026/12/16/pdf/2026_39061_es.pdf": {
+   "days": 10,
+   "kind": "hábiles",
+   "text": "Segundo Establecer que el plazo para la presentación de solicitudes será de diez días hábiles, contados a partir del día siguiente al de la publicación del presente anuncio en el DOGV.",
+   "page": 1,
+   "hasta": "2026-12-31"
+  },
+  "https://dogv.gva.es/datos/2026/12/16/pdf/2026_39021_es.pdf": {
+   "days": 10,
+   "kind": "hábiles",
+   "text": "El plazo de presentación solicitudes será de diez días hábiles a contar desde el día siguiente al de la publicación de la convocatoria en el DOGV.",
+   "page": 6,
+   "hasta": "2026-12-31"
+  },
+  "https://dogv.gva.es/datos/2026/12/16/pdf/2026_39008_es.pdf": {
+   "days": 10,
+   "kind": "hábiles",
+   "text": "El plazo de presentación de solicitudes será de diez días hábiles a contar a partir del siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial del Estado.",
+   "page": 1
+  },
+  "https://dogv.gva.es/datos/2026/12/16/pdf/2026_39001_es.pdf": {
+   "days": 10,
+   "kind": "hábiles",
+   "text": "El plazo de presentación de solicitudes será de diez días hábiles a contar a partir del siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial del Estado.",
+   "page": 1
+  },
+  "https://dogv.gva.es/datos/2026/12/16/pdf/2026_38993_es.pdf": {
+   "days": 10,
+   "kind": "hábiles",
+   "text": "El plazo de presentación solicitudes será de diez días hábiles a contar desde el día siguiente al de la publicación de la convocatoria en el DOGV.",
+   "page": 5,
+   "hasta": "2026-12-31"
+  },
+  "https://dogv.gva.es/datos/2026/12/16/pdf/2026_38990_es.pdf": {
+   "days": 10,
+   "kind": "hábiles",
+   "text": "El plazo de presentación solicitudes será de diez días hábiles a contar desde el día siguiente al de la publicación de la convocatoria en el DOGV.",
+   "page": 6,
+   "hasta": "2026-12-31"
   }
  },
  "none": [
@@ -929,7 +969,12 @@
   "https://dogv.gva.es/datos/2026/12/14/pdf/2026_39087_es.pdf",
   "https://dogv.gva.es/datos/2026/12/15/pdf/2026_37202_es.pdf",
   "https://dogv.gva.es/datos/2026/12/15/pdf/2026_37205_es.pdf",
-  "https://dogv.gva.es/datos/2026/12/15/pdf/2026_37649_es.pdf"
+  "https://dogv.gva.es/datos/2026/12/15/pdf/2026_37649_es.pdf",
+  "https://dogv.gva.es/datos/2026/12/16/pdf/2026_37301_es.pdf",
+  "https://dogv.gva.es/datos/2026/12/16/pdf/2026_37371_es.pdf",
+  "https://dogv.gva.es/datos/2026/12/16/pdf/2026_38981_es.pdf",
+  "https://dogv.gva.es/datos/2026/12/16/pdf/2026_38984_es.pdf",
+  "https://dogv.gva.es/datos/2026/12/16/pdf/2026_39044_es.pdf"
  ],
  "tries": {},
  "sedes": {
@@ -1031,7 +1076,12 @@
   "https://dogv.gva.es/datos/2026/12/15/pdf/2026_37221_es.pdf": "https://sede.cac.es/",
   "https://dogv.gva.es/datos/2026/12/15/pdf/2026_38827_es.pdf": "https://sede.upv.es/",
   "https://dogv.gva.es/datos/2026/12/15/pdf/2026_38941_es.pdf": "https://seuelectronica.ua.es/",
-  "https://dogv.gva.es/datos/2026/12/15/pdf/2026_39103_es.pdf": "https://cjusticia.gva.es/"
+  "https://dogv.gva.es/datos/2026/12/15/pdf/2026_39103_es.pdf": "https://cjusticia.gva.es/",
+  "https://dogv.gva.es/datos/2026/12/16/pdf/2026_38990_es.pdf": "https://www.uji.es/seu",
+  "https://dogv.gva.es/datos/2026/12/16/pdf/2026_38993_es.pdf": "https://www.uji.es/seu",
+  "https://dogv.gva.es/datos/2026/12/16/pdf/2026_39001_es.pdf": "https://www.ajuntamentdebenicarlo.org/",
+  "https://dogv.gva.es/datos/2026/12/16/pdf/2026_39008_es.pdf": "https://www.ajuntamentdebenicarlo.org/",
+  "https://dogv.gva.es/datos/2026/12/16/pdf/2026_39021_es.pdf": "https://www.uji.es/seu"
  },
  "sedeRaw": {
   "https://dogv.gva.es/datos/2026/11/17/pdf/2026_32321_es.pdf": [
@@ -1358,6 +1408,21 @@
   ],
   "https://dogv.gva.es/datos/2026/12/15/pdf/2026_39103_es.pdf": [
    "https://cjusticia.gva.es/"
+  ],
+  "https://dogv.gva.es/datos/2026/12/16/pdf/2026_38990_es.pdf": [
+   "https://www.uji.es/seu"
+  ],
+  "https://dogv.gva.es/datos/2026/12/16/pdf/2026_38993_es.pdf": [
+   "https://www.uji.es/seu"
+  ],
+  "https://dogv.gva.es/datos/2026/12/16/pdf/2026_39001_es.pdf": [
+   "https://www.ajuntamentdebenicarlo.org/"
+  ],
+  "https://dogv.gva.es/datos/2026/12/16/pdf/2026_39008_es.pdf": [
+   "https://www.ajuntamentdebenicarlo.org/"
+  ],
+  "https://dogv.gva.es/datos/2026/12/16/pdf/2026_39021_es.pdf": [
+   "https://www.uji.es/seu"
   ]
  },
  "sinSede": [
@@ -1505,6 +1570,12 @@
   "https://dogv.gva.es/datos/2026/12/15/pdf/2026_37205_es.pdf",
   "https://dogv.gva.es/datos/2026/12/15/pdf/2026_37649_es.pdf",
   "https://dogv.gva.es/datos/2026/12/15/pdf/2026_38822_es.pdf",
-  "https://dogv.gva.es/datos/2026/12/15/pdf/2026_38823_es.pdf"
+  "https://dogv.gva.es/datos/2026/12/15/pdf/2026_38823_es.pdf",
+  "https://dogv.gva.es/datos/2026/12/16/pdf/2026_37301_es.pdf",
+  "https://dogv.gva.es/datos/2026/12/16/pdf/2026_37371_es.pdf",
+  "https://dogv.gva.es/datos/2026/12/16/pdf/2026_38981_es.pdf",
+  "https://dogv.gva.es/datos/2026/12/16/pdf/2026_38984_es.pdf",
+  "https://dogv.gva.es/datos/2026/12/16/pdf/2026_39044_es.pdf",
+  "https://dogv.gva.es/datos/2026/12/16/pdf/2026_39061_es.pdf"
  ]
 }
