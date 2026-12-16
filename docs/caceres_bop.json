@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Cáceres",
   "source": "https://bop.dip-caceres.es/bop/index.html",
-  "lastCheckedUTC": "2026-12-15T12:15:17.862638+00:00",
+  "lastCheckedUTC": "2026-12-16T01:39:11.444427+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "238",
+    "bulletin": "239",
     "pagesVisited": 20,
     "announcementsRead": 458,
-    "opportunities": 27
+    "opportunities": 25
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-16",
-    "rangeEnd": "2026-12-15",
+    "rangeStart": "2026-11-17",
+    "rangeEnd": "2026-12-16",
     "bulletins": [
-      "219",
       "220",
       "221",
       "222",
@@ -35,10 +34,10 @@
       "235",
       "236",
       "237",
-      "238"
+      "238",
+      "239"
     ],
     "publicationDates": [
-      "2026-11-16",
       "2026-11-17",
       "2026-11-18",
       "2026-11-19",
@@ -57,7 +56,8 @@
       "2026-12-10",
       "2026-12-11",
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16"
     ],
     "nonPublicationDates": [
       "2026-11-21",
@@ -73,9 +73,19 @@
     ],
     "issuesRead": 20,
     "announcementsRead": 458,
-    "opportunities": 27
+    "opportunities": 25
   },
   "notices": [
+    {
+      "id": "CC-2026-5826",
+      "province": "Cáceres",
+      "title": "Constitución bolsa puesto de Auxiliar Administrativo",
+      "entity": "Ayuntamiento de Navalmoral de la Mata",
+      "date": "16/12/2026",
+      "bulletin": "239",
+      "type": "Bolsa de trabajo",
+      "url": "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5826"
+    },
     {
       "id": "CC-2026-5803",
       "province": "Cáceres",
@@ -315,36 +325,6 @@
       "bulletin": "220",
       "type": "Plaza / oposición",
       "url": "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5389"
-    },
-    {
-      "id": "CC-2026-5369",
-      "province": "Cáceres",
-      "title": "Nueva designacion de Tribunal de Seleccion del proceso selectivo para la cobertura de una plaza de delineante (Personal Funcionario de Carrera por Oposición Libre - OEP 2025)",
-      "entity": "Ayuntamiento de Plasencia",
-      "date": "16/11/2026",
-      "bulletin": "219",
-      "type": "Plaza / oposición",
-      "url": "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5369"
-    },
-    {
-      "id": "CC-2026-5361",
-      "province": "Cáceres",
-      "title": "Aprobación Bolsa de empleo temporal de Técnico/as de Gestión de Administración General, turno libre.",
-      "entity": "Organismo Autónomo de Recaudación y Gestión Tributaria de Cáceres",
-      "date": "16/11/2026",
-      "bulletin": "219",
-      "type": "Bolsa de trabajo",
-      "url": "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5361"
-    },
-    {
-      "id": "CC-2026-5358",
-      "province": "Cáceres",
-      "title": "Activación Bolsa de empleo temporal de Técnicos/as de Desarrollo Sostenible.",
-      "entity": "Diputación Provincial de Cáceres",
-      "date": "16/11/2026",
-      "bulletin": "219",
-      "type": "Bolsa de trabajo",
-      "url": "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5358"
     }
   ]
 }

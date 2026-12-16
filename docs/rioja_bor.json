@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "La Rioja (BOR)",
   "source": "https://ias1.larioja.org/boletin/ExportarBoletinServlet",
-  "lastCheckedUTC": "2026-12-15T12:25:01.368878+00:00",
+  "lastCheckedUTC": "2026-12-16T01:45:33.556577+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "240",
+    "bulletin": "241",
     "pagesVisited": 20,
-    "announcementsRead": 589,
-    "opportunities": 38
+    "announcementsRead": 594,
+    "opportunities": 40
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-16",
-    "rangeEnd": "2026-12-15",
+    "rangeStart": "2026-11-17",
+    "rangeEnd": "2026-12-16",
     "bulletins": [
-      "221",
       "222",
       "223",
       "224",
@@ -35,10 +34,10 @@
       "237",
       "238",
       "239",
-      "240"
+      "240",
+      "241"
     ],
     "publicationDates": [
-      "2026-11-16",
       "2026-11-17",
       "2026-11-18",
       "2026-11-19",
@@ -57,7 +56,8 @@
       "2026-12-10",
       "2026-12-11",
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16"
     ],
     "nonPublicationDates": [
       "2026-11-21",
@@ -72,10 +72,34 @@
       "2026-12-13"
     ],
     "issuesRead": 20,
-    "announcementsRead": 589,
-    "opportunities": 38
+    "announcementsRead": 594,
+    "opportunities": 40
   },
   "notices": [
+    {
+      "id": "RI-2026-f5f59afb91f907b69e",
+      "province": "La Rioja (BOR)",
+      "title": "PSICÓLOGO/A: convocatoria de pruebas selectivas (FA.03/25-26)",
+      "entity": "CONSEJERÍA DE HACIENDA, GOBERNANZA PÚBLICA, SOCIEDAD DIGITAL Y PORTAVOCÍA DEL GOBIERNO",
+      "date": "16/12/2026",
+      "bulletin": "241",
+      "type": "Plaza / oposición",
+      "url": "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=43925092-1-PDF-581547",
+      "officialHtml": "https://ias1.larioja.org/boletin/ExportarBoletinServlet?tipo=2&fecha=2026%2F12%2F16&referencia=43911442-3-HTML-581547-X",
+      "originalFormat": "pdf"
+    },
+    {
+      "id": "RI-2026-41fe64413bd64db400",
+      "province": "La Rioja (BOR)",
+      "title": "PROFESORADO AYUDANTE DOCTOR: se convoca concurso de méritos para la provisión de plazas, curso académico 2026-2027",
+      "entity": "UNIVERSIDAD DE LA RIOJA",
+      "date": "16/12/2026",
+      "bulletin": "241",
+      "type": "Plaza / oposición",
+      "url": "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=43925064-1-PDF-581570",
+      "officialHtml": "https://ias1.larioja.org/boletin/ExportarBoletinServlet?tipo=2&fecha=2026%2F12%2F16&referencia=43900604-3-HTML-581570-X",
+      "originalFormat": "pdf"
+    },
     {
       "id": "RI-2026-480381e114e2d665d1",
       "province": "La Rioja (BOR)",

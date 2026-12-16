@@ -2,22 +2,21 @@
   "schemaVersion": 1,
   "province": "Cantabria (BOC)",
   "source": "https://boc.cantabria.es/boces/",
-  "lastCheckedUTC": "2026-12-15T12:16:28.117157+00:00",
+  "lastCheckedUTC": "2026-12-16T01:40:22.589927+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "239",
+    "bulletin": "240",
     "pagesVisited": 22,
-    "announcementsRead": 881,
-    "opportunities": 43,
+    "announcementsRead": 884,
+    "opportunities": 45,
     "announcementsReadMeaning": "anuncios (CVE) del sumario de cada BOC, ordinarios y extraordinarios, contrastados con el XML oficial del boletín"
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-16",
-    "rangeEnd": "2026-12-15",
+    "rangeStart": "2026-11-17",
+    "rangeEnd": "2026-12-16",
     "bulletins": [
-      "220",
       "221",
       "222",
       "223",
@@ -38,10 +37,10 @@
       "237",
       "Ext. 36",
       "238",
-      "239"
+      "239",
+      "240"
     ],
     "publicationDates": [
-      "2026-11-16",
       "2026-11-17",
       "2026-11-18",
       "2026-11-19",
@@ -62,7 +61,8 @@
       "2026-12-11",
       "2026-12-11",
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16"
     ],
     "nonPublicationDates": [
       "2026-11-21",
@@ -77,10 +77,9 @@
       "2026-12-13"
     ],
     "issuesRead": 22,
-    "announcementsRead": 881,
-    "opportunities": 43,
+    "announcementsRead": 884,
+    "opportunities": 45,
     "regularBulletins": [
-      "220",
       "221",
       "222",
       "223",
@@ -99,14 +98,14 @@
       "236",
       "237",
       "238",
-      "239"
+      "239",
+      "240"
     ],
     "extraordinaryBulletins": [
       "Ext. 35",
       "Ext. 36"
     ],
     "officialIssueIds": [
-      47566,
       47567,
       47625,
       47645,
@@ -127,10 +126,31 @@
       47925,
       48005,
       47946,
-      47965
+      47965,
+      47985
     ]
   },
   "notices": [
+    {
+      "id": "CN-2026-9871",
+      "province": "Cantabria (BOC)",
+      "title": "Bases reguladoras y convocatoria del proceso selectivo para la provisión, por promoción interna y mediante concurso-oposición, de una plaza de Administrativo/a, Personal Laboral, de la Mancomunidad de Liébana y Peñarrubia, de Administración General, subescala administrativa, Grupo C, Subgrupo C1.",
+      "entity": "Mancomunidad de Servicios de Liébana y Peñarrubia",
+      "date": "16/12/2026",
+      "bulletin": "240",
+      "type": "Plaza / oposición",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=444603"
+    },
+    {
+      "id": "CN-2026-9511",
+      "province": "Cantabria (BOC)",
+      "title": "Bases específicas y convocatoria para las pruebas selectivas de creación de bolsa de empleo destinada a cubrir interinamente las necesidades que surjan para el nombramiento interino o contratación temporal de plazas de Auxiliar de Administración General (personal funcionario) o Auxiliar Administrativo (personal laboral).",
+      "entity": "Ayuntamiento de Valderredible",
+      "date": "16/12/2026",
+      "bulletin": "240",
+      "type": "Bolsa de trabajo",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=444016"
+    },
     {
       "id": "CN-2026-9708",
       "province": "Cantabria (BOC)",
