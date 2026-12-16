@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Región de Murcia (BORM)",
   "source": "https://transparencia.carm.es/rest-services/services/restFile/BORMIndice.json",
-  "lastCheckedUTC": "2026-12-15T12:15:26.435942+00:00",
+  "lastCheckedUTC": "2026-12-16T01:33:17.594189+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "288",
+    "bulletin": "289",
     "pagesVisited": 25,
-    "announcementsRead": 596,
+    "announcementsRead": 602,
     "opportunities": 64
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-16",
-    "rangeEnd": "2026-12-15",
+    "rangeStart": "2026-11-17",
+    "rangeEnd": "2026-12-16",
     "bulletins": [
-      "265",
       "266",
       "267",
       "268",
@@ -40,10 +39,10 @@
       "285",
       "286",
       "287",
-      "288"
+      "288",
+      "289"
     ],
     "publicationDates": [
-      "2026-11-16",
       "2026-11-17",
       "2026-11-18",
       "2026-11-19",
@@ -67,7 +66,8 @@
       "2026-12-11",
       "2026-12-12",
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16"
     ],
     "nonPublicationDates": [
       "2026-11-22",
@@ -78,10 +78,30 @@
       "2026-12-13"
     ],
     "issuesRead": 25,
-    "announcementsRead": 596,
+    "announcementsRead": 602,
     "opportunities": 64
   },
   "notices": [
+    {
+      "id": "MU-2026-6240",
+      "province": "Región de Murcia (BORM)",
+      "title": "Anuncio de la Resolución del Rector de la Universidad de Murcia R-1652/2026 de 10 de diciembre, referente a la convocatoria para proveer una plaza de Investigador/a Licenciado/a de la misma.",
+      "entity": "Consejería de Medio Ambiente, Industria, Universidades, Investigación y Mar Menor - Universidad de Murcia",
+      "date": "16/12/2026",
+      "bulletin": "289",
+      "type": "Plaza / oposición",
+      "url": "https://www.borm.es/services/anuncio/846924/pdf"
+    },
+    {
+      "id": "MU-2026-6238",
+      "province": "Región de Murcia (BORM)",
+      "title": "Resolución del Rector de la Universidad de Murcia (R-1671/2026) de 11 de diciembre, por la que se convoca concurso público para la provisión de plazas de profesorado asociado de Ciencias de la Salud.",
+      "entity": "Consejería de Medio Ambiente, Industria, Universidades, Investigación y Mar Menor - Universidad de Murcia",
+      "date": "16/12/2026",
+      "bulletin": "289",
+      "type": "Plaza / oposición",
+      "url": "https://www.borm.es/services/anuncio/846922/pdf"
+    },
     {
       "id": "MU-2026-6233",
       "province": "Región de Murcia (BORM)",
@@ -701,26 +721,6 @@
       "bulletin": "266",
       "type": "Plaza / oposición",
       "url": "https://www.borm.es/services/anuncio/846350/pdf"
-    },
-    {
-      "id": "MU-2026-5663",
-      "province": "Región de Murcia (BORM)",
-      "title": "Resolución del Excmo. Ayuntamiento de Murcia sobre la convocatoria para la provisión por el sistema de libre designación del puesto de Dirección de la Agencia Municipal Tributaria.",
-      "entity": "Murcia",
-      "date": "16/11/2026",
-      "bulletin": "265",
-      "type": "Plaza / oposición",
-      "url": "https://www.borm.es/services/anuncio/846345/pdf"
-    },
-    {
-      "id": "MU-2026-5656",
-      "province": "Región de Murcia (BORM)",
-      "title": "Aprobación definitiva de la modificación parcial de la base 31 de las bases de ejecución del Presupuesto Municipal para el ejercicio 2026 y rectificación de errores materiales y aritméticos en la Memoria de Personal integrante del Anexo del Personal.",
-      "entity": "Los Alcázares",
-      "date": "16/11/2026",
-      "bulletin": "265",
-      "type": "Plaza / oposición",
-      "url": "https://www.borm.es/services/anuncio/846338/pdf"
     }
   ]
 }

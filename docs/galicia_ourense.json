@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Ourense",
   "source": "https://bop.depourense.es/portalapi/api/boletin/getFecha",
-  "lastCheckedUTC": "2026-12-15T12:14:02.330899+00:00",
+  "lastCheckedUTC": "2026-12-16T01:32:11.336130+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "239",
+    "bulletin": "240",
     "pagesVisited": 21,
-    "announcementsRead": 232,
-    "opportunities": 9
+    "announcementsRead": 219,
+    "opportunities": 12
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-16",
-    "rangeEnd": "2026-12-15",
+    "rangeStart": "2026-11-17",
+    "rangeEnd": "2026-12-16",
     "bulletins": [
-      "219",
       "220",
       "221",
       "222",
@@ -36,10 +35,10 @@
       "236",
       "237",
       "238",
-      "239"
+      "239",
+      "240"
     ],
     "publicationDates": [
-      "2026-11-16",
       "2026-11-17",
       "2026-11-18",
       "2026-11-19",
@@ -59,7 +58,8 @@
       "2026-12-10",
       "2026-12-11",
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16"
     ],
     "nonPublicationDates": [
       "2026-11-21",
@@ -73,10 +73,40 @@
       "2026-12-13"
     ],
     "issuesRead": 21,
-    "announcementsRead": 232,
-    "opportunities": 9
+    "announcementsRead": 219,
+    "opportunities": 12
   },
   "notices": [
+    {
+      "id": "OU-2026-353650",
+      "province": "Ourense",
+      "title": "ANUNCIO BASES REGULADORAS PARA LA PROVISIÓN DE PUESTO POR EL SISTEMA DE CONCURSO DE MÉRITOS DEL AYUNTAMIENTO DE VILARIÑO DE CONSO",
+      "entity": "CONCELLO DE VILARIÑO DE CONSO",
+      "date": "16/12/2026",
+      "bulletin": "240",
+      "type": "Plaza / oposición",
+      "url": "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353650/idioma/gl"
+    },
+    {
+      "id": "OU-2026-353649",
+      "province": "Ourense",
+      "title": "ANUNCIO BASES REGULADORAS QUE REGIRÁN LA CONVOCATORIA, SELECCIÓN Y PROVISION EN PROPIEDAD DE UNA PLAZA LABORAL FIJO DE TÉCNICO/A AUXILIAR DEL PAI (PUNTO DE ATENCIÓN A LA INFANCIA), POR PROMOCIÓN INTERNA.",
+      "entity": "CONCELLO DE VILARIÑO DE CONSO",
+      "date": "16/12/2026",
+      "bulletin": "240",
+      "type": "Plaza / oposición",
+      "url": "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353649/idioma/gl"
+    },
+    {
+      "id": "OU-2026-353648",
+      "province": "Ourense",
+      "title": "ANUNCIO BASES REGULADORAS QUE REGIRÁN LA CONVOCATORIA, SELECCIÓN Y PROVISIÓN EN PROPIEDAD DE UNA PLAZA DE FUNCIONARIO/A «OFICIAL DE ADMINISTRACIÓN DE ASUNTOS ECONÓMICOS» DEL AYUNTAMIENTO DE VILARIÑO DE CONSO, POR PROMOCIÓN INTERNA.",
+      "entity": "CONCELLO DE VILARIÑO DE CONSO",
+      "date": "16/12/2026",
+      "bulletin": "240",
+      "type": "Plaza / oposición",
+      "url": "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353648/idioma/gl"
+    },
     {
       "id": "OU-2026-353696",
       "province": "Ourense",

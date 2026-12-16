@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Ciudad Real",
   "source": "https://bop.dipucr.es/",
-  "lastCheckedUTC": "2026-12-15T12:10:32.245604+00:00",
+  "lastCheckedUTC": "2026-12-16T01:27:42.131203+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "241",
+    "bulletin": "242",
     "pagesVisited": 21,
-    "announcementsRead": 299,
+    "announcementsRead": 292,
     "opportunities": 34
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-16",
-    "rangeEnd": "2026-12-15",
+    "rangeStart": "2026-11-17",
+    "rangeEnd": "2026-12-16",
     "bulletins": [
-      "221",
       "222",
       "223",
       "224",
@@ -36,10 +35,10 @@
       "238",
       "239",
       "240",
-      "241"
+      "241",
+      "242"
     ],
     "publicationDates": [
-      "2026-11-16",
       "2026-11-17",
       "2026-11-18",
       "2026-11-19",
@@ -59,7 +58,8 @@
       "2026-12-10",
       "2026-12-11",
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16"
     ],
     "nonPublicationDates": [
       "2026-11-21",
@@ -73,10 +73,30 @@
       "2026-12-13"
     ],
     "issuesRead": 21,
-    "announcementsRead": 299,
+    "announcementsRead": 292,
     "opportunities": 34
   },
   "notices": [
+    {
+      "id": "CR-2026-4028",
+      "province": "Ciudad Real",
+      "title": "Bases para cubrir en propiedad por promoción interna mediante concurso-oposición, dos plazas de Oficial Primera de Pintura, personal laboral fijo.",
+      "entity": "VALDEPEÑAS",
+      "date": "16/12/2026",
+      "bulletin": "242",
+      "type": "Plaza / oposición",
+      "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7947689"
+    },
+    {
+      "id": "CR-2026-4016",
+      "province": "Ciudad Real",
+      "title": "Rectificación de error aritmético en las bases del proceso selectivo para la cobertura, mediante procedimiento de concurso-oposición y sistema general de acceso libre, de una plaza de Analista Técnico de Mantenimiento Informático",
+      "entity": "SERVICIO DE PERSONAL",
+      "date": "16/12/2026",
+      "bulletin": "242",
+      "type": "Plaza / oposición",
+      "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7947677"
+    },
     {
       "id": "CR-2026-4010",
       "province": "Ciudad Real",
@@ -396,26 +416,6 @@
       "bulletin": "222",
       "type": "Plaza / oposición",
       "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7890882"
-    },
-    {
-      "id": "CR-2026-3732",
-      "province": "Ciudad Real",
-      "title": "Bases de la convocatoria para la constitución de una bolsa de empleo de Auxiliares Administrativos/as, personal funcionario interino, por el procedimiento de oposición.",
-      "entity": "HERENCIA",
-      "date": "16/11/2026",
-      "bulletin": "221",
-      "type": "Bolsa de trabajo",
-      "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7887310"
-    },
-    {
-      "id": "CR-2026-3727",
-      "province": "Ciudad Real",
-      "title": "Bases de la convocatoria para proveer, mediante oposición libre, una plaza de Psicólogo/a para el Centro de la Mujer, y creación de bolsa de trabajo.",
-      "entity": "ALMODÓVAR DEL CAMPO",
-      "date": "16/11/2026",
-      "bulletin": "221",
-      "type": "Bolsa de trabajo",
-      "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7887305"
     }
   ]
 }

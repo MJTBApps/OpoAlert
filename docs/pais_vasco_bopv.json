@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "País Vasco (BOPV)",
   "source": "https://api.euskadi.eus/bopv/administrative-acts",
-  "lastCheckedUTC": "2026-12-15T12:14:40.813637+00:00",
+  "lastCheckedUTC": "2026-12-16T01:33:12.903013+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
     "bulletin": "239",
-    "pagesVisited": 21,
-    "announcementsRead": 237,
-    "opportunities": 20
+    "pagesVisited": 20,
+    "announcementsRead": 211,
+    "opportunities": 18
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-16",
-    "rangeEnd": "2026-12-15",
+    "rangeStart": "2026-11-17",
+    "rangeEnd": "2026-12-16",
     "bulletins": [
-      "219",
       "220",
       "221",
       "222",
@@ -39,7 +38,6 @@
       "239"
     ],
     "publicationDates": [
-      "2026-11-16",
       "2026-11-17",
       "2026-11-18",
       "2026-11-19",
@@ -70,11 +68,12 @@
       "2026-12-06",
       "2026-12-08",
       "2026-12-12",
-      "2026-12-13"
+      "2026-12-13",
+      "2026-12-16"
     ],
-    "issuesRead": 21,
-    "announcementsRead": 237,
-    "opportunities": 20
+    "issuesRead": 20,
+    "announcementsRead": 211,
+    "opportunities": 18
   },
   "notices": [
     {
@@ -256,26 +255,6 @@
       "bulletin": "220",
       "type": "Plaza / oposición",
       "url": "https://www.euskadi.eus/bopv2/datos/2026/11/2604905a.pdf"
-    },
-    {
-      "id": "PV-2026-4872",
-      "province": "País Vasco (BOPV)",
-      "title": "RESOLUCIÓN 1974/2026, de 14 de octubre, de la directora gerente de la Red de Salud Mental de Bizkaia, por la que se declara desierta la convocatoria para la provisión, mediante libre designación, de un puesto de jefe/a de Servicio de Administración y Gestión (Área de Servicios Generales y Gestión Económica) en el Hospital de Zaldibar de la Red de Salud Mental de Bizkaia.",
-      "entity": "Osakidetza-Servicio vasco de salud",
-      "date": "16/11/2026",
-      "bulletin": "219",
-      "type": "Plaza / oposición",
-      "url": "https://www.euskadi.eus/bopv2/datos/2026/11/2604872a.pdf"
-    },
-    {
-      "id": "PV-2026-4871",
-      "province": "País Vasco (BOPV)",
-      "title": "RESOLUCIÓN 568/2026, de 7 de octubre, de la directora gerente de la Red de Salud Mental de Gipuzkoa, por la que se convoca concurso para la provisión de puesto de trabajo de jefe/a de Unidad de Salud Mental del Centro de Salud Mental de Arrasate.",
-      "entity": "Osakidetza-Servicio vasco de salud",
-      "date": "16/11/2026",
-      "bulletin": "219",
-      "type": "Plaza / oposición",
-      "url": "https://www.euskadi.eus/bopv2/datos/2026/11/2604871a.pdf"
     }
   ]
 }
