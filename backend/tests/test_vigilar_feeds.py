@@ -2,7 +2,8 @@ import sys
 import unittest
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
-from vigilar_feeds import attempts,broken,source_key
+from vigilar_feeds import attempts,broken,exit_code,source_key,token
+import subprocess
 
 def run(rid,name,when,conclusion="success"):
     return {"id":rid,"name":name,"created_at":when,"status":"completed","conclusion":conclusion}
@@ -11,6 +12,30 @@ def job(name,ok=True,when="",conclusion=None):
             "steps":[{"name":"Auditar","conclusion":"success" if ok else "failure"}]}
 
 class VigilarTests(unittest.TestCase):
+    def test_token_de_variable_de_entorno(self):
+        def no_run(*a,**k):raise AssertionError("no debe llamar a gh")
+        self.assertEqual(token({"GH_TOKEN":" abc "},no_run),"abc")
+
+    def test_token_de_gh_o_ninguno(self):
+        ok=lambda *a,**k:subprocess.CompletedProcess(a[0],0,"gho_x\n","")
+        bad=lambda *a,**k:subprocess.CompletedProcess(a[0],1,"","not logged in")
+        def broken_gh(*a,**k):raise OSError("sin gh")
+        import vigilar_feeds,os
+        real=vigilar_feeds.shutil.which
+        vigilar_feeds.shutil.which=lambda n:"/bin/sh"   # cualquier ejecutable que exista
+        try:
+            self.assertEqual(token({},ok),"gho_x")
+            self.assertIsNone(token({},bad))
+            self.assertIsNone(token({},broken_gh))
+        finally:vigilar_feeds.shutil.which=real
+
+    def test_codigo_de_salida(self):
+        self.assertEqual(exit_code([],[]),0)
+        self.assertEqual(exit_code([],[],"HTTP Error 403: rate limit exceeded"),2)
+        # Sin GitHub, un feed viejo sigue siendo avería (10/12/2026).
+        self.assertEqual(exit_code([],["salamanca_bop.json"],"HTTP Error 403"),1)
+        self.assertEqual(exit_code([{"fuente":"AV"}],[]),1)
+
     def test_source_key(self):
         self.assertEqual(source_key("España","auditar (CC)"),"CC")
         self.assertEqual(source_key("BOP Cadiz","auditar"),"BOP Cadiz / auditar")
