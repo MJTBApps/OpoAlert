@@ -56,6 +56,19 @@ def issues(start,end):
         invalid("Ávila: índice insuficiente para 30 días")
     return ordered
 
+def official_pdf(u,day):
+    """El 15/12/2026 el sumario enlazaba todos los PDF a otro dominio
+    (www.maello.es, que ni responde) con la misma ruta que los oficiales.
+    Solo se corrige el dominio si la ruta es la de un PDF de ese mismo día;
+    después load() comprueba que el PDF existe en la Diputación."""
+    if (u.scheme=="https" and u.hostname!=HOST and u.port in (None,443)
+        and not u.username and not u.query and not u.fragment
+        and (u.path.lower()==f"/bops/{day.year}/{day:%d-%m-%Y}.pdf" or
+             re.fullmatch(rf"/bops/{day.year}/{day:%d-%m-%Y}/[^/]+\.pdf",u.path,re.I))):
+        print("AVILA DOMINIO CORREGIDO",day,u.hostname,"->",HOST,flush=True)
+        return u._replace(netloc=HOST)
+    return u
+
 def parse(html,day):
     soup=BeautifulSoup(html,"html.parser")
     h=soup.find("h3")
@@ -76,7 +89,7 @@ def parse(html,day):
         for item in block.select("li"):
             a=item.find("a",href=True)
             if not a:invalid("Ávila: anuncio sin PDF")
-            u=urlsplit(urljoin(year_index(day.year),a["href"]))
+            u=official_pdf(urlsplit(urljoin(year_index(day.year),a["href"])),day)
             title=" ".join(a.get_text(" ",strip=True).split())
             idtxt=item.get_text(" ",strip=True)
             nm=re.search(r"n[ºo°]\s*(\d{1,7})\s*/\s*(\d{2})",idtxt,re.I)
@@ -98,7 +111,7 @@ def parse(html,day):
             if kind:
                 notices.append({"id":id,"province":"Ávila","title":title,"entity":agency,
                   "date":day.strftime("%d/%m/%Y"),"bulletin":number,
-                  "type":kind,"url":urljoin(year_index(day.year),a["href"])})
+                  "type":kind,"url":u.geturl()})
     if not all_ids:invalid("Ávila: sin anuncios")
     return {"day":day,"number":number,"read":len(all_ids),"notices":notices}
 

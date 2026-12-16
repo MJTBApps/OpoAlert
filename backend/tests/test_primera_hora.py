@@ -110,3 +110,44 @@ class BoePrimeraHora(unittest.TestCase):
     def test_otros_errores_o_publicado_no_son_pendiente(self):
         self.assertFalse(self.boe.today_pending(self.at(7), self.fetcher("HTTP Error 500")))
         self.assertFalse(self.boe.today_pending(self.at(7), self.fetcher()))
+
+
+class LeonPaginaVacia(unittest.TestCase):
+    """16/12/2026: la página de hoy de BOP León existe sin número y sin anuncios."""
+
+    HTML = ("<h1><strong>BOP núm. </strong> del 16/12/2026</h1>"
+            "<div class='resultados_listado'>No hay resultados</div>")
+
+    def setUp(self):
+        import andalucia_opencms_bop as oc
+        from leon_bop import LEON
+        self.oc, self.leon = oc, LEON
+
+    def test_pagina_vacia_se_reconoce(self):
+        with self.assertRaises(self.oc.EditionNotYetPublished):
+            self.oc.parse_page(self.leon, self.HTML, date(2026, 12, 16))
+
+    def test_solo_hoy_se_salta(self):
+        from datetime import timedelta
+        end = date(2026, 12, 16)
+        start = end - timedelta(days=29)
+        days = [start + timedelta(days=i) for i in range(30)
+                if (start + timedelta(days=i)).weekday() < 5]
+        pdf = "https://bop.dipuleon.es/export/sites/dipuleon/BOP/2026/x.pdf"
+
+        def reader(empty_day):
+            def fake(s, d):
+                if d == empty_day:
+                    self.oc.parse_page(s, self.HTML.replace("16/12/2026", d.strftime("%d/%m/%Y")), d)
+                if d not in days:
+                    return None
+                n = 200 + days.index(d)
+                return {"date": d, "number": n, "read": 5, "pages": 1, "pdf": pdf,
+                        "notices": [{"id": f"LN-2026-{n}", "date": d.strftime("%d/%m/%Y")}]}
+            return fake
+
+        with mock.patch.object(self.oc, "pdf_url_ok", return_value=True):
+            result = self.oc.audit(self.leon, 30, end, reader(end))
+            self.assertIn("2026-12-16", result["historyCoverage"]["nonPublicationDates"])
+            with self.assertRaises(ProvincialCoverageError):
+                self.oc.audit(self.leon, 30, end, reader(date(2026, 12, 15)))

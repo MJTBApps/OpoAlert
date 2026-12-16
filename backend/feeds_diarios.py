@@ -91,7 +91,9 @@ ACCUMULATING={"MA"}
 STILL_ACCUMULATING=3
 # Se leen en GitHub y, como respaldo, también desde casa (fallan a ratos en GitHub).
 # Madrid desde el 24/11/2026: desde el 22/11 su portal no responde a GitHub.
-HOME_BACKUP={"RI","CC","MD"}
+# Pontevedra desde el 16/12/2026: desde el 14/12 por la noche boppo.depo.gal no
+# acepta conexiones desde GitHub (tiempo agotado al conectar); desde casa, bien.
+HOME_BACKUP={"RI","CC","MD","PO"}
 TYPES=("Bolsa de trabajo","Plaza / oposición")
 # Sedes oficiales que sirven sus documentos en un puerto propio.
 OFFICIAL_PORTS={"se1.dipucr.es":4443}

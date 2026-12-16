@@ -24,6 +24,11 @@ GRANADA=Source("granada","Granada","GR","bop.dipgra.es","BOP-GRA")
 SEVILLA=Source("sevilla","Sevilla","SV","bopsevilla.dipusevilla.es","BOP-SE")
 SOURCES={x.slug:x for x in (GRANADA,SEVILLA)}
 HEADER_RE=re.compile(r"BOP\s+n[úu]m\.\s*(\d{1,3})\s+del\s+(\d{2}/\d{2}/\d{4})",re.I)
+EMPTY_HEADER_RE=re.compile(r"BOP\s+n[úu]m\.\s+del\s+(\d{2}/\d{2}/\d{4})",re.I)
+
+class EditionNotYetPublished(ProvincialCoverageError):
+    """Página del día creada pero sin número ni anuncios (boletín aún no publicado)."""
+
 COUNT_RE=re.compile(r"Resultados\s+del\s+(\d+)\s+al\s+(\d+)\s+de\s+(\d+)",re.I)
 
 def home(s:Source)->str:
@@ -88,6 +93,13 @@ def parse_page(s:Source,html:str,day:date,first_expected:int=1)->dict:
     doc=BeautifulSoup(html,"html.parser")
     h=doc.select_one("h1") if s.slug=="leon" else doc.select_one("h2")
     match=HEADER_RE.fullmatch(h.get_text(" ",strip=True)) if h else None
+    empty=EMPTY_HEADER_RE.fullmatch(h.get_text(" ",strip=True)) if h else None
+    # León (16/12/2026, 6:10): la página de hoy ya existe, pero sin número y con
+    # «No hay resultados». Solo se acepta para hoy (lo decide audit).
+    if (empty and empty.group(1)==day.strftime("%d/%m/%Y")
+        and not doc.select("li.elementoListado")
+        and "No hay resultados" in doc.get_text(" ",strip=True)):
+        raise EditionNotYetPublished(f"{s.province} {day}: boletin aun sin publicar")
     if match is None or match.group(2)!=day.strftime("%d/%m/%Y"):
         raise ProvincialCoverageError(f"{s.province} {day}: cabecera de boletin incorrecta")
     number=int(match.group(1))
@@ -186,8 +198,16 @@ def audit(s:Source,days:int=30,today:date|None=None,reader=scan)->dict:
     end=today or date.today()
     start=end-timedelta(days=29)
     dates=[start+timedelta(days=n) for n in range(30)]
+    def read(d:date)->dict|None:
+        try:
+            return reader(s,d)
+        except EditionNotYetPublished:
+            # Primera ronda del día: el de hoy aún no está; entra en la siguiente.
+            if d!=end:raise
+            print(s.province,d,"boletin de hoy aun sin publicar; se lee hasta el anterior",flush=True)
+            return None
     with ThreadPoolExecutor(max_workers=4) as pool:
-        editions=list(pool.map(lambda d: reader(s,d),dates))
+        editions=list(pool.map(read,dates))
     issues=[]
     absent=[]
     for day,data in zip(dates,editions):
