@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-15T12:43:06+00:00",
+ "updatedUTC": "2026-12-16T02:22:28+00:00",
  "items": {
   "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353478/idioma/gl": {
    "days": 15,
@@ -18,12 +18,16 @@
   "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353444/idioma/gl",
   "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353486/idioma/gl",
   "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353491/idioma/gl",
+  "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353648/idioma/gl",
+  "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353649/idioma/gl",
+  "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353650/idioma/gl",
   "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353696/idioma/gl"
  ],
  "tries": {},
  "sedes": {
   "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353250/idioma/gl": "https://sede.depourense.es/",
-  "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353311/idioma/gl": "https://ribeiro.sedelectronica.gal/"
+  "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353311/idioma/gl": "https://ribeiro.sedelectronica.gal/",
+  "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353650/idioma/gl": "https://vilarinodeconso.sedelectronica.gal/"
  },
  "sedeRaw": {
   "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353250/idioma/gl": [
@@ -31,6 +35,10 @@
   ],
   "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353311/idioma/gl": [
    "https://ribeiro.sedelectronica.gal/"
+  ],
+  "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353650/idioma/gl": [
+   "https://vilarinodeconso.sedelectronica.gal/",
+   "https://vilarinodeconso.sedelectronica.es/"
   ]
  },
  "sinSede": [
@@ -40,6 +48,8 @@
   "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353478/idioma/gl",
   "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353486/idioma/gl",
   "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353491/idioma/gl",
+  "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353648/idioma/gl",
+  "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353649/idioma/gl",
   "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353696/idioma/gl"
  ]
 }
