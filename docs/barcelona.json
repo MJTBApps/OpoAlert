@@ -2,22 +2,21 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Barcelona",
-  "lastCheckedUTC": "2026-12-15T12:13:23.563905+00:00",
+  "lastCheckedUTC": "2026-12-16T01:34:53.699056+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 308,
-    "opportunities": 308,
+    "announcementsRead": 306,
+    "opportunities": 306,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-11-16",
-    "rangeEnd": "2026-12-15",
+    "rangeStart": "2026-11-17",
+    "rangeEnd": "2026-12-16",
     "publicationDates": [
-      "2026-11-16",
       "2026-11-17",
       "2026-11-18",
       "2026-11-19",
@@ -48,12 +47,13 @@
       "2026-12-05",
       "2026-12-06",
       "2026-12-12",
-      "2026-12-13"
+      "2026-12-13",
+      "2026-12-16"
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 308,
-    "opportunities": 308
+    "announcementsRead": 306,
+    "opportunities": 306
   },
   "notices": [
     {
@@ -167,6 +167,16 @@
       "url": "https://cido.diba.cat/oposicions/22620100"
     },
     {
+      "id": "CIDO5-22620043",
+      "title": "Borsa de treball de places de Tècnic orientador formador de l'àmbit de foment de l'ocupació",
+      "entity": "Ajuntament de Sant Boi de Llobregat",
+      "date": "15/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22620043"
+    },
+    {
       "id": "CIDO5-22619932",
       "title": "Borsa de treball de places d'Administratiu",
       "entity": "Ajuntament de Gelida",
@@ -195,6 +205,26 @@
       "province": "Barcelona",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/21887088"
+    },
+    {
+      "id": "CIDO5-22658359",
+      "title": "3 places de Director de Biblioteca de Proximitat 2 amb adscripció a la Biblioteca de Sarrià-J.V. Foix, a la Biblioteca El Besòs i el Maresme - Ramon d'Alòs-Moner i a la Biblioteca La Sagrera - Marina Clotet",
+      "entity": "Consorci de les Biblioteques de Barcelona",
+      "date": "14/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22658359"
+    },
+    {
+      "id": "CIDO5-22658215",
+      "title": "1 plaça de Director de Biblioteca de Proximitat 1 amb adscripció a la Biblioteca Canyelles",
+      "entity": "Consorci de les Biblioteques de Barcelona",
+      "date": "14/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22658215"
     },
     {
       "id": "CIDO5-22657105",
@@ -448,7 +478,7 @@
     },
     {
       "id": "CIDO5-22643124",
-      "title": "Borsa de treball de places de Tècnic de mitjans de comunicació - Periodistes",
+      "title": "Borsa de treball de places de Tècnic de mitjans de comunicació - Periodista",
       "entity": "Ajuntament de Parets del Vallès",
       "date": "11/12/2026",
       "bulletin": "CIDO",
@@ -1195,16 +1225,6 @@
       "province": "Barcelona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22620179"
-    },
-    {
-      "id": "CIDO5-22620043",
-      "title": "Borsa de treball de places de Tècnic orientador formador de l'àmbit de foment de l'ocupació",
-      "entity": "Ajuntament de Sant Boi de Llobregat",
-      "date": "07/12/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22620043"
     },
     {
       "id": "CIDO5-22620006",
@@ -3095,46 +3115,6 @@
       "province": "Barcelona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22506934"
-    },
-    {
-      "id": "CIDO5-22499581",
-      "title": "1 plaça de Tècnic mitjà",
-      "entity": "Museu d'Art Contemporani de Barcelona (MACBA)",
-      "date": "16/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22499581"
-    },
-    {
-      "id": "CIDO5-22498687",
-      "title": "Borsa de treball de places de Tècnic d'Administració General (TAG)",
-      "entity": "Ajuntament de Caldes de Montbui",
-      "date": "16/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22498687"
-    },
-    {
-      "id": "CIDO5-22498335",
-      "title": "1 plaça de Tècnic en Promoció econòmica - Turisme i ocupació",
-      "entity": "Ajuntament d'Olèrdola",
-      "date": "16/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22498335"
-    },
-    {
-      "id": "CIDO5-22465774",
-      "title": "3 places d'Agent de la Policia Local",
-      "entity": "Ajuntament de Vic",
-      "date": "16/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22465774"
     }
   ]
 }

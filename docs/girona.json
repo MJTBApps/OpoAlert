@@ -2,22 +2,21 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Girona",
-  "lastCheckedUTC": "2026-12-15T12:13:23.563905+00:00",
+  "lastCheckedUTC": "2026-12-16T01:34:53.699056+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 63,
-    "opportunities": 63,
+    "announcementsRead": 60,
+    "opportunities": 60,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-11-16",
-    "rangeEnd": "2026-12-15",
+    "rangeStart": "2026-11-17",
+    "rangeEnd": "2026-12-16",
     "publicationDates": [
-      "2026-11-16",
       "2026-11-17",
       "2026-11-18",
       "2026-11-20",
@@ -48,12 +47,13 @@
       "2026-12-06",
       "2026-12-08",
       "2026-12-12",
-      "2026-12-13"
+      "2026-12-13",
+      "2026-12-16"
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 63,
-    "opportunities": 63
+    "announcementsRead": 60,
+    "opportunities": 60
   },
   "notices": [
     {
@@ -655,36 +655,6 @@
       "province": "Girona",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/22445024"
-    },
-    {
-      "id": "CIDO6-22094691",
-      "title": "1 plaça d'Educador de la llar d'infants municipal",
-      "entity": "Ajuntament de Riudarenes",
-      "date": "16/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22094691"
-    },
-    {
-      "id": "CIDO6-21398728",
-      "title": "2 places de Conserge - mantenidor",
-      "entity": "Ajuntament de Girona",
-      "date": "16/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/21398728"
-    },
-    {
-      "id": "CIDO6-21254700",
-      "title": "5 places d'Auxiliar administratiu",
-      "entity": "Ajuntament de Calonge i Sant Antoni",
-      "date": "16/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/21254700"
     }
   ]
 }
