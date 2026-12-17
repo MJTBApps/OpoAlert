@@ -2,22 +2,21 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Tarragona",
-  "lastCheckedUTC": "2026-12-16T05:18:09.686068+00:00",
+  "lastCheckedUTC": "2026-12-17T11:42:55.740308+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 137,
-    "opportunities": 137,
+    "announcementsRead": 134,
+    "opportunities": 134,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-11-17",
-    "rangeEnd": "2026-12-16",
+    "rangeStart": "2026-11-18",
+    "rangeEnd": "2026-12-17",
     "publicationDates": [
-      "2026-11-17",
       "2026-11-19",
       "2026-11-20",
       "2026-11-23",
@@ -34,7 +33,9 @@
       "2026-12-10",
       "2026-12-11",
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17"
     ],
     "nonPublicationDates": [
       "2026-11-18",
@@ -47,15 +48,104 @@
       "2026-12-06",
       "2026-12-08",
       "2026-12-12",
-      "2026-12-13",
-      "2026-12-16"
+      "2026-12-13"
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 137,
-    "opportunities": 137
+    "announcementsRead": 134,
+    "opportunities": 134
   },
   "notices": [
+    {
+      "id": "CIDO8-22627390",
+      "title": "1 plaça d'Administratiu",
+      "entity": "Ajuntament de la Secuita",
+      "date": "17/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22627390"
+    },
+    {
+      "id": "CIDO8-21654421",
+      "title": "2 places d'Operari de neteja d'edificis",
+      "entity": "Ajuntament de Falset",
+      "date": "17/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/21654421"
+    },
+    {
+      "id": "CIDO8-18684507",
+      "title": "2 places d'Administratiu",
+      "entity": "Ajuntament de Banyeres del Penedès",
+      "date": "17/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/18684507"
+    },
+    {
+      "id": "CIDO8-22671152",
+      "title": "1 plaça de Tècnic de laboratori analista de l'Àrea d'Infraestructures a la divisió d'aigües de Reus",
+      "entity": "Ajuntament de Reus - Reus Serveis Municipals, SA",
+      "date": "16/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22671152"
+    },
+    {
+      "id": "CIDO8-22664183",
+      "title": "Borsa de treball de places d'Administratiu",
+      "entity": "Consell Comarcal del Baix Ebre",
+      "date": "16/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22664183"
+    },
+    {
+      "id": "CIDO8-22663994",
+      "title": "2 places d'Oficial de neteja viària",
+      "entity": "Ajuntament de Vandellòs i l'Hospitalet de l'Infant",
+      "date": "16/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22663994"
+    },
+    {
+      "id": "CIDO8-22613894",
+      "title": "Borsa de treball de places d'Administratiu o tècnic",
+      "entity": "Ajuntament de Tivissa",
+      "date": "16/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22613894"
+    },
+    {
+      "id": "CIDO8-22596693",
+      "title": "Borsa de treball de places d'Auxiliar administratiu",
+      "entity": "Ajuntament de Camarles",
+      "date": "16/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22596693"
+    },
+    {
+      "id": "CIDO8-21162231",
+      "title": "1 plaça d'Arquitecte",
+      "entity": "Ajuntament de Vila-seca",
+      "date": "16/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/21162231"
+    },
     {
       "id": "CIDO8-22657532",
       "title": "1 plaça de Peó de brigada",
@@ -517,16 +607,6 @@
       "url": "https://cido.diba.cat/oposicions/22635416"
     },
     {
-      "id": "CIDO8-18684507",
-      "title": "2 places d'Administratiu",
-      "entity": "Ajuntament de Banyeres del Penedès",
-      "date": "11/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/18684507"
-    },
-    {
       "id": "CIDO8-17153552",
       "title": "1 plaça de Tècnic de cultura i biblioteca",
       "entity": "Ajuntament de la Bisbal del Penedès",
@@ -567,16 +647,6 @@
       "url": "https://cido.diba.cat/oposicions/22634919"
     },
     {
-      "id": "CIDO8-21654421",
-      "title": "2 places d'Operari de neteja d'edificis",
-      "entity": "Ajuntament de Falset",
-      "date": "10/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/21654421"
-    },
-    {
       "id": "CIDO8-16759159",
       "title": "1 plaça de Psicòleg",
       "entity": "Ajuntament del Vendrell",
@@ -585,16 +655,6 @@
       "province": "Tarragona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/16759159"
-    },
-    {
-      "id": "CIDO8-22636526",
-      "title": "Borsa de treball de places de Peó de brigada",
-      "entity": "Ajuntament de Barberà de la Conca",
-      "date": "09/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22636526"
     },
     {
       "id": "CIDO8-22635007",
@@ -717,16 +777,6 @@
       "url": "https://cido.diba.cat/oposicions/22627505"
     },
     {
-      "id": "CIDO8-22627390",
-      "title": "1 plaça d'Administratiu",
-      "entity": "Ajuntament de la Secuita",
-      "date": "09/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22627390"
-    },
-    {
       "id": "CIDO8-22582097",
       "title": "Borsa de treball de places d'Administratiu de gestió",
       "entity": "Ajuntament de la Sénia",
@@ -805,16 +855,6 @@
       "province": "Tarragona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22620897"
-    },
-    {
-      "id": "CIDO8-22613894",
-      "title": "Borsa de treball de places d'Administratiu o tècnic",
-      "entity": "Ajuntament de Tivissa",
-      "date": "04/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22613894"
     },
     {
       "id": "CIDO8-22605617",
@@ -1117,16 +1157,6 @@
       "url": "https://cido.diba.cat/oposicions/22421539"
     },
     {
-      "id": "CIDO8-22596693",
-      "title": "Borsa de treball de places d'Auxiliar administratiu",
-      "entity": "Ajuntament de Camarles",
-      "date": "02/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22596693"
-    },
-    {
       "id": "CIDO8-22581985",
       "title": "1 plaça d'Administratiu de serveis territorials",
       "entity": "Ajuntament de Roda de Berà",
@@ -1165,16 +1195,6 @@
       "province": "Tarragona",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/21385467"
-    },
-    {
-      "id": "CIDO8-22547767",
-      "title": "Borsa de treball de places d'Auxiliar polivalent de mitjans de comunicació",
-      "entity": "Ajuntament de Vandellòs i l'Hospitalet de l'Infant - Patronat de Mitjans de Comunicació",
-      "date": "01/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22547767"
     },
     {
       "id": "CIDO8-21030757",
@@ -1375,56 +1395,6 @@
       "province": "Tarragona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22525032"
-    },
-    {
-      "id": "CIDO8-22508057",
-      "title": "Borsa de treball de places de Secretari Interventor",
-      "entity": "Ajuntament de la Nou de Gaià",
-      "date": "17/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22508057"
-    },
-    {
-      "id": "CIDO8-22476397",
-      "title": "1 plaça de Peó",
-      "entity": "Ajuntament de Vilalba dels Arcs",
-      "date": "17/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22476397"
-    },
-    {
-      "id": "CIDO8-22474616",
-      "title": "2 places d'Operari",
-      "entity": "Ajuntament de l'Aleixar",
-      "date": "17/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22474616"
-    },
-    {
-      "id": "CIDO8-22474613",
-      "title": "1 plaça de Netejador",
-      "entity": "Ajuntament de l'Aleixar",
-      "date": "17/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22474613"
-    },
-    {
-      "id": "CIDO8-22474607",
-      "title": "1 plaça d'Auxiliar administratiu",
-      "entity": "Ajuntament de l'Aleixar",
-      "date": "17/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22474607"
     }
   ]
 }
