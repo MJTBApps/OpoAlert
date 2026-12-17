@@ -2,13 +2,13 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Lleida",
-  "lastCheckedUTC": "2026-12-17T11:42:55.740308+00:00",
+  "lastCheckedUTC": "2026-12-17T19:57:51.175206+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 57,
-    "opportunities": 57,
+    "announcementsRead": 59,
+    "opportunities": 59,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
@@ -52,10 +52,20 @@
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 57,
-    "opportunities": 57
+    "announcementsRead": 59,
+    "opportunities": 59
   },
   "notices": [
+    {
+      "id": "CIDO7-22673676",
+      "title": "1 plaça d'Administratiu",
+      "entity": "Ajuntament de Mollerussa",
+      "date": "17/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22673676"
+    },
     {
       "id": "CIDO7-22673309",
       "title": "1 plaça de Tècnic superior d'educació infantil",
@@ -95,6 +105,16 @@
       "province": "Lleida",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/22663389"
+    },
+    {
+      "id": "CIDO7-21503818",
+      "title": "Bases generals dels processos selectius de personal funcionari i laboral",
+      "entity": "Ajuntament de Mollerussa",
+      "date": "17/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/21503818"
     },
     {
       "id": "CIDO7-22663374",

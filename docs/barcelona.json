@@ -2,13 +2,13 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Barcelona",
-  "lastCheckedUTC": "2026-12-17T11:42:55.740308+00:00",
+  "lastCheckedUTC": "2026-12-17T19:57:51.175206+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 314,
-    "opportunities": 314,
+    "announcementsRead": 315,
+    "opportunities": 315,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
@@ -52,10 +52,20 @@
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 314,
-    "opportunities": 314
+    "announcementsRead": 315,
+    "opportunities": 315
   },
   "notices": [
+    {
+      "id": "CIDO5-22673592",
+      "title": "2 places d'Oficial 1a",
+      "entity": "Ajuntament de Vilanova i la Geltrú",
+      "date": "17/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22673592"
+    },
     {
       "id": "CIDO5-22671582",
       "title": "Borsa de treball de places d'Agent de la policia local",
@@ -205,6 +215,26 @@
       "province": "Barcelona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22627612"
+    },
+    {
+      "id": "CIDO5-22604799",
+      "title": "1 plaça d'Administració i gestió",
+      "entity": "Ajuntament de Vilassar de Dalt - Vilassar de Dalt Aigües (EPEL-ViDA)",
+      "date": "17/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22604799"
+    },
+    {
+      "id": "CIDO5-22604794",
+      "title": "1 plaça d'Oficial",
+      "entity": "Ajuntament de Vilassar de Dalt - Vilassar de Dalt Aigües (EPEL-ViDA)",
+      "date": "17/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22604794"
     },
     {
       "id": "CIDO5-22525200",
@@ -1825,26 +1855,6 @@
       "province": "Barcelona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/18040587"
-    },
-    {
-      "id": "CIDO5-22604799",
-      "title": "1 plaça d'Administració i gestió",
-      "entity": "Ajuntament de Vilassar de Dalt - Vilassar de Dalt Aigües (EPEL-ViDA)",
-      "date": "03/12/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22604799"
-    },
-    {
-      "id": "CIDO5-22604794",
-      "title": "1 plaça d'Oficial",
-      "entity": "Ajuntament de Vilassar de Dalt - Vilassar de Dalt Aigües (EPEL-ViDA)",
-      "date": "03/12/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22604794"
     },
     {
       "id": "CIDO5-22604624",
