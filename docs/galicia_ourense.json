@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Ourense",
   "source": "https://bop.depourense.es/portalapi/api/boletin/getFecha",
-  "lastCheckedUTC": "2026-12-16T22:49:11.139974+00:00",
+  "lastCheckedUTC": "2026-12-17T08:49:23.927398+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "240",
+    "bulletin": "241",
     "pagesVisited": 21,
-    "announcementsRead": 219,
-    "opportunities": 12
+    "announcementsRead": 218,
+    "opportunities": 13
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-17",
-    "rangeEnd": "2026-12-16",
+    "rangeStart": "2026-11-18",
+    "rangeEnd": "2026-12-17",
     "bulletins": [
-      "220",
       "221",
       "222",
       "223",
@@ -36,10 +35,10 @@
       "237",
       "238",
       "239",
-      "240"
+      "240",
+      "241"
     ],
     "publicationDates": [
-      "2026-11-17",
       "2026-11-18",
       "2026-11-19",
       "2026-11-20",
@@ -59,7 +58,8 @@
       "2026-12-11",
       "2026-12-14",
       "2026-12-15",
-      "2026-12-16"
+      "2026-12-16",
+      "2026-12-17"
     ],
     "nonPublicationDates": [
       "2026-11-21",
@@ -73,10 +73,20 @@
       "2026-12-13"
     ],
     "issuesRead": 21,
-    "announcementsRead": 219,
-    "opportunities": 12
+    "announcementsRead": 218,
+    "opportunities": 13
   },
   "notices": [
+    {
+      "id": "OU-2026-353808",
+      "province": "Ourense",
+      "title": "Rectificación de la oferta de empleo público extraordinaria para estabilización de empleo temporal",
+      "entity": "CONCELLO DA POBRA DE TRIVES",
+      "date": "17/12/2026",
+      "bulletin": "241",
+      "type": "Plaza / oposición",
+      "url": "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353808/idioma/gl"
+    },
     {
       "id": "OU-2026-353650",
       "province": "Ourense",

@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Ciudad Real",
   "source": "https://bop.dipucr.es/",
-  "lastCheckedUTC": "2026-12-16T22:45:06.028973+00:00",
+  "lastCheckedUTC": "2026-12-17T08:45:27.498485+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "242",
+    "bulletin": "243",
     "pagesVisited": 21,
-    "announcementsRead": 292,
+    "announcementsRead": 293,
     "opportunities": 34
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-17",
-    "rangeEnd": "2026-12-16",
+    "rangeStart": "2026-11-18",
+    "rangeEnd": "2026-12-17",
     "bulletins": [
-      "222",
       "223",
       "224",
       "225",
@@ -36,10 +35,10 @@
       "239",
       "240",
       "241",
-      "242"
+      "242",
+      "243"
     ],
     "publicationDates": [
-      "2026-11-17",
       "2026-11-18",
       "2026-11-19",
       "2026-11-20",
@@ -59,7 +58,8 @@
       "2026-12-11",
       "2026-12-14",
       "2026-12-15",
-      "2026-12-16"
+      "2026-12-16",
+      "2026-12-17"
     ],
     "nonPublicationDates": [
       "2026-11-21",
@@ -73,10 +73,30 @@
       "2026-12-13"
     ],
     "issuesRead": 21,
-    "announcementsRead": 292,
+    "announcementsRead": 293,
     "opportunities": 34
   },
   "notices": [
+    {
+      "id": "CR-2026-4044",
+      "province": "Ciudad Real",
+      "title": "Aprobación inicial del presupuesto general, bases de ejecución y plantilla de personal funcionario y laboral para el ejercicio económico 2027.",
+      "entity": "POZUELO DE CALATRAVA",
+      "date": "17/12/2026",
+      "bulletin": "243",
+      "type": "Plaza / oposición",
+      "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7952171"
+    },
+    {
+      "id": "CR-2026-4040",
+      "province": "Ciudad Real",
+      "title": "Corrección en anuncio publicado en el B.O.P. número 241, relativo a las bases de la convocatoria para la provisión de dos plazas de Operario de Deportes, procedimiento concurso-oposición libre.",
+      "entity": "DAIMIEL",
+      "date": "17/12/2026",
+      "bulletin": "243",
+      "type": "Plaza / oposición",
+      "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7952167"
+    },
     {
       "id": "CR-2026-4028",
       "province": "Ciudad Real",
@@ -396,26 +416,6 @@
       "bulletin": "224",
       "type": "Bolsa de trabajo",
       "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7897440"
-    },
-    {
-      "id": "CR-2026-3741",
-      "province": "Ciudad Real",
-      "title": "Corrección en anuncio publicado en el BOP n.º 217, relativo a las bases que han de regir la convocatoria para cubrir en propiedad una plaza de Ayudante de Instalaciones Deportivas.",
-      "entity": "CIUDAD REAL - PATRONATO MUNICIPAL DE DEPORTES",
-      "date": "17/11/2026",
-      "bulletin": "222",
-      "type": "Plaza / oposición",
-      "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7890884"
-    },
-    {
-      "id": "CR-2026-3739",
-      "province": "Ciudad Real",
-      "title": "Convocatoria para la provisión mediante libre designación del puesto de trabajo n.º 3.25.060 (ID 998) de Jefatura de Departamento de Impulso Económico y Territorial y Reto Demográfico.",
-      "entity": "SERVICIO DE PERSONAL",
-      "date": "17/11/2026",
-      "bulletin": "222",
-      "type": "Plaza / oposición",
-      "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7890882"
     }
   ]
 }

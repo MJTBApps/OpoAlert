@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "A Coruña",
   "source": "https://bop.dacoruna.gal/bopportal/ultimoBoletin",
-  "lastCheckedUTC": "2026-12-16T22:44:26.817588+00:00",
+  "lastCheckedUTC": "2026-12-17T08:44:37.301444+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "240",
+    "bulletin": "241",
     "pagesVisited": 21,
-    "announcementsRead": 681,
-    "opportunities": 60
+    "announcementsRead": 677,
+    "opportunities": 59
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-17",
-    "rangeEnd": "2026-12-16",
+    "rangeStart": "2026-11-18",
+    "rangeEnd": "2026-12-17",
     "bulletins": [
-      "220",
       "221",
       "222",
       "223",
@@ -36,10 +35,10 @@
       "237",
       "238",
       "239",
-      "240"
+      "240",
+      "241"
     ],
     "publicationDates": [
-      "2026-11-17",
       "2026-11-18",
       "2026-11-19",
       "2026-11-20",
@@ -59,7 +58,8 @@
       "2026-12-11",
       "2026-12-14",
       "2026-12-15",
-      "2026-12-16"
+      "2026-12-16",
+      "2026-12-17"
     ],
     "nonPublicationDates": [
       "2026-11-21",
@@ -73,10 +73,30 @@
       "2026-12-13"
     ],
     "issuesRead": 21,
-    "announcementsRead": 681,
-    "opportunities": 60
+    "announcementsRead": 677,
+    "opportunities": 59
   },
   "notices": [
+    {
+      "id": "AC-2026-8161",
+      "province": "A Coruña",
+      "title": "Aprobación Oferta de Emprego Público de 2026",
+      "entity": "Brión",
+      "date": "17/12/2026",
+      "bulletin": "241",
+      "type": "Plaza / oposición",
+      "url": "https://bop.dacoruna.gal/bopportal/publicado/2026/12/17/2026_0000008161.pdf"
+    },
+    {
+      "id": "AC-2026-8135",
+      "province": "A Coruña",
+      "title": "Convocatorias y bases para la cobertura de dos plazas de técnico/a especialista de administración y servicios, secretaría, grupo III, nivel B, una con destino en A Coruña y otra en el Aula de Ferrol",
+      "entity": "Centro Universitario UNED-A Coruña",
+      "date": "17/12/2026",
+      "bulletin": "241",
+      "type": "Plaza / oposición",
+      "url": "https://bop.dacoruna.gal/bopportal/publicado/2026/12/17/2026_0000008135.pdf"
+    },
     {
       "id": "AC-2026-8108",
       "province": "A Coruña",
@@ -646,36 +666,6 @@
       "bulletin": "221",
       "type": "Plaza / oposición",
       "url": "https://bop.dacoruna.gal/bopportal/publicado/2026/11/18/2026_0000007471.pdf"
-    },
-    {
-      "id": "AC-2026-7421",
-      "province": "A Coruña",
-      "title": "Convocatoria bolsa de emprego técnico/a de igualdade de xénero",
-      "entity": "Mañón",
-      "date": "17/11/2026",
-      "bulletin": "220",
-      "type": "Bolsa de trabajo",
-      "url": "https://bop.dacoruna.gal/bopportal/publicado/2026/11/17/2026_0000007421.pdf"
-    },
-    {
-      "id": "AC-2026-7420",
-      "province": "A Coruña",
-      "title": "Convocatoria bolsa de emprego traballador/a social",
-      "entity": "Mañón",
-      "date": "17/11/2026",
-      "bulletin": "220",
-      "type": "Bolsa de trabajo",
-      "url": "https://bop.dacoruna.gal/bopportal/publicado/2026/11/17/2026_0000007420.pdf"
-    },
-    {
-      "id": "AC-2026-7396",
-      "province": "A Coruña",
-      "title": "Bases específicas da convocatoria dunha praza de enxeñeiro/a técnico/a agrícola (A2) correspondente á Oferta de Emprego Público 2025 da Deputación Provincial da Coruña",
-      "entity": "Servizo de Recursos Humanos. Sección de Planificación de Recursos Humanos",
-      "date": "17/11/2026",
-      "bulletin": "220",
-      "type": "Plaza / oposición",
-      "url": "https://bop.dacoruna.gal/bopportal/publicado/2026/11/17/2026_0000007396.pdf"
     }
   ]
 }

@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "País Vasco (BOPV)",
   "source": "https://api.euskadi.eus/bopv/administrative-acts",
-  "lastCheckedUTC": "2026-12-16T22:49:56.168174+00:00",
+  "lastCheckedUTC": "2026-12-17T08:49:59.127097+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "240",
+    "bulletin": "241",
     "pagesVisited": 21,
-    "announcementsRead": 232,
-    "opportunities": 18
+    "announcementsRead": 240,
+    "opportunities": 22
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-17",
-    "rangeEnd": "2026-12-16",
+    "rangeStart": "2026-11-18",
+    "rangeEnd": "2026-12-17",
     "bulletins": [
-      "220",
       "221",
       "222",
       "223",
@@ -36,10 +35,10 @@
       "237",
       "238",
       "239",
-      "240"
+      "240",
+      "241"
     ],
     "publicationDates": [
-      "2026-11-17",
       "2026-11-18",
       "2026-11-19",
       "2026-11-20",
@@ -59,7 +58,8 @@
       "2026-12-11",
       "2026-12-14",
       "2026-12-15",
-      "2026-12-16"
+      "2026-12-16",
+      "2026-12-17"
     ],
     "nonPublicationDates": [
       "2026-11-21",
@@ -73,10 +73,60 @@
       "2026-12-13"
     ],
     "issuesRead": 21,
-    "announcementsRead": 232,
-    "opportunities": 18
+    "announcementsRead": 240,
+    "opportunities": 22
   },
   "notices": [
+    {
+      "id": "PV-2026-5349",
+      "province": "País Vasco (BOPV)",
+      "title": "RESOLUCIÓN de 1 de diciembre de 2026, del rector de la Universidad del País Vasco / Euskal Herriko Unibertsitatea, por la que se nombra profesora agregada de Universidad, cuyo concurso de acceso a plazas fue convocado por Resolución de 1 de junio de 2026 (BOPV de 10-06-2026).",
+      "entity": "Emisor: consultar anuncio oficial (BOPV)",
+      "date": "17/12/2026",
+      "bulletin": "241",
+      "type": "Plaza / oposición",
+      "url": "https://www.euskadi.eus/bopv2/datos/2026/12/2605349a.pdf"
+    },
+    {
+      "id": "PV-2026-5348",
+      "province": "País Vasco (BOPV)",
+      "title": "RESOLUCIÓN de 1 de diciembre de 2026, del rector de la Universidad del País Vasco / Euskal Herriko Unibertsitatea, por la que se nombra profesor agregado de Universidad, cuyo concurso de acceso a plazas fue convocado por Resolución de 17 de junio de 2026 (BOPV de 06-07-2026).",
+      "entity": "Emisor: consultar anuncio oficial (BOPV)",
+      "date": "17/12/2026",
+      "bulletin": "241",
+      "type": "Plaza / oposición",
+      "url": "https://www.euskadi.eus/bopv2/datos/2026/12/2605348a.pdf"
+    },
+    {
+      "id": "PV-2026-5347",
+      "province": "País Vasco (BOPV)",
+      "title": "RESOLUCIÓN de 1 de diciembre de 2026, del rector de la Universidad del País Vasco / Euskal Herriko Unibertsitatea, por la que se nombra profesor agregado de Universidad, cuyo concurso de acceso a plazas fue convocado por Resolución de 17 de junio de 2026 (BOPV de 06-07-2026).",
+      "entity": "Emisor: consultar anuncio oficial (BOPV)",
+      "date": "17/12/2026",
+      "bulletin": "241",
+      "type": "Plaza / oposición",
+      "url": "https://www.euskadi.eus/bopv2/datos/2026/12/2605347a.pdf"
+    },
+    {
+      "id": "PV-2026-5346",
+      "province": "País Vasco (BOPV)",
+      "title": "RESOLUCIÓN de 30 de noviembre de 2026, del rector de la Universidad del País Vasco / Euskal Herriko Unibertsitatea, por la que se nombra profesora agregada de Universidad, cuyo concurso de acceso a plazas fue convocado por Resolución de 17 de junio de 2026 (BOPV de 06-07-2026).",
+      "entity": "Emisor: consultar anuncio oficial (BOPV)",
+      "date": "17/12/2026",
+      "bulletin": "241",
+      "type": "Plaza / oposición",
+      "url": "https://www.euskadi.eus/bopv2/datos/2026/12/2605346a.pdf"
+    },
+    {
+      "id": "PV-2026-5344",
+      "province": "País Vasco (BOPV)",
+      "title": "ORDEN de 1 de diciembre de 2026, del consejero de Vivienda y Agenda Urbana, por la que se resuelve la convocatoria pública para la provisión, por el sistema de libre designación, del puesto de trabajo de secretario/a de alto cargo en la Dirección de Planificación Territorial.",
+      "entity": "Emisor: consultar anuncio oficial (BOPV)",
+      "date": "17/12/2026",
+      "bulletin": "241",
+      "type": "Plaza / oposición",
+      "url": "https://www.euskadi.eus/bopv2/datos/2026/12/2605344a.pdf"
+    },
     {
       "id": "PV-2026-5279",
       "province": "País Vasco (BOPV)",
@@ -246,16 +296,6 @@
       "bulletin": "221",
       "type": "Plaza / oposición",
       "url": "https://www.euskadi.eus/bopv2/datos/2026/11/2604934a.pdf"
-    },
-    {
-      "id": "PV-2026-4905",
-      "province": "País Vasco (BOPV)",
-      "title": "ORDEN de 4 de noviembre de 2026, de la consejera de Gobernanza, Administración Digital y Autogobierno, por la que se modifica la composición del Tribunal del proceso selectivo de acceso a la Escala de Ayudantes en Ejecución Penal de la Administración penitenciaria de la Comunidad Autónoma de Euskadi.",
-      "entity": "Gobernanza, Administración Digital y Autogobierno",
-      "date": "17/11/2026",
-      "bulletin": "220",
-      "type": "Plaza / oposición",
-      "url": "https://www.euskadi.eus/bopv2/datos/2026/11/2604905a.pdf"
     }
   ]
 }
