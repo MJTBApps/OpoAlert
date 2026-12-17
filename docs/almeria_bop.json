@@ -2,25 +2,24 @@
   "schemaVersion": 1,
   "source": "https://app.dipalme.org/pandora/results.vm?q=parent:0000010919&view=boletines",
   "province": "Almería",
-  "lastCheckedUTC": "2026-12-16T23:10:12.655190+00:00",
+  "lastCheckedUTC": "2026-12-17T13:27:57.001563+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "240",
-    "pagesVisited": 761,
-    "announcementsRead": 324,
-    "opportunities": 48
+    "bulletin": "242",
+    "pagesVisited": 805,
+    "announcementsRead": 335,
+    "opportunities": 47
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-17",
-    "rangeEnd": "2026-12-16",
-    "issuesRead": 19,
-    "pagesVisited": 761,
-    "announcementsRead": 324,
-    "opportunities": 48,
+    "rangeStart": "2026-11-18",
+    "rangeEnd": "2026-12-17",
+    "issuesRead": 20,
+    "pagesVisited": 805,
+    "announcementsRead": 335,
+    "opportunities": 47,
     "bulletins": [
-      "222",
       "223",
       "224",
       "225",
@@ -38,10 +37,11 @@
       "237",
       "238",
       "239",
-      "240"
+      "240",
+      "241",
+      "242"
     ],
     "publicationDates": [
-      "2026-11-17",
       "2026-11-18",
       "2026-11-19",
       "2026-11-20",
@@ -59,7 +59,9 @@
       "2026-12-10",
       "2026-12-11",
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17"
     ],
     "nonPublicationDates": [
       "2026-11-21",
@@ -71,14 +73,12 @@
       "2026-12-07",
       "2026-12-08",
       "2026-12-12",
-      "2026-12-13",
-      "2026-12-16"
+      "2026-12-13"
     ],
-    "originalPdfPagesRead": 761,
+    "originalPdfPagesRead": 805,
     "archiveIndexPagesRead": 2,
-    "archiveTotalIssues": 48215,
+    "archiveTotalIssues": 48217,
     "editionPDFs": [
-      "https://app.dipalme.org/pandora/high.raw?id=0000392795&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+17%2F11%2F2026.pdf",
       "https://app.dipalme.org/pandora/high.raw?id=0000392797&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+18%2F11%2F2026.pdf",
       "https://app.dipalme.org/pandora/high.raw?id=0000392796&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+19%2F11%2F2026.pdf",
       "https://app.dipalme.org/pandora/high.raw?id=0000392798&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+20%2F11%2F2026.pdf",
@@ -96,10 +96,32 @@
       "https://app.dipalme.org/pandora/high.raw?id=0000392810&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+10%2F12%2F2026.pdf",
       "https://app.dipalme.org/pandora/high.raw?id=0000392811&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+11%2F12%2F2026.pdf",
       "https://app.dipalme.org/pandora/high.raw?id=0000392812&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+14%2F12%2F2026.pdf",
-      "https://app.dipalme.org/pandora/high.raw?id=0000392813&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+15%2F12%2F2026.pdf"
+      "https://app.dipalme.org/pandora/high.raw?id=0000392813&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+15%2F12%2F2026.pdf",
+      "https://app.dipalme.org/pandora/high.raw?id=0000392814&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+16%2F12%2F2026.pdf",
+      "https://app.dipalme.org/pandora/high.raw?id=0000392815&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+17%2F12%2F2026.pdf"
     ]
   },
   "notices": [
+    {
+      "id": "AM-2026-03364",
+      "province": "Almería",
+      "title": "Habiéndose aprobado por Resolución de Alcaldía n.º 2026-0853 de fecha 24/11/2026 las bases y la convocatoria para cubrir la plaza de una plaza de auxiliar administrativo de este Ayuntamiento, mediante el sistema de concurso-…",
+      "entity": "AYUNTAMIENTO DE SERON",
+      "date": "17/12/2026",
+      "bulletin": "242",
+      "type": "Plaza / oposición",
+      "url": "https://app.dipalme.org/bop/services/manager/edicto/2026/3364/anuncio.pdf"
+    },
+    {
+      "id": "AM-2026-03509",
+      "province": "Almería",
+      "title": "Documento firmado electrónicamente. Verificable en https://ov.dipalme.org/csv?id=nprmDwpsN9cMcyZqPkZoLA== . EXPEDIENTE NÚM.- 1339/2026. PROCESO DE SELECCIÓN PARA LA COBERTURA, MEDIANTE EL SISTEMA DE OPOSICIÓN LIBRE, UNA…",
+      "entity": "AYUNTAMIENTO DE VERA",
+      "date": "16/12/2026",
+      "bulletin": "241",
+      "type": "Plaza / oposición",
+      "url": "https://app.dipalme.org/bop/services/manager/edicto/2026/3509/anuncio.pdf"
+    },
     {
       "id": "AM-2026-03333",
       "province": "Almería",
@@ -549,36 +571,6 @@
       "bulletin": "223",
       "type": "Plaza / oposición",
       "url": "https://app.dipalme.org/bop/services/manager/edicto/2026/3180/anuncio.pdf"
-    },
-    {
-      "id": "AM-2026-03163",
-      "province": "Almería",
-      "title": "PROCESO DE SELECCIÓN EXPEDIENTE NÚM. 5281/2026. APROBACIÓN DE LAS BASES QUE HAN DE REGIR EL PROCESO DE SELECCIÓN PARA PARA PROVEER, MEDIANTE CONCURSO-OPOSICIÓN, DE TRES PLAZAS DE TRABAJADOR/A SOCIAL ADSCRITOS AL ÁREA DE…",
-      "entity": "AYUNTAMIENTO DE VERA",
-      "date": "17/11/2026",
-      "bulletin": "222",
-      "type": "Plaza / oposición",
-      "url": "https://app.dipalme.org/bop/services/manager/edicto/2026/3163/anuncio.pdf"
-    },
-    {
-      "id": "AM-2026-03158",
-      "province": "Almería",
-      "title": "Expediente nº: 438/2026 Asunto: CONSTITUCIÓN DE UNA BOLSA DE TRABAJO PARA LA COBERTURA DE NECESIDADES TEMPORALES DE PERSONAL D. Juan Francisco González Carmona, Alcalde del Ayuntamiento de Sorbas (Almería). HACE SABER: Que…",
-      "entity": "AYUNTAMIENTO DE SORBAS",
-      "date": "17/11/2026",
-      "bulletin": "222",
-      "type": "Bolsa de trabajo",
-      "url": "https://app.dipalme.org/bop/services/manager/edicto/2026/3158/anuncio.pdf"
-    },
-    {
-      "id": "AM-2026-03155",
-      "province": "Almería",
-      "title": "Expediente: 96/2026 Asunto: CONVOCATORIA DE PLAZA DE CONSERJE / 2026/404840/900-026/00002 El Alcalde-Presidente del Ayuntamiento de Los Gallardos, mediante resolución de fecha 09 de noviembre de 2026, aprobó las Bases que…",
-      "entity": "AYUNTAMIENTO DE LOS GALLARDOS",
-      "date": "17/11/2026",
-      "bulletin": "222",
-      "type": "Plaza / oposición",
-      "url": "https://app.dipalme.org/bop/services/manager/edicto/2026/3155/anuncio.pdf"
     }
   ]
 }
