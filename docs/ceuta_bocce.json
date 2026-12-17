@@ -2,24 +2,23 @@
   "schemaVersion": 1,
   "province": "Ceuta (BOCCE)",
   "source": "https://www.ceuta.es/ceuta/bocce",
-  "lastCheckedUTC": "2026-12-16T22:50:28.176310+00:00",
+  "lastCheckedUTC": "2026-12-17T08:48:44.883813+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
     "bulletin": "6678",
-    "pagesVisited": 15,
-    "announcementsRead": 94,
-    "opportunities": 14,
+    "pagesVisited": 14,
+    "announcementsRead": 81,
+    "opportunities": 13,
     "announcementsReadMeaning": "edictos del sumario de cada BOCCE (ordinarios y extraordinarios), todos localizados en el PDF completo",
-    "originalFullPdfIssues": 15,
-    "pdfPagesRead": 461
+    "originalFullPdfIssues": 14,
+    "pdfPagesRead": 422
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-17",
-    "rangeEnd": "2026-12-16",
+    "rangeStart": "2026-11-18",
+    "rangeEnd": "2026-12-17",
     "bulletins": [
-      "6670",
       "EXTRA55",
       "6671",
       "EXTRA56",
@@ -36,7 +35,6 @@
       "6678"
     ],
     "publicationDates": [
-      "2026-11-17",
       "2026-11-19",
       "2026-11-20",
       "2026-11-20",
@@ -70,13 +68,13 @@
       "2026-12-10",
       "2026-12-12",
       "2026-12-13",
-      "2026-12-16"
+      "2026-12-16",
+      "2026-12-17"
     ],
-    "issuesRead": 15,
-    "announcementsRead": 94,
-    "opportunities": 14,
+    "issuesRead": 14,
+    "announcementsRead": 81,
+    "opportunities": 13,
     "regularBulletins": [
-      "6670",
       "6671",
       "6672",
       "6673",
@@ -95,18 +93,6 @@
       "EXTRA60"
     ],
     "pdfEvidence": [
-      {
-        "number": "6670",
-        "date": "2026-11-17",
-        "url": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1983-noviembre/23325-bocce-6670-17-11-2026?Itemid=534",
-        "sha256": "40882ce3c14bbbb5759b5dda4a63b628788f2778ebb042944335bef3e16fdfab",
-        "bytes": 6669934,
-        "pages": 39,
-        "edicts": [
-          763,
-          775
-        ]
-      },
       {
         "number": "EXTRA55",
         "date": "2026-11-19",
@@ -420,17 +406,6 @@
       "type": "Plaza / oposición",
       "url": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1983-noviembre/23329-bocce-6671-20-11-2026?Itemid=534",
       "publisherArticle": "780"
-    },
-    {
-      "id": "CE-2026-763",
-      "province": "Ceuta (BOCCE)",
-      "title": "Aprobación de la convocatoria pública del procedimiento para otorgar 7 licencias provisionales sobre el dominio público, por plazo de 1 año (prorrogable), en régimen de uso común especial, para el aprovechamiento y utilización de kiosco, y con destino a venta de golosinas, helados y/o periódicos y revistas.",
-      "entity": "Ciudad Autónoma de Ceuta",
-      "date": "17/11/2026",
-      "bulletin": "6670",
-      "type": "Plaza / oposición",
-      "url": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1983-noviembre/23325-bocce-6670-17-11-2026?Itemid=534",
-      "publisherArticle": "763"
     }
   ]
 }

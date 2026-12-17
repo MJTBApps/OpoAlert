@@ -2,22 +2,21 @@
   "schemaVersion": 1,
   "province": "Cantabria (BOC)",
   "source": "https://boc.cantabria.es/boces/",
-  "lastCheckedUTC": "2026-12-16T22:50:57.512198+00:00",
+  "lastCheckedUTC": "2026-12-17T08:49:15.287492+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "240",
+    "bulletin": "241",
     "pagesVisited": 22,
-    "announcementsRead": 884,
-    "opportunities": 45,
+    "announcementsRead": 892,
+    "opportunities": 43,
     "announcementsReadMeaning": "anuncios (CVE) del sumario de cada BOC, ordinarios y extraordinarios, contrastados con el XML oficial del boletín"
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-17",
-    "rangeEnd": "2026-12-16",
+    "rangeStart": "2026-11-18",
+    "rangeEnd": "2026-12-17",
     "bulletins": [
-      "221",
       "222",
       "223",
       "224",
@@ -38,10 +37,10 @@
       "Ext. 36",
       "238",
       "239",
-      "240"
+      "240",
+      "241"
     ],
     "publicationDates": [
-      "2026-11-17",
       "2026-11-18",
       "2026-11-19",
       "2026-11-20",
@@ -62,7 +61,8 @@
       "2026-12-11",
       "2026-12-14",
       "2026-12-15",
-      "2026-12-16"
+      "2026-12-16",
+      "2026-12-17"
     ],
     "nonPublicationDates": [
       "2026-11-21",
@@ -77,10 +77,9 @@
       "2026-12-13"
     ],
     "issuesRead": 22,
-    "announcementsRead": 884,
-    "opportunities": 45,
+    "announcementsRead": 892,
+    "opportunities": 43,
     "regularBulletins": [
-      "221",
       "222",
       "223",
       "224",
@@ -99,14 +98,14 @@
       "237",
       "238",
       "239",
-      "240"
+      "240",
+      "241"
     ],
     "extraordinaryBulletins": [
       "Ext. 35",
       "Ext. 36"
     ],
     "officialIssueIds": [
-      47567,
       47625,
       47645,
       47665,
@@ -127,7 +126,8 @@
       48005,
       47946,
       47965,
-      47985
+      47985,
+      48025
     ]
   },
   "notices": [
@@ -560,26 +560,6 @@
       "bulletin": "223",
       "type": "Plaza / oposición",
       "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=443227"
-    },
-    {
-      "id": "CN-2026-8980",
-      "province": "Cantabria (BOC)",
-      "title": "Bases reguladoras y convocatoria para la cobertura, en propiedad, de una plaza de Arquitecto Técnico, personal laboral fijo, mediante el sistema de oposición libre y formación de Bolsa de Empleo.",
-      "entity": "Ayuntamiento de Medio Cudeyo",
-      "date": "17/11/2026",
-      "bulletin": "221",
-      "type": "Bolsa de trabajo",
-      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=443096"
-    },
-    {
-      "id": "CN-2026-8952",
-      "province": "Cantabria (BOC)",
-      "title": "Resolución de 9 de noviembre de 2026, por la que se aprueban las bases y convocatoria para la provisión de una (1) plaza de Maestra/o de Educación Infantil, en régimen de personal laboral fijo, por el sistema de concurso-oposición, turno promoción interna, con destino en la Escuela de Educación Infantil Anjana, incluida en la OEP 2025.",
-      "entity": "Patronato Municipal de Educación de Torrelavega",
-      "date": "17/11/2026",
-      "bulletin": "221",
-      "type": "Plaza / oposición",
-      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=443029"
     }
   ]
 }
