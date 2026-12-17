@@ -58,4 +58,36 @@ class RiojaCalendarTest(unittest.TestCase):
   self.assertTrue(url.startswith("https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?"))
   with self.assertRaises(ProvincialCoverageError):rioja_bor.pdf_url("../x")
 
+PAGE=("BOLETÍN OFICIAL DE LA RIOJA\nNúm.223\nMiércoles, 18 de noviembre de 2026\nPágina 19462\n"
+ "II.AUTORIDADES Y PERSONAL\nUNIVERSIDAD DE LA RIOJA\nTÉCNICO/A: convocatoria para la contratación como personal\n"
+ "indefinido del Proyecto PID2024-157613OB-C21. SPARKS\n202611160125711\nII.1284\n"
+ +"Resolución￿1821/2026,￿de￿10￿de￿noviembre￿de￿la￿Rectora "*8)
+HEAD=ET.fromstring("<cabecera><romano_letra>II</romano_letra><numero_anuncio>1284</numero_anuncio></cabecera>")
+NOTICE={"id":"RI-2026-x","date":"18/11/2026","bulletin":"223","entity":"UNIVERSIDAD DE LA RIOJA",
+ "title":"TÉCNICO/A: convocatoria para la contratación como personal indefinido del Proyecto PID2024-157613OB-C21. SPARKS"}
+
+class RiojaEmptyBodyTest(unittest.TestCase):
+ """17/12/2026: la API dio vacío el texto íntegro de BOR 223 (18/11/2026) II.1284."""
+ def test_pdf_confirms_notice(self):
+  self.assertTrue(rioja_bor.pdf_identity_ok(PAGE,NOTICE,HEAD))
+
+ def test_pdf_of_other_bulletin_or_notice_fails(self):
+  self.assertFalse(rioja_bor.pdf_identity_ok(PAGE.replace("Núm.223","Núm.224"),NOTICE,HEAD))
+  self.assertFalse(rioja_bor.pdf_identity_ok(PAGE.replace("18 de noviembre","19 de noviembre"),NOTICE,HEAD))
+  self.assertFalse(rioja_bor.pdf_identity_ok(PAGE.replace("II.1284","II.12845"),NOTICE,HEAD))
+  self.assertFalse(rioja_bor.pdf_identity_ok(PAGE.replace("SPARKS","OTRO"),NOTICE,HEAD))
+  self.assertFalse(rioja_bor.pdf_identity_ok(PAGE.replace("UNIVERSIDAD DE LA RIOJA","AYUNTAMIENTO"),NOTICE,HEAD))
+  self.assertFalse(rioja_bor.pdf_identity_ok(PAGE[:300],NOTICE,HEAD))
+
+ def test_empty_body_without_pdf_confirmation_fails(self):
+  xml=("<aplication><anuncio><cabecera><fecha>18-11-2026</fecha><numero_bor>223</numero_bor>"
+   "<romano_letra>II</romano_letra><organo>UNIVERSIDAD DE LA RIOJA</organo>"
+   f"<titulo>{NOTICE['title']}</titulo><numero_anuncio>1284</numero_anuncio></cabecera>"
+   "<contenido tipo='html'>\n</contenido></anuncio></aplication>")
+  n=dict(NOTICE,url=rioja_bor.pdf_url("43390274-1-PDF-580973"),officialHtml="x")
+  with mock.patch.object(rioja_bor,"fetch",return_value=ET.fromstring(xml)), \
+       mock.patch.object(rioja_bor,"verify_pdf_identity",side_effect=ProvincialCoverageError("no")) as v:
+   with self.assertRaises(ProvincialCoverageError):rioja_bor.verify_notice(n)
+  v.assert_called_once()
+
 if __name__=="__main__":unittest.main()

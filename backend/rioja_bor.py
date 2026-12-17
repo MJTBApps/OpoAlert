@@ -198,12 +198,52 @@ def verify_notice(notice):
     title=" ".join(heading.findtext("titulo","").split())
     agency=" ".join(heading.findtext("organo","").split())
     if (got_day!=want_day or got_num!=int(notice["bulletin"])
-        or title!=notice["title"] or agency!=notice["entity"]
-        or len((body.text or "").strip())<80):
+        or title!=notice["title"] or agency!=notice["entity"]):
         invalid("Texto original del anuncio no concuerda con el sumario "+notice["id"])
-    fetch(notice["url"],pdf=True)
+    if len((body.text or "").strip())<80:
+        # 17/12/2026: la API devolvió vacío el texto íntegro de un anuncio (BOR 223 del
+        # 18/11/2026, II.1284). Solo si el PDF oficial confirma boletín, fecha,
+        # organismo, título y número del anuncio se acepta; si no, sigue fallando.
+        verify_pdf_identity(notice,heading)
+        print(f"BOR: texto íntegro vacío en la API para {notice['id']}; cotejado con su PDF oficial",flush=True)
+    else:
+        fetch(notice["url"],pdf=True)
     notice["originalFormat"]="pdf"
     return notice
+MONTHS_ES=("enero","febrero","marzo","abril","mayo","junio","julio","agosto",
+           "septiembre","octubre","noviembre","diciembre")
+def _flat(text):
+    return " ".join(re.sub(r"[￼￿ ]"," ",text or "").split())
+def pdf_identity_ok(first_page,notice,heading):
+    """El texto de la primera página del PDF confirma el anuncio del sumario."""
+    page=_flat(first_page)
+    day=datetime.strptime(notice["date"],"%d/%m/%Y").date()
+    number=notice["bulletin"]
+    ref=f'{heading.findtext("romano_letra","").strip()}.{heading.findtext("numero_anuncio","").strip()}'
+    if not re.fullmatch(r"[IVX]+(?:\.[A-Z])?\.\d+",ref):return False
+    checks=(re.search(rf"\bNúm\.\s*{re.escape(number)}\b",page),
+            f"{day.day} de {MONTHS_ES[day.month-1]} de {day.year}" in page,
+            _flat(notice["entity"]) in page,
+            _flat(notice["title"]) in page,
+            re.search(rf"(?<![\w.]){re.escape(ref)}(?!\d)",page))
+    return all(checks) and len(page)>=400
+def verify_pdf_identity(notice,heading):
+    validate_url(notice["url"])
+    try:
+        r=client().get(notice["url"],timeout=(8,40),allow_redirects=False)
+    except requests.RequestException as ex:
+        invalid("PDF oficial inaccesible "+str(ex)[:150])
+    if (r.status_code!=200 or "pdf" not in r.headers.get("Content-Type","").lower()
+        or not r.content.startswith(b"%PDF") or len(r.content)>20_000_000):
+        invalid("El PDF oficial no se pudo comprobar "+notice["id"])
+    import pymupdf
+    try:
+        with pymupdf.open(stream=r.content,filetype="pdf") as doc:
+            first=doc[0].get_text() if doc.page_count else ""
+    except Exception as ex:
+        invalid("PDF oficial ilegible "+notice["id"]+": "+str(ex)[:100])
+    if not pdf_identity_ok(first,notice,heading):
+        invalid("Texto íntegro vacío y el PDF no confirma el anuncio "+notice["id"])
 
 def audit(today=None):
     end=today or date.today()
