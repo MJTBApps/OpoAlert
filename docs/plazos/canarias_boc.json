@@ -1,13 +1,7 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-16T23:04:27+00:00",
+ "updatedUTC": "2026-12-17T13:09:58+00:00",
  "items": {
-  "https://sede.gobiernodecanarias.org/boc/boc-a-2026-230-3997.pdf": {
-   "days": 20,
-   "kind": "hábiles",
-   "text": "El plazo de presentación de solicitudes será de veinte días hábiles a contar desde el siguiente día hábil al de la publicación de esta resolución en el Boletín Oficial del Estado.",
-   "page": 1
-  },
   "https://sede.gobiernodecanarias.org/boc/boc-a-2026-231-4006.pdf": {
    "days": 15,
    "kind": "hábiles",
@@ -95,6 +89,12 @@
    "kind": "hábiles",
    "text": "…detallada en la presente convocatoria, en el plazo de diez días hábiles a partir del siguiente a la publicación de la presente convocatoria en el Boletín Oficial de de Canarias.",
    "page": 3
+  },
+  "https://sede.gobiernodecanarias.org/boc/boc-a-2026-253-4449.pdf": {
+   "days": 20,
+   "kind": "hábiles",
+   "text": "Abrir el plazo para la presentación de las solicitudes de participación, por tiempo de veinte (20) días hábiles, contados a partir del día siguiente al de la publicación del extracto de esta convocatoria en el Boletín Oficial del Estado.",
+   "page": 4
   }
  },
  "none": [
@@ -161,7 +161,10 @@
   "https://sede.gobiernodecanarias.org/boc/boc-a-2026-251-4405.pdf",
   "https://sede.gobiernodecanarias.org/boc/boc-a-2026-251-4410.pdf",
   "https://sede.gobiernodecanarias.org/boc/boc-a-2026-251-4417.pdf",
-  "https://sede.gobiernodecanarias.org/boc/boc-a-2026-251-4425.pdf"
+  "https://sede.gobiernodecanarias.org/boc/boc-a-2026-251-4425.pdf",
+  "https://sede.gobiernodecanarias.org/boc/boc-a-2026-253-4431.pdf",
+  "https://sede.gobiernodecanarias.org/boc/boc-a-2026-253-4432.pdf",
+  "https://sede.gobiernodecanarias.org/boc/boc-a-2026-253-4433.pdf"
  ],
  "tries": {},
  "sedes": {
@@ -177,9 +180,6 @@
   "https://sede.gobiernodecanarias.org/boc/boc-a-2026-250-4400.pdf": "https://sede.rtvc.es/"
  },
  "sedeRaw": {
-  "https://sede.gobiernodecanarias.org/boc/boc-a-2026-230-3997.pdf": [
-   "https://sede.gobiernodecanarias.org/"
-  ],
   "https://sede.gobiernodecanarias.org/boc/boc-a-2026-231-4006.pdf": [
    "https://sede.gobiernodecanarias.org/"
   ],
@@ -424,6 +424,18 @@
    "https://sede.gobiernodecanarias.org/"
   ],
   "https://sede.gobiernodecanarias.org/boc/boc-a-2026-251-4425.pdf": [
+   "https://sede.gobiernodecanarias.org/"
+  ],
+  "https://sede.gobiernodecanarias.org/boc/boc-a-2026-253-4431.pdf": [
+   "https://sede.gobiernodecanarias.org/"
+  ],
+  "https://sede.gobiernodecanarias.org/boc/boc-a-2026-253-4432.pdf": [
+   "https://sede.gobiernodecanarias.org/"
+  ],
+  "https://sede.gobiernodecanarias.org/boc/boc-a-2026-253-4433.pdf": [
+   "https://sede.gobiernodecanarias.org/"
+  ],
+  "https://sede.gobiernodecanarias.org/boc/boc-a-2026-253-4449.pdf": [
    "https://sede.gobiernodecanarias.org/"
   ]
  },

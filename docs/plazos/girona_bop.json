@@ -1,13 +1,7 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-16T23:04:27+00:00",
+ "updatedUTC": "2026-12-17T13:09:58+00:00",
  "items": {
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/221/202622109991.pdf": {
-   "days": 5,
-   "kind": "hábiles",
-   "text": "…de les Administracions Públiques, en el termini de 5 dies hàbils des de la publicació de les bases al Butlletí Oficial de la Província de Girona.",
-   "page": 3
-  },
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/223/2026223010056.pdf": {
    "days": 10,
    "kind": "hábiles",
@@ -404,6 +398,18 @@
    "kind": "hábiles",
    "text": "57aa1c9c-be59-481e-999c-60d89e39936f Seu Electrònica de l’Ajuntament), s’obrirà d’ofici un termini de 2 dies hàbils per tal de presentar la documentació acreditativa dels mèrits que es volen presentar per part de les persones aspirants que han superat la fase d’oposició.",
    "page": 5
+  },
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/242/2026242010953.pdf": {
+   "days": 5,
+   "kind": "hábiles",
+   "text": "6.- Termini de presentació de sol·licituds Cinc dies hàbils comptats a partir de l’endemà de la publicació de l’anunci en el Butlletí Oficial de al Província de Girona.",
+   "page": 2
+  },
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/242/2026242010809.pdf": {
+   "days": 10,
+   "kind": "hábiles",
+   "text": "Atès el caràcter extraordinari i urgent d’aquest procés, el termini de presentació d’instàncies finalitzarà transcorreguts 10 dies hàbils, comptats a partir del dia següent a aquell en què aparegui publicat l’anunci de la convocatòria i les bases de selecció en el Butlletí Oficial de la Província de Girona.",
+   "page": 3
   }
  },
  "none": [
@@ -442,7 +448,11 @@
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/240/2026240010767.pdf",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/241/2026241010854.pdf",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/241/2026241010873.pdf",
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/241/2026241010882.pdf"
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/241/2026241010882.pdf",
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/242/2026242010811.pdf",
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/242/2026242010815.pdf",
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/242/2026242010929.pdf",
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/242/2026242010945.pdf"
  ],
  "tries": {},
  "sedes": {
@@ -493,7 +503,9 @@
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/241/2026241010874.pdf": "https://baixemporda.convoca.online/",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/241/2026241010878.pdf": "https://palamos.eadministracio.cat/",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/241/2026241010879.pdf": "https://palamos.eadministracio.cat/",
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/241/2026241010882.pdf": "https://www.seu-e.cat/ca/web/torroelladefluvia"
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/241/2026241010882.pdf": "https://www.seu-e.cat/ca/web/torroelladefluvia",
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/242/2026242010809.pdf": "https://www.blanes.cat/",
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/242/2026242010953.pdf": "https://www.santllorencdelamuga.cat/"
  },
  "sedeRaw": {
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/223/2026223010042.pdf": [
@@ -641,10 +653,15 @@
   ],
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/241/2026241010882.pdf": [
    "https://www.seu-e.cat/ca/web/torroelladefluvia"
+  ],
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/242/2026242010809.pdf": [
+   "https://www.blanes.cat/"
+  ],
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/242/2026242010953.pdf": [
+   "https://www.santllorencdelamuga.cat/"
   ]
  },
  "sinSede": [
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/221/202622109991.pdf",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/223/2026223010056.pdf",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/223/202622309970.pdf",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/224/2026224010059.pdf",
@@ -695,6 +712,10 @@
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/240/2026240010844.pdf",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/240/2026240010931.pdf",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/241/2026241010781.pdf",
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/241/2026241010854.pdf"
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/241/2026241010854.pdf",
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/242/2026242010811.pdf",
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/242/2026242010815.pdf",
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/242/2026242010929.pdf",
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/242/2026242010945.pdf"
  ]
 }
