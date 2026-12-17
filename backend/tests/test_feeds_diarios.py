@@ -82,6 +82,14 @@ class FeedsDiariosTest(unittest.TestCase):
         self.assertEqual(publish_audit("s","p",issues,today=today,allow_empty=True)["notices"],[])
         with self.assertRaises(ProvincialCoverageError):publish_audit("s","p",issues,today=today)
 
+class HomeBackupTest(unittest.TestCase):
+    def test_respaldo_desde_casa(self):
+        # Fuentes cuyos portales cortan a GitHub: también se leen desde casa.
+        for code in ("RI","CC","MD","PO","PL"):
+            self.assertIn(code,fd.HOME_BACKUP)
+            self.assertIn(code,fd.SOURCES)
+            self.assertNotIn(code,fd.HOME_ONLY)
+
 class AccumulatingTest(unittest.TestCase):
     def test_still_accumulating_is_not_an_error(self):
         from unittest import mock

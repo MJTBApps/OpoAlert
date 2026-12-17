@@ -93,7 +93,9 @@ STILL_ACCUMULATING=3
 # Madrid desde el 24/11/2026: desde el 22/11 su portal no responde a GitHub.
 # Pontevedra desde el 16/12/2026: desde el 14/12 por la noche boppo.depo.gal no
 # acepta conexiones desde GitHub (tiempo agotado al conectar); desde casa, bien.
-HOME_BACKUP={"RI","CC","MD","PO"}
+# Palencia desde el 17/12/2026: www.diputaciondepalencia.es corta el TLS a GitHub
+# (SSL UNEXPECTED_EOF); desde casa lee los 30 días y valida.
+HOME_BACKUP={"RI","CC","MD","PO","PL"}
 TYPES=("Bolsa de trabajo","Plaza / oposición")
 # Sedes oficiales que sirven sus documentos en un puerto propio.
 OFFICIAL_PORTS={"se1.dipucr.es":4443}
