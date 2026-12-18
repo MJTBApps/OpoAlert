@@ -2,20 +2,20 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Tarragona",
-  "lastCheckedUTC": "2026-12-17T19:57:51.175206+00:00",
+  "lastCheckedUTC": "2026-12-18T15:21:33.451200+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 139,
-    "opportunities": 139,
+    "announcementsRead": 140,
+    "opportunities": 140,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-11-18",
-    "rangeEnd": "2026-12-17",
+    "rangeStart": "2026-11-19",
+    "rangeEnd": "2026-12-18",
     "publicationDates": [
       "2026-11-19",
       "2026-11-20",
@@ -35,10 +35,10 @@
       "2026-12-14",
       "2026-12-15",
       "2026-12-16",
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-18"
     ],
     "nonPublicationDates": [
-      "2026-11-18",
       "2026-11-21",
       "2026-11-22",
       "2026-11-25",
@@ -52,10 +52,50 @@
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 139,
-    "opportunities": 139
+    "announcementsRead": 140,
+    "opportunities": 140
   },
   "notices": [
+    {
+      "id": "CIDO8-22678997",
+      "title": "Borsa de treball de places de Netejador d'instal·lacions i dependències municipals",
+      "entity": "Ajuntament de Roquetes",
+      "date": "18/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22678997"
+    },
+    {
+      "id": "CIDO8-22645327",
+      "title": "Borsa de treball de places de Treballador social",
+      "entity": "Ajuntament d'Amposta",
+      "date": "18/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22645327"
+    },
+    {
+      "id": "CIDO8-22627390",
+      "title": "1 plaça d'Administratiu",
+      "entity": "Ajuntament de la Secuita",
+      "date": "18/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22627390"
+    },
+    {
+      "id": "CIDO8-22677020",
+      "title": "8 places d'Auxiliar de peó d'obra i manteniment. TRFO Línia a joves tutelats i joves en situació d'alta vulnerabilitat",
+      "entity": "Ajuntament d'Amposta",
+      "date": "17/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22677020"
+    },
     {
       "id": "CIDO8-22673848",
       "title": "1 plaça de Professor de dansa clàssica i dansa contemporània",
@@ -117,16 +157,6 @@
       "url": "https://cido.diba.cat/oposicions/22634919"
     },
     {
-      "id": "CIDO8-22627390",
-      "title": "1 plaça d'Administratiu",
-      "entity": "Ajuntament de la Secuita",
-      "date": "17/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22627390"
-    },
-    {
       "id": "CIDO8-21654421",
       "title": "2 places d'Operari de neteja d'edificis",
       "entity": "Ajuntament de Falset",
@@ -185,16 +215,6 @@
       "province": "Tarragona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22613894"
-    },
-    {
-      "id": "CIDO8-22596693",
-      "title": "Borsa de treball de places d'Auxiliar administratiu",
-      "entity": "Ajuntament de Camarles",
-      "date": "16/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22596693"
     },
     {
       "id": "CIDO8-21162231",
@@ -565,16 +585,6 @@
       "province": "Tarragona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22645429"
-    },
-    {
-      "id": "CIDO8-22645327",
-      "title": "Borsa de treball de places de Treballador social",
-      "entity": "Ajuntament d'Amposta",
-      "date": "11/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22645327"
     },
     {
       "id": "CIDO8-22635520",

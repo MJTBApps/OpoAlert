@@ -2,20 +2,20 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Lleida",
-  "lastCheckedUTC": "2026-12-17T19:57:51.175206+00:00",
+  "lastCheckedUTC": "2026-12-18T15:21:33.451200+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 59,
-    "opportunities": 59,
+    "announcementsRead": 58,
+    "opportunities": 58,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-11-18",
-    "rangeEnd": "2026-12-17",
+    "rangeStart": "2026-11-19",
+    "rangeEnd": "2026-12-18",
     "publicationDates": [
       "2026-11-24",
       "2026-11-27",
@@ -29,10 +29,10 @@
       "2026-12-14",
       "2026-12-15",
       "2026-12-16",
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-18"
     ],
     "nonPublicationDates": [
-      "2026-11-18",
       "2026-11-19",
       "2026-11-20",
       "2026-11-21",
@@ -52,19 +52,39 @@
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 59,
-    "opportunities": 59
+    "announcementsRead": 58,
+    "opportunities": 58
   },
   "notices": [
     {
       "id": "CIDO7-22673676",
       "title": "1 plaça d'Administratiu",
       "entity": "Ajuntament de Mollerussa",
-      "date": "17/12/2026",
+      "date": "18/12/2026",
       "bulletin": "CIDO",
       "province": "Lleida",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/22673676"
+    },
+    {
+      "id": "CIDO7-21396928",
+      "title": "1 plaça de Director de l'Espai Ermengol",
+      "entity": "Ajuntament de la Seu d'Urgell",
+      "date": "18/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/21396928"
+    },
+    {
+      "id": "CIDO7-22677676",
+      "title": "1 plaça de Peó de brigada municipal",
+      "entity": "Ajuntament de Soses",
+      "date": "17/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22677676"
     },
     {
       "id": "CIDO7-22673309",
@@ -147,16 +167,6 @@
       "url": "https://cido.diba.cat/oposicions/22648803"
     },
     {
-      "id": "CIDO7-21396928",
-      "title": "1 plaça de Director de l'Espai Ermengol",
-      "entity": "Ajuntament de la Seu d'Urgell",
-      "date": "16/12/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/21396928"
-    },
-    {
       "id": "CIDO7-22657302",
       "title": "1 plaça de Tècnic auxiliar de promoció local",
       "entity": "Ajuntament de Tremp",
@@ -177,16 +187,6 @@
       "url": "https://cido.diba.cat/oposicions/22657241"
     },
     {
-      "id": "CIDO7-22474119",
-      "title": "1 plaça de Tècnic auxiliar de música-instrument, especialitat bateria per a l'escola municipal de música",
-      "entity": "Ajuntament d'Almacelles",
-      "date": "15/12/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22474119"
-    },
-    {
       "id": "CIDO7-22420052",
       "title": "1 plaça de Responsable (director) de la biblioteca",
       "entity": "Ajuntament de Bellver de Cerdanya",
@@ -205,16 +205,6 @@
       "province": "Lleida",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22648614"
-    },
-    {
-      "id": "CIDO7-22644364",
-      "title": "Borsa de treball de places de Tècnic d'ensenyament i patrimoni històric",
-      "entity": "Ajuntament d'Alcarràs",
-      "date": "14/12/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22644364"
     },
     {
       "id": "CIDO7-22604752",
