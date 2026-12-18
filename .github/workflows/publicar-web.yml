@@ -124,6 +124,13 @@ jobs:
         run: sleep 90
       - id: deploy2
         if: steps.deploy.outcome == 'failure'
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      # 18/12/2026: a veces el despliegue anterior tarda más de 90 s en acabar.
+      - if: steps.deploy2.outcome == 'failure'
+        run: sleep 180
+      - id: deploy3
+        if: steps.deploy2.outcome == 'failure'
         uses: actions/deploy-pages@v4
       # 1.54.0: aviso silencioso a los móviles (Firebase) si hay anuncios nuevos.
       # Sin el secreto FIREBASE_SERVICE_ACCOUNT no hace nada. Nunca hace fallar la web.
