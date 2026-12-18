@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-18T15:53:29+00:00",
+ "updatedUTC": "2026-12-18T17:45:22+00:00",
  "items": {
   "https://bop.diba.cat/anunci/descarrega-pdf/4017792": {
    "days": 10,
@@ -1295,6 +1295,12 @@
    "kind": "naturales",
    "text": "El termini per la presentació de les instàncies serà de vint dies naturals comptadors a partir de l’endemà de la publicació de la convocatòria al Diari Oficial de la Generalitat de Catalunya (DOGC).",
    "page": 1
+  },
+  "https://bop.diba.cat/anunci/descarrega-pdf/4029919": {
+   "days": 20,
+   "kind": "naturales",
+   "text": "El termini de presentació de sol·licituds serà de 20 dies naturals a comptar des de l’endemà de la darrera publicació de l’anunci de la convocatòria al Diari Oficial de la Generalitat de Catalunya o al Butlletí Oficial de la Província de Barcelona.",
+   "page": 1
   }
  },
  "none": [
@@ -1399,12 +1405,10 @@
   "https://bop.diba.cat/anunci/descarrega-pdf/4029058",
   "https://bop.diba.cat/anunci/descarrega-pdf/4029063",
   "https://bop.diba.cat/anunci/descarrega-pdf/4029240",
-  "https://bop.diba.cat/anunci/descarrega-pdf/4029383"
+  "https://bop.diba.cat/anunci/descarrega-pdf/4029383",
+  "https://bop.diba.cat/anunci/descarrega-pdf/4030114"
  ],
- "tries": {
-  "https://bop.diba.cat/anunci/descarrega-pdf/4029919": 1,
-  "https://bop.diba.cat/anunci/descarrega-pdf/4030114": 1
- },
+ "tries": {},
  "sedes": {
   "https://bop.diba.cat/anunci/descarrega-pdf/4015653": "https://cornella.convoca.online/",
   "https://bop.diba.cat/anunci/descarrega-pdf/4015654": "https://cornella.convoca.online/",
@@ -1528,7 +1532,8 @@
   "https://bop.diba.cat/anunci/descarrega-pdf/4028967": "https://caldetes.cat/",
   "https://bop.diba.cat/anunci/descarrega-pdf/4028973": "https://caldetes.cat/",
   "https://bop.diba.cat/anunci/descarrega-pdf/4029063": "https://sjdespi.convoca.online/",
-  "https://bop.diba.cat/anunci/descarrega-pdf/4029925": "https://www.polinya.cat/"
+  "https://bop.diba.cat/anunci/descarrega-pdf/4029925": "https://www.polinya.cat/",
+  "https://bop.diba.cat/anunci/descarrega-pdf/4030114": "https://www.stpere.cat/"
  },
  "sedeRaw": {
   "https://bop.diba.cat/anunci/descarrega-pdf/4015653": [
@@ -1919,6 +1924,9 @@
   ],
   "https://bop.diba.cat/anunci/descarrega-pdf/4029925": [
    "https://www.polinya.cat/"
+  ],
+  "https://bop.diba.cat/anunci/descarrega-pdf/4030114": [
+   "https://www.stpere.cat/"
   ]
  },
  "sinSede": [
@@ -2108,6 +2116,7 @@
   "https://bop.diba.cat/anunci/descarrega-pdf/4029240",
   "https://bop.diba.cat/anunci/descarrega-pdf/4029383",
   "https://bop.diba.cat/anunci/descarrega-pdf/4029474",
+  "https://bop.diba.cat/anunci/descarrega-pdf/4029919",
   "https://bop.diba.cat/anunci/descarrega-pdf/4029927"
  ]
 }
