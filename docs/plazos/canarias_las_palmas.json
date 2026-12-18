@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-17T20:34:47+00:00",
+ "updatedUTC": "2026-12-18T12:49:43+00:00",
  "items": {
   "https://www.boplaspalmas.net/boletines/2026/7-12-26/7-12-26.pdf": {
    "days": 15,
@@ -19,7 +19,7 @@
  "none": [
   "https://www.boplaspalmas.net/boletines/2026/11-12-26/11-12-26.pdf",
   "https://www.boplaspalmas.net/boletines/2026/14-12-26/14-12-26.pdf",
-  "https://www.boplaspalmas.net/boletines/2026/18-11-26/18-11-26.pdf",
+  "https://www.boplaspalmas.net/boletines/2026/18-12-26/18-12-26.pdf",
   "https://www.boplaspalmas.net/boletines/2026/2-12-26/2-12-26.pdf",
   "https://www.boplaspalmas.net/boletines/2026/23-11-26/23-11-26.pdf",
   "https://www.boplaspalmas.net/boletines/2026/25-11-26/25-11-26.pdf",
@@ -32,6 +32,7 @@
  },
  "sedes": {
   "https://www.boplaspalmas.net/boletines/2026/14-12-26/14-12-26.pdf": "https://sede.palmasport.qob.es/",
+  "https://www.boplaspalmas.net/boletines/2026/18-12-26/18-12-26.pdf": "https://sede.palmasport.gob.es/",
   "https://www.boplaspalmas.net/boletines/2026/23-11-26/23-11-26.pdf": "https://sede.gobiernodecanarias.org/",
   "https://www.boplaspalmas.net/boletines/2026/27-11-26/27-11-26.pdf": "https://sede.palmasport.gob.es/",
   "https://www.boplaspalmas.net/boletines/2026/7-12-26/7-12-26.pdf": "https://sede.camaragrancanaria.org/"
@@ -39,6 +40,10 @@
  "sedeRaw": {
   "https://www.boplaspalmas.net/boletines/2026/14-12-26/14-12-26.pdf": [
    "https://sede.palmasport.qob.es/"
+  ],
+  "https://www.boplaspalmas.net/boletines/2026/18-12-26/18-12-26.pdf": [
+   "https://sede.palmasport.gob.es/",
+   "https://cabildofuer.convoca.online/"
   ],
   "https://www.boplaspalmas.net/boletines/2026/23-11-26/23-11-26.pdf": [
    "https://sede.gobiernodecanarias.org/"
@@ -53,7 +58,6 @@
  "sinSede": [
   "https://www.boplaspalmas.net/boletines/2026/11-12-26/11-12-26.pdf",
   "https://www.boplaspalmas.net/boletines/2026/16-12-26/16-12-26.pdf",
-  "https://www.boplaspalmas.net/boletines/2026/18-11-26/18-11-26.pdf",
   "https://www.boplaspalmas.net/boletines/2026/2-12-26/2-12-26.pdf",
   "https://www.boplaspalmas.net/boletines/2026/25-11-26/25-11-26.pdf",
   "https://www.boplaspalmas.net/boletines/2026/30-11-26/30-11-26.pdf",
