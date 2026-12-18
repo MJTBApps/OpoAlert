@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Gipuzkoa",
   "source": "https://egoitza.gipuzkoa.eus/es/bog",
-  "lastCheckedUTC": "2026-12-17T19:56:45.162938+00:00",
+  "lastCheckedUTC": "2026-12-18T11:33:00.666481+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "240",
+    "bulletin": "241",
     "pagesVisited": 21,
-    "announcementsRead": 634,
-    "opportunities": 30
+    "announcementsRead": 611,
+    "opportunities": 29
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-18",
-    "rangeEnd": "2026-12-17",
+    "rangeStart": "2026-11-19",
+    "rangeEnd": "2026-12-18",
     "bulletins": [
-      "220",
       "221",
       "222",
       "223",
@@ -36,10 +35,10 @@
       "237",
       "238",
       "239",
-      "240"
+      "240",
+      "241"
     ],
     "publicationDates": [
-      "2026-11-18",
       "2026-11-19",
       "2026-11-20",
       "2026-11-23",
@@ -59,7 +58,8 @@
       "2026-12-14",
       "2026-12-15",
       "2026-12-16",
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-18"
     ],
     "nonPublicationDates": [
       "2026-11-21",
@@ -73,10 +73,20 @@
       "2026-12-13"
     ],
     "issuesRead": 21,
-    "announcementsRead": 634,
-    "opportunities": 30
+    "announcementsRead": 611,
+    "opportunities": 29
   },
   "notices": [
+    {
+      "id": "GP-2026-2608049",
+      "province": "Gipuzkoa",
+      "title": "Aprobación de las bases generales que regulan los procesos selectivos para el ingreso como personal funcionario de carrera al servicio del Ayuntamiento.",
+      "entity": "AYUNTAMIENTO DE AZPEITIA",
+      "date": "18/12/2026",
+      "bulletin": "241",
+      "type": "Plaza / oposición",
+      "url": "https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2026/12/18/c2608049.pdf"
+    },
     {
       "id": "GP-2026-2608040",
       "province": "Gipuzkoa",
@@ -356,26 +366,6 @@
       "bulletin": "221",
       "type": "Plaza / oposición",
       "url": "https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2026/11/19/c2607463.pdf"
-    },
-    {
-      "id": "GP-2026-2607448",
-      "province": "Gipuzkoa",
-      "title": "Aprobación de las bases generales reguladoras de los procesos selectivos para el ingreso como funcionario/a de carrera.",
-      "entity": "AYUNTAMIENTO DE ZUMARRAGA",
-      "date": "18/11/2026",
-      "bulletin": "220",
-      "type": "Plaza / oposición",
-      "url": "https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2026/11/18/c2607448.pdf"
-    },
-    {
-      "id": "GP-2026-2607423",
-      "province": "Gipuzkoa",
-      "title": "Convocatoria del sorteo de los puestos de la feria mensual de 2027.",
-      "entity": "AYUNTAMIENTO DE ZARAUTZ",
-      "date": "18/11/2026",
-      "bulletin": "220",
-      "type": "Plaza / oposición",
-      "url": "https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2026/11/18/c2607423.pdf"
     }
   ]
 }

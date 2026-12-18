@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Región de Murcia (BORM)",
   "source": "https://transparencia.carm.es/rest-services/services/restFile/BORMIndice.json",
-  "lastCheckedUTC": "2026-12-17T20:00:14.981477+00:00",
+  "lastCheckedUTC": "2026-12-18T11:36:45.455337+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "290",
+    "bulletin": "291",
     "pagesVisited": 25,
-    "announcementsRead": 602,
-    "opportunities": 62
+    "announcementsRead": 599,
+    "opportunities": 57
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-18",
-    "rangeEnd": "2026-12-17",
+    "rangeStart": "2026-11-19",
+    "rangeEnd": "2026-12-18",
     "bulletins": [
-      "267",
       "268",
       "269",
       "270",
@@ -40,10 +39,10 @@
       "287",
       "288",
       "289",
-      "290"
+      "290",
+      "291"
     ],
     "publicationDates": [
-      "2026-11-18",
       "2026-11-19",
       "2026-11-20",
       "2026-11-21",
@@ -67,7 +66,8 @@
       "2026-12-14",
       "2026-12-15",
       "2026-12-16",
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-18"
     ],
     "nonPublicationDates": [
       "2026-11-22",
@@ -78,10 +78,20 @@
       "2026-12-13"
     ],
     "issuesRead": 25,
-    "announcementsRead": 602,
-    "opportunities": 62
+    "announcementsRead": 599,
+    "opportunities": 57
   },
   "notices": [
+    {
+      "id": "MU-2026-6308",
+      "province": "Región de Murcia (BORM)",
+      "title": "Convocatoria y bases específicas para la provisión de una plaza de Psicólogo/a, por oposición libre. PE 10982/2026.",
+      "entity": "Águilas",
+      "date": "18/12/2026",
+      "bulletin": "291",
+      "type": "Plaza / oposición",
+      "url": "https://www.borm.es/services/anuncio/846992/pdf"
+    },
     {
       "id": "MU-2026-6288",
       "province": "Región de Murcia (BORM)",
@@ -641,66 +651,6 @@
       "bulletin": "268",
       "type": "Plaza / oposición",
       "url": "https://www.borm.es/services/anuncio/846401/pdf"
-    },
-    {
-      "id": "MU-2026-5717",
-      "province": "Región de Murcia (BORM)",
-      "title": "Bases reguladoras de la convocatoria del proceso selectivo para la cobertura, mediante concurso-oposición, de tres plazas de Trabajador/a Social, como personal laboral fijo, incluidas en la Oferta de Empleo Público de 2026, y constitución de lista de espera. Expediente n.º: 2628/2026.",
-      "entity": "Mancomunidad de Servicios de la Comarca del Noroeste",
-      "date": "18/11/2026",
-      "bulletin": "267",
-      "type": "Plaza / oposición",
-      "url": "https://www.borm.es/services/anuncio/846399/pdf"
-    },
-    {
-      "id": "MU-2026-5716",
-      "province": "Región de Murcia (BORM)",
-      "title": "Bases y convocatoria del concurso-oposición para la creación de una bolsa de empleo, categoría de Oficial 1.ª Albañilería (Expte. 1357634D).",
-      "entity": "Yecla",
-      "date": "18/11/2026",
-      "bulletin": "267",
-      "type": "Bolsa de trabajo",
-      "url": "https://www.borm.es/services/anuncio/846398/pdf"
-    },
-    {
-      "id": "MU-2026-5698",
-      "province": "Región de Murcia (BORM)",
-      "title": "Anuncio de la Resolución del Rector de la Universidad de Murcia R-1485/2026 de 11 de noviembre, referente a la convocatoria para proveer una plaza de Titulado/a Superior de la misma.",
-      "entity": "Consejería de Medio Ambiente, Industria, Universidades, Investigación y Mar Menor - Universidad de Murcia",
-      "date": "18/11/2026",
-      "bulletin": "267",
-      "type": "Plaza / oposición",
-      "url": "https://www.borm.es/services/anuncio/846380/pdf"
-    },
-    {
-      "id": "MU-2026-5697",
-      "province": "Región de Murcia (BORM)",
-      "title": "Resolución del Rector de la Universidad de Murcia (R-1495/2026) de 12 de noviembre de 2026, por la que se modifica la Resolución (R-248/2026) de 25 de febrero, por la que se convoca concurso público de méritos para la constitución de bolsas de empleo para la contratación de profesorado sustituto.",
-      "entity": "Consejería de Medio Ambiente, Industria, Universidades, Investigación y Mar Menor - Universidad de Murcia",
-      "date": "18/11/2026",
-      "bulletin": "267",
-      "type": "Bolsa de trabajo",
-      "url": "https://www.borm.es/services/anuncio/846379/pdf"
-    },
-    {
-      "id": "MU-2026-5696",
-      "province": "Región de Murcia (BORM)",
-      "title": "Resolución del Rector de la Universidad de Murcia (R-1494/2026) de 12 de noviembre, por la que se modifica la Resolución (R-408/2025) de 18 de marzo, por la que se convoca concurso público para la provisión de plazas de Profesorado Ayudante Doctor.",
-      "entity": "Consejería de Medio Ambiente, Industria, Universidades, Investigación y Mar Menor - Universidad de Murcia",
-      "date": "18/11/2026",
-      "bulletin": "267",
-      "type": "Plaza / oposición",
-      "url": "https://www.borm.es/services/anuncio/846378/pdf"
-    },
-    {
-      "id": "MU-2026-5695",
-      "province": "Región de Murcia (BORM)",
-      "title": "Resolución del Rector de la Universidad de Murcia (R-1493/2026) de 12 de noviembre, por la que se modifica la Resolución (R-903/2025) de 1 de julio, por la que se convoca concurso público para la provisión de plazas de Profesorado Ayudante Doctor.",
-      "entity": "Consejería de Medio Ambiente, Industria, Universidades, Investigación y Mar Menor - Universidad de Murcia",
-      "date": "18/11/2026",
-      "bulletin": "267",
-      "type": "Plaza / oposición",
-      "url": "https://www.borm.es/services/anuncio/846377/pdf"
     }
   ]
 }

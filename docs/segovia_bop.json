@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Segovia",
   "source": "https://www.dipsegovia.es/bop",
-  "lastCheckedUTC": "2026-12-17T20:00:39.892653+00:00",
+  "lastCheckedUTC": "2026-12-18T11:37:09.439028+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "150",
+    "bulletin": "151",
     "pagesVisited": 14,
-    "announcementsRead": 291,
-    "opportunities": 13
+    "announcementsRead": 283,
+    "opportunities": 12
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-18",
-    "rangeEnd": "2026-12-17",
+    "rangeStart": "2026-11-19",
+    "rangeEnd": "2026-12-18",
     "bulletins": [
-      "138",
       "139",
       "140",
       "141",
@@ -29,10 +28,10 @@
       "147",
       "148",
       "149",
-      "150"
+      "150",
+      "151"
     ],
     "publicationDates": [
-      "2026-11-18",
       "2026-11-20",
       "2026-11-23",
       "2026-11-25",
@@ -45,7 +44,8 @@
       "2026-12-09",
       "2026-12-11",
       "2026-12-14",
-      "2026-12-16"
+      "2026-12-16",
+      "2026-12-18"
     ],
     "nonPublicationDates": [
       "2026-11-19",
@@ -66,10 +66,9 @@
       "2026-12-17"
     ],
     "issuesRead": 14,
-    "announcementsRead": 291,
-    "opportunities": 13,
+    "announcementsRead": 283,
+    "opportunities": 12,
     "editionPDFs": [
-      "https://www.dipsegovia.es/documents/39512/228d84ee-1061-b327-99f3-f11f62e72178",
       "https://www.dipsegovia.es/documents/39512/136836a8-5127-6360-e86b-442a2a0b332e",
       "https://www.dipsegovia.es/documents/39512/e63abff1-9761-b5ef-0b0f-32e2e1eff207",
       "https://www.dipsegovia.es/documents/39512/1ecc6fab-3bf8-52e8-c2ae-641b08d85947",
@@ -82,11 +81,11 @@
       "https://www.dipsegovia.es/documents/39512/c2ac02ab-141e-b6fb-c0bb-73b0dc9c4e19",
       "https://www.dipsegovia.es/documents/39512/2210d299-1664-9dc8-dacc-4a9779add899",
       "https://www.dipsegovia.es/documents/39512/8f15233d-4f1a-902a-976e-c37ad285562d",
-      "https://www.dipsegovia.es/documents/39512/0fc0e0a1-8db4-2c28-4fa3-d399ef4aec29"
+      "https://www.dipsegovia.es/documents/39512/0fc0e0a1-8db4-2c28-4fa3-d399ef4aec29",
+      "https://www.dipsegovia.es/documents/39512/18c39a48-62d9-a3b4-6f58-c5c7718cf065"
     ],
-    "originalPdfPagesRead": 795,
+    "originalPdfPagesRead": 810,
     "editionArticleCounts": [
-      37,
       27,
       13,
       20,
@@ -99,10 +98,22 @@
       20,
       17,
       30,
-      26
+      26,
+      29
     ]
   },
   "notices": [
+    {
+      "id": "SG-2026-7dc6ff273ca63bdbe1",
+      "province": "Segovia",
+      "title": "Aprobación inicial del Presupuesto General, bases de ejecución y plantilla de personal funcionario, laboral y eventual para el ejercicio 2027",
+      "entity": "Comunidad de Villa y Tierra de Sepúlveda",
+      "date": "18/12/2026",
+      "bulletin": "151",
+      "type": "Plaza / oposición",
+      "url": "https://www.dipsegovia.es/documents/39512/18c39a48-62d9-a3b4-6f58-c5c7718cf065",
+      "pageInPdf": 75
+    },
     {
       "id": "SG-2026-d3cb5afd6ae2045169",
       "province": "Segovia",
@@ -223,28 +234,6 @@
       "type": "Bolsa de trabajo",
       "url": "https://www.dipsegovia.es/documents/39512/136836a8-5127-6360-e86b-442a2a0b332e",
       "pageInPdf": 35
-    },
-    {
-      "id": "SG-2026-c1b67dae712024c819",
-      "province": "Segovia",
-      "title": "Convocatoria y bases del proceso selectivo para cubrir una plaza de Administrativo/a mediante promoción interna",
-      "entity": "Ayuntamiento de Bernuy de Porreros",
-      "date": "18/11/2026",
-      "bulletin": "138",
-      "type": "Plaza / oposición",
-      "url": "https://www.dipsegovia.es/documents/39512/228d84ee-1061-b327-99f3-f11f62e72178",
-      "pageInPdf": 29
-    },
-    {
-      "id": "SG-2026-0d8aae5fe4a28b0f8b",
-      "province": "Segovia",
-      "title": "Bases y convocatoria para la constitución de una bolsa de trabajo de Ingenieros Técnicos de Obras Públicas",
-      "entity": "AYUNTAMIENTO DE SEGOVIA",
-      "date": "18/11/2026",
-      "bulletin": "138",
-      "type": "Bolsa de trabajo",
-      "url": "https://www.dipsegovia.es/documents/39512/228d84ee-1061-b327-99f3-f11f62e72178",
-      "pageInPdf": 15
     }
   ]
 }

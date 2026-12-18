@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Aragón (BOA)",
   "source": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI",
-  "lastCheckedUTC": "2026-12-17T19:55:20.166626+00:00",
+  "lastCheckedUTC": "2026-12-18T11:31:15.273565+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "242",
+    "bulletin": "243",
     "pagesVisited": 21,
-    "announcementsRead": 610,
-    "opportunities": 134
+    "announcementsRead": 614,
+    "opportunities": 135
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-18",
-    "rangeEnd": "2026-12-17",
+    "rangeStart": "2026-11-19",
+    "rangeEnd": "2026-12-18",
     "bulletins": [
-      "223",
       "224",
       "225",
       "226",
@@ -36,10 +35,10 @@
       "239",
       "240",
       "241",
-      "242"
+      "242",
+      "243"
     ],
     "publicationDates": [
-      "2026-11-18",
       "2026-11-19",
       "2026-11-20",
       "2026-11-23",
@@ -59,7 +58,8 @@
       "2026-12-14",
       "2026-12-15",
       "2026-12-16",
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-18"
     ],
     "nonPublicationDates": [
       "2026-11-21",
@@ -74,10 +74,40 @@
       "2026-12-13"
     ],
     "issuesRead": 21,
-    "announcementsRead": 610,
-    "opportunities": 134
+    "announcementsRead": 614,
+    "opportunities": 135
   },
   "notices": [
+    {
+      "id": "AO-2026-007963221",
+      "province": "Aragón (BOA)",
+      "title": "RESOLUCIÓN de 23 de noviembre de 2026, del Ayuntamiento de Monzón, por la que se aprueban las bases que regulan la cobertura por promoción interna de una plaza de Oficial Policía Local.",
+      "entity": "AYUNTAMIENTO DE MONZÓN",
+      "date": "18/12/2026",
+      "bulletin": "243",
+      "type": "Plaza / oposición",
+      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1479895830606"
+    },
+    {
+      "id": "AO-2026-007963220",
+      "province": "Aragón (BOA)",
+      "title": "DECRETO 201/2026, de 16 de diciembre, del Gobierno de Aragón, por el que se aprueba la Oferta de Empleo Público para el año 2026 en el ámbito de personal estatutario del Servicio Aragonés de Salud.",
+      "entity": "DEPARTAMENTO DE SANIDAD",
+      "date": "18/12/2026",
+      "bulletin": "243",
+      "type": "Plaza / oposición",
+      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1479893810606"
+    },
+    {
+      "id": "AO-2026-007963219",
+      "province": "Aragón (BOA)",
+      "title": "RESOLUCIÓN de 1 de diciembre de 2026, del Director General de la Función Pública, por la que se hace público el nombre de la persona que ha superado la fase de oposición del proceso selectivo para ingreso en el Cuerpo Auxiliar de la Administración de la Comunidad Autónoma de Aragón, Escala de Auxiliares Facultativos, Agentes de Protección del Patrimonio.  (Código de convocatoria 250108).",
+      "entity": "DEPARTAMENTO DE HACIENDA, INTERIOR Y ADMINISTRACIÓN PÚBLICA",
+      "date": "18/12/2026",
+      "bulletin": "243",
+      "type": "Plaza / oposición",
+      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1479891790606"
+    },
     {
       "id": "AO-2026-007963178",
       "province": "Aragón (BOA)",
@@ -1397,26 +1427,6 @@
       "bulletin": "224",
       "type": "Plaza / oposición",
       "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1475587801010"
-    },
-    {
-      "id": "AO-2026-007962614",
-      "province": "Aragón (BOA)",
-      "title": "RESOLUCIÓN de 11 de noviembre de 2026, del Director General de la Función Pública, por la que se nombra personal funcionario en prácticas del Cuerpo Ejecutivo de la Administración de la Comunidad Autónoma de Aragón, Escala General Administrativa, Ejecutivos de Informática. (Código de convocatoria 240023).",
-      "entity": "DEPARTAMENTO DE HACIENDA, INTERIOR Y ADMINISTRACIÓN PÚBLICA",
-      "date": "18/11/2026",
-      "bulletin": "223",
-      "type": "Plaza / oposición",
-      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1475419081010"
-    },
-    {
-      "id": "AO-2026-007962613",
-      "province": "Aragón (BOA)",
-      "title": "RESOLUCIÓN de 11 de noviembre de 2026, del Director General de la Función Pública, por la que se nombra personal funcionario en prácticas del Cuerpo de Funcionarios Superiores de la Administración de la Comunidad Autónoma de Aragón, Escala Facultativa Superior, Veterinarios de Administración Sanitaria. (Código de convocatoria 240001).",
-      "entity": "DEPARTAMENTO DE HACIENDA, INTERIOR Y ADMINISTRACIÓN PÚBLICA",
-      "date": "18/11/2026",
-      "bulletin": "223",
-      "type": "Plaza / oposición",
-      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1475417061010"
     }
   ]
 }
