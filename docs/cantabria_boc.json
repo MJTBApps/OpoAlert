@@ -2,22 +2,21 @@
   "schemaVersion": 1,
   "province": "Cantabria (BOC)",
   "source": "https://boc.cantabria.es/boces/",
-  "lastCheckedUTC": "2026-12-17T20:04:23.022007+00:00",
+  "lastCheckedUTC": "2026-12-18T11:44:00.088651+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "241",
+    "bulletin": "242",
     "pagesVisited": 22,
-    "announcementsRead": 892,
-    "opportunities": 43,
+    "announcementsRead": 896,
+    "opportunities": 51,
     "announcementsReadMeaning": "anuncios (CVE) del sumario de cada BOC, ordinarios y extraordinarios, contrastados con el XML oficial del boletín"
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-18",
-    "rangeEnd": "2026-12-17",
+    "rangeStart": "2026-11-19",
+    "rangeEnd": "2026-12-18",
     "bulletins": [
-      "222",
       "223",
       "224",
       "225",
@@ -38,10 +37,10 @@
       "238",
       "239",
       "240",
-      "241"
+      "241",
+      "242"
     ],
     "publicationDates": [
-      "2026-11-18",
       "2026-11-19",
       "2026-11-20",
       "2026-11-23",
@@ -62,7 +61,8 @@
       "2026-12-14",
       "2026-12-15",
       "2026-12-16",
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-18"
     ],
     "nonPublicationDates": [
       "2026-11-21",
@@ -77,10 +77,9 @@
       "2026-12-13"
     ],
     "issuesRead": 22,
-    "announcementsRead": 892,
-    "opportunities": 43,
+    "announcementsRead": 896,
+    "opportunities": 51,
     "regularBulletins": [
-      "222",
       "223",
       "224",
       "225",
@@ -99,14 +98,14 @@
       "238",
       "239",
       "240",
-      "241"
+      "241",
+      "242"
     ],
     "extraordinaryBulletins": [
       "Ext. 35",
       "Ext. 36"
     ],
     "officialIssueIds": [
-      47625,
       47645,
       47665,
       47685,
@@ -127,10 +126,91 @@
       47946,
       47965,
       47985,
-      48025
+      48025,
+      47845
     ]
   },
   "notices": [
+    {
+      "id": "CN-2026-9962",
+      "province": "Cantabria (BOC)",
+      "title": "Orden SAL/32/2026, de 14 de diciembre, por la que se convoca proceso selectivo para la provisión, mediante el sistema de concurso, a puestos de difícil cobertura de la categoría estatutaria de Médico/a de Urgencia Hospitalaria de Instituciones Sanitarias de la Comunidad Autónoma de Cantabria.",
+      "entity": "Consejería de Salud",
+      "date": "18/12/2026",
+      "bulletin": "242",
+      "type": "Plaza / oposición",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=444695"
+    },
+    {
+      "id": "CN-2026-9961",
+      "province": "Cantabria (BOC)",
+      "title": "Orden SAL/31/2026, de 14 de diciembre, por la que se convoca proceso selectivo para la provisión, mediante el sistema de concurso, a puestos de difícil cobertura de la categoría estatutaria de Facultativa/Facultativo Especialista de Área de Radiodiagnóstico de Instituciones Sanitarias de la Comunidad Autónoma de Cantabria.",
+      "entity": "Consejería de Salud",
+      "date": "18/12/2026",
+      "bulletin": "242",
+      "type": "Plaza / oposición",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=444694"
+    },
+    {
+      "id": "CN-2026-9960",
+      "province": "Cantabria (BOC)",
+      "title": "Orden SAL/30/2026, de 14 de diciembre, por la que se convoca proceso selectivo para la provisión, mediante el sistema de concurso, a puestos de difícil cobertura de la categoría estatutaria de Facultativa/Facultativo Especialista de Área de Otorrinolaringología de Instituciones Sanitarias de la Comunidad Autónoma de Cantabria.",
+      "entity": "Consejería de Salud",
+      "date": "18/12/2026",
+      "bulletin": "242",
+      "type": "Plaza / oposición",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=444712"
+    },
+    {
+      "id": "CN-2026-9959",
+      "province": "Cantabria (BOC)",
+      "title": "Orden SAL/29/2026, de 14 de diciembre, por la que se convoca proceso selectivo para la provisión, mediante el sistema de concurso, a puestos de difícil cobertura de la categoría estatutaria de Facultativa/Facultativo Especialista de Área de Oftalmología de Instituciones Sanitarias de la Comunidad Autónoma de Cantabria.",
+      "entity": "Consejería de Salud",
+      "date": "18/12/2026",
+      "bulletin": "242",
+      "type": "Plaza / oposición",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=444710"
+    },
+    {
+      "id": "CN-2026-9958",
+      "province": "Cantabria (BOC)",
+      "title": "Orden SAL/28/2026, de 14 de diciembre, por la que se convoca proceso selectivo para la provisión, mediante el sistema de concurso, a puestos de difícil cobertura de la categoría estatutaria de Facultativa/Facultativo Especialista de Área de Neurología de Instituciones Sanitarias de la Comunidad Autónoma de Cantabria.",
+      "entity": "Consejería de Salud",
+      "date": "18/12/2026",
+      "bulletin": "242",
+      "type": "Plaza / oposición",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=444708"
+    },
+    {
+      "id": "CN-2026-9957",
+      "province": "Cantabria (BOC)",
+      "title": "Orden SAL/27/2026, de 14 de diciembre, por la que se convoca proceso selectivo para la provisión, mediante el sistema de concurso, a puestos de difícil cobertura de la categoría estatutaria de Facultativa/Facultativo Especialista de Área de Neumología de Instituciones Sanitarias de la Comunidad Autónoma de Cantabria.",
+      "entity": "Consejería de Salud",
+      "date": "18/12/2026",
+      "bulletin": "242",
+      "type": "Plaza / oposición",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=444706"
+    },
+    {
+      "id": "CN-2026-9955",
+      "province": "Cantabria (BOC)",
+      "title": "Orden SAL/26/2026, de 14 de diciembre, por la que se convoca proceso selectivo para la provisión, mediante el sistema de concurso, a puestos de difícil cobertura de la categoría estatutaria de Facultativa/Facultativo Especialista de Área de Cirugía Ortopédica y Traumatología de Instituciones Sanitarias de la Comunidad Autónoma de Cantabria.",
+      "entity": "Consejería de Salud",
+      "date": "18/12/2026",
+      "bulletin": "242",
+      "type": "Plaza / oposición",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=444689"
+    },
+    {
+      "id": "CN-2026-9954",
+      "province": "Cantabria (BOC)",
+      "title": "Orden SAL/25/2026, de 14 de diciembre, por la que se convoca proceso selectivo para la provisión, mediante el sistema de concurso, a puestos de difícil cobertura de la categoría estatutaria de Facultativa/Facultativo Especialista de Área de Anestesiología y Reanimación de Instituciones Sanitarias de la Comunidad Autónoma de Cantabria.",
+      "entity": "Consejería de Salud",
+      "date": "18/12/2026",
+      "bulletin": "242",
+      "type": "Plaza / oposición",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=444705"
+    },
     {
       "id": "CN-2026-9871",
       "province": "Cantabria (BOC)",
