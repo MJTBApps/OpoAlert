@@ -2,25 +2,24 @@
   "schemaVersion": 1,
   "source": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI",
   "province": "Zaragoza",
-  "lastCheckedUTC": "2026-12-17T20:36:07.630251+00:00",
+  "lastCheckedUTC": "2026-12-18T12:42:04.616177+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "289",
+    "bulletin": "290",
     "pagesVisited": 2,
-    "announcementsRead": 877,
-    "opportunities": 146
+    "announcementsRead": 889,
+    "opportunities": 152
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-18",
-    "rangeEnd": "2026-12-17",
+    "rangeStart": "2026-11-19",
+    "rangeEnd": "2026-12-18",
     "issuesRead": 24,
     "pagesVisited": 2,
-    "announcementsRead": 877,
-    "opportunities": 146,
+    "announcementsRead": 889,
+    "opportunities": 152,
     "bulletins": [
-      "266",
       "267",
       "268",
       "269",
@@ -43,10 +42,10 @@
       "286",
       "287",
       "288",
-      "289"
+      "289",
+      "290"
     ],
     "publicationDates": [
-      "2026-11-18",
       "2026-11-19",
       "2026-11-20",
       "2026-11-21",
@@ -69,10 +68,10 @@
       "2026-12-14",
       "2026-12-15",
       "2026-12-16",
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-18"
     ],
     "issuePublicationDates": [
-      "2026-11-18",
       "2026-11-19",
       "2026-11-20",
       "2026-11-21",
@@ -95,7 +94,8 @@
       "2026-12-14",
       "2026-12-15",
       "2026-12-16",
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-18"
     ],
     "nonPublicationDates": [
       "2026-11-22",
@@ -106,18 +106,78 @@
       "2026-12-13"
     ],
     "sectionsRead": {
-      "SECCIÓN TERCERA": 28,
-      "SECCIÓN QUINTA": 120,
-      "SECCIÓN SEXTA": 696,
       "ELECCIONES A CORTES GENERALES DE 29 DE NOVIEMBRE DE 2026": 5,
-      "SECCIÓN SEGUNDA": 6,
+      "SECCIÓN SEGUNDA": 7,
+      "SECCIÓN TERCERA": 28,
+      "SECCIÓN QUINTA": 126,
+      "SECCIÓN SEXTA": 701,
       "PARTE NO OFICIAL": 17,
       "SECCIÓN SEPTIMA": 1,
       "SECCIÓN PRIMERA": 4
     },
-    "documentsVerified": 168
+    "documentsVerified": 174
   },
   "notices": [
+    {
+      "id": "ZA-000346158",
+      "province": "Zaragoza",
+      "title": "Anuncio de aprobación provisional del presupuesto general para el ejercicio 2027.",
+      "entity": "AYUNTAMIENTO DE VILLARREAL DE HUERVA",
+      "date": "18/12/2026",
+      "bulletin": "290",
+      "type": "Plaza / oposición",
+      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1479973660606"
+    },
+    {
+      "id": "ZA-000346156",
+      "province": "Zaragoza",
+      "title": "ANUNCIO de aprobación provisional del presupuesto general para el ejercicio 2027.",
+      "entity": "AYUNTAMIENTO DE TORRALBA DE LOS FRAILES",
+      "date": "18/12/2026",
+      "bulletin": "290",
+      "type": "Plaza / oposición",
+      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1479971640505"
+    },
+    {
+      "id": "ZA-000346155",
+      "province": "Zaragoza",
+      "title": "Resolución de Alcaldía núm. 91/2026, de fecha 15 de diciembre de 2026, del Ayuntamiento de Monreal de Ariza por la que se aprueban las bases reguladoras y la convocatoria para la cobertura definitiva de una…",
+      "entity": "AYUNTAMIENTO DE MONREAL DE ARIZA",
+      "date": "18/12/2026",
+      "bulletin": "290",
+      "type": "Bolsa de trabajo",
+      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1479970630505"
+    },
+    {
+      "id": "ZA-000346153",
+      "province": "Zaragoza",
+      "title": "ANUNCIO de aprobación provisional del presupuesto general para el ejercicio 2027.",
+      "entity": "AYUNTAMIENTO DE GALLOCANTA",
+      "date": "18/12/2026",
+      "bulletin": "290",
+      "type": "Plaza / oposición",
+      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1479968610505"
+    },
+    {
+      "id": "ZA-000346147",
+      "province": "Zaragoza",
+      "title": "Anuncio relativo a señalamiento de fecha, lugar y hora de realización de exámenes de las convocatorias para la provisión de tres plazas de técnica/o superior de Recursos Humanos.",
+      "entity": "EXCMO. AYUNTAMIENTO DE ZARAGOZA. ÁREA DE PARTICIPACIÓN CIUDADANA Y RÉGIMEN INTERIOR. OFICINA DE RECURSOS HUMANOS",
+      "date": "18/12/2026",
+      "bulletin": "290",
+      "type": "Plaza / oposición",
+      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1479962550404"
+    },
+    {
+      "id": "ZA-000346146",
+      "province": "Zaragoza",
+      "title": "Anuncio relativo a señalamiento de fecha, lugar y hora de realización de exámenes de las convocatorias para la provisión de cinco plazas de médico/a especialidad Bomberos, de dos plazas de médico/a especialidad Medicina del Trabajo y de cuatro plazas de médico/a especialidad general.",
+      "entity": "EXCMO. AYUNTAMIENTO DE ZARAGOZA. ÁREA DE PARTICIPACIÓN CIUDADANA Y RÉGIMEN INTERIOR. OFICINA DE RECURSOS HUMANOS",
+      "date": "18/12/2026",
+      "bulletin": "290",
+      "type": "Plaza / oposición",
+      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1479961540303"
+    },
     {
       "id": "ZA-000346138",
       "province": "Zaragoza",
