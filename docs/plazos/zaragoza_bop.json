@@ -1,20 +1,7 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-18T20:32:28+00:00",
+ "updatedUTC": "2026-12-19T12:10:49+00:00",
  "items": {
-  "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1475664801010": {
-   "days": 20,
-   "kind": "hábiles",
-   "text": "…la Ley 39/2015, de 26 de noviembre, en el plazo de veinte días hábiles contados a partir del día siguiente al de la publicación del anuncio de la convocatoria en el BOE.",
-   "page": 2
-  },
-  "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1475646620505": {
-   "days": 10,
-   "kind": "naturales",
-   "text": "El plazo de presentación de la instancia será el de diez días naturales a partir del día siguiente a la publicación de la convocatoria en el BOPZ.",
-   "page": 5,
-   "hasta": "2026-11-29"
-  },
   "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1475880981313": {
    "days": 10,
    "kind": "hábiles",
@@ -100,8 +87,6 @@
   }
  },
  "none": [
-  "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1475652680707",
-  "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1475654700707",
   "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1475854720606",
   "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1475871891010",
   "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1475877951212",
@@ -240,8 +225,6 @@
  ],
  "tries": {},
  "sedes": {
-  "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1475646620505": "https://www.zaragoza.es/sede",
-  "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1475664801010": "https://mariadehuerva.sedelectronica.es/",
   "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1475880981313": "https://lamuela.sedelectronica.es/",
   "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1475902201919": "https://mancomunidadriberaizquierdadelebro.sedelectronica.es/",
   "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1476707820202": "https://sede.dpz.es/",
@@ -261,12 +244,6 @@
   "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1479970630505": "https://monrealdeariza.sedelectronica.es/"
  },
  "sedeRaw": {
-  "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1475646620505": [
-   "https://www.zaragoza.es/sede"
-  ],
-  "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1475664801010": [
-   "https://mariadehuerva.sedelectronica.es/"
-  ],
   "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1475880981313": [
    "https://lamuela.sedelectronica.es/"
   ],
@@ -321,8 +298,6 @@
   ]
  },
  "sinSede": [
-  "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1475652680707",
-  "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1475654700707",
   "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1475854720606",
   "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1475871891010",
   "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1475877951212",

@@ -1,14 +1,7 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-18T20:32:28+00:00",
+ "updatedUTC": "2026-12-19T12:10:49+00:00",
  "items": {
-  "https://www.borm.es/services/anuncio/846423/pdf": {
-   "days": 20,
-   "kind": "hábiles",
-   "text": "En cuanto a las solicitudes para participar en el proceso selectivo, se presentarán en el plazo de 20 días hábiles contados a partir del siguiente al de la publicación de la convocatoria en el Boletín Oficial de la Región de Murcia, en el registro del Consorcio.",
-   "page": 3,
-   "hasta": "2026-12-21"
-  },
   "https://www.borm.es/services/anuncio/846455/pdf": {
    "days": 7,
    "kind": "naturales",
@@ -76,11 +69,23 @@
    "text": "El plazo de presentación de solicitudes será de 10 días hábiles a partir del siguiente al de la publicación de este anuncio en el “Boletín Oficial de la Región de Murcia”.",
    "page": 1,
    "hasta": "2026-12-31"
+  },
+  "https://www.borm.es/services/anuncio/847007/pdf": {
+   "days": 10,
+   "kind": "hábiles",
+   "text": "El plazo de presentación de solicitudes será de 10 días hábiles a partir del siguiente al de la publicación de este anuncio en el “Boletín Oficial de la Región de Murcia”.",
+   "page": 1,
+   "hasta": "2027-01-05"
+  },
+  "https://www.borm.es/services/anuncio/847006/pdf": {
+   "days": 10,
+   "kind": "hábiles",
+   "text": "El plazo de presentación de solicitudes será de 10 días hábiles a partir del siguiente al de la publicación de este anuncio en el “Boletín Oficial de la Región de Murcia”.",
+   "page": 1,
+   "hasta": "2027-01-05"
   }
  },
  "none": [
-  "https://www.borm.es/services/anuncio/846401/pdf",
-  "https://www.borm.es/services/anuncio/846402/pdf",
   "https://www.borm.es/services/anuncio/846445/pdf",
   "https://www.borm.es/services/anuncio/846450/pdf",
   "https://www.borm.es/services/anuncio/846454/pdf",
@@ -124,11 +129,13 @@
   "https://www.borm.es/services/anuncio/846961/pdf",
   "https://www.borm.es/services/anuncio/846971/pdf",
   "https://www.borm.es/services/anuncio/846972/pdf",
-  "https://www.borm.es/services/anuncio/846992/pdf"
+  "https://www.borm.es/services/anuncio/846992/pdf",
+  "https://www.borm.es/services/anuncio/847002/pdf",
+  "https://www.borm.es/services/anuncio/847003/pdf",
+  "https://www.borm.es/services/anuncio/847027/pdf"
  ],
  "tries": {},
  "sedes": {
-  "https://www.borm.es/services/anuncio/846423/pdf": "https://www.ceis.sedelectronica.es/",
   "https://www.borm.es/services/anuncio/846519/pdf": "https://bullas.sedelectronica.es/",
   "https://www.borm.es/services/anuncio/846520/pdf": "https://bullas.sedelectronica.es/",
   "https://www.borm.es/services/anuncio/846584/pdf": "https://sede.bullas.regiondemurcia.es/",
@@ -141,10 +148,6 @@
   "https://www.borm.es/services/anuncio/846878/pdf": "https://sede.blanca.regiondemurcia.es/"
  },
  "sedeRaw": {
-  "https://www.borm.es/services/anuncio/846423/pdf": [
-   "https://www.ceis.sedelectronica.es/",
-   "https://ceis.sedelectronica.es/"
-  ],
   "https://www.borm.es/services/anuncio/846519/pdf": [
    "https://bullas.sedelectronica.es/"
   ],
@@ -177,8 +180,6 @@
   ]
  },
  "sinSede": [
-  "https://www.borm.es/services/anuncio/846401/pdf",
-  "https://www.borm.es/services/anuncio/846402/pdf",
   "https://www.borm.es/services/anuncio/846445/pdf",
   "https://www.borm.es/services/anuncio/846450/pdf",
   "https://www.borm.es/services/anuncio/846454/pdf",
@@ -222,6 +223,11 @@
   "https://www.borm.es/services/anuncio/846961/pdf",
   "https://www.borm.es/services/anuncio/846971/pdf",
   "https://www.borm.es/services/anuncio/846972/pdf",
-  "https://www.borm.es/services/anuncio/846992/pdf"
+  "https://www.borm.es/services/anuncio/846992/pdf",
+  "https://www.borm.es/services/anuncio/847002/pdf",
+  "https://www.borm.es/services/anuncio/847003/pdf",
+  "https://www.borm.es/services/anuncio/847006/pdf",
+  "https://www.borm.es/services/anuncio/847007/pdf",
+  "https://www.borm.es/services/anuncio/847027/pdf"
  ]
 }
