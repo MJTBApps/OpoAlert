@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Ourense",
   "source": "https://bop.depourense.es/portalapi/api/boletin/getFecha",
-  "lastCheckedUTC": "2026-12-18T20:24:38.622156+00:00",
+  "lastCheckedUTC": "2026-12-19T10:59:46.284370+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
     "bulletin": "242",
-    "pagesVisited": 21,
-    "announcementsRead": 229,
-    "opportunities": 27
+    "pagesVisited": 20,
+    "announcementsRead": 219,
+    "opportunities": 26
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-19",
-    "rangeEnd": "2026-12-18",
+    "rangeStart": "2026-11-20",
+    "rangeEnd": "2026-12-19",
     "bulletins": [
-      "222",
       "223",
       "224",
       "225",
@@ -39,7 +38,6 @@
       "242"
     ],
     "publicationDates": [
-      "2026-11-19",
       "2026-11-20",
       "2026-11-23",
       "2026-11-24",
@@ -70,11 +68,12 @@
       "2026-12-06",
       "2026-12-08",
       "2026-12-12",
-      "2026-12-13"
+      "2026-12-13",
+      "2026-12-19"
     ],
-    "issuesRead": 21,
-    "announcementsRead": 229,
-    "opportunities": 27
+    "issuesRead": 20,
+    "announcementsRead": 219,
+    "opportunities": 26
   },
   "notices": [
     {
@@ -336,16 +335,6 @@
       "bulletin": "225",
       "type": "Plaza / oposición",
       "url": "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353311/idioma/gl"
-    },
-    {
-      "id": "OU-2026-353315",
-      "province": "Ourense",
-      "title": "Anuncio de la convocatoria de una edición del Curso de especialización en personal directivo e inteligencia emocional” (AF-78-2026). EXP: 2026/16831X",
-      "entity": "DEPUTACIÓN PROVINCIAL DE OURENSE",
-      "date": "19/11/2026",
-      "bulletin": "222",
-      "type": "Plaza / oposición",
-      "url": "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353315/idioma/gl"
     }
   ]
 }
