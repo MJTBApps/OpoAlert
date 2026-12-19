@@ -2,25 +2,24 @@
   "schemaVersion": 1,
   "source": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI",
   "province": "Zaragoza",
-  "lastCheckedUTC": "2026-12-18T20:32:43.996825+00:00",
+  "lastCheckedUTC": "2026-12-19T12:00:31.183779+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "290",
+    "bulletin": "291",
     "pagesVisited": 2,
-    "announcementsRead": 889,
-    "opportunities": 152
+    "announcementsRead": 855,
+    "opportunities": 148
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-19",
-    "rangeEnd": "2026-12-18",
+    "rangeStart": "2026-11-20",
+    "rangeEnd": "2026-12-19",
     "issuesRead": 24,
     "pagesVisited": 2,
-    "announcementsRead": 889,
-    "opportunities": 152,
+    "announcementsRead": 855,
+    "opportunities": 148,
     "bulletins": [
-      "267",
       "268",
       "269",
       "270",
@@ -43,10 +42,10 @@
       "287",
       "288",
       "289",
-      "290"
+      "290",
+      "291"
     ],
     "publicationDates": [
-      "2026-11-19",
       "2026-11-20",
       "2026-11-21",
       "2026-11-23",
@@ -69,10 +68,10 @@
       "2026-12-15",
       "2026-12-16",
       "2026-12-17",
-      "2026-12-18"
+      "2026-12-18",
+      "2026-12-19"
     ],
     "issuePublicationDates": [
-      "2026-11-19",
       "2026-11-20",
       "2026-11-21",
       "2026-11-23",
@@ -95,7 +94,8 @@
       "2026-12-15",
       "2026-12-16",
       "2026-12-17",
-      "2026-12-18"
+      "2026-12-18",
+      "2026-12-19"
     ],
     "nonPublicationDates": [
       "2026-11-22",
@@ -106,16 +106,16 @@
       "2026-12-13"
     ],
     "sectionsRead": {
-      "ELECCIONES A CORTES GENERALES DE 29 DE NOVIEMBRE DE 2026": 5,
-      "SECCIÓN SEGUNDA": 7,
-      "SECCIÓN TERCERA": 28,
-      "SECCIÓN QUINTA": 126,
-      "SECCIÓN SEXTA": 701,
-      "PARTE NO OFICIAL": 17,
+      "ELECCIONES A CORTES GENERALES DE 29 DE NOVIEMBRE DE 2026": 3,
+      "SECCIÓN TERCERA": 27,
+      "SECCIÓN QUINTA": 124,
+      "SECCIÓN SEXTA": 674,
+      "PARTE NO OFICIAL": 16,
+      "SECCIÓN SEGUNDA": 6,
       "SECCIÓN SEPTIMA": 1,
       "SECCIÓN PRIMERA": 4
     },
-    "documentsVerified": 174
+    "documentsVerified": 170
   },
   "notices": [
     {
@@ -1597,46 +1597,6 @@
       "bulletin": "268",
       "type": "Plaza / oposición",
       "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1475854720606"
-    },
-    {
-      "id": "ZA-000345298",
-      "province": "Zaragoza",
-      "title": "ANUNCIO relativo a las bases de convocatoria para proveer mediante concurso de movilidad interadministrativa dos plazas de policía local vacante en el Ayuntamiento de María de Huerva, abierto a funcionarios de…",
-      "entity": "AYUNTAMIENTO DE MARÍA DE HUERVA",
-      "date": "19/11/2026",
-      "bulletin": "267",
-      "type": "Plaza / oposición",
-      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1475664801010"
-    },
-    {
-      "id": "ZA-000345288",
-      "province": "Zaragoza",
-      "title": "Por resolución de Alcaldía núm. 2026-3446, de 12 de noviembre de 2026, se ha adoptado lo siguiente: Visto el expediente 3551/2026, sobre la cobertura definitiva de tres plazas de técnico de Administración…",
-      "entity": "AYUNTAMIENTO DE CALATAYUD",
-      "date": "19/11/2026",
-      "bulletin": "267",
-      "type": "Plaza / oposición",
-      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1475654700707"
-    },
-    {
-      "id": "ZA-000345286",
-      "province": "Zaragoza",
-      "title": "Anuncio relativo a la aprobación definitiva de la modificación de la relación de puestos de trabajo del Ayuntamiento de Ateca de 2026. Habiendo transcurrido el plazo de exposición al público del expediente de…",
-      "entity": "AYUNTAMIENTO DE ATECA",
-      "date": "19/11/2026",
-      "bulletin": "267",
-      "type": "Plaza / oposición",
-      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1475652680707"
-    },
-    {
-      "id": "ZA-000345280",
-      "province": "Zaragoza",
-      "title": "Anuncio relativo a las bases de la convocatoria del proceso selectivo para la constitución de una lista de espera extraordinaria para la plaza de técnica/o de Comunicación.",
-      "entity": "SOCIEDAD MUNICIPAL ZARAGOZA CULTURAL, S.A.U.",
-      "date": "19/11/2026",
-      "bulletin": "267",
-      "type": "Plaza / oposición",
-      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1475646620505"
     }
   ]
 }
