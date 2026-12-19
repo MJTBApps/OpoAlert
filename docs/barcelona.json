@@ -2,22 +2,21 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Barcelona",
-  "lastCheckedUTC": "2026-12-18T15:21:33.451200+00:00",
+  "lastCheckedUTC": "2026-12-19T11:06:10.997262+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 293,
-    "opportunities": 293,
+    "announcementsRead": 285,
+    "opportunities": 285,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-11-19",
-    "rangeEnd": "2026-12-18",
+    "rangeStart": "2026-11-20",
+    "rangeEnd": "2026-12-19",
     "publicationDates": [
-      "2026-11-19",
       "2026-11-20",
       "2026-11-21",
       "2026-11-23",
@@ -48,12 +47,13 @@
       "2026-12-05",
       "2026-12-06",
       "2026-12-12",
-      "2026-12-13"
+      "2026-12-13",
+      "2026-12-19"
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 293,
-    "opportunities": 293
+    "announcementsRead": 285,
+    "opportunities": 285
   },
   "notices": [
     {
@@ -2905,86 +2905,6 @@
       "province": "Barcelona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22113581"
-    },
-    {
-      "id": "CIDO5-22528890",
-      "title": "Borsa de treball de places de Personal de brigada en l'especialitat operari d'oficis. Pla Local d'Ocupació 2027",
-      "entity": "Ajuntament d'Esparreguera",
-      "date": "19/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22528890"
-    },
-    {
-      "id": "CIDO5-22528556",
-      "title": "1 plaça de Tècnic de manteniment i obres, mobilitat",
-      "entity": "Ajuntament de Barcelona - Barcelona de Serveis Municipals, SA",
-      "date": "19/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22528556"
-    },
-    {
-      "id": "CIDO5-22512789",
-      "title": "Bases generals reguladores dels processos de selecció per a l'accés, com a personal funcionari de carrera, a places d'agent de la Policia Local",
-      "entity": "Ajuntament de Castelldefels",
-      "date": "19/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22512789"
-    },
-    {
-      "id": "CIDO5-17499189",
-      "title": "1 plaça de Tècnic mitjà - mediador ciutadà",
-      "entity": "Ajuntament de Cornellà de Llobregat",
-      "date": "19/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/17499189"
-    },
-    {
-      "id": "CIDO5-16773319",
-      "title": "1 plaça de Tècnic mitjà d'acció ambiental",
-      "entity": "Ajuntament del Prat de Llobregat",
-      "date": "19/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/16773319"
-    },
-    {
-      "id": "CIDO5-16461792",
-      "title": "1 plaça de Tècnic superior Activitats Culturals - Coordinador de serveis d'interpretació històrica",
-      "entity": "Ajuntament de Cornellà de Llobregat",
-      "date": "19/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/16461792"
-    },
-    {
-      "id": "CIDO5-15281256",
-      "title": "12 places de Professor",
-      "entity": "Ajuntament de Granollers",
-      "date": "19/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/15281256"
-    },
-    {
-      "id": "CIDO5-15281253",
-      "title": "10 places de Professor",
-      "entity": "Ajuntament de Granollers",
-      "date": "19/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/15281253"
     }
   ]
 }
