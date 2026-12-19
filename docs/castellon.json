@@ -2,25 +2,24 @@
   "schemaVersion": 1,
   "source": "https://bop.dipcas.es/PortalBOP/",
   "province": "Castellón",
-  "lastCheckedUTC": "2026-12-18T15:20:50.089161+00:00",
+  "lastCheckedUTC": "2026-12-19T10:59:05.469475+00:00",
   "coverage": {
     "complete": true,
-    "bulletin": "152",
+    "bulletin": "153",
     "pagesVisited": 13,
-    "announcementsRead": 517,
-    "opportunities": 27,
+    "announcementsRead": 525,
+    "opportunities": 28,
     "status": "complete"
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-19",
-    "rangeEnd": "2026-12-18",
+    "rangeStart": "2026-11-20",
+    "rangeEnd": "2026-12-19",
     "issuesRead": 13,
     "pagesVisited": 13,
-    "announcementsRead": 517,
-    "opportunities": 27,
+    "announcementsRead": 525,
+    "opportunities": 28,
     "bulletins": [
-      "140",
       "141",
       "142",
       "143",
@@ -32,10 +31,10 @@
       "149",
       "150",
       "151",
-      "152"
+      "152",
+      "153"
     ],
     "publicationDates": [
-      "2026-11-19",
       "2026-11-21",
       "2026-11-24",
       "2026-11-26",
@@ -47,7 +46,8 @@
       "2026-12-10",
       "2026-12-12",
       "2026-12-15",
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-19"
     ],
     "nonPublicationDates": [
       "2026-11-20",
@@ -70,6 +70,26 @@
     ]
   },
   "notices": [
+    {
+      "id": "CS-504590986512989897",
+      "province": "Castellón",
+      "title": "Aprobación inicial del Presupuesto General del Ayuntamiento de La Salzadella para el ejercicio 2027, de sus Bases de Ejecución y de la plantilla de personal.",
+      "entity": "AJUNTAMENT DE LA SALZADELLA",
+      "date": "19/12/2026",
+      "bulletin": "153",
+      "type": "Plaza / oposición",
+      "url": "https://bop.dipcas.es/PortalBOP/api/descargarAnuncio/es/bH1zHY2mxF"
+    },
+    {
+      "id": "CS-35792965552629830",
+      "province": "Castellón",
+      "title": "Anuncio de aprobación inicial del Presupuesto Municipal de 2027, Bases de Ejecución y Plantilla de personal.",
+      "entity": "AJUNTAMENT DE TRAIGUERA",
+      "date": "19/12/2026",
+      "bulletin": "153",
+      "type": "Plaza / oposición",
+      "url": "https://bop.dipcas.es/PortalBOP/api/descargarAnuncio/es/2dvnEIQggY"
+    },
     {
       "id": "CS-557439321777273784",
       "province": "Castellón",
@@ -329,16 +349,6 @@
       "bulletin": "141",
       "type": "Plaza / oposición",
       "url": "https://bop.dipcas.es/PortalBOP/api/descargarAnuncio/es/fjSJZbI22D"
-    },
-    {
-      "id": "CS-324345635751201064",
-      "province": "Castellón",
-      "title": "Publicación inicial del Presupuesto General para el ejercicio 2027, que incluye las bases de ejecución del presupuesto y la plantilla de personal",
-      "entity": "Consorcis / Consorcios",
-      "date": "19/11/2026",
-      "bulletin": "140",
-      "type": "Plaza / oposición",
-      "url": "https://bop.dipcas.es/PortalBOP/api/descargarAnuncio/es/NxVOnsj7NY"
     }
   ]
 }
