@@ -2,22 +2,21 @@
   "schemaVersion": 1,
   "province": "Cantabria (BOC)",
   "source": "https://boc.cantabria.es/boces/",
-  "lastCheckedUTC": "2026-12-18T20:10:51.660527+00:00",
+  "lastCheckedUTC": "2026-12-19T11:07:11.271479+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
     "bulletin": "242",
-    "pagesVisited": 22,
-    "announcementsRead": 896,
-    "opportunities": 51,
+    "pagesVisited": 21,
+    "announcementsRead": 850,
+    "opportunities": 50,
     "announcementsReadMeaning": "anuncios (CVE) del sumario de cada BOC, ordinarios y extraordinarios, contrastados con el XML oficial del boletín"
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-19",
-    "rangeEnd": "2026-12-18",
+    "rangeStart": "2026-11-20",
+    "rangeEnd": "2026-12-19",
     "bulletins": [
-      "223",
       "224",
       "225",
       "226",
@@ -41,7 +40,6 @@
       "242"
     ],
     "publicationDates": [
-      "2026-11-19",
       "2026-11-20",
       "2026-11-23",
       "2026-11-24",
@@ -74,13 +72,13 @@
       "2026-12-07",
       "2026-12-08",
       "2026-12-12",
-      "2026-12-13"
+      "2026-12-13",
+      "2026-12-19"
     ],
-    "issuesRead": 22,
-    "announcementsRead": 896,
-    "opportunities": 51,
+    "issuesRead": 21,
+    "announcementsRead": 850,
+    "opportunities": 50,
     "regularBulletins": [
-      "223",
       "224",
       "225",
       "226",
@@ -106,7 +104,6 @@
       "Ext. 36"
     ],
     "officialIssueIds": [
-      47645,
       47665,
       47685,
       47705,
@@ -630,16 +627,6 @@
       "bulletin": "224",
       "type": "Plaza / oposición",
       "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=443246"
-    },
-    {
-      "id": "CN-2026-9056",
-      "province": "Cantabria (BOC)",
-      "title": "Bases reguladoras y convocatoria para la cobertura, en propiedad, mediante oposición libre, de una plaza de funcionario de carrera, Auxiliar Administrativo. Expediente 389/2026.",
-      "entity": "Ayuntamiento de Cabezón de Liébana",
-      "date": "19/11/2026",
-      "bulletin": "223",
-      "type": "Plaza / oposición",
-      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=443227"
     }
   ]
 }
