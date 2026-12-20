@@ -2,22 +2,21 @@
   "schemaVersion": 1,
   "province": "Cantabria (BOC)",
   "source": "https://boc.cantabria.es/boces/",
-  "lastCheckedUTC": "2026-12-19T19:22:10.840843+00:00",
+  "lastCheckedUTC": "2026-12-20T11:18:32.060908+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
     "bulletin": "242",
-    "pagesVisited": 21,
-    "announcementsRead": 850,
-    "opportunities": 50,
+    "pagesVisited": 20,
+    "announcementsRead": 805,
+    "opportunities": 49,
     "announcementsReadMeaning": "anuncios (CVE) del sumario de cada BOC, ordinarios y extraordinarios, contrastados con el XML oficial del boletín"
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-20",
-    "rangeEnd": "2026-12-19",
+    "rangeStart": "2026-11-21",
+    "rangeEnd": "2026-12-20",
     "bulletins": [
-      "224",
       "225",
       "226",
       "227",
@@ -40,7 +39,6 @@
       "242"
     ],
     "publicationDates": [
-      "2026-11-20",
       "2026-11-23",
       "2026-11-24",
       "2026-11-25",
@@ -73,13 +71,13 @@
       "2026-12-08",
       "2026-12-12",
       "2026-12-13",
-      "2026-12-19"
+      "2026-12-19",
+      "2026-12-20"
     ],
-    "issuesRead": 21,
-    "announcementsRead": 850,
-    "opportunities": 50,
+    "issuesRead": 20,
+    "announcementsRead": 805,
+    "opportunities": 49,
     "regularBulletins": [
-      "224",
       "225",
       "226",
       "227",
@@ -104,7 +102,6 @@
       "Ext. 36"
     ],
     "officialIssueIds": [
-      47665,
       47685,
       47705,
       47725,
@@ -617,16 +614,6 @@
       "bulletin": "225",
       "type": "Plaza / oposición",
       "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=443305"
-    },
-    {
-      "id": "CN-2026-9078",
-      "province": "Cantabria (BOC)",
-      "title": "Bases reguladoras y convocatoria de las pruebas selectivas para la provisión, mediante concurso-oposición libre, de una plaza de Auxiliar Administrativo de Administración General.",
-      "entity": "Ayuntamiento de Bareyo",
-      "date": "20/11/2026",
-      "bulletin": "224",
-      "type": "Plaza / oposición",
-      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=443246"
     }
   ]
 }
