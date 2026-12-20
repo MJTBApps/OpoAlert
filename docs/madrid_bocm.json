@@ -2,25 +2,24 @@
   "schemaVersion": 1,
   "source": "https://www.bocm.es/listado-de-boletines",
   "province": "Madrid",
-  "lastCheckedUTC": "2026-12-19T19:26:32.996378+00:00",
+  "lastCheckedUTC": "2026-12-20T11:05:35.571926+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
     "bulletin": "304",
-    "pagesVisited": 26,
-    "announcementsRead": 1790,
-    "opportunities": 233
+    "pagesVisited": 25,
+    "announcementsRead": 1728,
+    "opportunities": 227
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-20",
-    "rangeEnd": "2026-12-19",
-    "issuesRead": 26,
-    "pagesVisited": 26,
-    "announcementsRead": 1790,
-    "opportunities": 233,
+    "rangeStart": "2026-11-21",
+    "rangeEnd": "2026-12-20",
+    "issuesRead": 25,
+    "pagesVisited": 25,
+    "announcementsRead": 1728,
+    "opportunities": 227,
     "bulletins": [
-      "279",
       "280",
       "281",
       "282",
@@ -48,7 +47,6 @@
       "304"
     ],
     "publicationDates": [
-      "2026-11-20",
       "2026-11-21",
       "2026-11-23",
       "2026-11-24",
@@ -79,10 +77,10 @@
       "2026-11-22",
       "2026-11-29",
       "2026-12-06",
-      "2026-12-13"
+      "2026-12-13",
+      "2026-12-20"
     ],
     "editionPDFs": [
-      "https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/11/20/27900.PDF",
       "https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/11/21/28000.PDF",
       "https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/11/23/28100.PDF",
       "https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/11/24/28200.PDF",
@@ -110,9 +108,8 @@
       "https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/12/19/30400.PDF"
     ],
     "parseMethods": [
-      "xml",
-      "xml",
-      "xml",
+      "html",
+      "html",
       "xml",
       "xml",
       "xml",
@@ -2323,7 +2320,7 @@
       "id": "MD-20261123-57",
       "province": "Madrid",
       "title": "– San Martín de Valdeiglesias. Ofertas de empleo. Proceso selectivo",
-      "entity": "SAN MARTÍN DE VALDEIGLESIAS",
+      "entity": "San Martín de Valdeiglesias",
       "date": "23/11/2026",
       "bulletin": "281",
       "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/23/BOCM-20261123-57.PDF",
@@ -2383,7 +2380,7 @@
       "id": "MD-20261123-6",
       "province": "Madrid",
       "title": "Concurso de méritos – Orden 3537/2026, de 29 de octubre, de la Consejera de Familia, Juventud y Asuntos Sociales, por la que se aprueba convocatoria pública para la provisión de varios puestos de trabajo vacantes, por el procedimiento de Concurso de Méritos",
-      "entity": "CONSEJERÍA DE FAMILIA, JUVENTUD  Y ASUNTOS SOCIALES",
+      "entity": "CONSEJERÍA DE FAMILIA, JUVENTUD  Y ASUNTOS SOCIALES",
       "date": "23/11/2026",
       "bulletin": "281",
       "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/23/BOCM-20261123-6.PDF",
@@ -2407,66 +2404,6 @@
       "date": "23/11/2026",
       "bulletin": "281",
       "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/23/BOCM-20261123-1.PDF",
-      "type": "Plaza / oposición"
-    },
-    {
-      "id": "MD-20261120-59",
-      "province": "Madrid",
-      "title": "– Velilla de San Antonio. Ofertas de empleo. Proceso selectivo",
-      "entity": "VELILLA DE SAN ANTONIO",
-      "date": "20/11/2026",
-      "bulletin": "279",
-      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/20/BOCM-20261120-59.PDF",
-      "type": "Plaza / oposición"
-    },
-    {
-      "id": "MD-20261120-13",
-      "province": "Madrid",
-      "title": "Concurso de méritos – Resolución de 12 de noviembre de 2026, de la Universidad Carlos III de Madrid, de fecha de firma electrónica, por la que se anuncia la convocatoria de concurso específico de méritos para la provisión de un puesto de trabajo de personal técnico de gestión, y de administración y servicios funcionario adscrito a los Subgrupos A2/C1 en esta Universidad",
-      "entity": "UNIVERSIDAD CARLOS III",
-      "date": "20/11/2026",
-      "bulletin": "279",
-      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/20/BOCM-20261120-13.PDF",
-      "type": "Plaza / oposición"
-    },
-    {
-      "id": "MD-20261120-6",
-      "province": "Madrid",
-      "title": "Puesto libre designación – Orden 1806/2026, de 11 de noviembre, de la Consejera de Sanidad, por la que se aprueba convocatoria pública para la provisión de puestos de trabajo vacantes en la Consejería de Sanidad por el procedimiento de Libre Designación",
-      "entity": "CONSEJERÍA DE SANIDAD",
-      "date": "20/11/2026",
-      "bulletin": "279",
-      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/20/BOCM-20261120-6.PDF",
-      "type": "Plaza / oposición"
-    },
-    {
-      "id": "MD-20261120-5",
-      "province": "Madrid",
-      "title": "Puesto libre designación – Orden 1805/2026, de 12 de noviembre, de la Consejera de Sanidad, por la que se aprueba convocatoria pública para la provisión de puestos de trabajo vacantes en la Consejería de Sanidad, por el procedimiento de Libre Designación",
-      "entity": "CONSEJERÍA DE SANIDAD",
-      "date": "20/11/2026",
-      "bulletin": "279",
-      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/20/BOCM-20261120-5.PDF",
-      "type": "Plaza / oposición"
-    },
-    {
-      "id": "MD-20261120-4",
-      "province": "Madrid",
-      "title": "Puesto libre designación – Orden 1804/2026, de 11 de noviembre, de la Consejera de Sanidad, por la que se aprueba convocatoria pública para la provisión de puestos de trabajo vacantes en la Consejería de Sanidad por el procedimiento de Libre Designación",
-      "entity": "CONSEJERÍA DE SANIDAD",
-      "date": "20/11/2026",
-      "bulletin": "279",
-      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/20/BOCM-20261120-4.PDF",
-      "type": "Plaza / oposición"
-    },
-    {
-      "id": "MD-20261120-1",
-      "province": "Madrid",
-      "title": "Puesto libre designación – Orden de 11 de noviembre de 2026, de la Consejera de Economía, Hacienda y Empleo, por la que se aprueba convocatoria pública para la provisión de un puesto de trabajo vacante en la Consejería de Digitalización, de conformidad con el artículo 55 de la Ley 1/1986, de 10 de abril, de la Función Pública de la Comunidad de Madrid, por el procedimiento de Libre Designación",
-      "entity": "CONSEJERÍA DE ECONOMÍA, HACIENDA Y EMPLEO",
-      "date": "20/11/2026",
-      "bulletin": "279",
-      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/20/BOCM-20261120-1.PDF",
       "type": "Plaza / oposición"
     }
   ]

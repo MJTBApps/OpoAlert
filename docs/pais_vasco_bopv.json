@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "País Vasco (BOPV)",
   "source": "https://api.euskadi.eus/bopv/administrative-acts",
-  "lastCheckedUTC": "2026-12-19T19:21:16.246955+00:00",
+  "lastCheckedUTC": "2026-12-20T11:05:03.076999+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
     "bulletin": "242",
-    "pagesVisited": 20,
-    "announcementsRead": 215,
-    "opportunities": 16
+    "pagesVisited": 19,
+    "announcementsRead": 202,
+    "opportunities": 15
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-20",
-    "rangeEnd": "2026-12-19",
+    "rangeStart": "2026-11-21",
+    "rangeEnd": "2026-12-20",
     "bulletins": [
-      "223",
       "224",
       "225",
       "226",
@@ -38,7 +37,6 @@
       "242"
     ],
     "publicationDates": [
-      "2026-11-20",
       "2026-11-23",
       "2026-11-24",
       "2026-11-25",
@@ -69,11 +67,12 @@
       "2026-12-08",
       "2026-12-12",
       "2026-12-13",
-      "2026-12-19"
+      "2026-12-19",
+      "2026-12-20"
     ],
-    "issuesRead": 20,
-    "announcementsRead": 215,
-    "opportunities": 16
+    "issuesRead": 19,
+    "announcementsRead": 202,
+    "opportunities": 15
   },
   "notices": [
     {
@@ -225,16 +224,6 @@
       "bulletin": "225",
       "type": "Plaza / oposición",
       "url": "https://www.euskadi.eus/bopv2/datos/2026/11/2605017a.pdf"
-    },
-    {
-      "id": "PV-2026-4970",
-      "province": "País Vasco (BOPV)",
-      "title": "RESOLUCIÓN 1851/2026, de 10 de noviembre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se aprueban las bases que han de regir el proceso selectivo para la adquisición del vínculo estatutario fijo en Osakidetza-Servicio vasco de salud, por personas con discapacidad intelectual, convocado en los años 2023-2024-2025.",
-      "entity": "Osakidetza-Servicio vasco de salud",
-      "date": "20/11/2026",
-      "bulletin": "223",
-      "type": "Plaza / oposición",
-      "url": "https://www.euskadi.eus/bopv2/datos/2026/11/2604970a.pdf"
     }
   ]
 }
