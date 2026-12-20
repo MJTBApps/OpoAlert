@@ -1,14 +1,7 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-19T19:50:56+00:00",
+ "updatedUTC": "2026-12-20T12:19:03+00:00",
  "items": {
-  "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5446": {
-   "days": 10,
-   "kind": "hábiles",
-   "text": "…sistema de concurso-oposición, se abre el plazo de presentación de solicitudes, que será de diez días hábiles a contar desde el día siguiente a la publicación de este anuncio en el Boletín Oficial de la Provincia.",
-   "page": 1,
-   "hasta": "2026-12-04"
-  },
   "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5470": {
    "days": 20,
    "kind": "hábiles",
@@ -66,7 +59,6 @@
   }
  },
  "none": [
-  "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5452",
   "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5468",
   "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5587",
   "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5634",
@@ -83,8 +75,6 @@
  ],
  "tries": {},
  "sedes": {
-  "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5446": "https://aldeadelcano.sedelectronica.es/",
-  "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5452": "https://aytonavalmoral.sedelectronica.es/",
   "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5468": "https://aytonavalmoral.sedelectronica.es/",
   "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5469": "https://sede.plasencia.es/",
   "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5470": "https://sede.plasencia.es/",
@@ -99,12 +89,6 @@
   "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5856": "https://jarandilladelavera.sedelectronica.es/"
  },
  "sedeRaw": {
-  "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5446": [
-   "https://aldeadelcano.sedelectronica.es/"
-  ],
-  "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5452": [
-   "https://aytonavalmoral.sedelectronica.es/"
-  ],
   "https://bop.dip-caceres.es/bop/services/anuncios/contenidoPdfIdAnuncio?csv=BOP-2026-5468": [
    "https://aytonavalmoral.sedelectronica.es/"
   ],
