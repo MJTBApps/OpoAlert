@@ -1,28 +1,7 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-20T12:19:03+00:00",
+ "updatedUTC": "2026-12-20T15:20:01+00:00",
  "items": {
-  "https://app.dipalme.org/bop/services/manager/edicto/2026/3234/anuncio.pdf": {
-   "days": 20,
-   "kind": "naturales",
-   "text": "…Vuela (Guadalinfo) de Albanchez, se abre el plazo de presentación de solicitudes, que será de 20 días naturales a contar desde el día siguiente a la publicación de este anuncio en Boletín Oficial de la Provincia.",
-   "page": 1,
-   "hasta": "2026-12-10"
-  },
-  "https://app.dipalme.org/bop/services/manager/edicto/2026/3225/anuncio.pdf": {
-   "days": 10,
-   "kind": "hábiles",
-   "text": "El plazo para la presentación de solicitudes de participación será de DIEZ DÍAS HÁBILES, a contar desde el siguiente a la publicación del presente Anuncio (en extracto) de convocatoria en el BOP de Almería.",
-   "page": 1,
-   "hasta": "2026-12-04"
-  },
-  "https://app.dipalme.org/bop/services/manager/edicto/2026/3224/anuncio.pdf": {
-   "days": 10,
-   "kind": "hábiles",
-   "text": "El plazo para la presentación de solicitudes de participación será de DIEZ DÍAS HÁBILES, a contar desde el siguiente a la publicación del presente Anuncio (en extracto) de convocatoria en el BOP de Almería.",
-   "page": 1,
-   "hasta": "2026-12-04"
-  },
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3261/anuncio.pdf": {
    "days": 20,
    "kind": "hábiles",
@@ -87,12 +66,9 @@
   }
  },
  "none": [
-  "https://app.dipalme.org/bop/services/manager/edicto/2026/3216/anuncio.pdf",
-  "https://app.dipalme.org/bop/services/manager/edicto/2026/3217/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3245/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3247/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3248/anuncio.pdf",
-  "https://app.dipalme.org/bop/services/manager/edicto/2026/3250/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3287/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3289/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3290/anuncio.pdf",
@@ -122,9 +98,6 @@
  "tries": {},
  "sedes": {
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3192/anuncio.pdf": "https://www.seron.es/",
-  "https://app.dipalme.org/bop/services/manager/edicto/2026/3216/anuncio.pdf": "https://sede.aytoalmeria.es/",
-  "https://app.dipalme.org/bop/services/manager/edicto/2026/3217/anuncio.pdf": "https://sede.aytoalmeria.es/",
-  "https://app.dipalme.org/bop/services/manager/edicto/2026/3234/anuncio.pdf": "https://www.albanchez.es/",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3249/anuncio.pdf": "https://www.dipalme.org/",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3260/anuncio.pdf": "https://balanegra.sedelectronica.es/",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3261/anuncio.pdf": "https://balanegra.sedelectronica.es/",
@@ -142,15 +115,6 @@
  "sedeRaw": {
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3192/anuncio.pdf": [
    "https://www.seron.es/"
-  ],
-  "https://app.dipalme.org/bop/services/manager/edicto/2026/3216/anuncio.pdf": [
-   "https://sede.aytoalmeria.es/"
-  ],
-  "https://app.dipalme.org/bop/services/manager/edicto/2026/3217/anuncio.pdf": [
-   "https://sede.aytoalmeria.es/"
-  ],
-  "https://app.dipalme.org/bop/services/manager/edicto/2026/3234/anuncio.pdf": [
-   "https://www.albanchez.es/"
   ],
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3249/anuncio.pdf": [
    "https://www.dipalme.org/"
@@ -195,13 +159,10 @@
   ]
  },
  "sinSede": [
-  "https://app.dipalme.org/bop/services/manager/edicto/2026/3224/anuncio.pdf",
-  "https://app.dipalme.org/bop/services/manager/edicto/2026/3225/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3227/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3245/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3247/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3248/anuncio.pdf",
-  "https://app.dipalme.org/bop/services/manager/edicto/2026/3250/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3301/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3302/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3324/anuncio.pdf",
