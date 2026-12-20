@@ -2,22 +2,21 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Barcelona",
-  "lastCheckedUTC": "2026-12-19T19:18:49.513184+00:00",
+  "lastCheckedUTC": "2026-12-20T11:14:05.846740+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 285,
-    "opportunities": 285,
+    "announcementsRead": 282,
+    "opportunities": 282,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-11-20",
-    "rangeEnd": "2026-12-19",
+    "rangeStart": "2026-11-21",
+    "rangeEnd": "2026-12-20",
     "publicationDates": [
-      "2026-11-20",
       "2026-11-21",
       "2026-11-23",
       "2026-11-24",
@@ -48,12 +47,13 @@
       "2026-12-06",
       "2026-12-12",
       "2026-12-13",
-      "2026-12-19"
+      "2026-12-19",
+      "2026-12-20"
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 285,
-    "opportunities": 285
+    "announcementsRead": 282,
+    "opportunities": 282
   },
   "notices": [
     {
@@ -2875,36 +2875,6 @@
       "province": "Barcelona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/21818775"
-    },
-    {
-      "id": "CIDO5-22528434",
-      "title": "Borsa de treball de places de Tècnic de comunicació/mitjans de comunicació",
-      "entity": "Ajuntament d'Olèrdola",
-      "date": "20/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22528434"
-    },
-    {
-      "id": "CIDO5-22528404",
-      "title": "Borsa de treball de places d'Administratiu",
-      "entity": "Ajuntament d'Artés",
-      "date": "20/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22528404"
-    },
-    {
-      "id": "CIDO5-22113581",
-      "title": "2 places d'Agent de la Policia Local",
-      "entity": "Ajuntament d'Artés",
-      "date": "20/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22113581"
     }
   ]
 }

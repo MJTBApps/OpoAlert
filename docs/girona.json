@@ -2,22 +2,21 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Girona",
-  "lastCheckedUTC": "2026-12-19T19:18:49.513184+00:00",
+  "lastCheckedUTC": "2026-12-20T11:14:05.846740+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 68,
-    "opportunities": 68,
+    "announcementsRead": 63,
+    "opportunities": 63,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-11-20",
-    "rangeEnd": "2026-12-19",
+    "rangeStart": "2026-11-21",
+    "rangeEnd": "2026-12-20",
     "publicationDates": [
-      "2026-11-20",
       "2026-11-23",
       "2026-11-24",
       "2026-11-25",
@@ -48,12 +47,13 @@
       "2026-12-08",
       "2026-12-12",
       "2026-12-13",
-      "2026-12-19"
+      "2026-12-19",
+      "2026-12-20"
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 68,
-    "opportunities": 68
+    "announcementsRead": 63,
+    "opportunities": 63
   },
   "notices": [
     {
@@ -685,56 +685,6 @@
       "province": "Girona",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/22450110"
-    },
-    {
-      "id": "CIDO6-22528670",
-      "title": "Borsa de treball de places de Tècnic de Joventut",
-      "entity": "Ajuntament de Puigcerdà",
-      "date": "20/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22528670"
-    },
-    {
-      "id": "CIDO6-22525237",
-      "title": "1 plaça de Cap de protecció civil",
-      "entity": "Ajuntament de Blanes",
-      "date": "20/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22525237"
-    },
-    {
-      "id": "CIDO6-22389624",
-      "title": "1 plaça d'Auxiliar administratiu",
-      "entity": "Ajuntament de Bescanó",
-      "date": "20/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22389624"
-    },
-    {
-      "id": "CIDO6-22389621",
-      "title": "1 plaça de Tècnic d'administració especial àmbit jurídic",
-      "entity": "Ajuntament de Bescanó",
-      "date": "20/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22389621"
-    },
-    {
-      "id": "CIDO6-21398767",
-      "title": "1 plaça de Tècnic de gestió per prestar serveis a la Secció de serveis educatius",
-      "entity": "Ajuntament de Girona",
-      "date": "20/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/21398767"
     }
   ]
 }
