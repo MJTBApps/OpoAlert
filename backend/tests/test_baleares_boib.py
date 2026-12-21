@@ -39,8 +39,10 @@ class BaleresTest(unittest.TestCase):
   ib.validate_pdf_url("https://www.caib.es/eboibfront/eli/es-ib/o/2026/10/23/39/dof/spa/pdf",138,date(2026,10,29))
   ib.validate_pdf_url("https://www.caib.es/eboibfront/pdf/es/not/_L7ovkKJKZ_65EH7gdCpj_QxuzA5mQFLugmHggj8IcM=",120,date(2026,9,26))
   ib.validate_pdf_url("https://www.caib.es/eboibfront/pdf/es/2025/2/1209817",2,date(2026,1,3))
+  # Otro año en la ruta: no se rechaza, pero el PDF debe confirmar número y fecha
+  # (resolve_pdf; fallo del portal del 20-21/12/2026, test_baleares_pdf_ano.py).
+  self.assertTrue(ib.validate_pdf_url("https://www.caib.es/eboibfront/pdf/es/2025/120/1209817",120,date(2026,9,26)))
   for url,num,day in (("https://www.caib.es/eboibfront/pdf/es/2025/2/1209817",3,date(2026,1,3)),
-                      ("https://www.caib.es/eboibfront/pdf/es/2025/120/1209817",120,date(2026,9,26)),
                       ("https://example.com/eboibfront/pdf/es/2026/2/1209817",2,date(2026,1,3))):
    with self.assertRaises(ProvincialCoverageError):ib.validate_pdf_url(url,num,day)
  def test_no_fixed_dates(self):

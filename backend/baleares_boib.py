@@ -76,25 +76,30 @@ def html_page(url):
  if not soup.select_one("h1") or "Boletín Oficial de las Illes Balears" not in soup.select_one("h1").get_text(" ",strip=True):
   invalid(f"no es BOIB oficial: {url}")
  return soup
+def pdf_years(day):
+ # La ruta lleva el año del documento: en los primeros boletines del año
+ # aparecen documentos del año anterior (p. ej. /pdf/es/2025/2/… en el BOIB 2/2026).
+ return {day.year,day.year-1} if day.month<=2 else {day.year}
 def validate_pdf_url(url,number,day):
+ """Comprueba la forma del enlace. Devuelve True si el año de la ruta no es
+ el esperado: entonces el PDF debe confirmar número y fecha (resolve_pdf)."""
  u=check_url(url)
  match=PDF_OLD_RE.fullmatch(u.path)
  if match:
-  # La ruta lleva el año del documento: en los primeros boletines del año
-  # aparecen documentos del año anterior (p. ej. /pdf/es/2025/2/… en el BOIB 2/2026).
-  years={day.year,day.year-1} if day.month<=2 else {day.year}
-  if int(match[1]) not in years or int(match[2])!=number or u.query:
+  if int(match[2])!=number or u.query or not 2000<=int(match[1])<=day.year:
    invalid("PDF de otro boletín "+url)
-  return
+  return int(match[1]) not in pdf_years(day)
  if not (PDF_ELI_RE.fullmatch(u.path) or PDF_NOT_RE.fullmatch(u.path)) or u.query:
   invalid("versión PDF ELI no oficial "+url)
+ return False
 def check_pdf(url):
- # El portal devuelve a veces una página en lugar del PDF (02/11/2026): hasta tres intentos.
- for attempt in range(3):
+ # El portal devuelve a veces una página en lugar del PDF (02/11/2026) o una
+ # respuesta vacía sin tipo (21/12/2026): hasta cinco intentos.
+ for attempt in range(5):
   r=fetch(url,timeout=(10,43),stream=True,headers={"Range":"bytes=0-127"})
   if r.status_code in (200,206) and "pdf" in r.headers.get("Content-Type","").lower():break
   r.close()
-  if attempt<2:time.sleep(4*(attempt+1))
+  if attempt<4:time.sleep(4*(attempt+1))
  try:
   if (r.status_code not in (200,206) or
       "pdf" not in r.headers.get("Content-Type","").lower()):
@@ -106,6 +111,58 @@ def check_pdf(url):
  except requests.RequestException as e:invalid("error verificando PDF "+str(e)[:170])
  finally:r.close()
  if not first.startswith(b"%PDF-"):invalid("archivo no es PDF original "+url)
+MONTH_NAMES={v:k for k,v in MONTHS.items()}
+MAX_PDF_BYTES=60_000_000
+def pdf_matches(content,number,day):
+ """La cabecera de la primera página del PDF dice «Núm. N» y la fecha del boletín."""
+ import pymupdf
+ try:
+  with pymupdf.open(stream=content,filetype="pdf") as doc:
+   head=doc[0].get_text()[:500] if doc.page_count else ""
+ except Exception:return False
+ head=re.sub(r"\s+"," ",head)
+ return (re.search(rf"\bN[úu]m\. {number}\b",head) is not None and
+         re.search(rf"\b0?{day.day} de {MONTH_NAMES[day.month]} de {day.year}\b",head) is not None)
+def download_pdf(url):
+ check_url(url)
+ r=fetch(url,timeout=(10,60),stream=True)
+ try:
+  if r.status_code!=200 or "pdf" not in r.headers.get("Content-Type","").lower():return None
+  data=b""
+  for piece in r.iter_content(65536):
+   data+=piece
+   if len(data)>MAX_PDF_BYTES:return None
+ except requests.RequestException:return None
+ finally:r.close()
+ return data if data.startswith(b"%PDF-") else None
+def resolve_pdf(job):
+ """Devuelve el enlace del PDF oficial de una candidata.
+
+ Fallo del portal del 20-21/12/2026: algunos enlaces de la sede llevaban en la
+ ruta un año que no es el del boletín (/pdf/es/2025/160/1235282 en el BOIB
+ 160/2026) y, al corregirlos, la ruta con el año del boletín devolvía la página
+ «Manteniment» en lugar del PDF, que sí se servía con el otro año. Solo para
+ enlaces /pdf/es/<año>/<número>/<documento>: se prueban, en el mismo dominio y
+ con el mismo número y documento, el año del enlace y los del boletín, y solo
+ se acepta un PDF cuya primera página dice ese número y esa fecha."""
+ url,number,day,odd_year=job
+ match=PDF_OLD_RE.fullmatch(urlsplit(url).path)
+ if not odd_year:
+  try:
+   check_pdf(url);return url
+  except ProvincialCoverageError:
+   if not match:raise
+ # La sede alterna PDF y «Manteniment» de un momento a otro: tres vueltas.
+ for attempt in range(3):
+  if attempt:time.sleep(5*attempt)
+  for year in dict.fromkeys([int(match[1]),day.year,day.year-1]):
+   alt=f"https://{HOST}/eboibfront/pdf/es/{year}/{number}/{match[3]}"
+   content=download_pdf(alt)
+   if content and pdf_matches(content,number,day):
+    if alt!=url:
+     print(f"BALEARES aviso: el enlace {url} no sirve el PDF; se usa {alt} (el PDF dice BOIB {number} de {day})",flush=True)
+    return alt
+ invalid(f"el PDF del BOIB {number} no se encuentra o no es de ese boletín: {url}")
 def months_between(start,end):
  y,m=start.year,start.month
  while (y,m)<=(end.year,end.month):
@@ -168,7 +225,7 @@ def issue(item):
   sections[match[3]]=target
  if not 1<=len(sections)<=5:
   invalid(f"BOIB {number}: índice sin listado completo de secciones: {sections}")
- count=0;found=[];seen=set()
+ count=0;found=[];seen=set();checks=[]
  for code,path in sorted(sections.items()):
   page=html_page(path)
   ptitle=page.title.get_text(" ",strip=True) if page.title else ""
@@ -198,15 +255,16 @@ def issue(item):
     invalid(f"BOIB {number}: número edicto duplicado {entry}")
    seen.add(key);count+=1
    target=urljoin(path,pdfs[0]["href"])
-   validate_pdf_url(target,number,day)
+   odd_year=validate_pdf_url(target,number,day)
    kind=employment(title)
    if kind:
+    checks.append((target,number,day,odd_year))
     found.append({"id":f"IB-{key[0]}-{entry}","province":PROVINCE,
        "title":title,"entity":label,"date":day.strftime("%d/%m/%Y"),
        "bulletin":str(number),"type":kind,"url":target})
  print(f"BALEARES BOIB {day} n.º {number} {'EXTRA' if extra else 'ordinario'}: {count} anuncios, {len(found)} candidatas, {len(sections)} secciones",flush=True)
  if count<1:invalid(f"BOIB {number}: boletín vacío")
- return {"day":day,"number":str(number),"read":count,"notices":found,"extra":extra}
+ return {"day":day,"number":str(number),"read":count,"notices":found,"extra":extra,"checks":checks}
 def audit(today=None):
  end=today or date.today()
  start=end-timedelta(days=29)
@@ -223,12 +281,14 @@ def audit(today=None):
   invalid(f"BOIB: solo {ordinary} ediciones ordinarias en 30 días")
  if sum(x["read"] for x in issues)<MIN_READ_PER_ISSUE*ordinary:
   invalid("BOIB: volumen de avisos anormalmente bajo")
- candidates=[n["url"] for x in issues for n in x["notices"]]
- if not candidates:invalid("BOIB: no se identificaron convocatorias")
+ jobs=sorted({c for x in issues for c in x["checks"]},key=lambda c:c[0])
+ if not jobs:invalid("BOIB: no se identificaron convocatorias")
  with ThreadPoolExecutor(max_workers=WORKERS) as pool:
-  list(pool.map(check_pdf,sorted(set(candidates))))
- print(f"BALEARES PDF VERIFICADOS: {len(set(candidates))} originales",flush=True)
- for x in issues:x.pop("extra")
+  resolved=dict(zip([c[0] for c in jobs],pool.map(resolve_pdf,jobs)))
+ for x in issues:
+  for n in x["notices"]:n["url"]=resolved[n["url"]]
+ print(f"BALEARES PDF VERIFICADOS: {len(jobs)} originales",flush=True)
+ for x in issues:x.pop("extra");x.pop("checks")
  return publish_audit(SOURCE,PROVINCE,issues,today=end,min_issues=MIN_ISSUES)
 if __name__=="__main__":
  p=argparse.ArgumentParser()
