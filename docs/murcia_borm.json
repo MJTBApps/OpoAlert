@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Región de Murcia (BORM)",
   "source": "https://transparencia.carm.es/rest-services/services/restFile/BORMIndice.json",
-  "lastCheckedUTC": "2026-12-20T19:34:43.644703+00:00",
+  "lastCheckedUTC": "2026-12-21T11:57:37.294210+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "292",
+    "bulletin": "293",
     "pagesVisited": 24,
-    "announcementsRead": 587,
-    "opportunities": 59
+    "announcementsRead": 608,
+    "opportunities": 58
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-21",
-    "rangeEnd": "2026-12-20",
+    "rangeStart": "2026-11-22",
+    "rangeEnd": "2026-12-21",
     "bulletins": [
-      "270",
       "271",
       "272",
       "9E",
@@ -39,10 +38,10 @@
       "289",
       "290",
       "291",
-      "292"
+      "292",
+      "293"
     ],
     "publicationDates": [
-      "2026-11-21",
       "2026-11-23",
       "2026-11-24",
       "2026-11-24",
@@ -65,7 +64,8 @@
       "2026-12-16",
       "2026-12-17",
       "2026-12-18",
-      "2026-12-19"
+      "2026-12-19",
+      "2026-12-21"
     ],
     "nonPublicationDates": [
       "2026-11-22",
@@ -77,10 +77,40 @@
       "2026-12-20"
     ],
     "issuesRead": 24,
-    "announcementsRead": 587,
-    "opportunities": 59
+    "announcementsRead": 608,
+    "opportunities": 58
   },
   "notices": [
+    {
+      "id": "MU-2026-6380",
+      "province": "Región de Murcia (BORM)",
+      "title": "Acuerdo de Junta de Gobierno Local del Ayuntamiento de Lorca, de fecha 4 de diciembre de 2026, sobre aprobación de bases de la convocatoria de oposición para la constitución de una bolsa de empleo o lista de espera de carácter temporal de Conserje-Notificador/a del Ayuntamiento de Lorca.",
+      "entity": "Lorca",
+      "date": "21/12/2026",
+      "bulletin": "293",
+      "type": "Bolsa de trabajo",
+      "url": "https://www.borm.es/services/anuncio/847064/pdf"
+    },
+    {
+      "id": "MU-2026-6379",
+      "province": "Región de Murcia (BORM)",
+      "title": "Convocatoria y bases específicas del proceso selectivo para la cobertura de una plaza de Subinspector de Policía. Promoción interna.",
+      "entity": "Jumilla",
+      "date": "21/12/2026",
+      "bulletin": "293",
+      "type": "Plaza / oposición",
+      "url": "https://www.borm.es/services/anuncio/847063/pdf"
+    },
+    {
+      "id": "MU-2026-6378",
+      "province": "Región de Murcia (BORM)",
+      "title": "Convocatoria y bases específicas del proceso selectivo para la cobertura de cuatro plazas de Agente de Policía.",
+      "entity": "Jumilla",
+      "date": "21/12/2026",
+      "bulletin": "293",
+      "type": "Plaza / oposición",
+      "url": "https://www.borm.es/services/anuncio/847062/pdf"
+    },
     {
       "id": "MU-2026-6343",
       "province": "Región de Murcia (BORM)",
@@ -630,46 +660,6 @@
       "bulletin": "271",
       "type": "Bolsa de trabajo",
       "url": "https://www.borm.es/services/anuncio/846462/pdf"
-    },
-    {
-      "id": "MU-2026-5773",
-      "province": "Región de Murcia (BORM)",
-      "title": "Bases para la constitución de una lista de espera o bolsa de trabajo temporal de Trabajadores/as Sociales del Ayuntamiento de Mazarrón por oposición.",
-      "entity": "Mazarrón",
-      "date": "21/11/2026",
-      "bulletin": "270",
-      "type": "Bolsa de trabajo",
-      "url": "https://www.borm.es/services/anuncio/846455/pdf"
-    },
-    {
-      "id": "MU-2026-5772",
-      "province": "Región de Murcia (BORM)",
-      "title": "Bases para la constitución de una bolsa de empleo de Letrado Urbanista en el Ayuntamiento de Mazarrón.",
-      "entity": "Mazarrón",
-      "date": "21/11/2026",
-      "bulletin": "270",
-      "type": "Bolsa de trabajo",
-      "url": "https://www.borm.es/services/anuncio/846454/pdf"
-    },
-    {
-      "id": "MU-2026-5768",
-      "province": "Región de Murcia (BORM)",
-      "title": "Anuncio de convocatoria de proceso selectivo para cubrir una (1) plaza de Auxiliar Administrativo/a, Escala de Administración General, Subescala Auxiliar, Grupo C, Subgrupo C2 mediante oposición libre, en el Ayuntamiento de Librilla.",
-      "entity": "Librilla",
-      "date": "21/11/2026",
-      "bulletin": "270",
-      "type": "Plaza / oposición",
-      "url": "https://www.borm.es/services/anuncio/846450/pdf"
-    },
-    {
-      "id": "MU-2026-5763",
-      "province": "Región de Murcia (BORM)",
-      "title": "Declaración de caducidad de la oferta de empleo público de 2022 y desistimiento parcial de la convocatoria para la provisión en propiedad mediante proceso de oposición libre, de nueve plazas de Agente del Cuerpo de la Policía Local y continuidad del proceso selectivo para las plazas vigentes, OEP 2023 y OEP 2024.",
-      "entity": "Alcantarilla",
-      "date": "21/11/2026",
-      "bulletin": "270",
-      "type": "Plaza / oposición",
-      "url": "https://www.borm.es/services/anuncio/846445/pdf"
     }
   ]
 }

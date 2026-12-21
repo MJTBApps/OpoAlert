@@ -2,25 +2,24 @@
   "schemaVersion": 1,
   "source": "https://www.bocm.es/listado-de-boletines",
   "province": "Madrid",
-  "lastCheckedUTC": "2026-12-20T19:43:11.795713+00:00",
+  "lastCheckedUTC": "2026-12-21T11:58:25.004328+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "304",
+    "bulletin": "305",
     "pagesVisited": 25,
-    "announcementsRead": 1728,
-    "opportunities": 227
+    "announcementsRead": 1768,
+    "opportunities": 235
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-21",
-    "rangeEnd": "2026-12-20",
+    "rangeStart": "2026-11-22",
+    "rangeEnd": "2026-12-21",
     "issuesRead": 25,
     "pagesVisited": 25,
-    "announcementsRead": 1728,
-    "opportunities": 227,
+    "announcementsRead": 1768,
+    "opportunities": 235,
     "bulletins": [
-      "280",
       "281",
       "282",
       "283",
@@ -44,10 +43,10 @@
       "301",
       "302",
       "303",
-      "304"
+      "304",
+      "305"
     ],
     "publicationDates": [
-      "2026-11-21",
       "2026-11-23",
       "2026-11-24",
       "2026-11-25",
@@ -71,7 +70,8 @@
       "2026-12-16",
       "2026-12-17",
       "2026-12-18",
-      "2026-12-19"
+      "2026-12-19",
+      "2026-12-21"
     ],
     "nonPublicationDates": [
       "2026-11-22",
@@ -81,7 +81,6 @@
       "2026-12-20"
     ],
     "editionPDFs": [
-      "https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/11/21/28000.PDF",
       "https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/11/23/28100.PDF",
       "https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/11/24/28200.PDF",
       "https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/11/25/28300.PDF",
@@ -105,12 +104,13 @@
       "https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/12/16/30100.PDF",
       "https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/12/17/30200.PDF",
       "https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/12/18/30300.PDF",
-      "https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/12/19/30400.PDF"
+      "https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/12/19/30400.PDF",
+      "https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/12/21/30500.PDF"
     ],
     "parseMethods": [
       "xml",
       "xml",
-      "xml",
+      "html",
       "xml",
       "xml",
       "xml",
@@ -136,6 +136,86 @@
     ]
   },
   "notices": [
+    {
+      "id": "MD-20261221-68",
+      "province": "Madrid",
+      "title": "– Villalbilla. Ofertas de empleo. Proceso selectivo",
+      "entity": "Villalbilla",
+      "date": "21/12/2026",
+      "bulletin": "305",
+      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/21/BOCM-20261221-68.PDF",
+      "type": "Plaza / oposición"
+    },
+    {
+      "id": "MD-20261221-54",
+      "province": "Madrid",
+      "title": "– Guadalix de la Sierra. Ofertas de empleo. Proceso selectivo",
+      "entity": "Guadalix de la Sierra",
+      "date": "21/12/2026",
+      "bulletin": "305",
+      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/21/BOCM-20261221-54.PDF",
+      "type": "Plaza / oposición"
+    },
+    {
+      "id": "MD-20261221-49",
+      "province": "Madrid",
+      "title": "– Boadilla del Monte. Ofertas de empleo. Proceso selectivo",
+      "entity": "Boadilla del Monte",
+      "date": "21/12/2026",
+      "bulletin": "305",
+      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/21/BOCM-20261221-49.PDF",
+      "type": "Plaza / oposición"
+    },
+    {
+      "id": "MD-20261221-48",
+      "province": "Madrid",
+      "title": "– Boadilla del Monte. Ofertas de empleo. Proceso selectivo",
+      "entity": "Boadilla del Monte",
+      "date": "21/12/2026",
+      "bulletin": "305",
+      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/21/BOCM-20261221-48.PDF",
+      "type": "Plaza / oposición"
+    },
+    {
+      "id": "MD-20261221-9",
+      "province": "Madrid",
+      "title": "Concurso de traslados – Resolución de 1 de diciembre de 2026, de la Universidad Politécnica de Madrid, por la que se anuncia convocatoria pública de concurso de traslado para cubrir plazas vacantes en la relación de puestos de trabajo de Personal Técnico, de Gestión y de Administración y Servicios Laboral de esta Universidad",
+      "entity": "UNIVERSIDAD POLITÉCNICA DE MADRID",
+      "date": "21/12/2026",
+      "bulletin": "305",
+      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/21/BOCM-20261221-9.PDF",
+      "type": "Plaza / oposición"
+    },
+    {
+      "id": "MD-20261221-7",
+      "province": "Madrid",
+      "title": "Convocatoria proceso selectivo – Resolución 78/2026, de 18 de diciembre, del Director del Centro de Enseñanza Superior Cardenal Cisneros, por la que se hace pública la oferta de empleo de una plaza de duración indefinida en la Fundación Universitaria Fray Francisco Jiménez de Cisneros",
+      "entity": "CONSEJERÍA DE EDUCACIÓN, CIENCIA  Y UNIVERSIDADES",
+      "date": "21/12/2026",
+      "bulletin": "305",
+      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/21/BOCM-20261221-7.PDF",
+      "type": "Plaza / oposición"
+    },
+    {
+      "id": "MD-20261221-6",
+      "province": "Madrid",
+      "title": "Resolución proceso selectivo – Resolución de 16 de diciembre de 2026, de la Dirección General de Función Pública, por la que se resuelve el proceso extraordinario de estabilización de empleo temporal para el acceso a plazas de carácter laboral de la categoría profesional de Técnico en Cuidados Auxiliares de Enfermería (Grupo IV, Nivel 3, Área D) de la Comunidad de Madrid, al amparo de lo recogido en las disposiciones adicionales sexta y octava de la Ley 20/2021, de 28 de diciembre, de medidas urgentes para la reducción de la temporalidad en el empleo público",
+      "entity": "CONSEJERÍA DE ECONOMÍA, HACIENDA Y EMPLEO",
+      "date": "21/12/2026",
+      "bulletin": "305",
+      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/21/BOCM-20261221-6.PDF",
+      "type": "Plaza / oposición"
+    },
+    {
+      "id": "MD-20261221-2",
+      "province": "Madrid",
+      "title": "Puesto libre designación – Orden de 11 de diciembre de 2026, de la Consejera de Economía, Hacienda y Empleo, por la que se aprueba convocatoria pública para la provisión de un puesto de trabajo vacante en la Consejería de Medio Ambiente, Agricultura e Interior, de conformidad con el artículo 55 de la Ley 1/1986, de 10 de abril, de la Función Pública de la Comunidad de Madrid, por el procedimiento de Libre Designación",
+      "entity": "CONSEJERÍA DE ECONOMÍA, HACIENDA Y EMPLEO",
+      "date": "21/12/2026",
+      "bulletin": "305",
+      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/21/BOCM-20261221-2.PDF",
+      "type": "Plaza / oposición"
+    },
     {
       "id": "MD-20261218-67",
       "province": "Madrid",
@@ -2050,7 +2130,7 @@
       "id": "MD-20261125-50",
       "province": "Madrid",
       "title": "– Getafe. Ofertas de empleo. Proceso selectivo",
-      "entity": "GETAFE",
+      "entity": "Getafe",
       "date": "25/11/2026",
       "bulletin": "283",
       "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/25/BOCM-20261125-50.PDF",
@@ -2060,7 +2140,7 @@
       "id": "MD-20261125-48",
       "province": "Madrid",
       "title": "– Buitrago del Lozoya. Ofertas de empleo. Proceso selectivo",
-      "entity": "BUITRAGO DEL LOZOYA",
+      "entity": "Buitrago del Lozoya",
       "date": "25/11/2026",
       "bulletin": "283",
       "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/25/BOCM-20261125-48.PDF",
@@ -2070,7 +2150,7 @@
       "id": "MD-20261125-47",
       "province": "Madrid",
       "title": "– Boadilla del Monte. Ofertas de empleo. Proceso selectivo",
-      "entity": "BOADILLA DEL MONTE",
+      "entity": "Boadilla del Monte",
       "date": "25/11/2026",
       "bulletin": "283",
       "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/25/BOCM-20261125-47.PDF",
@@ -2080,7 +2160,7 @@
       "id": "MD-20261125-45",
       "province": "Madrid",
       "title": "– Alcorcón. Ofertas de empleo. Proceso selectivo",
-      "entity": "ALCORCÓN",
+      "entity": "Alcorcón",
       "date": "25/11/2026",
       "bulletin": "283",
       "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/25/BOCM-20261125-45.PDF",
@@ -2090,7 +2170,7 @@
       "id": "MD-20261125-23",
       "province": "Madrid",
       "title": "Convocatoria contrato – Resolución de 16 de noviembre de 2026, de la Dirección General de Infraestructuras y Servicios de la Consejería de Educación, Ciencia y Universidades, por la que se dispone la publicación en los boletines oficiales y en el “perfil del contratante” en Internet la ampliación del plazo de presentación de ofertas de la convocatoria del contrato de servicios de limpieza de distintas sedes de la Consejería de Educación, Ciencia y Universidades, dividido en 4 lotes",
-      "entity": "CONSEJERÍA DE EDUCACIÓN, CIENCIA  Y UNIVERSIDADES",
+      "entity": "CONSEJERÍA DE EDUCACIÓN, CIENCIA  Y UNIVERSIDADES",
       "date": "25/11/2026",
       "bulletin": "283",
       "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/25/BOCM-20261125-23.PDF",
@@ -2100,7 +2180,7 @@
       "id": "MD-20261125-11",
       "province": "Madrid",
       "title": "Puesto libre designación – Orden 3883/2026, de 17 de noviembre, de la Consejera de Familia, Juventud y Asuntos Sociales, por la que se aprueba convocatoria pública para la provisión de un puesto de trabajo vacante en la Agencia Madrileña de Atención Social, por el procedimiento de Libre Designación",
-      "entity": "CONSEJERÍA DE FAMILIA, JUVENTUD  Y ASUNTOS SOCIALES",
+      "entity": "CONSEJERÍA DE FAMILIA, JUVENTUD  Y ASUNTOS SOCIALES",
       "date": "25/11/2026",
       "bulletin": "283",
       "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/25/BOCM-20261125-11.PDF",
@@ -2110,7 +2190,7 @@
       "id": "MD-20261125-10",
       "province": "Madrid",
       "title": "Puesto libre designación – Orden 4549/2026, de 18 de noviembre, por la que se aprueba convocatoria pública para la provisión de un puesto de trabajo vacante en la Consejería de Medio Ambiente, Agricultura e Interior (Agencia de Seguridad y Emergencias Madrid 112), por el procedimiento de Libre Designación",
-      "entity": "CONSEJERÍA DE MEDIO AMBIENTE, AGRICULTURA  E INTERIOR",
+      "entity": "CONSEJERÍA DE MEDIO AMBIENTE, AGRICULTURA  E INTERIOR",
       "date": "25/11/2026",
       "bulletin": "283",
       "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/25/BOCM-20261125-10.PDF",
@@ -2120,7 +2200,7 @@
       "id": "MD-20261125-8",
       "province": "Madrid",
       "title": "Puesto libre designación – Orden de 12 de noviembre de 2026, del Consejero de Vivienda, Transportes e Infraestructuras, por la que se aprueba convocatoria pública para la provisión de un puesto de trabajo vacante en dicha Consejería (Agencia de Vivienda Social), por el procedimiento de Libre Designación",
-      "entity": "CONSEJERÍA DE VIVIENDA, TRANSPORTES  E INFRAESTRUCTURAS",
+      "entity": "CONSEJERÍA DE VIVIENDA, TRANSPORTES  E INFRAESTRUCTURAS",
       "date": "25/11/2026",
       "bulletin": "283",
       "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/25/BOCM-20261125-8.PDF",

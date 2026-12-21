@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "province": "País Vasco (BOPV)",
   "source": "https://api.euskadi.eus/bopv/administrative-acts",
-  "lastCheckedUTC": "2026-12-20T19:35:10.790863+00:00",
+  "lastCheckedUTC": "2026-12-21T11:57:53.207127+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "242",
-    "pagesVisited": 19,
-    "announcementsRead": 202,
-    "opportunities": 15
+    "bulletin": "243",
+    "pagesVisited": 20,
+    "announcementsRead": 232,
+    "opportunities": 17
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-21",
-    "rangeEnd": "2026-12-20",
+    "rangeStart": "2026-11-22",
+    "rangeEnd": "2026-12-21",
     "bulletins": [
       "224",
       "225",
@@ -34,7 +34,8 @@
       "239",
       "240",
       "241",
-      "242"
+      "242",
+      "243"
     ],
     "publicationDates": [
       "2026-11-23",
@@ -55,10 +56,10 @@
       "2026-12-15",
       "2026-12-16",
       "2026-12-17",
-      "2026-12-18"
+      "2026-12-18",
+      "2026-12-21"
     ],
     "nonPublicationDates": [
-      "2026-11-21",
       "2026-11-22",
       "2026-11-28",
       "2026-11-29",
@@ -70,11 +71,31 @@
       "2026-12-19",
       "2026-12-20"
     ],
-    "issuesRead": 19,
-    "announcementsRead": 202,
-    "opportunities": 15
+    "issuesRead": 20,
+    "announcementsRead": 232,
+    "opportunities": 17
   },
   "notices": [
+    {
+      "id": "PV-2026-5417",
+      "province": "País Vasco (BOPV)",
+      "title": "ACUERDO de 23 de noviembre de 2026, del Consejo de Gobierno de Unibasq-Agencia de Calidad del Sistema Universitario Vasco, por el que acuerda aprobar y publicar la convocatoria ordinaria para la evaluación y acreditación del personal doctor investigador, profesorado agregado, profesorado pleno, profesorado de investigación y del profesorado de las universidades privadas en posesión del título de doctor.",
+      "entity": "Emisor: consultar anuncio oficial (BOPV)",
+      "date": "21/12/2026",
+      "bulletin": "243",
+      "type": "Plaza / oposición",
+      "url": "https://www.euskadi.eus/bopv2/datos/2026/12/2605417a.pdf"
+    },
+    {
+      "id": "PV-2026-5409",
+      "province": "País Vasco (BOPV)",
+      "title": "RESOLUCIÓN 1775/2026, de 12 de noviembre, de la directora de Personas y Talento de Osakidetza-Servicio vasco de salud, por la que se declara desierta la convocatoria realizada mediante la Resolución 1527/2026, de 15 de septiembre, por la que se hace pública la convocatoria para la provisión, mediante el sistema de libre designación, del puesto de jefe/a de Sección Corporativa (Expedientes), en el Servicio de Compra Integrada y Catálogo, en la Subdirección de Análisis Económico y Logística Corporativa, de la Dirección de Estrategia Económica y Transformación, de la Dirección General de Osakidetza-Servicio vasco de salud.",
+      "entity": "Emisor: consultar anuncio oficial (BOPV)",
+      "date": "21/12/2026",
+      "bulletin": "243",
+      "type": "Plaza / oposición",
+      "url": "https://www.euskadi.eus/bopv2/datos/2026/12/2605409a.pdf"
+    },
     {
       "id": "PV-2026-5375",
       "province": "País Vasco (BOPV)",

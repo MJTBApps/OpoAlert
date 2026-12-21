@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "province": "Salamanca",
   "source": "https://www.lasalina.es/documentacion/bop/",
-  "lastCheckedUTC": "2026-12-20T19:35:51.957815+00:00",
+  "lastCheckedUTC": "2026-12-21T11:58:59.504112+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "243",
-    "pagesVisited": 18,
-    "announcementsRead": 282,
-    "opportunities": 10
+    "bulletin": "244",
+    "pagesVisited": 19,
+    "announcementsRead": 300,
+    "opportunities": 11
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-21",
-    "rangeEnd": "2026-12-20",
+    "rangeStart": "2026-11-22",
+    "rangeEnd": "2026-12-21",
     "bulletins": [
       "226",
       "227",
@@ -33,7 +33,8 @@
       "240",
       "241",
       "242",
-      "243"
+      "243",
+      "244"
     ],
     "publicationDates": [
       "2026-11-23",
@@ -53,10 +54,10 @@
       "2026-12-15",
       "2026-12-16",
       "2026-12-17",
-      "2026-12-18"
+      "2026-12-18",
+      "2026-12-21"
     ],
     "nonPublicationDates": [
-      "2026-11-21",
       "2026-11-22",
       "2026-11-28",
       "2026-11-29",
@@ -69,9 +70,9 @@
       "2026-12-19",
       "2026-12-20"
     ],
-    "issuesRead": 18,
-    "announcementsRead": 282,
-    "opportunities": 10,
+    "issuesRead": 19,
+    "announcementsRead": 300,
+    "opportunities": 11,
     "summaryPDFs": [
       "https://www.lasalina.es/documentacion/bop/2026/20261123/BOP-SA-20261123-000.pdf",
       "https://www.lasalina.es/documentacion/bop/2026/20261124/BOP-SA-20261124-000.pdf",
@@ -90,7 +91,8 @@
       "https://www.lasalina.es/documentacion/bop/2026/20261215/BOP-SA-20261215-000.pdf",
       "https://www.lasalina.es/documentacion/bop/2026/20261216/BOP-SA-20261216-000.pdf",
       "https://www.lasalina.es/documentacion/bop/2026/20261217/BOP-SA-20261217-000.pdf",
-      "https://www.lasalina.es/documentacion/bop/2026/20261218/BOP-SA-20261218-000.pdf"
+      "https://www.lasalina.es/documentacion/bop/2026/20261218/BOP-SA-20261218-000.pdf",
+      "https://www.lasalina.es/documentacion/bop/2026/20261221/BOP-SA-20261221-000.pdf"
     ],
     "CVECounts": [
       13,
@@ -110,11 +112,22 @@
       9,
       16,
       14,
-      20
+      20,
+      18
     ],
-    "originalPDFsChecked": 282
+    "originalPDFsChecked": 300
   },
   "notices": [
+    {
+      "id": "SA-20261221-002",
+      "province": "Salamanca",
+      "title": "Convocatoria y bases de la constitución de una bolsa de trabajo de Arquitecto/a Técnico/a para el Ayuntamiento de Salamanca",
+      "entity": "Ayuntamiento de Salamanca",
+      "date": "21/12/2026",
+      "bulletin": "244",
+      "type": "Bolsa de trabajo",
+      "url": "https://www.lasalina.es/documentacion/bop/2026/20261221/BOP-SA-20261221-002.pdf"
+    },
     {
       "id": "SA-20261217-011",
       "province": "Salamanca",
