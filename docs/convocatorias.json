@@ -1,18 +1,36 @@
 {
   "schemaVersion": 1,
   "source": "https://bop.dival.es/bop/xhtml/portal.xhtml",
-  "lastCheckedUTC": "2026-12-20T19:33:37.378860+00:00",
+  "lastCheckedUTC": "2026-12-21T13:37:44.781172+00:00",
   "coverage": {
-    "bulletin": "243",
-    "pagesVisited": 3,
-    "announcementsRead": 69,
-    "opportunities": 10,
+    "bulletin": "244",
+    "pagesVisited": 4,
+    "announcementsRead": 76,
+    "opportunities": 2,
     "complete": true,
     "status": "paginator_last_page",
     "details": "Se alcanzo la ultima pagina del paginador visible."
   },
-  "countNewBulletin": 10,
+  "countNewBulletin": 2,
   "notices": [
+    {
+      "id": "2026/15790",
+      "title": "Anuncio del Ayuntamiento de la Pobla de Vallbona sobre la aprobación de las bases de la convocatoria de once plazas de educación infantil, por promoción interna, incluidas en la oferta de empleo público de 2026.",
+      "entity": "Ayuntamiento de la Pobla de Vallbona",
+      "date": "21/12/2026",
+      "bulletin": "244",
+      "type": "Plaza / oposición",
+      "url": "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15790&lang=es"
+    },
+    {
+      "id": "2026/15511",
+      "title": "Anuncio del Ayuntamiento de Alzira sobre la aprobación de las bases específicas para la cobertura de una plaza de ingeniero/a técnico/a industrial, subgrupo A2. Convocatoria 30/2026.",
+      "entity": "Ayuntamiento de Alzira",
+      "date": "21/12/2026",
+      "bulletin": "244",
+      "type": "Plaza / oposición",
+      "url": "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15511&lang=es"
+    },
     {
       "id": "2026/15404",
       "title": "Anuncio del OAM Palau de la Música sobre la designación de los miembros del órgano técnico de selección en el proceso selectivo para la contratación laboral indefinida de tres personas en los puestos de profesorado de orquesta, instrumento violonchelo, del grupo de titulación A, subgrupo A1, correspondiente a la oferta de empleo público extraordinaria 2025. Convocatoria E 70021 2026 000042.",
@@ -629,11 +647,11 @@
   "warning": "Verifica siempre el anuncio oficial. Los plazos pueden abrirse en el BOE.",
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-21",
-    "rangeEnd": "2026-12-20",
-    "pagesVisited": 48,
-    "announcementsRead": 1132,
-    "opportunities": 68,
+    "rangeStart": "2026-11-22",
+    "rangeEnd": "2026-12-21",
+    "pagesVisited": 52,
+    "announcementsRead": 1208,
+    "opportunities": 70,
     "bulletins": [
       "225",
       "226",
@@ -653,42 +671,43 @@
       "240",
       "241",
       "242",
-      "243"
+      "243",
+      "244"
     ],
     "status": "windows_ajax_verified",
-    "verifiedUTC": "2026-12-20T19:33:37.378870+00:00",
+    "verifiedUTC": "2026-12-21T13:37:44.781184+00:00",
     "chunks": [
       {
         "start": "2026-11-23",
-        "end": "2026-11-25",
-        "requestedStart": "2026-11-21",
-        "requestedEnd": "2026-11-25",
+        "end": "2026-11-26",
+        "requestedStart": "2026-11-22",
+        "requestedEnd": "2026-11-26",
         "publishedDates": [
           "2026-11-23",
           "2026-11-24",
-          "2026-11-25"
+          "2026-11-25",
+          "2026-11-26"
         ],
         "nonPublicationDates": [
-          "2026-11-21",
           "2026-11-22"
         ],
-        "pagesVisited": 8,
-        "announcementsRead": 196,
+        "pagesVisited": 10,
+        "announcementsRead": 237,
         "bulletins": [
           "225",
           "226",
-          "227"
+          "227",
+          "228"
         ],
-        "opportunities": 17,
+        "opportunities": 20,
         "complete": true
       },
       {
-        "start": "2026-11-26",
+        "start": "2026-11-27",
         "end": "2026-11-30",
-        "requestedStart": "2026-11-26",
+        "requestedStart": "2026-11-27",
         "requestedEnd": "2026-11-30",
         "publishedDates": [
-          "2026-11-26",
           "2026-11-27",
           "2026-11-30"
         ],
@@ -696,14 +715,13 @@
           "2026-11-28",
           "2026-11-29"
         ],
-        "pagesVisited": 7,
-        "announcementsRead": 157,
+        "pagesVisited": 5,
+        "announcementsRead": 116,
         "bulletins": [
-          "228",
           "229",
           "230"
         ],
-        "opportunities": 10,
+        "opportunities": 7,
         "complete": true
       },
       {
@@ -801,6 +819,23 @@
           "243"
         ],
         "opportunities": 18,
+        "complete": true
+      },
+      {
+        "start": "2026-12-21",
+        "end": "2026-12-21",
+        "requestedStart": "2026-12-21",
+        "requestedEnd": "2026-12-21",
+        "publishedDates": [
+          "2026-12-21"
+        ],
+        "nonPublicationDates": [],
+        "pagesVisited": 4,
+        "announcementsRead": 76,
+        "bulletins": [
+          "244"
+        ],
+        "opportunities": 2,
         "complete": true
       }
     ]
