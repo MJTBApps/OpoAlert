@@ -95,7 +95,9 @@ STILL_ACCUMULATING=3
 # acepta conexiones desde GitHub (tiempo agotado al conectar); desde casa, bien.
 # Palencia desde el 17/12/2026: www.diputaciondepalencia.es corta el TLS a GitHub
 # (SSL UNEXPECTED_EOF); desde casa lee los 30 días y valida.
-HOME_BACKUP={"RI","CC","MD","PO","PL"}
+# Badajoz desde el 21/12/2026: www.dip-badajoz.es no responde a GitHub (DNS y
+# tiempo agotado al conectar en las tres rondas del día); desde casa lee y valida.
+HOME_BACKUP={"RI","CC","MD","PO","PL","BD"}
 TYPES=("Bolsa de trabajo","Plaza / oposición")
 # Sedes oficiales que sirven sus documentos en un puerto propio.
 OFFICIAL_PORTS={"se1.dipucr.es":4443}
