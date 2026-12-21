@@ -1,19 +1,18 @@
 {
   "source": "https://www.boe.es/datosabiertos/api/boe/sumario/",
   "province": "España (BOE)",
-  "lastCheckedUTC": "2026-12-20T20:14:16Z",
+  "lastCheckedUTC": "2026-12-21T16:00:18Z",
   "coverage": {
     "complete": true,
-    "bulletin": "314",
-    "announcementsRead": 826,
-    "opportunities": 749
+    "bulletin": "315",
+    "announcementsRead": 851,
+    "opportunities": 774
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-21",
-    "rangeEnd": "2026-12-20",
+    "rangeStart": "2026-11-22",
+    "rangeEnd": "2026-12-21",
     "publicationDates": [
-      "2026-11-21",
       "2026-11-23",
       "2026-11-24",
       "2026-11-25",
@@ -37,7 +36,8 @@
       "2026-12-16",
       "2026-12-17",
       "2026-12-18",
-      "2026-12-19"
+      "2026-12-19",
+      "2026-12-21"
     ],
     "nonPublicationDates": [
       "2026-11-22",
@@ -47,7 +47,6 @@
       "2026-12-20"
     ],
     "bulletins": [
-      "290",
       "291",
       "292",
       "293",
@@ -71,13 +70,404 @@
       "311",
       "312",
       "313",
-      "314"
+      "314",
+      "315"
     ],
     "issuesRead": 25,
-    "announcementsRead": 826,
-    "opportunities": 749
+    "announcementsRead": 851,
+    "opportunities": 774
   },
   "notices": [
+    {
+      "id": "BOE-A-2026-26735",
+      "title": "Resolución de 15 de diciembre de 2026, de la Universidad de Granada, por la que se modifica la de 25 de junio de 2026, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en la Escala Auxiliar de Servicios Generales.",
+      "entity": "Universidad de Granada",
+      "date": "21/12/2026",
+      "bulletin": "315",
+      "province": "España (BOE)",
+      "type": "Plaza / oposición",
+      "url": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-A-2026-26735.pdf"
+    },
+    {
+      "id": "BOE-A-2026-26734",
+      "title": "Resolución de 16 de diciembre de 2026, de la Universidad de Málaga, por la que se corrigen errores en la de 30 de noviembre de 2026, por la que se convoca concurso de acceso a plazas de cuerpos docentes universitarios.",
+      "entity": "Universidad de Málaga",
+      "date": "21/12/2026",
+      "bulletin": "315",
+      "province": "España (BOE)",
+      "type": "Plaza / oposición",
+      "url": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-A-2026-26734.pdf"
+    },
+    {
+      "id": "BOE-A-2026-26733",
+      "title": "Resolución de 15 de diciembre de 2026, de la Universidad de Jaén, por la que se convoca concurso de acceso a plaza de cuerpos docentes universitarios.",
+      "entity": "Universidad de Jaén",
+      "date": "21/12/2026",
+      "bulletin": "315",
+      "province": "España (BOE)",
+      "type": "Plaza / oposición",
+      "url": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-A-2026-26733.pdf"
+    },
+    {
+      "id": "BOE-A-2026-26732",
+      "title": "Resolución de 14 de diciembre de 2026, de la Universidad de Santiago de Compostela, por la que se corrigen errores en la de 17 de noviembre de 2026, por la que se convoca concurso de acceso a plazas de cuerpos docentes universitarios.",
+      "entity": "Universidad de Santiago de Compostela",
+      "date": "21/12/2026",
+      "bulletin": "315",
+      "province": "España (BOE)",
+      "type": "Plaza / oposición",
+      "url": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-A-2026-26732.pdf"
+    },
+    {
+      "id": "BOE-A-2026-26731",
+      "title": "Resolución de 14 de diciembre de 2026, de la Universidad de Santiago de Compostela, por la que se corrigen errores en la de 17 de noviembre de 2026, por la que se convoca concurso de acceso a plazas de cuerpos docentes universitarios.",
+      "entity": "Universidad de Santiago de Compostela",
+      "date": "21/12/2026",
+      "bulletin": "315",
+      "province": "España (BOE)",
+      "type": "Plaza / oposición",
+      "url": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-A-2026-26731.pdf"
+    },
+    {
+      "id": "BOE-A-2026-26730",
+      "title": "Resolución de 14 de diciembre de 2026, de la Universidad de La Laguna, por la que se convoca concurso de acceso a plaza de cuerpos docentes universitarios.",
+      "entity": "Universidad de La Laguna",
+      "date": "21/12/2026",
+      "bulletin": "315",
+      "province": "España (BOE)",
+      "type": "Plaza / oposición",
+      "url": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-A-2026-26730.pdf"
+    },
+    {
+      "id": "BOE-A-2026-26729",
+      "title": "Resolución de 11 de diciembre de 2026, de la Universidad Jaume I, por la que se convoca concurso de acceso a plaza de cuerpos docentes universitarios.",
+      "entity": "Universidad Jaume I",
+      "date": "21/12/2026",
+      "bulletin": "315",
+      "province": "España (BOE)",
+      "type": "Plaza / oposición",
+      "url": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-A-2026-26729.pdf"
+    },
+    {
+      "id": "BOE-A-2026-26728",
+      "title": "Resolución de 16 de diciembre de 2026, del Ayuntamiento de Colmenarejo (Madrid), referente a la convocatoria para proveer varias plazas.",
+      "entity": "Ayuntamiento de Colmenarejo (Madrid)",
+      "date": "21/12/2026",
+      "bulletin": "315",
+      "province": "España (BOE)",
+      "type": "Plaza / oposición",
+      "url": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-A-2026-26728.pdf"
+    },
+    {
+      "id": "BOE-A-2026-26727",
+      "title": "Resolución de 15 de diciembre de 2026, del Ayuntamiento de Cornellà de Llobregat (Barcelona), referente a la convocatoria para proveer una plaza.",
+      "entity": "Ayuntamiento de Cornellà de Llobregat (Barcelona)",
+      "date": "21/12/2026",
+      "bulletin": "315",
+      "province": "España (BOE)",
+      "type": "Plaza / oposición",
+      "url": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-A-2026-26727.pdf"
+    },
+    {
+      "id": "BOE-A-2026-26726",
+      "title": "Resolución de 15 de diciembre de 2026, del Ayuntamiento de Moncofa (Castellón/Castelló), referente a la convocatoria para proveer una plaza.",
+      "entity": "Ayuntamiento de Moncofa (Castellón/Castelló)",
+      "date": "21/12/2026",
+      "bulletin": "315",
+      "province": "España (BOE)",
+      "type": "Plaza / oposición",
+      "url": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-A-2026-26726.pdf"
+    },
+    {
+      "id": "BOE-A-2026-26725",
+      "title": "Resolución de 15 de diciembre de 2026, del Ayuntamiento de La Carolina (Jaén), referente a la convocatoria para proveer una plaza.",
+      "entity": "Ayuntamiento de La Carolina (Jaén)",
+      "date": "21/12/2026",
+      "bulletin": "315",
+      "province": "España (BOE)",
+      "type": "Plaza / oposición",
+      "url": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-A-2026-26725.pdf"
+    },
+    {
+      "id": "BOE-A-2026-26724",
+      "title": "Resolución de 15 de diciembre de 2026, del Ayuntamiento de Cornellà de Llobregat (Barcelona), referente a la convocatoria para proveer varias plazas.",
+      "entity": "Ayuntamiento de Cornellà de Llobregat (Barcelona)",
+      "date": "21/12/2026",
+      "bulletin": "315",
+      "province": "España (BOE)",
+      "type": "Plaza / oposición",
+      "url": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-A-2026-26724.pdf"
+    },
+    {
+      "id": "BOE-A-2026-26723",
+      "title": "Resolución de 15 de diciembre de 2026, de la Diputación Provincial de Sevilla, referente a la convocatoria para proveer una plaza.",
+      "entity": "Diputación Provincial de Sevilla",
+      "date": "21/12/2026",
+      "bulletin": "315",
+      "province": "España (BOE)",
+      "type": "Plaza / oposición",
+      "url": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-A-2026-26723.pdf"
+    },
+    {
+      "id": "BOE-A-2026-26722",
+      "title": "Resolución de 15 de diciembre de 2026, del Ayuntamiento de Biescas (Huesca), referente a la convocatoria para proveer una plaza.",
+      "entity": "Ayuntamiento de Biescas (Huesca)",
+      "date": "21/12/2026",
+      "bulletin": "315",
+      "province": "España (BOE)",
+      "type": "Plaza / oposición",
+      "url": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-A-2026-26722.pdf"
+    },
+    {
+      "id": "BOE-A-2026-26721",
+      "title": "Resolución de 15 de diciembre de 2026, del Ayuntamiento de Valdepeñas (Ciudad Real), referente a la convocatoria para proveer varias plazas.",
+      "entity": "Ayuntamiento de Valdepeñas (Ciudad Real)",
+      "date": "21/12/2026",
+      "bulletin": "315",
+      "province": "España (BOE)",
+      "type": "Plaza / oposición",
+      "url": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-A-2026-26721.pdf"
+    },
+    {
+      "id": "BOE-A-2026-26720",
+      "title": "Resolución de 15 de diciembre de 2026, de la Comarca Comunidad de Teruel (Teruel), referente a la convocatoria para proveer varias plazas.",
+      "entity": "Comarca Comunidad de Teruel (Teruel)",
+      "date": "21/12/2026",
+      "bulletin": "315",
+      "province": "España (BOE)",
+      "type": "Plaza / oposición",
+      "url": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-A-2026-26720.pdf"
+    },
+    {
+      "id": "BOE-A-2026-26719",
+      "title": "Resolución de 15 de diciembre de 2026, del Ayuntamiento de Aldea Real (Segovia), referente a la convocatoria para proveer una plaza.",
+      "entity": "Ayuntamiento de Aldea Real (Segovia)",
+      "date": "21/12/2026",
+      "bulletin": "315",
+      "province": "España (BOE)",
+      "type": "Plaza / oposición",
+      "url": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-A-2026-26719.pdf"
+    },
+    {
+      "id": "BOE-A-2026-26718",
+      "title": "Resolución de 15 de diciembre de 2026, del Consejo Insular de Ibiza (Illes Balears), referente a la convocatoria para proveer una plaza.",
+      "entity": "Consejo Insular de Ibiza (Illes Balears)",
+      "date": "21/12/2026",
+      "bulletin": "315",
+      "province": "España (BOE)",
+      "type": "Plaza / oposición",
+      "url": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-A-2026-26718.pdf"
+    },
+    {
+      "id": "BOE-A-2026-26717",
+      "title": "Resolución de 15 de diciembre de 2026, del Ayuntamiento de La Carolina (Jaén), referente a la convocatoria para proveer una plaza.",
+      "entity": "Ayuntamiento de La Carolina (Jaén)",
+      "date": "21/12/2026",
+      "bulletin": "315",
+      "province": "España (BOE)",
+      "type": "Plaza / oposición",
+      "url": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-A-2026-26717.pdf"
+    },
+    {
+      "id": "BOE-A-2026-26716",
+      "title": "Resolución de 15 de diciembre de 2026, del Ayuntamiento de Les Borges Blanques (Lleida), referente a la convocatoria para proveer una plaza.",
+      "entity": "Ayuntamiento de Les Borges Blanques (Lleida)",
+      "date": "21/12/2026",
+      "bulletin": "315",
+      "province": "España (BOE)",
+      "type": "Plaza / oposición",
+      "url": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-A-2026-26716.pdf"
+    },
+    {
+      "id": "BOE-A-2026-26715",
+      "title": "Resolución de 15 de diciembre de 2026, de la Mancomunidad de Servicios Gasset (Ciudad Real), referente a la convocatoria para proveer una plaza.",
+      "entity": "Mancomunidad de Servicios Gasset (Ciudad Real)",
+      "date": "21/12/2026",
+      "bulletin": "315",
+      "province": "España (BOE)",
+      "type": "Plaza / oposición",
+      "url": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-A-2026-26715.pdf"
+    },
+    {
+      "id": "BOE-A-2026-26714",
+      "title": "Resolución de 14 de diciembre de 2026, del Ayuntamiento de Langreo (Asturias), referente a la convocatoria para proveer una plaza.",
+      "entity": "Ayuntamiento de Langreo (Asturias)",
+      "date": "21/12/2026",
+      "bulletin": "315",
+      "province": "España (BOE)",
+      "type": "Plaza / oposición",
+      "url": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-A-2026-26714.pdf"
+    },
+    {
+      "id": "BOE-A-2026-26713",
+      "title": "Resolución de 14 de diciembre de 2026, del Ayuntamiento de Langreo (Asturias), referente a la convocatoria para proveer una plaza.",
+      "entity": "Ayuntamiento de Langreo (Asturias)",
+      "date": "21/12/2026",
+      "bulletin": "315",
+      "province": "España (BOE)",
+      "type": "Plaza / oposición",
+      "url": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-A-2026-26713.pdf"
+    },
+    {
+      "id": "BOE-A-2026-26712",
+      "title": "Resolución de 14 de diciembre de 2026, del Ayuntamiento de Benicarló (Castellón/Castelló), referente a la convocatoria para proveer varias plazas.",
+      "entity": "Ayuntamiento de Benicarló (Castellón/Castelló)",
+      "date": "21/12/2026",
+      "bulletin": "315",
+      "province": "España (BOE)",
+      "type": "Plaza / oposición",
+      "url": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-A-2026-26712.pdf"
+    },
+    {
+      "id": "BOE-A-2026-26711",
+      "title": "Resolución de 14 de diciembre de 2026, del Ayuntamiento de Manlleu (Barcelona), referente a la convocatoria para proveer una plaza.",
+      "entity": "Ayuntamiento de Manlleu (Barcelona)",
+      "date": "21/12/2026",
+      "bulletin": "315",
+      "province": "España (BOE)",
+      "type": "Plaza / oposición",
+      "url": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-A-2026-26711.pdf"
+    },
+    {
+      "id": "BOE-A-2026-26710",
+      "title": "Resolución de 14 de diciembre de 2026, del Ayuntamiento de Colmenar (Málaga), referente a la convocatoria para proveer una plaza.",
+      "entity": "Ayuntamiento de Colmenar (Málaga)",
+      "date": "21/12/2026",
+      "bulletin": "315",
+      "province": "España (BOE)",
+      "type": "Plaza / oposición",
+      "url": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-A-2026-26710.pdf"
+    },
+    {
+      "id": "BOE-A-2026-26709",
+      "title": "Resolución de 11 de diciembre de 2026, del Ayuntamiento de Madrid, referente a la convocatoria para proveer varias plazas.",
+      "entity": "Ayuntamiento de Madrid",
+      "date": "21/12/2026",
+      "bulletin": "315",
+      "province": "España (BOE)",
+      "type": "Plaza / oposición",
+      "url": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-A-2026-26709.pdf"
+    },
+    {
+      "id": "BOE-A-2026-26708",
+      "title": "Resolución de 9 de diciembre de 2026, del Ayuntamiento de Melilla, referente a la convocatoria para proveer varias plazas.",
+      "entity": "Ayuntamiento de Melilla",
+      "date": "21/12/2026",
+      "bulletin": "315",
+      "province": "España (BOE)",
+      "type": "Plaza / oposición",
+      "url": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-A-2026-26708.pdf"
+    },
+    {
+      "id": "BOE-A-2026-26707",
+      "title": "Resolución de 4 de diciembre de 2026, del Ayuntamiento de Soto del Barco (Asturias), referente a la convocatoria para proveer una plaza.",
+      "entity": "Ayuntamiento de Soto del Barco (Asturias)",
+      "date": "21/12/2026",
+      "bulletin": "315",
+      "province": "España (BOE)",
+      "type": "Plaza / oposición",
+      "url": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-A-2026-26707.pdf"
+    },
+    {
+      "id": "BOE-A-2026-26706",
+      "title": "Resolución de 4 de diciembre de 2026, del Ayuntamiento de Torrent (Valencia), Organismo Autónomo Fundación Deportiva Municipal, referente a la convocatoria para proveer una plaza.",
+      "entity": "Ayuntamiento de Torrent (Valencia)",
+      "date": "21/12/2026",
+      "bulletin": "315",
+      "province": "España (BOE)",
+      "type": "Plaza / oposición",
+      "url": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-A-2026-26706.pdf"
+    },
+    {
+      "id": "BOE-A-2026-26705",
+      "title": "Resolución de 30 de noviembre de 2026, del Ayuntamiento de Melilla, referente a la convocatoria para proveer varias plazas.",
+      "entity": "Ayuntamiento de Melilla",
+      "date": "21/12/2026",
+      "bulletin": "315",
+      "province": "España (BOE)",
+      "type": "Plaza / oposición",
+      "url": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-A-2026-26705.pdf"
+    },
+    {
+      "id": "BOE-A-2026-26704",
+      "title": "Resolución de 15 de diciembre de 2026, del Ayuntamiento de Don Benito (Badajoz), referente a la convocatoria para proveer puesto de trabajo por el sistema de concurso.",
+      "entity": "Ayuntamiento de Don Benito (Badajoz)",
+      "date": "21/12/2026",
+      "bulletin": "315",
+      "province": "España (BOE)",
+      "type": "Plaza / oposición",
+      "url": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-A-2026-26704.pdf"
+    },
+    {
+      "id": "BOE-A-2026-26703",
+      "title": "Resolución de 15 de diciembre de 2026, del Ayuntamiento de Palma (Illes Balears), referente a la convocatoria para proveer puestos de trabajo por el sistema de concurso.",
+      "entity": "Ayuntamiento de Palma (Illes Balears)",
+      "date": "21/12/2026",
+      "bulletin": "315",
+      "province": "España (BOE)",
+      "type": "Plaza / oposición",
+      "url": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-A-2026-26703.pdf"
+    },
+    {
+      "id": "BOE-A-2026-26702",
+      "title": "Resolución de 27 de noviembre de 2026, de la Diputación Provincial de Badajoz, referente a la convocatoria para proveer puestos de trabajo por el sistema de concurso.",
+      "entity": "Diputación Provincial de Badajoz",
+      "date": "21/12/2026",
+      "bulletin": "315",
+      "province": "España (BOE)",
+      "type": "Plaza / oposición",
+      "url": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-A-2026-26702.pdf"
+    },
+    {
+      "id": "BOE-A-2026-26700",
+      "title": "Resolución de 10 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en la Escala de Gestión de Organismos Autónomos, especialidad Sanidad y Consumo.",
+      "entity": "MINISTERIO DE SANIDAD",
+      "date": "21/12/2026",
+      "bulletin": "315",
+      "province": "España (BOE)",
+      "type": "Plaza / oposición",
+      "url": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-A-2026-26700.pdf"
+    },
+    {
+      "id": "BOE-A-2026-26699",
+      "title": "Resolución de 12 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en el Cuerpo de Médicos Titulares.",
+      "entity": "MINISTERIO DE SANIDAD",
+      "date": "21/12/2026",
+      "bulletin": "315",
+      "province": "España (BOE)",
+      "type": "Plaza / oposición",
+      "url": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-A-2026-26699.pdf"
+    },
+    {
+      "id": "BOE-A-2026-26698",
+      "title": "Resolución de 12 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en el Cuerpo de Farmacéuticos Titulares.",
+      "entity": "MINISTERIO DE SANIDAD",
+      "date": "21/12/2026",
+      "bulletin": "315",
+      "province": "España (BOE)",
+      "type": "Plaza / oposición",
+      "url": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-A-2026-26698.pdf"
+    },
+    {
+      "id": "BOE-A-2026-26696",
+      "title": "Resolución de 11 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en la Escala de Titulados Superiores del Instituto Nacional de Seguridad e Higiene en el Trabajo.",
+      "entity": "MINISTERIO DE TRABAJO Y ECONOMÍA SOCIAL",
+      "date": "21/12/2026",
+      "bulletin": "315",
+      "province": "España (BOE)",
+      "type": "Plaza / oposición",
+      "url": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-A-2026-26696.pdf"
+    },
+    {
+      "id": "BOE-A-2026-26692",
+      "title": "Resolución de 11 de diciembre de 2026, de la Subsecretaría, por la que se convoca la provisión de puestos de trabajo por el sistema de libre designación.",
+      "entity": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+      "date": "21/12/2026",
+      "bulletin": "315",
+      "province": "España (BOE)",
+      "type": "Plaza / oposición",
+      "url": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-A-2026-26692.pdf"
+    },
     {
       "id": "BOE-A-2026-26622",
       "title": "Resolución de 15 de diciembre de 2026, de la Agrupación Secretarial de los Ayuntamientos de Benabarre y Tolva (Huesca), referente a la convocatoria para proveer una plaza.",
@@ -7427,146 +7817,6 @@
       "province": "España (BOE)",
       "type": "Plaza / oposición",
       "url": "https://www.boe.es/boe/dias/2026/11/23/pdfs/BOE-A-2026-24530.pdf"
-    },
-    {
-      "id": "BOE-A-2026-24474",
-      "title": "Resolución de 17 de noviembre de 2026, del Ayuntamiento de Córdoba, referente a la convocatoria para proveer varias plazas.",
-      "entity": "Ayuntamiento de Córdoba",
-      "date": "21/11/2026",
-      "bulletin": "290",
-      "province": "España (BOE)",
-      "type": "Plaza / oposición",
-      "url": "https://www.boe.es/boe/dias/2026/11/21/pdfs/BOE-A-2026-24474.pdf"
-    },
-    {
-      "id": "BOE-A-2026-24473",
-      "title": "Resolución de 17 de noviembre de 2026, del Ayuntamiento de Alzira (Valencia/València), referente a la convocatoria para proveer una plaza.",
-      "entity": "Ayuntamiento de Alzira (Valencia/València)",
-      "date": "21/11/2026",
-      "bulletin": "290",
-      "province": "España (BOE)",
-      "type": "Plaza / oposición",
-      "url": "https://www.boe.es/boe/dias/2026/11/21/pdfs/BOE-A-2026-24473.pdf"
-    },
-    {
-      "id": "BOE-A-2026-24472",
-      "title": "Resolución de 17 de noviembre de 2026, del Ayuntamiento de Liétor (Albacete), referente a la convocatoria para proveer una plaza.",
-      "entity": "Ayuntamiento de Liétor (Albacete)",
-      "date": "21/11/2026",
-      "bulletin": "290",
-      "province": "España (BOE)",
-      "type": "Plaza / oposición",
-      "url": "https://www.boe.es/boe/dias/2026/11/21/pdfs/BOE-A-2026-24472.pdf"
-    },
-    {
-      "id": "BOE-A-2026-24471",
-      "title": "Resolución de 17 de noviembre de 2026, de la Diputación Provincial de Burgos, referente a la convocatoria para proveer varias plazas.",
-      "entity": "Diputación Provincial de Burgos",
-      "date": "21/11/2026",
-      "bulletin": "290",
-      "province": "España (BOE)",
-      "type": "Plaza / oposición",
-      "url": "https://www.boe.es/boe/dias/2026/11/21/pdfs/BOE-A-2026-24471.pdf"
-    },
-    {
-      "id": "BOE-A-2026-24470",
-      "title": "Resolución de 17 de noviembre de 2026, del Ayuntamiento de Portas (Pontevedra), referente a la convocatoria para proveer una plaza.",
-      "entity": "Ayuntamiento de Portas (Pontevedra)",
-      "date": "21/11/2026",
-      "bulletin": "290",
-      "province": "España (BOE)",
-      "type": "Plaza / oposición",
-      "url": "https://www.boe.es/boe/dias/2026/11/21/pdfs/BOE-A-2026-24470.pdf"
-    },
-    {
-      "id": "BOE-A-2026-24469",
-      "title": "Resolución de 17 de noviembre de 2026, del Ayuntamiento de Reus (Tarragona), referente a la convocatoria para proveer varias plazas.",
-      "entity": "Ayuntamiento de Reus (Tarragona)",
-      "date": "21/11/2026",
-      "bulletin": "290",
-      "province": "España (BOE)",
-      "type": "Plaza / oposición",
-      "url": "https://www.boe.es/boe/dias/2026/11/21/pdfs/BOE-A-2026-24469.pdf"
-    },
-    {
-      "id": "BOE-A-2026-24468",
-      "title": "Resolución de 16 de noviembre de 2026, del Ayuntamiento de Navalcarnero (Madrid), referente a la convocatoria para proveer una plaza.",
-      "entity": "Ayuntamiento de Navalcarnero (Madrid)",
-      "date": "21/11/2026",
-      "bulletin": "290",
-      "province": "España (BOE)",
-      "type": "Plaza / oposición",
-      "url": "https://www.boe.es/boe/dias/2026/11/21/pdfs/BOE-A-2026-24468.pdf"
-    },
-    {
-      "id": "BOE-A-2026-24467",
-      "title": "Resolución de 13 de noviembre de 2026, de la Mancomunitat de Municipis de la Safor (Valencia/València), que deja sin efecto la de 14 de octubre de 2026, referente a la convocatoria para proveer una plaza.",
-      "entity": "Mancomunitat de Municipis de la Safor (Valencia/València)",
-      "date": "21/11/2026",
-      "bulletin": "290",
-      "province": "España (BOE)",
-      "type": "Plaza / oposición",
-      "url": "https://www.boe.es/boe/dias/2026/11/21/pdfs/BOE-A-2026-24467.pdf"
-    },
-    {
-      "id": "BOE-A-2026-24466",
-      "title": "Resolución de 13 de noviembre de 2026, del Ayuntamiento de Vic (Barcelona), Organismo Autónomo Xarxa de Serveis Urbans, referente a la convocatoria para proveer una plaza.",
-      "entity": "Ayuntamiento de Vic (Barcelona)",
-      "date": "21/11/2026",
-      "bulletin": "290",
-      "province": "España (BOE)",
-      "type": "Plaza / oposición",
-      "url": "https://www.boe.es/boe/dias/2026/11/21/pdfs/BOE-A-2026-24466.pdf"
-    },
-    {
-      "id": "BOE-A-2026-24465",
-      "title": "Resolución de 12 de noviembre de 2026, del Ayuntamiento de Dénia (Alicante/Alacant), referente a la convocatoria para proveer una plaza.",
-      "entity": "Ayuntamiento de Dénia (Alicante/Alacant)",
-      "date": "21/11/2026",
-      "bulletin": "290",
-      "province": "España (BOE)",
-      "type": "Plaza / oposición",
-      "url": "https://www.boe.es/boe/dias/2026/11/21/pdfs/BOE-A-2026-24465.pdf"
-    },
-    {
-      "id": "BOE-A-2026-24464",
-      "title": "Resolución de 11 de noviembre de 2026, del Cabildo Insular de Tenerife (Santa Cruz de Tenerife), referente a la convocatoria para proveer varias plazas.",
-      "entity": "Cabildo Insular de Tenerife (Santa Cruz de Tenerife)",
-      "date": "21/11/2026",
-      "bulletin": "290",
-      "province": "España (BOE)",
-      "type": "Plaza / oposición",
-      "url": "https://www.boe.es/boe/dias/2026/11/21/pdfs/BOE-A-2026-24464.pdf"
-    },
-    {
-      "id": "BOE-A-2026-24463",
-      "title": "Resolución de 28 de octubre de 2026, del Ayuntamiento de Pego (Alicante/Alacant), referente a la convocatoria para proveer una plaza.",
-      "entity": "Ayuntamiento de Pego (Alicante/Alacant)",
-      "date": "21/11/2026",
-      "bulletin": "290",
-      "province": "España (BOE)",
-      "type": "Plaza / oposición",
-      "url": "https://www.boe.es/boe/dias/2026/11/21/pdfs/BOE-A-2026-24463.pdf"
-    },
-    {
-      "id": "BOE-A-2026-24461",
-      "title": "Resolución de 12 de noviembre 2026, de la Subsecretaría, por la que se convoca concurso general para la provisión de puestos de trabajo.",
-      "entity": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "date": "21/11/2026",
-      "bulletin": "290",
-      "province": "España (BOE)",
-      "type": "Plaza / oposición",
-      "url": "https://www.boe.es/boe/dias/2026/11/21/pdfs/BOE-A-2026-24461.pdf"
-    },
-    {
-      "id": "BOE-A-2026-24459",
-      "title": "Resolución 430/38456/2026, de 13 de noviembre, de la Subsecretaría, por la que se convoca proceso selectivo para acceso, por el sistema general de acceso libre, en el Cuerpo de Oficiales de Arsenales de la Armada.",
-      "entity": "MINISTERIO DE DEFENSA",
-      "date": "21/11/2026",
-      "bulletin": "290",
-      "province": "España (BOE)",
-      "type": "Plaza / oposición",
-      "url": "https://www.boe.es/boe/dias/2026/11/21/pdfs/BOE-A-2026-24459.pdf"
     }
   ]
 }
