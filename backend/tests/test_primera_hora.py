@@ -1,7 +1,7 @@
 """Primera ronda del día: el boletín de hoy aún no está publicado (03/11/2026)."""
 import sys
 import unittest
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 from unittest import mock
 
@@ -76,6 +76,28 @@ class HuescaSinNumerar(unittest.TestCase):
     def test_otros_errores_siguen_fallando(self):
         with self.assertRaises(ProvincialCoverageError):
             self.audit("Huesca 2026-11-04: falta total de anuncios")
+
+    def test_listado_aun_vacio_lee_hasta_el_anterior(self):
+        """21/12/2026: BOP 242 con número y sumario, pero el buscador decía «No hay resultados»."""
+        html = ("<html><body><h2><strong>BOP núm. 242</strong> del 21/12/2026</h2>"
+                "<p>BOPH-2026-242 Sumario: PDF</p><h3>Anuncios</h3><p>No hay resultados</p></body></html>")
+        with self.assertRaises(ProvincialCoverageError) as ctx:
+            huesca_bop.parse_index(html, date(2026, 12, 21))
+        self.assertIn("listado de anuncios aun vacio", str(ctx.exception))
+        data = self.audit("Huesca 2026-11-04: listado de anuncios aun vacio")
+        self.assertEqual(data["historyCoverage"]["publicationDates"][-1], "2026-11-03")
+
+    def test_listado_vacio_de_otro_dia_sigue_fallando(self):
+        today = date(2026, 11, 4)
+
+        def reader(day):
+            if day == today - timedelta(days=1):
+                raise ProvincialCoverageError("Huesca 2026-11-03: listado de anuncios aun vacio")
+            return None if day.weekday() >= 5 else {"date": day, "pages": 1, "read": 1, "notices": [], "number": 1}
+
+        with mock.patch.object(huesca_bop, "latest_issue_date", return_value=today):
+            with self.assertRaises(ProvincialCoverageError):
+                huesca_bop.audit(today=today, reader=reader, fetch_home=lambda url: "")
 
 
 if __name__ == "__main__":

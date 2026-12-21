@@ -89,6 +89,10 @@ def parse_index(html:str,expected_day:date,page:int=1)->tuple[int,int,list[dict]
     number=int(m.group(1))
     text=soup.get_text(" ",strip=True)
     count=COUNT_RE.search(text)
+    if not count and re.search(r"Anuncios\s+No hay resultados",text) and not soup.select("li.elementoListado"):
+        # El BOP ya tiene número y sumario, pero el buscador aún no lista sus
+        # anuncios (21/12/2026). Solo se admite para el de hoy (ver audit).
+        raise ProvincialCoverageError(f"Huesca {expected_day}: listado de anuncios aun vacio")
     if not count:raise ProvincialCoverageError(f"Huesca {expected_day}: falta total de anuncios")
     first,last,total=map(int,count.groups())
     expected_first=(page-1)*20+1
@@ -186,10 +190,11 @@ def audit(days:int=30,today:date|None=None,reader=scan,fetch_home=fetch)->dict:
             # A primera hora la ficha de hoy ya existe pero aún sin número
             # («BOP núm. del 04/11/2026»): se lee hasta el anterior; el de hoy entra
             # en la siguiente ronda.
-            if day!=end or not re.search(r"n[uú]m\.\s+del\b",str(exc),re.I):raise
+            # También puede tener número pero el listado aún vacío (21/12/2026).
+            if day!=end or not re.search(r"n[uú]m\.\s+del\b|listado de anuncios aun vacio",str(exc),re.I):raise
             pending_today=True
             absent.append(day.isoformat())
-            print("Huesca",day,"BOP de hoy aún sin numerar; entra en la siguiente ronda",flush=True)
+            print("Huesca",day,"BOP de hoy aún sin numerar o sin listar; entra en la siguiente ronda",flush=True)
             continue
         if edition is None:
             absent.append(day.isoformat())
