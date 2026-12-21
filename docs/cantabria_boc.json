@@ -2,20 +2,20 @@
   "schemaVersion": 1,
   "province": "Cantabria (BOC)",
   "source": "https://boc.cantabria.es/boces/",
-  "lastCheckedUTC": "2026-12-20T19:38:28.739444+00:00",
+  "lastCheckedUTC": "2026-12-21T13:38:55.136889+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "242",
-    "pagesVisited": 20,
-    "announcementsRead": 805,
-    "opportunities": 49,
+    "bulletin": "Ext. 37",
+    "pagesVisited": 22,
+    "announcementsRead": 872,
+    "opportunities": 55,
     "announcementsReadMeaning": "anuncios (CVE) del sumario de cada BOC, ordinarios y extraordinarios, contrastados con el XML oficial del boletín"
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-21",
-    "rangeEnd": "2026-12-20",
+    "rangeStart": "2026-11-22",
+    "rangeEnd": "2026-12-21",
     "bulletins": [
       "225",
       "226",
@@ -36,7 +36,9 @@
       "239",
       "240",
       "241",
-      "242"
+      "242",
+      "243",
+      "Ext. 37"
     ],
     "publicationDates": [
       "2026-11-23",
@@ -58,10 +60,11 @@
       "2026-12-15",
       "2026-12-16",
       "2026-12-17",
-      "2026-12-18"
+      "2026-12-18",
+      "2026-12-21",
+      "2026-12-21"
     ],
     "nonPublicationDates": [
-      "2026-11-21",
       "2026-11-22",
       "2026-11-28",
       "2026-11-29",
@@ -74,9 +77,9 @@
       "2026-12-19",
       "2026-12-20"
     ],
-    "issuesRead": 20,
-    "announcementsRead": 805,
-    "opportunities": 49,
+    "issuesRead": 22,
+    "announcementsRead": 872,
+    "opportunities": 55,
     "regularBulletins": [
       "225",
       "226",
@@ -95,11 +98,13 @@
       "239",
       "240",
       "241",
-      "242"
+      "242",
+      "243"
     ],
     "extraordinaryBulletins": [
       "Ext. 35",
-      "Ext. 36"
+      "Ext. 36",
+      "Ext. 37"
     ],
     "officialIssueIds": [
       47685,
@@ -121,10 +126,72 @@
       47965,
       47985,
       48025,
-      47845
+      47845,
+      48045,
+      48105
     ]
   },
   "notices": [
+    {
+      "id": "CN-2026-10191",
+      "province": "Cantabria (BOC)",
+      "title": "Convocatoria del Plan de Formación para el personal de las Administraciones Locales de Cantabria para 2027.",
+      "entity": "Instituto Cántabro de Administración Pública Rafael de la Sierra",
+      "date": "21/12/2026",
+      "bulletin": "Ext. 37",
+      "type": "Plaza / oposición",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=444906"
+    },
+    {
+      "id": "CN-2026-10190",
+      "province": "Cantabria (BOC)",
+      "title": "Convocatoria del Plan de Formación para el personal del Gobierno de Cantabria para 2027.",
+      "entity": "Instituto Cántabro de Administración Pública Rafael de la Sierra",
+      "date": "21/12/2026",
+      "bulletin": "Ext. 37",
+      "type": "Plaza / oposición",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=444905"
+    },
+    {
+      "id": "CN-2026-10126",
+      "province": "Cantabria (BOC)",
+      "title": "Orden PRE/173/2026, de 16 de diciembre, por la que se dicta la sexta resolución parcial del concurso de méritos para la provisión de puestos de trabajo de la Administración de la Comunidad Autónoma de Cantabria pertenecientes a todos los subgrupos de clasificación.",
+      "entity": "Consejería de Presidencia, Justicia, Seguridad y Simplificación Administrativa",
+      "date": "21/12/2026",
+      "bulletin": "243",
+      "type": "Plaza / oposición",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=444899"
+    },
+    {
+      "id": "CN-2026-10046",
+      "province": "Cantabria (BOC)",
+      "title": "Bases reguladoras de la convocatoria para la selección, mediante concurso-oposición, de dos (2) plazas de Limpiador/a en régimen de personal laboral fijo y constitución de bolsa de empleo.",
+      "entity": "Ayuntamiento de Corvera de Toranzo",
+      "date": "21/12/2026",
+      "bulletin": "243",
+      "type": "Bolsa de trabajo",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=444826"
+    },
+    {
+      "id": "CN-2026-10044",
+      "province": "Cantabria (BOC)",
+      "title": "Bases reguladoras y convocatoria para cubrir, mediante el sistema de concurso-oposición una plaza de Arquitecto y constitución de bolsa de empleo.",
+      "entity": "Ayuntamiento de Corvera de Toranzo",
+      "date": "21/12/2026",
+      "bulletin": "243",
+      "type": "Bolsa de trabajo",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=444810"
+    },
+    {
+      "id": "CN-2026-10022",
+      "province": "Cantabria (BOC)",
+      "title": "Convocatoria del procedimiento de selección para el nombramiento, como funcionario/a interino/a, por el procedimiento de concurso-oposición, turno libre, de una (1) plaza de Personal de Apoyo Administrativo, para la ejecución del proyecto de Acciones de Mejora de la Empleabilidad. Expediente 2026/2476.",
+      "entity": "Ayuntamiento de Reinosa",
+      "date": "21/12/2026",
+      "bulletin": "243",
+      "type": "Plaza / oposición",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=444803"
+    },
     {
       "id": "CN-2026-9962",
       "province": "Cantabria (BOC)",

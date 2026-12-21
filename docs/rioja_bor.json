@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "province": "La Rioja (BOR)",
   "source": "https://ias1.larioja.org/boletin/ExportarBoletinServlet",
-  "lastCheckedUTC": "2026-12-20T19:44:49.539899+00:00",
+  "lastCheckedUTC": "2026-12-21T13:48:56.741800+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "243",
-    "pagesVisited": 18,
-    "announcementsRead": 509,
-    "opportunities": 33
+    "bulletin": "244",
+    "pagesVisited": 19,
+    "announcementsRead": 550,
+    "opportunities": 35
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-21",
-    "rangeEnd": "2026-12-20",
+    "rangeStart": "2026-11-22",
+    "rangeEnd": "2026-12-21",
     "bulletins": [
       "226",
       "227",
@@ -33,7 +33,8 @@
       "240",
       "241",
       "242",
-      "243"
+      "243",
+      "244"
     ],
     "publicationDates": [
       "2026-11-23",
@@ -53,10 +54,10 @@
       "2026-12-15",
       "2026-12-16",
       "2026-12-17",
-      "2026-12-18"
+      "2026-12-18",
+      "2026-12-21"
     ],
     "nonPublicationDates": [
-      "2026-11-21",
       "2026-11-22",
       "2026-11-28",
       "2026-11-29",
@@ -69,11 +70,35 @@
       "2026-12-19",
       "2026-12-20"
     ],
-    "issuesRead": 18,
-    "announcementsRead": 509,
-    "opportunities": 33
+    "issuesRead": 19,
+    "announcementsRead": 550,
+    "opportunities": 35
   },
   "notices": [
+    {
+      "id": "RI-2026-a2873c26f827331b9a",
+      "province": "La Rioja (BOR)",
+      "title": "AUXILIAR ADMINISTRATIVO/A: convocatoria del proceso selectivo (Grupo C, Subgrupo C2) por el sistema de concurso-oposición",
+      "entity": "UNIVERSIDAD DE LA RIOJA",
+      "date": "21/12/2026",
+      "bulletin": "244",
+      "type": "Plaza / oposición",
+      "url": "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=43999285-1-PDF-581638",
+      "officialHtml": "https://ias1.larioja.org/boletin/ExportarBoletinServlet?tipo=2&fecha=2026%2F12%2F21&referencia=43961908-6-HTML-581638-X",
+      "originalFormat": "pdf"
+    },
+    {
+      "id": "RI-2026-462a41a31e5e3e37bc",
+      "province": "La Rioja (BOR)",
+      "title": "MÉDICO/A DE URGENCIA HOSPITALARIA: convocatoria específica del proceso selectivo para el acceso a la condición de personal estatutario fijo, correspondiente a la cobertura de ocho plazas en el Hospital de Calahorra, OEP 2026",
+      "entity": "SERVICIO RIOJANO DE SALUD",
+      "date": "21/12/2026",
+      "bulletin": "244",
+      "type": "Plaza / oposición",
+      "url": "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=43999329-1-PDF-581639",
+      "officialHtml": "https://ias1.larioja.org/boletin/ExportarBoletinServlet?tipo=2&fecha=2026%2F12%2F21&referencia=43960064-4-HTML-581639-X",
+      "originalFormat": "pdf"
+    },
     {
       "id": "RI-2026-6fc753b0522e7c82dd",
       "province": "La Rioja (BOR)",
