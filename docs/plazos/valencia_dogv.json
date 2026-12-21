@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-20T20:05:56+00:00",
+ "updatedUTC": "2026-12-21T15:26:42+00:00",
  "items": {
   "https://dogv.gva.es/datos/2026/11/23/pdf/2026_36302_es.pdf": {
    "days": 20,
@@ -696,6 +696,32 @@
    "kind": "hábiles",
    "text": "El plazo de presentación de solicitudes será de diez días hábiles a contar desde el día siguiente de la publicación del extracto de la convocatoria en el Boletín Oficial del Estado.",
    "page": 1
+  },
+  "https://dogv.gva.es/datos/2026/12/21/pdf/2026_40148_es.pdf": {
+   "days": 10,
+   "kind": "hábiles",
+   "text": "Plazo y trámite Quienes deseen tomar parte en los concursos presentarán en el plazo de diez días hábiles contados a partir del día siguiente al de publicación de esta convocatoria en el Diari Oficial de la Generalitat Valenciana, por cada área solicitada, la correspondiente solicitud, que habrá de ser cumplimentada a…",
+   "page": 2
+  },
+  "https://dogv.gva.es/datos/2026/12/21/pdf/2026_39985_es.pdf": {
+   "days": 15,
+   "kind": "hábiles",
+   "text": "Plazo de presentación de solicitudes Quince días hábiles desde el siguiente a la publicación del extracto de la convocatoria en el DOGV.",
+   "page": 1,
+   "hasta": "2027-01-14"
+  },
+  "https://dogv.gva.es/datos/2026/12/21/pdf/2026_39648_es.pdf": {
+   "days": 10,
+   "kind": "hábiles",
+   "text": "El plazo de presentación solicitudes será de diez días hábiles a contar desde el día siguiente al de la publicación de la convocatoria en el DOGV.",
+   "page": 6,
+   "hasta": "2027-01-07"
+  },
+  "https://dogv.gva.es/datos/2026/12/21/pdf/2026_37872_es.pdf": {
+   "days": 10,
+   "kind": "hábiles",
+   "text": "3.3 El plazo de presentación de solicitudes de participación será de 10 días hábiles, contados a partir del día siguiente a la publicación de esta convocatoria en el Boletín Oficial del Estado (BOE).",
+   "page": 5
   }
  },
  "none": [
@@ -818,7 +844,11 @@
   "https://dogv.gva.es/datos/2026/12/18/pdf/2026_39534_es.pdf",
   "https://dogv.gva.es/datos/2026/12/18/pdf/2026_39535_es.pdf",
   "https://dogv.gva.es/datos/2026/12/18/pdf/2026_39536_es.pdf",
-  "https://dogv.gva.es/datos/2026/12/18/pdf/2026_39546_es.pdf"
+  "https://dogv.gva.es/datos/2026/12/18/pdf/2026_39546_es.pdf",
+  "https://dogv.gva.es/datos/2026/12/21/pdf/2026_39668_es.pdf",
+  "https://dogv.gva.es/datos/2026/12/21/pdf/2026_39671_es.pdf",
+  "https://dogv.gva.es/datos/2026/12/21/pdf/2026_39685_es.pdf",
+  "https://dogv.gva.es/datos/2026/12/21/pdf/2026_40512_es.pdf"
  ],
  "tries": {},
  "sedes": {
@@ -915,7 +945,10 @@
   "https://dogv.gva.es/datos/2026/12/17/pdf/2026_39205_es.pdf": "https://seuelectronica.ua.es/",
   "https://dogv.gva.es/datos/2026/12/18/pdf/2026_39536_es.pdf": "https://sede.gva.es/",
   "https://dogv.gva.es/datos/2026/12/18/pdf/2026_39546_es.pdf": "https://www.uji.es/seu",
-  "https://dogv.gva.es/datos/2026/12/18/pdf/2026_39744_es.pdf": "https://consorciobomberoscastellon.sedelectronica.es/"
+  "https://dogv.gva.es/datos/2026/12/18/pdf/2026_39744_es.pdf": "https://consorciobomberoscastellon.sedelectronica.es/",
+  "https://dogv.gva.es/datos/2026/12/21/pdf/2026_37872_es.pdf": "https://www.uv.es/sede-electronica",
+  "https://dogv.gva.es/datos/2026/12/21/pdf/2026_39985_es.pdf": "https://www.uji.es/seu",
+  "https://dogv.gva.es/datos/2026/12/21/pdf/2026_40148_es.pdf": "https://seuelectronica.ua.es/"
  },
  "sedeRaw": {
   "https://dogv.gva.es/datos/2026/11/23/pdf/2026_34481_es.pdf": [
@@ -1223,6 +1256,16 @@
   ],
   "https://dogv.gva.es/datos/2026/12/18/pdf/2026_39744_es.pdf": [
    "https://consorciobomberoscastellon.sedelectronica.es/"
+  ],
+  "https://dogv.gva.es/datos/2026/12/21/pdf/2026_37872_es.pdf": [
+   "https://www.uv.es/sede-electronica"
+  ],
+  "https://dogv.gva.es/datos/2026/12/21/pdf/2026_39985_es.pdf": [
+   "https://www.uji.es/seu"
+  ],
+  "https://dogv.gva.es/datos/2026/12/21/pdf/2026_40148_es.pdf": [
+   "https://seuelectronica.ua.es/",
+   "https://dogv.gva.es/"
   ]
  },
  "sinSede": [
@@ -1360,6 +1403,11 @@
   "https://dogv.gva.es/datos/2026/12/18/pdf/2026_37708_es.pdf",
   "https://dogv.gva.es/datos/2026/12/18/pdf/2026_39449_es.pdf",
   "https://dogv.gva.es/datos/2026/12/18/pdf/2026_39534_es.pdf",
-  "https://dogv.gva.es/datos/2026/12/18/pdf/2026_39535_es.pdf"
+  "https://dogv.gva.es/datos/2026/12/18/pdf/2026_39535_es.pdf",
+  "https://dogv.gva.es/datos/2026/12/21/pdf/2026_39648_es.pdf",
+  "https://dogv.gva.es/datos/2026/12/21/pdf/2026_39668_es.pdf",
+  "https://dogv.gva.es/datos/2026/12/21/pdf/2026_39671_es.pdf",
+  "https://dogv.gva.es/datos/2026/12/21/pdf/2026_39685_es.pdf",
+  "https://dogv.gva.es/datos/2026/12/21/pdf/2026_40512_es.pdf"
  ]
 }

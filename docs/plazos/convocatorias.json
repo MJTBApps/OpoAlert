@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-20T20:05:56+00:00",
+ "updatedUTC": "2026-12-21T15:26:42+00:00",
  "items": {
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14562&lang=es": {
    "days": 10,
@@ -185,6 +185,12 @@
    "kind": "hábiles",
    "text": "Las personas interesadas dispondrán de un plazo de presentación de diez días hábiles, contados a partir del siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial del Estado.",
    "page": 6
+  },
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15511&lang=es": {
+   "days": 10,
+   "kind": "hábiles",
+   "text": "El termini de presentació de sol·licituds serà de DEU DIES HÀBILS a partir de l'endemà de la seua publicació en el BOE.",
+   "page": 2
   }
  },
  "none": [
@@ -226,7 +232,8 @@
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15405&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15538&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15654&lang=es",
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15665&lang=es"
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15665&lang=es",
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15790&lang=es"
  ],
  "tries": {},
  "sedes": {
@@ -260,7 +267,8 @@
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15398&lang=es": "https://sede.lliria.es/",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15399&lang=es": "https://sede.lliria.es/",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15400&lang=es": "https://sede.lliria.es/",
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15613&lang=es": "https://www.sede.dival.es/"
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15613&lang=es": "https://www.sede.dival.es/",
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15790&lang=es": "https://seu.lapobladevallbona.es/"
  },
  "sedeRaw": {
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14226&lang=es": [
@@ -362,6 +370,9 @@
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15613&lang=es": [
    "https://www.sede.dival.es/",
    "https://www.dival.es/"
+  ],
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15790&lang=es": [
+   "https://seu.lapobladevallbona.es/"
   ]
  },
  "sinSede": [
@@ -398,6 +409,7 @@
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15404&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15405&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15455&lang=es",
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15511&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15538&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15654&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15665&lang=es"
