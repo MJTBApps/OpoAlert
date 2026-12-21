@@ -144,15 +144,33 @@ def parse_pdf(html:str,day:date,title:str)->str:
     return pdfs[0]
 
 
-def scan(day:date,reader=fetch)->dict|None:
+def empty_listing(html:str)->bool:
+    """Página del buscador sin contador ni fichas: el portal la sirve así de
+    forma intermitente (21/12/2026, la página 2 del BOP 242 salía vacía una de
+    cada dos veces). Se vuelve a pedir; si sigue vacía, la lectura falla."""
+    soup=BeautifulSoup(html,"html.parser")
+    return not COUNT_RE.search(soup.get_text(" ",strip=True)) and not soup.select("li.elementoListado")
+
+
+def read_index(reader,url:str,day:date,page:int,allow_missing:bool=False,
+               tries:int=4,pause:float=3.0):
+    for attempt in range(tries):
+        html=reader(url,allow_missing=True) if allow_missing else reader(url)
+        if html is None:return None
+        if not empty_listing(html) or attempt==tries-1:
+            return parse_index(html,day,page)
+        print("Huesca",day,f"pagina {page} del listado vacia; se vuelve a pedir",flush=True)
+        time.sleep(pause*(attempt+1))
+
+
+def scan(day:date,reader=fetch,pause:float=3.0)->dict|None:
     url=INDEX.format(day.strftime("%d-%m-%Y"))
-    first_html=reader(url,allow_missing=True)
-    if first_html is None:return None
-    number,total,rows=parse_index(first_html,day)
+    first=read_index(reader,url,day,1,allow_missing=True,pause=pause)
+    if first is None:return None
+    number,total,rows=first
     pages=ceil(total/20)
     for n in range(2,pages+1):
-        html=reader(url+f"?page={n}")
-        other_count,other_total,other=parse_index(html,day,n)
+        other_count,other_total,other=read_index(reader,url+f"?page={n}",day,n,pause=pause)
         if number!=other_count or total!=other_total:
             raise ProvincialCoverageError(f"Huesca {day}: edicion distinta en pagina {n}")
         rows.extend(other)
@@ -212,7 +230,9 @@ def audit(days:int=30,today:date|None=None,reader=scan,fetch_home=fetch)->dict:
         issues.append(edition)
         print(f"Huesca {day}: BOP {edition['number']}, {edition['read']} anuncios, "
               f"{edition['pages']} paginas, {len(edition['notices'])} candidatas",flush=True)
-    if len(issues)<15 or (issues[-1]["date"]!=last and not (pending_today and last==end)) or (issues[0]["date"]-start).days>4:
+    # La portada a veces aún enlaza un BOP anterior (21/12/2026: alternaba el
+    # del 18/12 y el de hoy): basta con haber leído hasta su último número.
+    if len(issues)<15 or (issues[-1]["date"]<last and not (pending_today and last==end)) or (issues[0]["date"]-start).days>4:
         raise ProvincialCoverageError("Huesca: ediciones insuficientes, no se publica parcial")
     notices=[x for issue in issues for x in issue["notices"]]
     if len(notices)!=len({x["id"] for x in notices}):
