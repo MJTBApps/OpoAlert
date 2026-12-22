@@ -2,20 +2,20 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Tarragona",
-  "lastCheckedUTC": "2026-12-21T20:30:37.221218+00:00",
+  "lastCheckedUTC": "2026-12-22T16:11:08.548964+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 142,
-    "opportunities": 142,
+    "announcementsRead": 146,
+    "opportunities": 146,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-11-22",
-    "rangeEnd": "2026-12-21",
+    "rangeStart": "2026-11-23",
+    "rangeEnd": "2026-12-22",
     "publicationDates": [
       "2026-11-23",
       "2026-11-24",
@@ -35,10 +35,10 @@
       "2026-12-17",
       "2026-12-18",
       "2026-12-19",
-      "2026-12-21"
+      "2026-12-21",
+      "2026-12-22"
     ],
     "nonPublicationDates": [
-      "2026-11-22",
       "2026-11-25",
       "2026-11-28",
       "2026-11-29",
@@ -52,19 +52,149 @@
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 142,
-    "opportunities": 142
+    "announcementsRead": 146,
+    "opportunities": 146
   },
   "notices": [
+    {
+      "id": "CIDO8-22698805",
+      "title": "2 places d'Oficial de manteniment",
+      "entity": "Ajuntament de Reus - Reus Mobilitat i Serveis, SA (AMERSAM)",
+      "date": "22/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22698805"
+    },
+    {
+      "id": "CIDO8-22698789",
+      "title": "3 places d'Agent d'aparcament",
+      "entity": "Ajuntament de Reus - Reus Mobilitat i Serveis, SA (AMERSAM)",
+      "date": "22/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22698789"
+    },
+    {
+      "id": "CIDO8-22698762",
+      "title": "Borsa de treball de places de Netejador de dependències municipals",
+      "entity": "Entitat Municipal Descentralitzada de Picamoixons",
+      "date": "22/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22698762"
+    },
     {
       "id": "CIDO8-22690229",
       "title": "Borsa de treball de places d'Administratiu",
       "entity": "Ajuntament de Roquetes",
-      "date": "21/12/2026",
+      "date": "22/12/2026",
       "bulletin": "CIDO",
       "province": "Tarragona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22690229"
+    },
+    {
+      "id": "CIDO8-22678997",
+      "title": "Borsa de treball de places de Netejador d'instal·lacions i dependències municipals",
+      "entity": "Ajuntament de Roquetes",
+      "date": "22/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22678997"
+    },
+    {
+      "id": "CIDO8-22673848",
+      "title": "1 plaça de Professor de dansa clàssica i dansa contemporània",
+      "entity": "Ajuntament de Móra d'Ebre - Patronat de L'Escola Municipal de Música i Dansa de Móra d'Ebre",
+      "date": "22/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22673848"
+    },
+    {
+      "id": "CIDO8-22673839",
+      "title": "1 plaça de Professor de bateria",
+      "entity": "Ajuntament de Móra d'Ebre - Patronat de L'Escola Municipal de Música i Dansa de Móra d'Ebre",
+      "date": "22/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22673839"
+    },
+    {
+      "id": "CIDO8-22673832",
+      "title": "1 plaça de Professor de violoncel",
+      "entity": "Ajuntament de Móra d'Ebre - Patronat de L'Escola Municipal de Música i Dansa de Móra d'Ebre",
+      "date": "22/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22673832"
+    },
+    {
+      "id": "CIDO8-22634919",
+      "title": "1 plaça de Tècnic mitjà de suport a les funcions de Tresoreria",
+      "entity": "Ajuntament de Vila-seca",
+      "date": "22/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22634919"
+    },
+    {
+      "id": "CIDO8-22628837",
+      "title": "1 plaça d'Administratiu",
+      "entity": "Ajuntament de la Figuera",
+      "date": "22/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22628837"
+    },
+    {
+      "id": "CIDO8-16758560",
+      "title": "1 plaça de Tècnic de serveis econòmics",
+      "entity": "Ajuntament del Vendrell",
+      "date": "22/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/16758560"
+    },
+    {
+      "id": "CIDO8-22696785",
+      "title": "1 plaça d'Administratiu d'acompanyament al Programa d'assessorament administratiu a entitats locals per reforçar el seu rol social - Treball als Barris DX-03",
+      "entity": "Ajuntament de la Ràpita",
+      "date": "21/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22696785"
+    },
+    {
+      "id": "CIDO8-22696764",
+      "title": "1 plaça d'Administratiu d'acompanyament al Programa d'informació, atenció i suport administratiu a la ciutadania en l'àmbit de la Promoció Econòmica - Treball als Barris DX-02",
+      "entity": "Ajuntament de la Ràpita",
+      "date": "21/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22696764"
+    },
+    {
+      "id": "CIDO8-22696758",
+      "title": "4 places d'Operari de brigada de serveis - Treball als Barris DX-01",
+      "entity": "Ajuntament de la Ràpita",
+      "date": "21/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22696758"
     },
     {
       "id": "CIDO8-22689608",
@@ -167,16 +297,6 @@
       "url": "https://cido.diba.cat/oposicions/22649237"
     },
     {
-      "id": "CIDO8-22628837",
-      "title": "1 plaça d'Administratiu",
-      "entity": "Ajuntament de la Figuera",
-      "date": "21/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22628837"
-    },
-    {
       "id": "CIDO8-22620969",
       "title": "Borsa de treball de places de Peó de brigada",
       "entity": "Ajuntament de la Sénia",
@@ -227,16 +347,6 @@
       "url": "https://cido.diba.cat/oposicions/16759159"
     },
     {
-      "id": "CIDO8-22678997",
-      "title": "Borsa de treball de places de Netejador d'instal·lacions i dependències municipals",
-      "entity": "Ajuntament de Roquetes",
-      "date": "18/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22678997"
-    },
-    {
       "id": "CIDO8-22645327",
       "title": "Borsa de treball de places de Treballador social",
       "entity": "Ajuntament d'Amposta",
@@ -267,36 +377,6 @@
       "url": "https://cido.diba.cat/oposicions/22677020"
     },
     {
-      "id": "CIDO8-22673848",
-      "title": "1 plaça de Professor de dansa clàssica i dansa contemporània",
-      "entity": "Ajuntament de Móra d'Ebre - Patronat de L'Escola Municipal de Música i Dansa de Móra d'Ebre",
-      "date": "17/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22673848"
-    },
-    {
-      "id": "CIDO8-22673839",
-      "title": "1 plaça de Professor de bateria",
-      "entity": "Ajuntament de Móra d'Ebre - Patronat de L'Escola Municipal de Música i Dansa de Móra d'Ebre",
-      "date": "17/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22673839"
-    },
-    {
-      "id": "CIDO8-22673832",
-      "title": "1 plaça de Professor de violoncel",
-      "entity": "Ajuntament de Móra d'Ebre - Patronat de L'Escola Municipal de Música i Dansa de Móra d'Ebre",
-      "date": "17/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22673832"
-    },
-    {
       "id": "CIDO8-22673743",
       "title": "1 plaça de Jardiner",
       "entity": "Ajuntament de Falset",
@@ -305,16 +385,6 @@
       "province": "Tarragona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22673743"
-    },
-    {
-      "id": "CIDO8-22634919",
-      "title": "1 plaça de Tècnic mitjà de suport a les funcions de Tresoreria",
-      "entity": "Ajuntament de Vila-seca",
-      "date": "17/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22634919"
     },
     {
       "id": "CIDO8-21654421",
@@ -835,36 +905,6 @@
       "province": "Tarragona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22644724"
-    },
-    {
-      "id": "CIDO8-22635007",
-      "title": "1 plaça d'Agent dinamitzador digital i de suport lingüístic. Projecte Treball als Barris",
-      "entity": "Ajuntament d'Amposta",
-      "date": "09/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22635007"
-    },
-    {
-      "id": "CIDO8-22634934",
-      "title": "1 plaça d'Encarregat d'equips de treball - Cap de colla. Projecte Treball als Barris",
-      "entity": "Ajuntament d'Amposta",
-      "date": "09/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22634934"
-    },
-    {
-      "id": "CIDO8-22634911",
-      "title": "1 plaça de Peó de neteja, manteniment i conservació dels espais públics. Projecte Treball als Barris",
-      "entity": "Ajuntament d'Amposta",
-      "date": "09/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22634911"
     },
     {
       "id": "CIDO8-22628805",

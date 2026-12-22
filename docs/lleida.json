@@ -2,20 +2,20 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Lleida",
-  "lastCheckedUTC": "2026-12-21T20:30:37.221218+00:00",
+  "lastCheckedUTC": "2026-12-22T16:11:08.548964+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 57,
-    "opportunities": 57,
+    "announcementsRead": 55,
+    "opportunities": 55,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-11-22",
-    "rangeEnd": "2026-12-21",
+    "rangeStart": "2026-11-23",
+    "rangeEnd": "2026-12-22",
     "publicationDates": [
       "2026-11-24",
       "2026-11-27",
@@ -30,10 +30,10 @@
       "2026-12-16",
       "2026-12-17",
       "2026-12-18",
-      "2026-12-21"
+      "2026-12-21",
+      "2026-12-22"
     ],
     "nonPublicationDates": [
-      "2026-11-22",
       "2026-11-23",
       "2026-11-25",
       "2026-11-26",
@@ -52,19 +52,29 @@
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 57,
-    "opportunities": 57
+    "announcementsRead": 55,
+    "opportunities": 55
   },
   "notices": [
     {
       "id": "CIDO7-22689458",
       "title": "1 plaça d'Administratiu",
       "entity": "Ajuntament d'Alins",
-      "date": "21/12/2026",
+      "date": "22/12/2026",
       "bulletin": "CIDO",
       "province": "Lleida",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22689458"
+    },
+    {
+      "id": "CIDO7-22663374",
+      "title": "1 plaça d'Administratiu",
+      "entity": "Ajuntament d'Artesa de Lleida",
+      "date": "22/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22663374"
     },
     {
       "id": "CIDO7-22604730",
@@ -195,26 +205,6 @@
       "province": "Lleida",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/21503818"
-    },
-    {
-      "id": "CIDO7-22663374",
-      "title": "1 plaça d'Administratiu",
-      "entity": "Ajuntament d'Artesa de Lleida",
-      "date": "16/12/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22663374"
-    },
-    {
-      "id": "CIDO7-22663346",
-      "title": "1 plaça de Peó de la brigada municipal",
-      "entity": "Ajuntament d'Albatàrrec",
-      "date": "16/12/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22663346"
     },
     {
       "id": "CIDO7-22648803",
@@ -385,16 +375,6 @@
       "province": "Lleida",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/21809890"
-    },
-    {
-      "id": "CIDO7-22613264",
-      "title": "1 plaça de Monitor (Cosmolúdic 2026-2027)",
-      "entity": "Ajuntament de Balaguer - Institut Municipal de Progrés i Cultura",
-      "date": "04/12/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22613264"
     },
     {
       "id": "CIDO7-22612873",

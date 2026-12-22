@@ -2,20 +2,20 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Girona",
-  "lastCheckedUTC": "2026-12-21T20:30:37.221218+00:00",
+  "lastCheckedUTC": "2026-12-22T16:11:08.548964+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 76,
-    "opportunities": 76,
+    "announcementsRead": 79,
+    "opportunities": 79,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-11-22",
-    "rangeEnd": "2026-12-21",
+    "rangeStart": "2026-11-23",
+    "rangeEnd": "2026-12-22",
     "publicationDates": [
       "2026-11-23",
       "2026-11-24",
@@ -29,15 +29,14 @@
       "2026-12-09",
       "2026-12-10",
       "2026-12-11",
-      "2026-12-14",
       "2026-12-15",
       "2026-12-16",
       "2026-12-17",
       "2026-12-18",
-      "2026-12-21"
+      "2026-12-21",
+      "2026-12-22"
     ],
     "nonPublicationDates": [
-      "2026-11-22",
       "2026-11-28",
       "2026-11-29",
       "2026-11-30",
@@ -47,15 +46,116 @@
       "2026-12-08",
       "2026-12-12",
       "2026-12-13",
+      "2026-12-14",
       "2026-12-19",
       "2026-12-20"
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 76,
-    "opportunities": 76
+    "announcementsRead": 79,
+    "opportunities": 79
   },
   "notices": [
+    {
+      "id": "CIDO6-22696844",
+      "title": "Borsa de treball de places d'Administratiu",
+      "entity": "Ajuntament de Sant Julià del Llor i Bonmatí",
+      "date": "22/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22696844"
+    },
+    {
+      "id": "CIDO6-22696794",
+      "title": "Borsa de treball de places d'Agent de la policia Local",
+      "entity": "Ajuntament de Salt",
+      "date": "22/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22696794"
+    },
+    {
+      "id": "CIDO6-22678783",
+      "title": "1 plaça d'Operari peó a la secció d'obres i manteniment",
+      "entity": "Ajuntament de Castelló d'Empúries - Castelló d'Empúries 2000, SA",
+      "date": "22/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22678783"
+    },
+    {
+      "id": "CIDO6-22678686",
+      "title": "Borsa de treball de places de Treballador social",
+      "entity": "Consorci d'Acció Social de la Garrotxa",
+      "date": "22/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22678686"
+    },
+    {
+      "id": "CIDO6-22678672",
+      "title": "Borsa de treball de places d'Integrador social (ampliació)",
+      "entity": "Consorci d'Acció Social de la Garrotxa",
+      "date": "22/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22678672"
+    },
+    {
+      "id": "CIDO6-22656815",
+      "title": "Borsa de treball de places d'Operari de neteja",
+      "entity": "Ajuntament de les Preses",
+      "date": "22/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22656815"
+    },
+    {
+      "id": "CIDO6-22484593",
+      "title": "1 plaça de Tècnic d'Administració General - Serveis Jurídics",
+      "entity": "Ajuntament de Lloret de Mar",
+      "date": "22/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22484593"
+    },
+    {
+      "id": "CIDO6-22484134",
+      "title": "1 plaça de Tècnic d'Administració General Serveis Tècnics",
+      "entity": "Ajuntament de Ribes de Freser",
+      "date": "22/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22484134"
+    },
+    {
+      "id": "CIDO6-21254721",
+      "title": "1 plaça d'Agent notificador",
+      "entity": "Ajuntament de Calonge i Sant Antoni",
+      "date": "22/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/21254721"
+    },
+    {
+      "id": "CIDO6-21254706",
+      "title": "1 plaça de Conserge d'instal·lacions esportives",
+      "entity": "Ajuntament de Calonge i Sant Antoni",
+      "date": "22/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/21254706"
+    },
     {
       "id": "CIDO6-22689167",
       "title": "1 plaça de Tècnic d'urbanisme - programa Pla d'Usos Comercials",
@@ -277,36 +377,6 @@
       "url": "https://cido.diba.cat/oposicions/22678882"
     },
     {
-      "id": "CIDO6-22678783",
-      "title": "1 plaça d'Operari peó a la secció d'obres i manteniment",
-      "entity": "Ajuntament de Castelló d'Empúries - Castelló d'Empúries 2000, SA",
-      "date": "18/12/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22678783"
-    },
-    {
-      "id": "CIDO6-22678686",
-      "title": "Borsa de treball de places de Treballador social",
-      "entity": "Consorci d'Acció Social de la Garrotxa",
-      "date": "18/12/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22678686"
-    },
-    {
-      "id": "CIDO6-22678672",
-      "title": "Borsa de treball de places d'Integrador social (ampliació)",
-      "entity": "Consorci d'Acció Social de la Garrotxa",
-      "date": "18/12/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22678672"
-    },
-    {
       "id": "CIDO6-22570577",
       "title": "1 plaça d'Agent cívic caps de setmana",
       "entity": "Ajuntament de Castell d'Aro, Platja d'Aro i s'Agaró",
@@ -407,16 +477,6 @@
       "url": "https://cido.diba.cat/oposicions/18247071"
     },
     {
-      "id": "CIDO6-22656815",
-      "title": "Borsa de treball de places d'Operari de neteja",
-      "entity": "Ajuntament de les Preses",
-      "date": "15/12/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22656815"
-    },
-    {
       "id": "CIDO6-22627152",
       "title": "1 plaça d'Arquitecte",
       "entity": "Ajuntament de Figueres",
@@ -427,16 +487,6 @@
       "url": "https://cido.diba.cat/oposicions/22627152"
     },
     {
-      "id": "CIDO6-22484134",
-      "title": "1 plaça de Tècnic d'Administració General Serveis Tècnics",
-      "entity": "Ajuntament de Ribes de Freser",
-      "date": "15/12/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22484134"
-    },
-    {
       "id": "CIDO6-21038940",
       "title": "1 plaça d'Agent de la Policia Local",
       "entity": "Ajuntament de Riells i Viabrea",
@@ -445,16 +495,6 @@
       "province": "Girona",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/21038940"
-    },
-    {
-      "id": "CIDO6-22648287",
-      "title": "Borsa de treball de places de Conserge d'equipaments esportius",
-      "entity": "Ajuntament de Santa Coloma de Farners",
-      "date": "14/12/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22648287"
     },
     {
       "id": "CIDO6-22644252",
@@ -625,16 +665,6 @@
       "province": "Girona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22589309"
-    },
-    {
-      "id": "CIDO6-22570539",
-      "title": "Borsa de treball de places d'Auxiliar de serveis",
-      "entity": "Ajuntament de Castell d'Aro, Platja d'Aro i s'Agaró",
-      "date": "01/12/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22570539"
     },
     {
       "id": "CIDO6-18390714",
