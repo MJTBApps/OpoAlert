@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-21T23:02:03+00:00",
+ "updatedUTC": "2026-12-22T14:04:54+00:00",
  "items": {
   "https://www.borm.es/services/anuncio/846488/pdf": {
    "days": 10,
@@ -77,6 +77,20 @@
    "text": "El plazo de presentación de solicitudes será de 10 días hábiles a partir del siguiente al de la publicación de este anuncio en el “Boletín Oficial de la Región de Murcia”.",
    "page": 1,
    "hasta": "2027-01-05"
+  },
+  "https://www.borm.es/services/anuncio/847075/pdf": {
+   "days": 10,
+   "kind": "hábiles",
+   "text": "El plazo de presentación de solicitudes será de 10 días hábiles a partir del siguiente al de la publicación de este anuncio en el “Boletín Oficial de la Región de Murcia”.",
+   "page": 1,
+   "hasta": "2027-01-08"
+  },
+  "https://www.borm.es/services/anuncio/847074/pdf": {
+   "days": 10,
+   "kind": "hábiles",
+   "text": "El plazo de presentación de solicitudes será de 10 días hábiles contados desde el siguiente al de la publicación de las presentes bases y convocatoria en el Boletín Oficial de la Región de Murcia.",
+   "page": 3,
+   "hasta": "2027-01-08"
   }
  },
  "none": [
@@ -139,7 +153,8 @@
   "https://www.borm.es/services/anuncio/846722/pdf": "https://www.lorca.es/",
   "https://www.borm.es/services/anuncio/846768/pdf": "https://sedeelectronica.molinadesegura.es/",
   "https://www.borm.es/services/anuncio/846779/pdf": "https://sede.um.es/",
-  "https://www.borm.es/services/anuncio/846878/pdf": "https://sede.blanca.regiondemurcia.es/"
+  "https://www.borm.es/services/anuncio/846878/pdf": "https://sede.blanca.regiondemurcia.es/",
+  "https://www.borm.es/services/anuncio/847074/pdf": "https://institutofomentomurcia.es/"
  },
  "sedeRaw": {
   "https://www.borm.es/services/anuncio/846519/pdf": [
@@ -171,6 +186,9 @@
   ],
   "https://www.borm.es/services/anuncio/846878/pdf": [
    "https://sede.blanca.regiondemurcia.es/"
+  ],
+  "https://www.borm.es/services/anuncio/847074/pdf": [
+   "https://institutofomentomurcia.es/"
   ]
  },
  "sinSede": [
@@ -221,6 +239,7 @@
   "https://www.borm.es/services/anuncio/847027/pdf",
   "https://www.borm.es/services/anuncio/847062/pdf",
   "https://www.borm.es/services/anuncio/847063/pdf",
-  "https://www.borm.es/services/anuncio/847064/pdf"
+  "https://www.borm.es/services/anuncio/847064/pdf",
+  "https://www.borm.es/services/anuncio/847075/pdf"
  ]
 }

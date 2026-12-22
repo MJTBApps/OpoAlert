@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-21T23:02:03+00:00",
+ "updatedUTC": "2026-12-22T14:04:54+00:00",
  "items": {
   "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353478/idioma/gl": {
    "days": 15,
@@ -8,6 +8,12 @@
    "text": "I.- Os aspirantes poderán presentar as súas solicitudes no prazo de 15 días hábiles, contados desde a publicación deste edicto no Boletín Oficial da Provincia, acompañadas da seguinte docu­ mentación: Documentación necesaria: II.- Certificado de nacemento ou fotocopia do DNI.",
    "page": 1,
    "hasta": "2026-12-29"
+  },
+  "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353693/idioma/gl": {
+   "days": 20,
+   "kind": "hábiles",
+   "text": "Ábrese o prazo de presentación de solicitudes que será de vinte días hábiles a contar desde o día seguinte á publicación do extracto da convocatoria no Boletín Oficial do Estado.",
+   "page": 1
   }
  },
  "none": [
@@ -35,12 +41,14 @@
   "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353716/idioma/gl",
   "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353717/idioma/gl",
   "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353718/idioma/gl",
-  "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353808/idioma/gl"
+  "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353808/idioma/gl",
+  "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353860/idioma/gl"
  ],
  "tries": {},
  "sedes": {
   "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353311/idioma/gl": "https://ribeiro.sedelectronica.gal/",
-  "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353650/idioma/gl": "https://vilarinodeconso.sedelectronica.gal/"
+  "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353650/idioma/gl": "https://vilarinodeconso.sedelectronica.gal/",
+  "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353693/idioma/gl": "https://padrenda.sedelectronica.es/"
  },
  "sedeRaw": {
   "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353311/idioma/gl": [
@@ -49,6 +57,9 @@
   "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353650/idioma/gl": [
    "https://vilarinodeconso.sedelectronica.gal/",
    "https://vilarinodeconso.sedelectronica.es/"
+  ],
+  "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353693/idioma/gl": [
+   "https://padrenda.sedelectronica.es/"
   ]
  },
  "sinSede": [
@@ -75,6 +86,7 @@
   "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353716/idioma/gl",
   "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353717/idioma/gl",
   "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353718/idioma/gl",
-  "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353808/idioma/gl"
+  "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353808/idioma/gl",
+  "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353860/idioma/gl"
  ]
 }
