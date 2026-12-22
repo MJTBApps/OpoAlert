@@ -30,6 +30,7 @@ class NoticeDetailActivity : Activity() {
     private lateinit var favoriteAction: TextView
     /** Plazo leído de `docs/plazos` (null mientras carga o si no hay). */
     private var deadline: Deadline? = null
+    private var inactiveDeadline = false
     private lateinit var tracking: LinearLayout
     private lateinit var followUpBox: LinearLayout
 
@@ -279,9 +280,23 @@ class NoticeDetailActivity : Activity() {
         }
         content.addView(card, LinearLayout.LayoutParams(-1, -2).apply { bottomMargin = dp(6) })
         Thread {
-            val deadline = DeadlineStore.find(applicationContext, province, notice.url)
+            val status = DeadlineStore.inactive(applicationContext, province)[notice.url]
+            val deadline = if (status == null) DeadlineStore.find(applicationContext, province, notice.url) else null
             runOnUiThread {
-                if (deadline == null || isFinishing || isDestroyed) return@runOnUiThread
+                if (isFinishing || isDestroyed) return@runOnUiThread
+                if (status != null) {
+                    inactiveDeadline = true
+                    FavoriteAgenda.clearInactiveDeadline(applicationContext, notice)
+                    card.addView(text(status.label, 18f, "#B45309", true))
+                    status.announcement?.let { link ->
+                        card.addView(action("Ver anuncio del cambio", "#FE4559", "#FFFFFF") { openSede(link) },
+                            LinearLayout.LayoutParams(-1, dp(52)))
+                    }
+                    card.visibility = View.VISIBLE
+                    renderTracking()
+                    return@runOnUiThread
+                }
+                if (deadline == null) return@runOnUiThread
                 this.deadline = deadline
                 rememberDeadline()
                 card.addView(text("⏱  PLAZO DE PRESENTACIÓN", 11f, "#B45309", true))
@@ -551,6 +566,10 @@ class NoticeDetailActivity : Activity() {
     /** Guarda la fecha orientativa en la agenda de la favorita (para ordenar Favoritas). */
     private fun rememberDeadline() {
         if (!FavoritesStore.contains(this, notice.id)) return
+        if (inactiveDeadline) {
+            FavoriteAgenda.clearInactiveDeadline(applicationContext, notice)
+            return
+        }
         val until = deadline?.until
         FavoriteAgenda.update(this, notice.id) { it.copy(until = until ?: it.until, checked = true) }
         DeadlineReminder.sync(this, notice)

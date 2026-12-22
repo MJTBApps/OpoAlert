@@ -78,6 +78,54 @@ class FindDeadlineTest(unittest.TestCase):
 
 
 class UpdateTest(unittest.TestCase):
+    def test_suspensiones_confirmadas_prevalecen_y_no_afectan_otro_anuncio(self):
+        gines = "https://www.boe.es/boe/dias/2026/12/17/pdfs/BOE-A-2026-26448.pdf"
+        casas = "https://www.boe.es/boe/dias/2026/12/03/pdfs/BOE-A-2026-25424.pdf"
+        cve_gines = "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-A-2026-26847.pdf"
+        cve_casas = "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-A-2026-26848.pdf"
+        # Una apertura con un identificador distinto debe conservar su propio plazo.
+        control = "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-A-2026-26822.pdf"
+        urls = (gines, casas, cve_gines, cve_casas, control)
+        changes = {gines: ("suspendido", cve_gines), casas: ("sin_efecto", cve_casas),
+                   cve_gines: ("suspendido", cve_gines), cve_casas: ("sin_efecto", cve_casas)}
+        item = {"days": 20, "kind": "hábiles", "page": 1,
+                "text": "El plazo de presentación será de veinte días hábiles."}
+        with tempfile.TemporaryDirectory() as tmp:
+            docs = Path(tmp)
+            (docs / "plazos").mkdir()
+            (docs / "boe.json").write_text(json.dumps({"notices": [
+                {"id": url.split("/")[-1], "type": "Plaza / oposición", "url": url} for url in urls
+            ]}), encoding="utf-8")
+            target = docs / "plazos" / "boe.json"
+            target.write_text(json.dumps({"schemaVersion": 1,
+                "items": {u: item for u in (gines, casas, control)}, "none": [],
+                "tries": {gines: 1}, "sedeRaw": {u: ["https://organismo.es/"] for u in urls},
+                "sinProveer": list(urls)
+            }), encoding="utf-8")
+            with mock.patch.object(plazos, "download") as download:
+                for _ in range(2):
+                    plazos.update(docs, limit=20)
+                    saved = json.loads(target.read_text(encoding="utf-8"))
+                    self.assertEqual(set(saved["items"]), {control})
+                    self.assertEqual(set(saved["none"]), set(changes))
+                    self.assertEqual(set(saved["sinSede"]), set(changes))
+                    for url, (status, official) in changes.items():
+                        self.assertEqual(saved["estados"][url], {"estado": status, "anuncio": official})
+                        self.assertNotIn(url, saved["sedes"])
+                        self.assertNotIn(url, saved["tries"])
+                download.assert_not_called()
+
+    def test_estado_accesible_despues_de_la_ventana_y_fuente_independiente_intacta(self):
+        status = {"items": {}, "none": [], "tries": {}}
+        plazos.apply_inactive_notices("boe.json", status, set())
+        old = "https://www.boe.es/boe/dias/2026/12/03/pdfs/BOE-A-2026-25424.pdf"
+        self.assertEqual(status["estados"][old]["estado"], "sin_efecto")
+        self.assertEqual(status["none"], [])
+        plazos.apply_inactive_notices("cuenca_bop.json", status, {
+            "https://www.dipucuenca.es/documents/34525/2293822/17.pdf/890329d3-d303-bc17-d235-a43765ec2cc2"
+        })
+        self.assertNotIn("estados", status)  # Bases de procesos separados, no el BOE anulado.
+
     def test_lee_solo_anuncios_nuevos_y_descarta_los_viejos(self):
         frase = ("El plazo de presentación de solicitudes será de veinte días hábiles a contar desde el siguiente al "
                  "de la publicación en el Boletín Oficial del Estado.")

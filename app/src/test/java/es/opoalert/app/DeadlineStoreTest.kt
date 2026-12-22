@@ -48,6 +48,21 @@ class DeadlineStoreTest {
         assertEquals(emptyMap<String, BoeExtract>(), DeadlineStore.parseBoeExtracts("""{"schemaVersion":1,"items":{}}"""))
     }
 
+    @Test fun officialInactiveStateOverridesOldDeadlineAndSede() {
+        val link = "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-A-2026-26847.pdf"
+        val data = """{"schemaVersion":1,"items":{"$url":{"days":20,"kind":"hábiles","page":1,
+            "text":"El plazo de presentación de solicitudes será de veinte días hábiles."}},
+            "sedes":{"$url":"https://gines.sedelectronica.es/"},"estados":{
+            "$url":{"estado":"suspendido","anuncio":"$link"}}}"""
+        assertEquals(InactiveDeadline("Plazo suspendido", link), DeadlineStore.parseInactive(data)[url])
+        assertNull(DeadlineStore.parseInactive(data)[url + "x"])
+        assertNull(DeadlineStore.parse(data, url))
+        assertNull(DeadlineStore.parseSede(data, url))
+        assertEquals("Anuncio sin efecto", DeadlineStore.parseInactive(
+            data.replace("suspendido", "sin_efecto"))[url]?.label)
+        assertEquals("20 días hábiles", DeadlineStore.parse(data.replace("suspendido", "desconocido"), url)?.label)
+    }
+
     @Test fun oneFilePerSource() {
         assertEquals("https://mjtbapps.github.io/OpoAlert/plazos/boe.json", DeadlineStore.urlFor(Province.BOE))
         assertEquals("https://mjtbapps.github.io/OpoAlert/plazos/convocatorias.json", DeadlineStore.urlFor(Province.VALENCIA))

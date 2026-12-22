@@ -11,6 +11,7 @@ struct NoticeDetailView: View {
     @State private var pdfLink: PdfLink?
     @State private var deadline: Deadline?
     @State private var sede: URL?
+    @State private var inactive: InactiveDeadline?
     @ObservedObject private var ads = Ads.shared
     @ObservedObject private var premium = PremiumStore.shared
 
@@ -56,6 +57,15 @@ struct NoticeDetailView: View {
                 }
                 .buttonStyle(.borderedProminent)
                 .tint(Color(hex: 0xFE4559))
+
+                if let inactive {
+                    VStack(alignment: .leading, spacing: 6) {
+                        Label(inactive.label, systemImage: "exclamationmark.circle").font(.headline)
+                        if let url = inactive.announcement {
+                            Link("Ver anuncio del cambio", destination: url)
+                        }
+                    }
+                }
 
                 if let deadline {
                     DeadlineCard(deadline: deadline) { openOfficial(page: deadline.page) }
@@ -163,10 +173,21 @@ struct NoticeDetailView: View {
             }
         }
         .task {
-            (deadline, sede) = await Deadlines.fetchBoth(for: notice)
-            model.remember(deadline, for: notice)
+            (deadline, sede, inactive) = await Deadlines.fetchDetails(for: notice)
+            if inactive != nil {
+                model.clearInactiveDeadline(for: notice)
+            } else {
+                model.remember(deadline, for: notice)
+            }
         }
-        .onChange(of: favorite) { saved in if saved { model.remember(deadline, for: notice) } }
+        .onChange(of: favorite) { saved in
+            guard saved else { return }
+            if inactive != nil {
+                model.clearInactiveDeadline(for: notice)
+            } else {
+                model.remember(deadline, for: notice)
+            }
+        }
         .onAppear {
             ReviewPrompt.noticeOpened()
             if !premium.isActive { ads.refreshDetailBanner() }

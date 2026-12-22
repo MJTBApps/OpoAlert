@@ -250,9 +250,34 @@ final class AppModel: ObservableObject {
         Task { await Reminders.sync(notice, entry: entry, favorite: favorite) }
     }
 
+    func clearInactiveDeadline(for notice: Notice) {
+        Reminders.cancel(notice.id)
+        guard isFavorite(notice), store.agenda[notice.id]?.until != nil else { return }
+        store.updateAgenda(notice.id) { entry in
+            entry.until = nil
+            entry.checked = true
+        }
+        agenda = store.agenda
+    }
+
+    /// Solo un fichero por fuente y solo si hay una fecha que podría estar obsoleta.
+    func clearInactiveFavoriteDeadlines(_ list: [Notice]? = nil) async {
+        var statuses: [String: [String: InactiveDeadline]] = [:]
+        for notice in list ?? favorites where agenda[notice.id]?.until != nil {
+            let source = Source.of(notice)
+            if statuses[source.feedURL] == nil {
+                statuses[source.feedURL] = await Deadlines.inactive(for: source)
+            }
+            if statuses[source.feedURL]?[notice.url] != nil {
+                clearInactiveDeadline(for: notice)
+            }
+        }
+    }
+
     /// Busca la fecha orientativa de las favoritas que aún no la tienen (el plazo se lee horas
     /// después del anuncio) y vuelve a programar los recordatorios (por si se activó Premium).
     func completeAgenda(_ list: [Notice]? = nil) async {
+        await clearInactiveFavoriteDeadlines(list)
         for notice in list ?? favorites where agenda[notice.id]?.until == nil {
             let deadline = await Deadlines.fetch(for: notice)
             if deadline?.until != nil || agenda[notice.id]?.checked != true {

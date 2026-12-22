@@ -118,7 +118,12 @@ class ReminderWorker(context: Context, params: WorkerParameters) : Worker(contex
     override fun doWork(): Result {
         val raw = inputData.getString("notice") ?: return Result.success()
         val notice = try { Notice.fromJson(org.json.JSONObject(raw)) } catch (_: Exception) { return Result.success() }
-        DeadlineReminder.show(applicationContext, notice)
+        val province = Province.fromLabel(notice.province) ?: Province.fromNoticeId(notice.id)
+        if (notice.url in DeadlineStore.inactive(applicationContext, province)) {
+            FavoriteAgenda.clearInactiveDeadline(applicationContext, notice)
+        } else {
+            DeadlineReminder.show(applicationContext, notice)
+        }
         return Result.success()
     }
 }

@@ -22,6 +22,8 @@ data class Deadline(val days: Int, val kind: String, val text: String, val page:
  * por fuente, así solo se descarga el del boletín de la ficha. Se guarda unas horas en
  * la caché. Si no hay plazo o algo no cuadra, no se muestra nada.
  */
+data class InactiveDeadline(val label: String, val announcement: String?)
+
 object DeadlineStore {
     private const val MAX_AGE_MS = 3 * 60 * 60 * 1000L
     private val kinds = setOf("hábiles", "naturales")
@@ -72,6 +74,34 @@ object DeadlineStore {
         emptyMap()
     }
 
+    fun inactive(context: Context, province: Province): Map<String, InactiveDeadline> = try {
+        read(context, province)?.let(::parseInactive).orEmpty()
+    } catch (_: Exception) {
+        emptyMap()
+    }
+
+    private fun inactiveEntry(root: JSONObject, url: String): InactiveDeadline? {
+        val entry = root.optJSONObject("estados")?.optJSONObject(url) ?: return null
+        val label = when (entry.optString("estado")) {
+            "suspendido" -> "Plazo suspendido"
+            "sin_efecto" -> "Anuncio sin efecto"
+            else -> return null
+        }
+        val link = entry.optString("anuncio").takeIf {
+            it.startsWith("https://www.boe.es/boe/dias/") && it.endsWith(".pdf")
+        }
+        return InactiveDeadline(label, link)
+    }
+
+    fun parseInactive(text: String): Map<String, InactiveDeadline> {
+        val root = JSONObject(text)
+        if (root.optInt("schemaVersion") != 1) return emptyMap()
+        val entries = root.optJSONObject("estados") ?: return emptyMap()
+        return entries.keys().asSequence().mapNotNull { url ->
+            inactiveEntry(root, url)?.let { url to it }
+        }.toMap()
+    }
+
     private val feedDay = Regex("\\d\\d/\\d\\d/20\\d\\d")
 
     fun parseBoeExtracts(text: String): Map<String, BoeExtract> {
@@ -93,7 +123,7 @@ object DeadlineStore {
 
     fun parseSede(text: String, noticeUrl: String): String? {
         val root = JSONObject(text)
-        if (root.optInt("schemaVersion") != 1) return null
+        if (root.optInt("schemaVersion") != 1 || inactiveEntry(root, noticeUrl) != null) return null
         val link = root.optJSONObject("sedes")?.optString(noticeUrl).orEmpty()
         if (!link.startsWith("https://") || link.length > 120) return null
         val host = link.removePrefix("https://").substringBefore('/').removePrefix("www.")
@@ -102,7 +132,7 @@ object DeadlineStore {
 
     fun parse(text: String, noticeUrl: String): Deadline? {
         val root = JSONObject(text)
-        if (root.optInt("schemaVersion") != 1) return null
+        if (root.optInt("schemaVersion") != 1 || inactiveEntry(root, noticeUrl) != null) return null
         val item = root.optJSONObject("items")?.optJSONObject(noticeUrl) ?: return null
         val days = item.optInt("days", -1)
         val kind = item.optString("kind")

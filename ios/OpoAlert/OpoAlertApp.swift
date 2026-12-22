@@ -33,6 +33,7 @@ struct OpoAlertApp: App {
                 model.startVisit()
                 if !CaptureMode.isOn { Ads.shared.didBecomeActive(premium: PremiumStore.isActiveStored) }
                 if !model.isRefreshing { Task { await model.refresh() } }
+                Task { await model.clearInactiveFavoriteDeadlines() }
                 Task { await UpdateCheck.shared.check() }
             }
         }
