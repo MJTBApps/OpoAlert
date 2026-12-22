@@ -308,6 +308,33 @@ do {
 }
 defaults.removePersistentDomain(forName: suite)
 
+// Se suspende un plazo mientras el sistema aún está añadiendo un aviso anterior.
+@MainActor
+func suspendedReminderCheck() async -> (Set<String>, AgendaEntry) {
+    let queue = ReminderQueue()
+    var scheduled: Set<String> = ["vigente"]
+    var entry = AgendaEntry(until: "2027-01-04", note: "Conservar la nota")
+    var resumeAdd: CheckedContinuation<Void, Never>?
+    let old = queue.replace("suspendido") {
+        await withCheckedContinuation { resumeAdd = $0 }
+        scheduled.insert("suspendido")
+    }
+    while resumeAdd == nil { await Task.yield() }
+    // Equivale a limpiar la fecha y pedir la retirada mientras add() está pendiente.
+    entry.until = nil
+    entry.checked = true
+    let cancel = queue.replace("suspendido") { scheduled.remove("suspendido") }
+    resumeAdd?.resume()
+    await old.value
+    await cancel.value
+    return (scheduled, entry)
+}
+
+let (queuedReminders, correctedEntry) = await suspendedReminderCheck()
+equal(queuedReminders, ["vigente"], "la cancelación se impone al alta en vuelo sin tocar otros avisos")
+equal(correctedEntry.until, nil, "la convocatoria suspendida pierde el plazo")
+equal(correctedEntry.note, "Conservar la nota", "se conserva la nota")
+
 // MARK: Plazo orientativo, agenda de favoritas y compartir (1.57.0)
 
 do {

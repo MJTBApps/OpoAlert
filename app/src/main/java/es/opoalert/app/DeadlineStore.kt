@@ -74,8 +74,8 @@ object DeadlineStore {
         emptyMap()
     }
 
-    fun inactive(context: Context, province: Province): Map<String, InactiveDeadline> = try {
-        read(context, province)?.let(::parseInactive).orEmpty()
+    fun inactive(context: Context, province: Province, revalidate: Boolean = false): Map<String, InactiveDeadline> = try {
+        read(context, province, revalidate)?.let(::parseInactive).orEmpty()
     } catch (_: Exception) {
         emptyMap()
     }
@@ -148,15 +148,19 @@ object DeadlineStore {
     fun parseUntil(raw: String): java.time.LocalDate? =
         if (!isoDay.matches(raw)) null else try { java.time.LocalDate.parse(raw) } catch (_: Exception) { null }
 
-    private fun read(context: Context, province: Province): String? {
+    private fun read(context: Context, province: Province, revalidate: Boolean = false): String? {
         val address = urlFor(province)
         val cache = File(File(context.cacheDir, "plazos").apply { mkdirs() }, address.substringAfterLast('/'))
-        if (cache.exists() && System.currentTimeMillis() - cache.lastModified() < MAX_AGE_MS) return cache.readText()
+        if (!revalidate && cache.exists() && System.currentTimeMillis() - cache.lastModified() < MAX_AGE_MS) return cache.readText()
         val url = URL(address)
         if (url.protocol != "https" || url.host != "mjtbapps.github.io") throw IOException("Origen no autorizado")
         val connection = url.openConnection() as HttpURLConnection
         connection.connectTimeout = 12000
         connection.readTimeout = 15000
+        if (revalidate) {
+            connection.useCaches = false
+            connection.setRequestProperty("Cache-Control", "no-cache")
+        }
         connection.setRequestProperty("Accept", "application/json")
         connection.setRequestProperty("User-Agent", "OpoAlert-Android/1.0")
         return try {

@@ -21,11 +21,22 @@ enum Reminders {
         return at.map { max($0, Date().addingTimeInterval(60)) }
     }
 
-    static func sync(_ notice: Notice, entry: AgendaEntry?, favorite: Bool) async {
+    @MainActor private static let queue = ReminderQueue()
+
+    @MainActor
+    static func sync(_ notice: Notice, current: @escaping @MainActor () -> (AgendaEntry?, Bool)) {
+        queue.replace(notice.id) { await apply(notice, current: current) }
+    }
+
+    @MainActor
+    private static func apply(_ notice: Notice, current: @MainActor () -> (AgendaEntry?, Bool)) async {
         let center = UNUserNotificationCenter.current()
         center.removePendingNotificationRequests(withIdentifiers: [identifier(notice.id)])
-        guard let at = planned(entry, favorite: favorite), let until = entry?.until else { return }
+        let (entry, favorite) = current()
+        guard planned(entry, favorite: favorite) != nil else { return }
         await AlertNotifications.requestPermission()
+        let (latest, stillFavorite) = current()
+        guard let at = planned(latest, favorite: stillFavorite), let until = latest?.until else { return }
         let content = UNMutableNotificationContent()
         content.title = "⏱ Se acaba el plazo: " + String(notice.headline.prefix(60))
         content.body = "Según el anuncio, el plazo acaba como pronto el \(AgendaDates.long(until)). Compruébalo en el anuncio oficial."
@@ -38,7 +49,13 @@ enum Reminders {
         try? await center.add(UNNotificationRequest(identifier: identifier(notice.id), content: content, trigger: trigger))
     }
 
+    @MainActor
     static func cancel(_ id: String) {
-        UNUserNotificationCenter.current().removePendingNotificationRequests(withIdentifiers: [identifier(id)])
+        let center = UNUserNotificationCenter.current()
+        center.removePendingNotificationRequests(withIdentifiers: [identifier(id)])
+        // Si un add() ya estaba en vuelo, vuelve a cancelar cuando termine.
+        queue.replace(id) {
+            center.removePendingNotificationRequests(withIdentifiers: [identifier(id)])
+        }
     }
 }

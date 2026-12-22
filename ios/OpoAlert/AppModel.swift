@@ -33,6 +33,8 @@ final class AppModel: ObservableObject {
     @Published private(set) var favorites: [Notice] = []
     /// Seguimiento de las favoritas: plazo orientativo, «presentada» y nota (1.57.0).
     @Published private(set) var agenda: [String: AgendaEntry] = [:]
+    // Una respuesta vieja de la ficha no puede restaurar una fecha ya retirada.
+    private var inactiveDeadlineURLs: Set<String> = []
     /// Seguimiento de cada favorita (1.59.0, Premium).
     @Published private(set) var followUps: [String: FollowUpState] = [:]
     @Published private(set) var rules: [AlertRule] = []
@@ -224,7 +226,7 @@ final class AppModel: ObservableObject {
 
     /// Guarda el plazo orientativo leído en la ficha y programa el recordatorio.
     func remember(_ deadline: Deadline?, for notice: Notice) {
-        guard isFavorite(notice) else { return }
+        guard isFavorite(notice), !inactiveDeadlineURLs.contains(notice.url) else { return }
         store.updateAgenda(notice.id) { entry in
             if let until = deadline?.until { entry.until = until }
             entry.checked = true
@@ -245,12 +247,13 @@ final class AppModel: ObservableObject {
     }
 
     private func resyncReminder(_ notice: Notice) {
-        let entry = agenda[notice.id]
-        let favorite = isFavorite(notice)
-        Task { await Reminders.sync(notice, entry: entry, favorite: favorite) }
+        Reminders.sync(notice) { [weak self] in
+            (self?.agenda[notice.id], self?.isFavorite(notice) ?? false)
+        }
     }
 
     func clearInactiveDeadline(for notice: Notice) {
+        inactiveDeadlineURLs.insert(notice.url)
         Reminders.cancel(notice.id)
         guard isFavorite(notice), store.agenda[notice.id]?.until != nil else { return }
         store.updateAgenda(notice.id) { entry in
