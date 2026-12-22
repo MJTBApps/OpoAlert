@@ -7,6 +7,7 @@ artifact in the development branch until the end-to-end audit passes.
 """
 from __future__ import annotations
 
+import os
 import argparse
 from datetime import date, timedelta, datetime, timezone
 import json
@@ -232,7 +233,10 @@ def main():
     a.output.mkdir(parents=True,exist_ok=True)
     end=date.today();start=end-timedelta(days=a.days-1)
     with sync_playwright() as p:
-        browser=p.chromium.launch(headless=True)
+        # En el iMac de casa (macOS 13) Playwright ya no trae Chromium: se usa el Chrome
+        # instalado (OPOALERT_BROWSER_CHANNEL=chrome). En GitHub, el Chromium de Playwright.
+        channel=os.environ.get('OPOALERT_BROWSER_CHANNEL') or None
+        browser=p.chromium.launch(headless=True,channel=channel)
         try:
             for slug,func,source,proper in (
                 ('alicante',alicante_scan,ALICANTE,'Alicante'),
