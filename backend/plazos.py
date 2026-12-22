@@ -342,6 +342,46 @@ MAX_PDF_BYTES = 30 * 1024 * 1024
 MAX_TRIES = 3
 
 
+# Cambios confirmados que dejan sin vigencia un anuncio exacto, no todo el organismo.
+# Las resoluciones nuevas con otro identificador siguen su propio plazo. Se conservan
+# el anuncio original y la fuente del cambio para no perder historial ni favoritas.
+_GINES_BOE = "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-A-2026-26847.pdf"
+_CASAS_BOE = "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-A-2026-26848.pdf"
+_GINES_BOP = ("https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/"
+              "Documentos-Anuncios-en-PDF/firmado-1797897681591-final-5bcca317.pdf")
+PLAZOS_SIN_VIGENCIA = {
+    "boe.json": {
+        "https://www.boe.es/boe/dias/2026/12/17/pdfs/BOE-A-2026-26448.pdf": ("suspendido", _GINES_BOE),
+        _GINES_BOE: ("suspendido", _GINES_BOE),
+        "https://www.boe.es/boe/dias/2026/12/03/pdfs/BOE-A-2026-25424.pdf": ("sin_efecto", _CASAS_BOE),
+        _CASAS_BOE: ("sin_efecto", _CASAS_BOE),
+    },
+    "sevilla_bop.json": {
+        _GINES_BOP: ("suspendido", _GINES_BOE),
+    },
+}
+
+
+def apply_inactive_notices(feed_name: str, document: dict, urls: set[str]) -> None:
+    """El estado oficial prevalece sobre la caché antigua y sobre la extracción del PDF."""
+    entries = {url: {"estado": status, "anuncio": source}
+               for url, (status, source) in PLAZOS_SIN_VIGENCIA.get(feed_name, {}).items()}
+    if not entries:
+        document.pop("estados", None)
+        return
+    # El estado sobrevive a los 30 días porque una favorita puede seguir guardada.
+    # En el resto del sidecar solo cuentan los anuncios presentes en el feed.
+    inactive = entries.keys() & urls
+    for field in ("items", "sedes", "sedeRaw", "tries"):
+        if field in document:
+            for url in inactive:
+                document[field].pop(url, None)
+    document["none"] = sorted(set(document["none"]) | inactive)
+    if "sinSede" in document:
+        document["sinSede"] = sorted(set(document["sinSede"]) | inactive)
+    document["estados"] = entries
+
+
 def candidate_notices(feed: dict):
     """Anuncios marcados como posible convocatoria con enlace a un PDF suelto."""
     for value in feed.values():
@@ -483,9 +523,12 @@ def update(docs: Path, limit: int, workers: int = 6) -> dict:
                         **{u: v for u, v in old.get("proveer", {}).items() if u in urls}},
         }
         states[feed_path.name] = (state, set(urls))
+        apply_inactive_notices(feed_path.name, state, set(urls))
         done = set(state["items"]) | set(state["none"])
         boe = feed_path.name == "boe.json"
         for url in urls:
+            if url in state.get("estados", {}):
+                continue
             pending = url not in done or url not in state["sedeRaw"] or (boe and url not in state["proveer"])
             if pending and state["tries"].get(url, 0) < MAX_TRIES:
                 jobs.append((feed_path.name, url))
@@ -535,6 +578,7 @@ def update(docs: Path, limit: int, workers: int = 6) -> dict:
         if name == "boe.json":
             document["proveer"] = {u: v for u, v in sorted(state["proveer"].items()) if v}
             document["sinProveer"] = sorted(u for u, v in state["proveer"].items() if not v)
+        apply_inactive_notices(name, document, urls)
         validate(document, urls)
         (out_dir / name).write_text(json.dumps(document, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     from plazo_fin import warn_missing_years

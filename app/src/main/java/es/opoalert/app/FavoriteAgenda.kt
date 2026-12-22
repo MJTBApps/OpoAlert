@@ -92,10 +92,18 @@ object FavoriteAgenda {
     fun refresh(context: Context, favorites: List<Notice>): Boolean {
         var changed = false
         val agenda = all(context)
+        val inactive = mutableMapOf<Province, Map<String, InactiveDeadline>>()
         for (notice in favorites) {
             val entry = agenda[notice.id]
-            if (entry?.until != null) continue
             val province = Province.fromLabel(notice.province) ?: Province.fromNoticeId(notice.id)
+            if (notice.url in inactive.getOrPut(province) { DeadlineStore.inactive(context, province) }) {
+                if (entry?.until != null) {
+                    clearInactiveDeadline(context, notice)
+                    changed = true
+                }
+                continue
+            }
+            if (entry?.until != null) continue
             val until = DeadlineStore.find(context, province, notice.url)?.until
             if (until != null || entry?.checked != true) {
                 update(context, notice.id) { it.copy(until = until, checked = true) }
@@ -106,6 +114,13 @@ object FavoriteAgenda {
             }
         }
         return changed
+    }
+
+    fun clearInactiveDeadline(context: Context, notice: Notice) {
+        if (FavoritesStore.contains(context, notice.id)) {
+            update(context, notice.id) { it.copy(until = null, checked = true) }
+        }
+        DeadlineReminder.cancel(context, notice.id)
     }
 
     private val dayFormat = DateTimeFormatter.ofPattern("EEEE d 'de' MMMM", Locale.forLanguageTag("es-ES"))

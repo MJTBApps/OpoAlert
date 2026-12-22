@@ -1807,13 +1807,6 @@
    "page": 1,
    "hasta": "2027-01-07"
   },
-  "https://www.boe.es/boe/dias/2026/12/03/pdfs/BOE-A-2026-25424.pdf": {
-   "days": 20,
-   "kind": "hábiles",
-   "text": "El plazo de presentación de solicitudes será de veinte días hábiles a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado».",
-   "page": 1,
-   "hasta": "2027-01-05"
-  },
   "https://www.boe.es/boe/dias/2026/12/03/pdfs/BOE-A-2026-25423.pdf": {
    "days": 20,
    "kind": "hábiles",
@@ -3775,13 +3768,6 @@
    "page": 1,
    "hasta": "2027-01-19"
   },
-  "https://www.boe.es/boe/dias/2026/12/17/pdfs/BOE-A-2026-26448.pdf": {
-   "days": 10,
-   "kind": "hábiles",
-   "text": "El plazo de presentación de solicitudes será de diez días hábiles a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado».",
-   "page": 1,
-   "hasta": "2027-01-04"
-  },
   "https://www.boe.es/boe/dias/2026/12/17/pdfs/BOE-A-2026-26447.pdf": {
    "days": 20,
    "kind": "hábiles",
@@ -4788,6 +4774,7 @@
   "https://www.boe.es/boe/dias/2026/12/03/pdfs/BOE-A-2026-25403.pdf",
   "https://www.boe.es/boe/dias/2026/12/03/pdfs/BOE-A-2026-25407.pdf",
   "https://www.boe.es/boe/dias/2026/12/03/pdfs/BOE-A-2026-25410.pdf",
+  "https://www.boe.es/boe/dias/2026/12/03/pdfs/BOE-A-2026-25424.pdf",
   "https://www.boe.es/boe/dias/2026/12/03/pdfs/BOE-A-2026-25432.pdf",
   "https://www.boe.es/boe/dias/2026/12/03/pdfs/BOE-A-2026-25433.pdf",
   "https://www.boe.es/boe/dias/2026/12/03/pdfs/BOE-A-2026-25434.pdf",
@@ -4830,6 +4817,7 @@
   "https://www.boe.es/boe/dias/2026/12/15/pdfs/BOE-A-2026-26274.pdf",
   "https://www.boe.es/boe/dias/2026/12/15/pdfs/BOE-A-2026-26281.pdf",
   "https://www.boe.es/boe/dias/2026/12/17/pdfs/BOE-A-2026-26428.pdf",
+  "https://www.boe.es/boe/dias/2026/12/17/pdfs/BOE-A-2026-26448.pdf",
   "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26505.pdf",
   "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26509.pdf",
   "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26510.pdf",
@@ -11620,5 +11608,23 @@
   "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-A-2026-26851.pdf",
   "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-A-2026-26852.pdf",
   "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-A-2026-26853.pdf"
- ]
+ ],
+ "estados": {
+  "https://www.boe.es/boe/dias/2026/12/17/pdfs/BOE-A-2026-26448.pdf": {
+   "estado": "suspendido",
+   "anuncio": "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-A-2026-26847.pdf"
+  },
+  "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-A-2026-26847.pdf": {
+   "estado": "suspendido",
+   "anuncio": "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-A-2026-26847.pdf"
+  },
+  "https://www.boe.es/boe/dias/2026/12/03/pdfs/BOE-A-2026-25424.pdf": {
+   "estado": "sin_efecto",
+   "anuncio": "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-A-2026-26848.pdf"
+  },
+  "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-A-2026-26848.pdf": {
+   "estado": "sin_efecto",
+   "anuncio": "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-A-2026-26848.pdf"
+  }
+ }
 }

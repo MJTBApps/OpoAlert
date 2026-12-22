@@ -96,6 +96,19 @@ equal(Deadlines.parseSede(sedes("https://lietor.sedipualba.es/"), noticeURL: pla
 equal(Deadlines.parseSede(sedes("https://www.seu-e.cat/ca/web/bascara"), noticeURL: plazoURL)?.absoluteString,
       "https://www.seu-e.cat/ca/web/bascara", "sede compartida con ruta")
 equal(Deadlines.parseSede(sedes("http://lietor.sedipualba.es/"), noticeURL: plazoURL), nil, "sede sin HTTPS")
+let changePDF = "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-A-2026-26848.pdf"
+let inactiveData = Data("""
+    {"schemaVersion":1,"items":{"\(plazoURL)":{"days":20,"kind":"hábiles","page":1,
+        "text":"El plazo de presentación de solicitudes será de veinte días hábiles."}},
+        "sedes":{"\(plazoURL)":"https://organismo.es/"},
+        "estados":{"\(plazoURL)":{"estado":"sin_efecto","anuncio":"\(changePDF)"}}}
+    """.utf8)
+equal(Deadlines.parseInactive(inactiveData)[plazoURL]?.label, "Anuncio sin efecto", "estado explícito de la ficha")
+equal(Deadlines.parseInactive(inactiveData)[plazoURL]?.announcement?.absoluteString, changePDF, "aviso oficial")
+equal(Deadlines.parseInactive(inactiveData)[plazoURL + "x"], nil, "no afecta a otros anuncios")
+equal(Deadlines.parse(inactiveData, noticeURL: plazoURL), nil, "estado cancela fecha antigua")
+equal(Deadlines.parseSede(inactiveData, noticeURL: plazoURL), nil, "estado cancela sede antigua")
+
 equal(Deadlines.parseSede(sedes("https://lietor.sedi-/"), noticeURL: plazoURL), nil, "sede cortada")
 equal(Deadlines.parseSede(sedes("https://lietor.sedipualba.es/"), noticeURL: plazoURL + "x"), nil, "sede de otro anuncio")
 equal(Deadlines.url(for: Source.of(Notice(id: "BOE-A-2026-1", title: "t", entity: "e", date: "31/10/2026", bulletin: "1",
