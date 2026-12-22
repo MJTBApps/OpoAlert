@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-22T14:04:54+00:00",
+ "updatedUTC": "2026-12-22T17:00:33+00:00",
  "items": {
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14562&lang=es": {
    "days": 10,
@@ -191,6 +191,31 @@
    "kind": "hábiles",
    "text": "El termini de presentació de sol·licituds serà de DEU DIES HÀBILS a partir de l'endemà de la seua publicació en el BOE.",
    "page": 2
+  },
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15573&lang=es": {
+   "days": 10,
+   "kind": "hábiles",
+   "text": "VER ANEXO El plazo de presentación de solicitudes será de 10 días hábiles a partir del día siguiente al de la publicación del anuncio de la convocatoria en el Boletín Oficial del Estado (BOE).",
+   "page": 1
+  },
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15567&lang=es": {
+   "days": 20,
+   "kind": "hábiles",
+   "text": "El plazo de presentación de instancias será de veinte días hábiles, que se iniciará a partir del día siguiente a aquel en el que tenga lugar la publicación de la convocatoria en el Boletín Oficial de la Provincia de Valencia.",
+   "page": 1,
+   "hasta": "2027-01-22"
+  },
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15566&lang=es": {
+   "days": 10,
+   "kind": "hábiles",
+   "text": "El plazo de presentación de solicitudes será de 10 días hábiles a partir del día siguiente de la publicación del extracto de la convocatoria en el Boletín Oficial del Estado, de conformidad con lo previsto en la Disposición Transitoria del Decreto 12/22 de 23 se septiembre del Consejo por el cual se modifica la ley…",
+   "page": 3
+  },
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15534&lang=es": {
+   "days": 20,
+   "kind": "hábiles",
+   "text": "…PL/69-72-73-74-75 de la vigente Relación de Puestos el plazo de presentación de solicitudes, que será de veinte días hábiles a contar desde el día siguiente a la publicación del extracto de este anuncio en el \"Boletín Oficial del Estado\".",
+   "page": 1
   }
  },
  "none": [
@@ -231,6 +256,7 @@
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15404&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15405&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15538&lang=es",
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15569&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15654&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15665&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15790&lang=es"
@@ -267,6 +293,8 @@
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15398&lang=es": "https://sede.lliria.es/",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15399&lang=es": "https://sede.lliria.es/",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15400&lang=es": "https://sede.lliria.es/",
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15534&lang=es": "https://turis.sedelectronica.es/",
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15567&lang=es": "https://sede.valencia.es/",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15613&lang=es": "https://www.sede.dival.es/",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15790&lang=es": "https://seu.lapobladevallbona.es/"
  },
@@ -367,6 +395,12 @@
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15400&lang=es": [
    "https://sede.lliria.es/"
   ],
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15534&lang=es": [
+   "https://turis.sedelectronica.es/"
+  ],
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15567&lang=es": [
+   "https://sede.valencia.es/"
+  ],
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15613&lang=es": [
    "https://www.sede.dival.es/",
    "https://www.dival.es/"
@@ -411,6 +445,9 @@
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15455&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15511&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15538&lang=es",
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15566&lang=es",
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15569&lang=es",
+  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15573&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15654&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15665&lang=es"
  ]

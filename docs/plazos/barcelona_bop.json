@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-22T14:04:54+00:00",
+ "updatedUTC": "2026-12-22T17:00:33+00:00",
  "items": {
   "https://bop.diba.cat/anunci/descarrega-pdf/4019289": {
    "days": 20,
@@ -1189,6 +1189,24 @@
    "text": "El termini per a presentar sol·licituds serà de 20 dies hàbils comptadors a partir de l’endemà de la publicació de l’edicte al Butlletí Oficial de la Província de Barcelona.",
    "page": 1,
    "hasta": "2027-01-21"
+  },
+  "https://bop.diba.cat/anunci/descarrega-pdf/4029394": {
+   "days": 20,
+   "kind": "hábiles",
+   "text": "El termini de presentació de sol·licituds serà de vint dies hàbils des de l’endemà de la data de la darrera publicació de la convocatòria en el Diari Oficial de la Generalitat de Catalunya (DOGC), al Butlletí Oficial de la Província de Barcelona (BOPB) o al Butlletí Oficial de l’Estat (BOE).",
+   "page": 1
+  },
+  "https://bop.diba.cat/anunci/descarrega-pdf/4028865": {
+   "days": 20,
+   "kind": "hábiles",
+   "text": "El termini de presentació de sol·licituds és de 20 dies hàbils comptadors a partir de l’endemà de la publicació de l’anunci al Butlletí Oficial de l’Estat (BOE).",
+   "page": 1
+  },
+  "https://bop.diba.cat/anunci/descarrega-pdf/4028566": {
+   "days": 20,
+   "kind": "hábiles",
+   "text": "El termini de 20 dies hàbils, per a la presentació de sol·licituds de participació, s’iniciarà en la data de la darrera publicació en diari oficial.",
+   "page": 1
   }
  },
  "none": [
@@ -1279,6 +1297,7 @@
   "https://bop.diba.cat/anunci/descarrega-pdf/4027349",
   "https://bop.diba.cat/anunci/descarrega-pdf/4027512",
   "https://bop.diba.cat/anunci/descarrega-pdf/4027652",
+  "https://bop.diba.cat/anunci/descarrega-pdf/4027971",
   "https://bop.diba.cat/anunci/descarrega-pdf/4028271",
   "https://bop.diba.cat/anunci/descarrega-pdf/4028307",
   "https://bop.diba.cat/anunci/descarrega-pdf/4028876",
@@ -1292,7 +1311,19 @@
   "https://bop.diba.cat/anunci/descarrega-pdf/4029383",
   "https://bop.diba.cat/anunci/descarrega-pdf/4030114"
  ],
- "tries": {},
+ "tries": {
+  "https://bop.diba.cat/anunci/descarrega-pdf/4031572": 1,
+  "https://bop.diba.cat/anunci/descarrega-pdf/4031363": 1,
+  "https://bop.diba.cat/anunci/descarrega-pdf/4031130": 1,
+  "https://bop.diba.cat/anunci/descarrega-pdf/4030735": 1,
+  "https://bop.diba.cat/anunci/descarrega-pdf/4029910": 1,
+  "https://bop.diba.cat/anunci/descarrega-pdf/4029850": 1,
+  "https://bop.diba.cat/anunci/descarrega-pdf/4029392": 1,
+  "https://bop.diba.cat/anunci/descarrega-pdf/4028680": 1,
+  "https://bop.diba.cat/anunci/descarrega-pdf/4028648": 1,
+  "https://bop.diba.cat/anunci/descarrega-pdf/4028804": 1,
+  "https://bop.diba.cat/anunci/descarrega-pdf/4028771": 1
+ },
  "sedes": {
   "https://bop.diba.cat/anunci/descarrega-pdf/4016972": "https://sitges.convoca.online/",
   "https://bop.diba.cat/anunci/descarrega-pdf/4017498": "https://badiadelvalles.sedelectronica.es/",
@@ -1393,6 +1424,7 @@
   "https://bop.diba.cat/anunci/descarrega-pdf/4027625": "https://mancoplana.convoca.online/",
   "https://bop.diba.cat/anunci/descarrega-pdf/4027629": "https://santfost.cat/",
   "https://bop.diba.cat/anunci/descarrega-pdf/4027632": "https://santfost.cat/",
+  "https://bop.diba.cat/anunci/descarrega-pdf/4027971": "https://convocatoriesdepersonal.consellvallesoccidental.cat/",
   "https://bop.diba.cat/anunci/descarrega-pdf/4028055": "https://bruc.eadministracio.cat/",
   "https://bop.diba.cat/anunci/descarrega-pdf/4028327": "https://cornella.convoca.online/",
   "https://bop.diba.cat/anunci/descarrega-pdf/4028585": "https://seu.molletvalles.cat/",
@@ -1404,6 +1436,7 @@
   "https://bop.diba.cat/anunci/descarrega-pdf/4029187": "https://paretsdelvalles.eadministracio.cat/",
   "https://bop.diba.cat/anunci/descarrega-pdf/4029301": "https://www.viladecavalls.cat/seu-electronica",
   "https://bop.diba.cat/anunci/descarrega-pdf/4029377": "https://www.cervello.cat/",
+  "https://bop.diba.cat/anunci/descarrega-pdf/4029394": "https://seuelectronica.vic.cat/",
   "https://bop.diba.cat/anunci/descarrega-pdf/4029505": "https://www.viladecavalls.cat/seu-electronica",
   "https://bop.diba.cat/anunci/descarrega-pdf/4029925": "https://www.polinya.cat/",
   "https://bop.diba.cat/anunci/descarrega-pdf/4030114": "https://www.stpere.cat/"
@@ -1723,6 +1756,11 @@
   "https://bop.diba.cat/anunci/descarrega-pdf/4027632": [
    "https://santfost.cat/"
   ],
+  "https://bop.diba.cat/anunci/descarrega-pdf/4027971": [
+   "https://convocatoriesdepersonal.consellvallesoccidental.cat/",
+   "https://www.consellvallesoccidental.cat/",
+   "https://ccvoc.eadministracio.cat/"
+  ],
   "https://bop.diba.cat/anunci/descarrega-pdf/4028055": [
    "https://bruc.eadministracio.cat/"
   ],
@@ -1757,6 +1795,9 @@
   ],
   "https://bop.diba.cat/anunci/descarrega-pdf/4029377": [
    "https://www.cervello.cat/"
+  ],
+  "https://bop.diba.cat/anunci/descarrega-pdf/4029394": [
+   "https://seuelectronica.vic.cat/"
   ],
   "https://bop.diba.cat/anunci/descarrega-pdf/4029505": [
    "https://www.viladecavalls.cat/seu-electronica",
@@ -1934,6 +1975,8 @@
   "https://bop.diba.cat/anunci/descarrega-pdf/4028415",
   "https://bop.diba.cat/anunci/descarrega-pdf/4028420",
   "https://bop.diba.cat/anunci/descarrega-pdf/4028430",
+  "https://bop.diba.cat/anunci/descarrega-pdf/4028566",
+  "https://bop.diba.cat/anunci/descarrega-pdf/4028865",
   "https://bop.diba.cat/anunci/descarrega-pdf/4029028",
   "https://bop.diba.cat/anunci/descarrega-pdf/4029032",
   "https://bop.diba.cat/anunci/descarrega-pdf/4029052",
