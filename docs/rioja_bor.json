@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "province": "La Rioja (BOR)",
   "source": "https://ias1.larioja.org/boletin/ExportarBoletinServlet",
-  "lastCheckedUTC": "2026-12-21T20:47:31.284765+00:00",
+  "lastCheckedUTC": "2026-12-22T15:37:08.227358+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "244",
-    "pagesVisited": 19,
-    "announcementsRead": 550,
-    "opportunities": 35
+    "bulletin": "245",
+    "pagesVisited": 20,
+    "announcementsRead": 578,
+    "opportunities": 37
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-22",
-    "rangeEnd": "2026-12-21",
+    "rangeStart": "2026-11-23",
+    "rangeEnd": "2026-12-22",
     "bulletins": [
       "226",
       "227",
@@ -34,7 +34,8 @@
       "241",
       "242",
       "243",
-      "244"
+      "244",
+      "245"
     ],
     "publicationDates": [
       "2026-11-23",
@@ -55,10 +56,10 @@
       "2026-12-16",
       "2026-12-17",
       "2026-12-18",
-      "2026-12-21"
+      "2026-12-21",
+      "2026-12-22"
     ],
     "nonPublicationDates": [
-      "2026-11-22",
       "2026-11-28",
       "2026-11-29",
       "2026-12-05",
@@ -70,11 +71,35 @@
       "2026-12-19",
       "2026-12-20"
     ],
-    "issuesRead": 19,
-    "announcementsRead": 550,
-    "opportunities": 35
+    "issuesRead": 20,
+    "announcementsRead": 578,
+    "opportunities": 37
   },
   "notices": [
+    {
+      "id": "RI-2026-bf9f42a78c24e54982",
+      "province": "La Rioja (BOR)",
+      "title": "LOGOPEDA: convocatoria de pruebas selectivas (F.14/26)",
+      "entity": "CONSEJERÍA DE HACIENDA, GOBERNANZA PÚBLICA, SOCIEDAD DIGITAL Y PORTAVOCÍA DEL GOBIERNO",
+      "date": "22/12/2026",
+      "bulletin": "245",
+      "type": "Plaza / oposición",
+      "url": "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=44029179-1-PDF-581696",
+      "officialHtml": "https://ias1.larioja.org/boletin/ExportarBoletinServlet?tipo=2&fecha=2026%2F12%2F22&referencia=43992893-2-HTML-581696-X",
+      "originalFormat": "pdf"
+    },
+    {
+      "id": "RI-2026-51df48a024f3b3949c",
+      "province": "La Rioja (BOR)",
+      "title": "MECÁNICO/A CONDUCTOR/A: convocatoria de pruebas selectivas (TL) (FA.23/25-26)",
+      "entity": "CONSEJERÍA DE HACIENDA, GOBERNANZA PÚBLICA, SOCIEDAD DIGITAL Y PORTAVOCÍA DEL GOBIERNO",
+      "date": "22/12/2026",
+      "bulletin": "245",
+      "type": "Plaza / oposición",
+      "url": "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=44029189-1-PDF-581689",
+      "officialHtml": "https://ias1.larioja.org/boletin/ExportarBoletinServlet?tipo=2&fecha=2026%2F12%2F22&referencia=43987898-4-HTML-581689-X",
+      "originalFormat": "pdf"
+    },
     {
       "id": "RI-2026-a2873c26f827331b9a",
       "province": "La Rioja (BOR)",

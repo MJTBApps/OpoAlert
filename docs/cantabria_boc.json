@@ -2,20 +2,20 @@
   "schemaVersion": 1,
   "province": "Cantabria (BOC)",
   "source": "https://boc.cantabria.es/boces/",
-  "lastCheckedUTC": "2026-12-21T22:57:50.799965+00:00",
+  "lastCheckedUTC": "2026-12-22T15:28:09.679762+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "Ext. 37",
-    "pagesVisited": 22,
-    "announcementsRead": 872,
-    "opportunities": 55,
+    "bulletin": "244",
+    "pagesVisited": 23,
+    "announcementsRead": 917,
+    "opportunities": 62,
     "announcementsReadMeaning": "anuncios (CVE) del sumario de cada BOC, ordinarios y extraordinarios, contrastados con el XML oficial del boletín"
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-22",
-    "rangeEnd": "2026-12-21",
+    "rangeStart": "2026-11-23",
+    "rangeEnd": "2026-12-22",
     "bulletins": [
       "225",
       "226",
@@ -38,7 +38,8 @@
       "241",
       "242",
       "243",
-      "Ext. 37"
+      "Ext. 37",
+      "244"
     ],
     "publicationDates": [
       "2026-11-23",
@@ -62,10 +63,10 @@
       "2026-12-17",
       "2026-12-18",
       "2026-12-21",
-      "2026-12-21"
+      "2026-12-21",
+      "2026-12-22"
     ],
     "nonPublicationDates": [
-      "2026-11-22",
       "2026-11-28",
       "2026-11-29",
       "2026-12-05",
@@ -77,9 +78,9 @@
       "2026-12-19",
       "2026-12-20"
     ],
-    "issuesRead": 22,
-    "announcementsRead": 872,
-    "opportunities": 55,
+    "issuesRead": 23,
+    "announcementsRead": 917,
+    "opportunities": 62,
     "regularBulletins": [
       "225",
       "226",
@@ -99,7 +100,8 @@
       "240",
       "241",
       "242",
-      "243"
+      "243",
+      "244"
     ],
     "extraordinaryBulletins": [
       "Ext. 35",
@@ -128,10 +130,81 @@
       48025,
       47845,
       48045,
-      48105
+      48105,
+      48065
     ]
   },
   "notices": [
+    {
+      "id": "CN-2026-10124",
+      "province": "Cantabria (BOC)",
+      "title": "Orden SAL/34/2026, de 15 de diciembre, por la que se convocan pruebas selectivas para el acceso, mediante el sistema de concurso-oposición, a plazas de la categoría estatutaria de Técnico/a Superior Especialista de Radiodiagnóstico de Instituciones Sanitarias de la Comunidad Autónoma de Cantabria.",
+      "entity": "Consejería de Salud",
+      "date": "22/12/2026",
+      "bulletin": "244",
+      "type": "Plaza / oposición",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=444839"
+    },
+    {
+      "id": "CN-2026-10123",
+      "province": "Cantabria (BOC)",
+      "title": "Orden SAL/33/2026, de 15 de diciembre, por la que se convocan pruebas selectivas para el acceso, mediante el sistema de concurso-oposición, a plazas de la categoría estatutaria de Técnico/a Superior Especialista de Laboratorio de Instituciones Sanitarias de la Comunidad Autónoma de Cantabria.",
+      "entity": "Consejería de Salud",
+      "date": "22/12/2026",
+      "bulletin": "244",
+      "type": "Plaza / oposición",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=444838"
+    },
+    {
+      "id": "CN-2026-10094",
+      "province": "Cantabria (BOC)",
+      "title": "Bases específicas y convocatoria del concurso de méritos para la provisión de puestos de trabajo reservados a empleados públicos.",
+      "entity": "Ayuntamiento de Astillero",
+      "date": "22/12/2026",
+      "bulletin": "244",
+      "type": "Plaza / oposición",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=444875"
+    },
+    {
+      "id": "CN-2026-10089",
+      "province": "Cantabria (BOC)",
+      "title": "Bases reguladoras y convocatoria del proceso selectivo para la provisión de tres plazas de Auxiliar de Policía, funcionario interino, turno libre, mediante el sistema de oposición. Expediente 2026/2282.",
+      "entity": "Ayuntamiento de Suances",
+      "date": "22/12/2026",
+      "bulletin": "244",
+      "type": "Plaza / oposición",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=444866"
+    },
+    {
+      "id": "CN-2026-10088",
+      "province": "Cantabria (BOC)",
+      "title": "Bases reguladoras y convocatoria del proceso selectivo para la provisión en propiedad, mediante el sistema de oposición, por tuno libre, de una plaza de Auxiliar Administrativo de Servicios Sociales, personal laboral del Ayuntamiento de Suances. Expediente 2026/1165.",
+      "entity": "Ayuntamiento de Suances",
+      "date": "22/12/2026",
+      "bulletin": "244",
+      "type": "Plaza / oposición",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=444863"
+    },
+    {
+      "id": "CN-2026-10086",
+      "province": "Cantabria (BOC)",
+      "title": "Bases reguladoras y convocatoria del proceso selectivo para la provisión en propiedad, mediante el sistema de oposición, por turno libre, de una plaza de funcionario Auxiliar Administrativo de secretaría y registro general del Ayuntamiento de Suances. Expediente 2026/1360.",
+      "entity": "Ayuntamiento de Suances",
+      "date": "22/12/2026",
+      "bulletin": "244",
+      "type": "Plaza / oposición",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=444861"
+    },
+    {
+      "id": "CN-2026-10029",
+      "province": "Cantabria (BOC)",
+      "title": "Convocatoria de selección para el nombramiento, como funcionario/a interino/a, por el procedimiento de concurso-oposición, turno libre, de una (1) plaza de Técnico Orientador/a Laboral para la ejecución del proyecto de Acciones de Mejora de la Empleabilidad. Expte. 2026/2476.",
+      "entity": "Ayuntamiento de Reinosa",
+      "date": "22/12/2026",
+      "bulletin": "244",
+      "type": "Plaza / oposición",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=444809"
+    },
     {
       "id": "CN-2026-10191",
       "province": "Cantabria (BOC)",

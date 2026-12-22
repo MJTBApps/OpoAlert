@@ -2,22 +2,22 @@
   "schemaVersion": 1,
   "province": "Ceuta (BOCCE)",
   "source": "https://www.ceuta.es/ceuta/bocce",
-  "lastCheckedUTC": "2026-12-21T22:57:20.130026+00:00",
+  "lastCheckedUTC": "2026-12-22T15:26:20.668545+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "EXTRA61",
-    "pagesVisited": 13,
-    "announcementsRead": 89,
-    "opportunities": 13,
+    "bulletin": "6680",
+    "pagesVisited": 14,
+    "announcementsRead": 98,
+    "opportunities": 20,
     "announcementsReadMeaning": "edictos del sumario de cada BOCCE (ordinarios y extraordinarios), todos localizados en el PDF completo",
-    "originalFullPdfIssues": 13,
-    "pdfPagesRead": 406
+    "originalFullPdfIssues": 14,
+    "pdfPagesRead": 482
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-22",
-    "rangeEnd": "2026-12-21",
+    "rangeStart": "2026-11-23",
+    "rangeEnd": "2026-12-22",
     "bulletins": [
       "6672",
       "EXTRA57",
@@ -31,7 +31,8 @@
       "EXTRA60",
       "6678",
       "6679",
-      "EXTRA61"
+      "EXTRA61",
+      "6680"
     ],
     "publicationDates": [
       "2026-11-24",
@@ -46,10 +47,10 @@
       "2026-12-14",
       "2026-12-15",
       "2026-12-18",
-      "2026-12-18"
+      "2026-12-18",
+      "2026-12-22"
     ],
     "nonPublicationDates": [
-      "2026-11-22",
       "2026-11-23",
       "2026-11-25",
       "2026-11-26",
@@ -70,9 +71,9 @@
       "2026-12-20",
       "2026-12-21"
     ],
-    "issuesRead": 13,
-    "announcementsRead": 89,
-    "opportunities": 13,
+    "issuesRead": 14,
+    "announcementsRead": 98,
+    "opportunities": 20,
     "regularBulletins": [
       "6672",
       "6673",
@@ -81,7 +82,8 @@
       "6676",
       "6677",
       "6678",
-      "6679"
+      "6679",
+      "6680"
     ],
     "extraordinaryBulletins": [
       "EXTRA57",
@@ -246,10 +248,99 @@
           120,
           120
         ]
+      },
+      {
+        "number": "6680",
+        "date": "2026-12-22",
+        "url": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1984-diciembre/23354-bocce-6680-22-12-2026?Itemid=534",
+        "sha256": "71963d55e098f4461c5b84b5ea03a2482f6c58226d44680a23cea5c35d85e2dd",
+        "bytes": 6022616,
+        "pages": 76,
+        "edicts": [
+          861,
+          869
+        ]
       }
     ]
   },
   "notices": [
+    {
+      "id": "CE-2026-869",
+      "province": "Ceuta (BOCCE)",
+      "title": "OASTCE.- Decreto de la Consejera de Hacienda, Transición Económica y Transformación Digital, Presidenta del Organismo Autónomo Servicios Tributarios de Ceuta, Dª. Kissy Chandiramani Ramesh, por el que se aprueban las bases y convocatoria para la provisión de 1 plaza de Notificador, mediante el sistema de oposición por turno libre.",
+      "entity": "Ciudad Autónoma de Ceuta",
+      "date": "22/12/2026",
+      "bulletin": "6680",
+      "type": "Plaza / oposición",
+      "url": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1984-diciembre/23354-bocce-6680-22-12-2026?Itemid=534",
+      "publisherArticle": "869"
+    },
+    {
+      "id": "CE-2026-868",
+      "province": "Ceuta (BOCCE)",
+      "title": "OASTCE.-Decreto de la Consejera de Hacienda, Transición Económica y Transformación Digital, Presidenta del Organismo Autónomo Servicios Tributarios de Ceuta, Dª. Kissy Chandiramani Ramesh, por el que se aprueban las bases y convocatoria para la provisión de 1 plaza de Ingeniero Informático, mediante el sistema de oposición en turno libre.",
+      "entity": "Ciudad Autónoma de Ceuta",
+      "date": "22/12/2026",
+      "bulletin": "6680",
+      "type": "Plaza / oposición",
+      "url": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1984-diciembre/23354-bocce-6680-22-12-2026?Itemid=534",
+      "publisherArticle": "868"
+    },
+    {
+      "id": "CE-2026-867",
+      "province": "Ceuta (BOCCE)",
+      "title": "OASTCE.-Decreto de la Consejera de Hacienda, Transición Económica y Transformación Digital, Presidenta del Organismo Autónomo Servicios Tributarios de Ceuta, Dª. Kissy Chandiramani Ramesh, por la se aprueban las bases y convocatoria para la provisión de 1 plaza de Auxiliar de Tributos, mediante el sistema Boletín Oficial de la Ciudad de Ceuta - Plaza de África S/N 4419 de oposición en turno libre.",
+      "entity": "Ciudad Autónoma de Ceuta",
+      "date": "22/12/2026",
+      "bulletin": "6680",
+      "type": "Plaza / oposición",
+      "url": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1984-diciembre/23354-bocce-6680-22-12-2026?Itemid=534",
+      "publisherArticle": "867"
+    },
+    {
+      "id": "CE-2026-865",
+      "province": "Ceuta (BOCCE)",
+      "title": "Parque Marítimo del Mediterráneo S.A..-Resolución del Presidente del Consejero de Administración de Parque Marítimo del Mediterráneo S.A., D. Nicola Cecchi Bisoni, por la que se aprueban las bases de la convocatoria de 1 plaza de Oficial de Electromecánica, mediante el sistema de oposición por promoción interna.",
+      "entity": "Ciudad Autónoma de Ceuta",
+      "date": "22/12/2026",
+      "bulletin": "6680",
+      "type": "Plaza / oposición",
+      "url": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1984-diciembre/23354-bocce-6680-22-12-2026?Itemid=534",
+      "publisherArticle": "865"
+    },
+    {
+      "id": "CE-2026-864",
+      "province": "Ceuta (BOCCE)",
+      "title": "Parque Marítimo del Mediterráneo S.A.-Resolución del Presidente del Consejero de Administración de Parque Marítimo del Mediterráneo S.A., D. Nicola Cecchi Bisoni, por la que se aprueban las bases de la convocatoria de 1 plaza de Oficial Administrativo, mediante el sistema de oposición por promoción interna.",
+      "entity": "Ciudad Autónoma de Ceuta",
+      "date": "22/12/2026",
+      "bulletin": "6680",
+      "type": "Plaza / oposición",
+      "url": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1984-diciembre/23354-bocce-6680-22-12-2026?Itemid=534",
+      "publisherArticle": "864"
+    },
+    {
+      "id": "CE-2026-863",
+      "province": "Ceuta (BOCCE)",
+      "title": "Parque Marítimo del Mediterráneo S.A.-Resolución del Presidente del Consejero de Administración de Parque Marítimo del Mediterráneo S.A., D. Nicola Cecchi Bisoni, por la que se aprueban las bases de la convocatoria de 1 plaza de Oficial de Jardinería, mediante el sistema de oposición por promoción interna.",
+      "entity": "Ciudad Autónoma de Ceuta",
+      "date": "22/12/2026",
+      "bulletin": "6680",
+      "type": "Plaza / oposición",
+      "url": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1984-diciembre/23354-bocce-6680-22-12-2026?Itemid=534",
+      "publisherArticle": "863"
+    },
+    {
+      "id": "CE-2026-862",
+      "province": "Ceuta (BOCCE)",
+      "title": "Parque Marítimo del Mediterráneo S.A.-Resolución del Presidente del Consejero de Administración de Parque Marítimo del Mediterráneo S.A., D. Nicola Cecchi Bisoni, por la que se aprueban las bases de la convocatoria de 1 plaza de Agente Turístico, mediante el sistema de oposición por promoción interna.",
+      "entity": "Ciudad Autónoma de Ceuta",
+      "date": "22/12/2026",
+      "bulletin": "6680",
+      "type": "Plaza / oposición",
+      "url": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1984-diciembre/23354-bocce-6680-22-12-2026?Itemid=534",
+      "publisherArticle": "862"
+    },
     {
       "id": "CE-2026-853",
       "province": "Ceuta (BOCCE)",
