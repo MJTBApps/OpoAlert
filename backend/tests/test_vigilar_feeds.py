@@ -61,5 +61,17 @@ class VigilarTests(unittest.TestCase):
               9:[job("publicar",False)]}
         self.assertEqual(broken(attempts(runs,jobs.get)),[])
 
+    def test_home_job_in_same_workflow_covers_github_failure(self):
+        # revisar-provincias.yml: «auditar-y-preparar» falla en GitHub y «casa» lee bien.
+        wf="OpoAlert - Auditar y publicar BOP Alicante Castellon"
+        runs=[run(1,wf,"2026-12-22T18:12:00Z"),run(2,wf,"2026-12-22T15:30:00Z")]
+        jobs={1:[job("auditar-y-preparar",False,"2026-12-22T18:12:34Z"),job("casa",True,"2026-12-22T18:18:05Z"),
+                 job("publicar-casa",True,"2026-12-22T18:19:05Z")],
+              2:[job("auditar-y-preparar",False,"2026-12-22T15:30:00Z"),job("casa",True,"2026-12-22T15:45:00Z")]}
+        self.assertEqual(broken(attempts(runs,jobs.get)),[])
+        jobs[1][1]=job("casa",False,"2026-12-22T18:18:05Z")
+        r=broken(attempts(runs,jobs.get))
+        self.assertEqual([x["fuente"] for x in r],[wf+" / auditar-y-preparar"])
+
 if __name__=="__main__":
     unittest.main()

@@ -33,6 +33,8 @@ API="https://api.github.com/repos/MJTBApps/OpoAlert/actions"
 # Workflows que no leen boletines o que se cancelan a propósito.
 IGNORE=("Publicar portada","Salud de los feeds")
 RUNS_PER_WORKFLOW=2
+# Trabajos de respaldo desde casa dentro de un workflow de GitHub.
+HOME_JOBS=("casa",)
 
 def token(env=None,run=subprocess.run):
     """Token de GitHub para no depender del límite de 60 consultas por hora."""
@@ -74,12 +76,18 @@ def attempts(runs,jobs_of):
     out=[]
     for name,rs in by_wf.items():
         for r in sorted(rs,key=lambda r:r["created_at"],reverse=True)[:RUNS_PER_WORKFLOW]:
-            for j in jobs_of(r["id"]):
-                if j["conclusion"] in ("cancelled","skipped",None):continue
+            js=[j for j in jobs_of(r["id"]) if j["conclusion"] not in ("cancelled","skipped",None)]
+            # Respaldo dentro del mismo workflow (revisar-provincias.yml, 22/12/2026):
+            # el trabajo «casa» vuelve a leer en el iMac las fuentes del trabajo
+            # de GitHub, así que cuenta como lectura de esas mismas fuentes.
+            main=[source_key(name,j["name"]) for j in js if j["name"] not in ("fuentes","publicar")+HOME_JOBS]
+            for j in js:
                 bad=[s["name"] for s in j.get("steps",[]) if s["conclusion"]=="failure"]
-                if j["name"] in ("fuentes","publicar") and not bad:continue
-                out.append((source_key(name,j["name"]),j.get("started_at") or r["created_at"],
-                            not bad and j["conclusion"]=="success",", ".join(bad),j.get("html_url",r.get("html_url",""))))
+                if j["name"] in ("fuentes","publicar","publicar-casa") and not bad:continue
+                keys=main if j["name"] in HOME_JOBS and main else [source_key(name,j["name"])]
+                for k in keys:
+                    out.append((k,j.get("started_at") or r["created_at"],
+                                not bad and j["conclusion"]=="success",", ".join(bad),j.get("html_url",r.get("html_url",""))))
     return out
 
 def broken(items):
