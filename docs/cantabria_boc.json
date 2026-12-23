@@ -2,22 +2,21 @@
   "schemaVersion": 1,
   "province": "Cantabria (BOC)",
   "source": "https://boc.cantabria.es/boces/",
-  "lastCheckedUTC": "2026-12-22T21:09:01.222081+00:00",
+  "lastCheckedUTC": "2026-12-23T12:50:41.887693+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "244",
+    "bulletin": "245",
     "pagesVisited": 23,
-    "announcementsRead": 917,
+    "announcementsRead": 938,
     "opportunities": 62,
     "announcementsReadMeaning": "anuncios (CVE) del sumario de cada BOC, ordinarios y extraordinarios, contrastados con el XML oficial del boletín"
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-23",
-    "rangeEnd": "2026-12-22",
+    "rangeStart": "2026-11-24",
+    "rangeEnd": "2026-12-23",
     "bulletins": [
-      "225",
       "226",
       "227",
       "228",
@@ -39,10 +38,10 @@
       "242",
       "243",
       "Ext. 37",
-      "244"
+      "244",
+      "245"
     ],
     "publicationDates": [
-      "2026-11-23",
       "2026-11-24",
       "2026-11-25",
       "2026-11-26",
@@ -64,7 +63,8 @@
       "2026-12-18",
       "2026-12-21",
       "2026-12-21",
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-23"
     ],
     "nonPublicationDates": [
       "2026-11-28",
@@ -79,10 +79,9 @@
       "2026-12-20"
     ],
     "issuesRead": 23,
-    "announcementsRead": 917,
+    "announcementsRead": 938,
     "opportunities": 62,
     "regularBulletins": [
-      "225",
       "226",
       "227",
       "228",
@@ -101,7 +100,8 @@
       "241",
       "242",
       "243",
-      "244"
+      "244",
+      "245"
     ],
     "extraordinaryBulletins": [
       "Ext. 35",
@@ -109,7 +109,6 @@
       "Ext. 37"
     ],
     "officialIssueIds": [
-      47685,
       47705,
       47725,
       47745,
@@ -131,10 +130,31 @@
       47845,
       48045,
       48105,
-      48065
+      48065,
+      48067
     ]
   },
   "notices": [
+    {
+      "id": "CN-2026-10125",
+      "province": "Cantabria (BOC)",
+      "title": "Orden SAL/35/2026, de 16 de diciembre, por la que se convocan pruebas selectivas para el acceso, mediante el sistema de concurso-oposición, a plazas de la categoría estatutaria de Técnico/a en Cuidados Auxiliares de Enfermería de Instituciones Sanitarias de la Comunidad Autónoma de Cantabria.",
+      "entity": "Consejería de Salud",
+      "date": "23/12/2026",
+      "bulletin": "245",
+      "type": "Plaza / oposición",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=444907"
+    },
+    {
+      "id": "CN-2026-10110",
+      "province": "Cantabria (BOC)",
+      "title": "Bases específicas de la convocatoria para la cobertura en propiedad, mediante el sistema de oposición libre, de una (1) plaza de Trabajador/a Social. Expediente 2026/2989.",
+      "entity": "Ayuntamiento de Reinosa",
+      "date": "23/12/2026",
+      "bulletin": "245",
+      "type": "Plaza / oposición",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=444883"
+    },
     {
       "id": "CN-2026-10124",
       "province": "Cantabria (BOC)",
@@ -734,26 +754,6 @@
       "bulletin": "226",
       "type": "Plaza / oposición",
       "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=443556"
-    },
-    {
-      "id": "CN-2026-9156",
-      "province": "Cantabria (BOC)",
-      "title": "Resolución Rectoral (R.R.1440/26), por la que se convoca concurso-oposición libre para cubrir tres (3) plazas de Personal Técnico, de Gestión y de Administración y Servicios, laboral de la Escala A, Grupo Profesional Titulado/a Universitario, Técnico/a de Captación de Proyectos, en la Oficina de Captación de Proyectos Internacionales (OCAPI).",
-      "entity": "Universidad de Cantabria",
-      "date": "23/11/2026",
-      "bulletin": "225",
-      "type": "Plaza / oposición",
-      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=443547"
-    },
-    {
-      "id": "CN-2026-9121",
-      "province": "Cantabria (BOC)",
-      "title": "Bases reguladoras y convocatoria del proceso selectivo para la provisión mediante nombramiento interino, por el procedimiento de concurso-oposición, de una (1) plaza de Ingeniero Técnico de Obras Públicas. Expediente 2026/9834A.",
-      "entity": "Ayuntamiento de Torrelavega",
-      "date": "23/11/2026",
-      "bulletin": "225",
-      "type": "Plaza / oposición",
-      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=443305"
     }
   ]
 }

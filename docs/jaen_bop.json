@@ -2,23 +2,22 @@
   "schemaVersion": 1,
   "province": "Jaén",
   "source": "https://bop.dipujaen.es/",
-  "lastCheckedUTC": "2026-12-22T21:15:53.487070+00:00",
+  "lastCheckedUTC": "2026-12-23T12:54:40.961112+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "246",
+    "bulletin": "247",
     "pagesVisited": 19,
-    "announcementsRead": 509,
-    "opportunities": 29,
+    "announcementsRead": 527,
+    "opportunities": 30,
     "announcementsReadMeaning": "edictos del sumario de cada BOP (web y sumario PDF coinciden)",
-    "pdfLinksVerified": 29
+    "pdfLinksVerified": 30
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-23",
-    "rangeEnd": "2026-12-22",
+    "rangeStart": "2026-11-24",
+    "rangeEnd": "2026-12-23",
     "bulletins": [
-      "228",
       "229",
       "230",
       "231",
@@ -36,10 +35,10 @@
       "243",
       "244",
       "245",
-      "246"
+      "246",
+      "247"
     ],
     "publicationDates": [
-      "2026-11-23",
       "2026-11-24",
       "2026-11-26",
       "2026-11-27",
@@ -57,7 +56,8 @@
       "2026-12-17",
       "2026-12-18",
       "2026-12-21",
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-23"
     ],
     "nonPublicationDates": [
       "2026-11-25",
@@ -73,15 +73,25 @@
       "2026-12-20"
     ],
     "issuesRead": 19,
-    "announcementsRead": 509,
-    "opportunities": 29,
+    "announcementsRead": 527,
+    "opportunities": 30,
     "daysRequested": 30,
     "previousBulletin": {
-      "number": "227",
-      "date": "2026-11-20"
+      "number": "228",
+      "date": "2026-11-23"
     }
   },
   "notices": [
+    {
+      "id": "JA-2026-6003",
+      "province": "Jaén",
+      "title": "Rectificación de error material advertido en la convocatoria para la provisión en propiedad de 4 plazas de Administrativo vacantes en la Plantilla de funcionarios del Ayuntamiento de Jaén.",
+      "entity": "AYUNTAMIENTO DE JAÉN",
+      "date": "23/12/2026",
+      "bulletin": "247",
+      "type": "Plaza / oposición",
+      "url": "https://bop.dipujaen.es/descargarws.dip?fechaBoletin=2026-12-23&numeroEdicto=6003&boletinSuplemento=0&ejercicioBop=2026&tipo=bop&anioExpedienteEdicto=2026"
+    },
     {
       "id": "JA-2026-5952",
       "province": "Jaén",
