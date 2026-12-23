@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Las Palmas (BOP)",
   "source": "https://www.boplaspalmas.net/nbop2/main1.php",
-  "lastCheckedUTC": "2026-12-22T21:04:20.446218+00:00",
+  "lastCheckedUTC": "2026-12-23T12:37:36.554918+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "152",
+    "bulletin": "153",
     "pagesVisited": 13,
-    "announcementsRead": 382,
-    "opportunities": 48
+    "announcementsRead": 340,
+    "opportunities": 45
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-23",
-    "rangeEnd": "2026-12-22",
+    "rangeStart": "2026-11-24",
+    "rangeEnd": "2026-12-23",
     "bulletins": [
-      "140",
       "141",
       "142",
       "143",
@@ -28,10 +27,10 @@
       "149",
       "150",
       "151",
-      "152"
+      "152",
+      "153"
     ],
     "publicationDates": [
-      "2026-11-23",
       "2026-11-25",
       "2026-11-27",
       "2026-11-30",
@@ -43,7 +42,8 @@
       "2026-12-14",
       "2026-12-16",
       "2026-12-18",
-      "2026-12-21"
+      "2026-12-21",
+      "2026-12-23"
     ],
     "nonPublicationDates": [
       "2026-11-24",
@@ -65,10 +65,30 @@
       "2026-12-22"
     ],
     "issuesRead": 13,
-    "announcementsRead": 382,
-    "opportunities": 48
+    "announcementsRead": 340,
+    "opportunities": 45
   },
   "notices": [
+    {
+      "id": "LP-20261223-008",
+      "province": "Las Palmas (BOP)",
+      "title": "Presupuesto general, bases de ejecución y plantilla de personal funcionario y laboral (2027)",
+      "entity": "MANCOMUNIDAD DE AYUNTAMIENTOS DEL NORTE DE GRAN CANARIA",
+      "date": "23/12/2026",
+      "bulletin": "153",
+      "type": "Plaza / oposición",
+      "url": "https://www.boplaspalmas.net/boletines/2026/23-12-26/23-12-26.pdf"
+    },
+    {
+      "id": "LP-20261223-007",
+      "province": "Las Palmas (BOP)",
+      "title": "Presupuesto, bases de ejecución y plantilla de personal",
+      "entity": "ILUSTRE AYUNTAMIENTO DE VALLESECO",
+      "date": "23/12/2026",
+      "bulletin": "153",
+      "type": "Plaza / oposición",
+      "url": "https://www.boplaspalmas.net/boletines/2026/23-12-26/23-12-26.pdf"
+    },
     {
       "id": "LP-20261221-021",
       "province": "Las Palmas (BOP)",
@@ -498,56 +518,6 @@
       "bulletin": "141",
       "type": "Plaza / oposición",
       "url": "https://www.boplaspalmas.net/boletines/2026/25-11-26/25-11-26.pdf"
-    },
-    {
-      "id": "LP-20261123-048",
-      "province": "Las Palmas (BOP)",
-      "title": "Convocatoria para la provisión de 1 plaza de Técnico/a Administración General",
-      "entity": "ILUSTRE AYUNTAMIENTO DE TUINEJE",
-      "date": "23/11/2026",
-      "bulletin": "140",
-      "type": "Plaza / oposición",
-      "url": "https://www.boplaspalmas.net/boletines/2026/23-11-26/23-11-26.pdf"
-    },
-    {
-      "id": "LP-20261123-044",
-      "province": "Las Palmas (BOP)",
-      "title": "Bases y convocatoria para puestos de Gestor/a de Relaciones Institucionales y Coordinador/a de Protocolo y Actos Oficiales",
-      "entity": "ILUSTRE AYUNTAMIENTO DE TEROR",
-      "date": "23/11/2026",
-      "bulletin": "140",
-      "type": "Plaza / oposición",
-      "url": "https://www.boplaspalmas.net/boletines/2026/23-11-26/23-11-26.pdf"
-    },
-    {
-      "id": "LP-20261123-034",
-      "province": "Las Palmas (BOP)",
-      "title": "Bases específicas que regirán la convocatoria para cubrir la plaza de Auxiliar Administrativo (C2)",
-      "entity": "ILUSTRE AYUNTAMIENTO DE MOGÁN",
-      "date": "23/11/2026",
-      "bulletin": "140",
-      "type": "Plaza / oposición",
-      "url": "https://www.boplaspalmas.net/boletines/2026/23-11-26/23-11-26.pdf"
-    },
-    {
-      "id": "LP-20261123-024",
-      "province": "Las Palmas (BOP)",
-      "title": "Celebración del ejercicio previsto en las bases específicas para cubrir 1 plaza de Ingeniero/a Técnico Industrial",
-      "entity": "ILUSTRE AYUNTAMIENTO DE AGÜIMES",
-      "date": "23/11/2026",
-      "bulletin": "140",
-      "type": "Plaza / oposición",
-      "url": "https://www.boplaspalmas.net/boletines/2026/23-11-26/23-11-26.pdf"
-    },
-    {
-      "id": "LP-20261123-016",
-      "province": "Las Palmas (BOP)",
-      "title": "Modificación de las bases específicas del proceso selectivo para proveer 5 plazas de Inspector/a de Policía Local",
-      "entity": "EXCMO. AYUNTAMIENTO DE LAS PALMAS DE GRAN CANARIA",
-      "date": "23/11/2026",
-      "bulletin": "140",
-      "type": "Plaza / oposición",
-      "url": "https://www.boplaspalmas.net/boletines/2026/23-11-26/23-11-26.pdf"
     }
   ]
 }

@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Comunidad Valenciana (DOGV)",
   "source": "https://dogv.gva.es/dogv-portal/dogv",
-  "lastCheckedUTC": "2026-12-22T21:03:26.721849+00:00",
+  "lastCheckedUTC": "2026-12-23T12:35:58.341854+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "10519B",
-    "pagesVisited": 25,
-    "announcementsRead": 1189,
-    "opportunities": 249
+    "bulletin": "10520B",
+    "pagesVisited": 26,
+    "announcementsRead": 1183,
+    "opportunities": 236
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-23",
-    "rangeEnd": "2026-12-22",
+    "rangeStart": "2026-11-24",
+    "rangeEnd": "2026-12-23",
     "bulletins": [
-      "10499",
       "10500",
       "10501",
       "10502",
@@ -40,10 +39,11 @@
       "10517",
       "10518",
       "10519",
-      "10519B"
+      "10519B",
+      "10520",
+      "10520B"
     ],
     "publicationDates": [
-      "2026-11-23",
       "2026-11-24",
       "2026-11-25",
       "2026-11-26",
@@ -67,7 +67,9 @@
       "2026-12-18",
       "2026-12-21",
       "2026-12-22",
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-23"
     ],
     "nonPublicationDates": [
       "2026-11-28",
@@ -80,11 +82,61 @@
       "2026-12-19",
       "2026-12-20"
     ],
-    "issuesRead": 25,
-    "announcementsRead": 1189,
-    "opportunities": 249
+    "issuesRead": 26,
+    "announcementsRead": 1183,
+    "opportunities": 236
   },
   "notices": [
+    {
+      "id": "DV-2026-40106",
+      "province": "Comunidad Valenciana (DOGV)",
+      "title": "RESOLUCIÓN de 15 de diciembre de 2026, del Vicerrectorado de Investigación, por la que se convoca un proceso selectivo para una plaza de personal tecnólogo o gestor superior para colaborar en el proyecto de investigación «26I491 Analysis of Behavior and Statistical Analysis with Deeplabcut and Simba». Grupo de investigación: Neuropatología y Plasticidad Cerebral (317) y Biología de la Memoria y de la Emoción (307).",
+      "entity": "Universitat Jaume I de Castelló",
+      "date": "23/12/2026",
+      "bulletin": "10520",
+      "type": "Plaza / oposición",
+      "url": "https://dogv.gva.es/datos/2026/12/23/pdf/2026_40106_es.pdf"
+    },
+    {
+      "id": "DV-2026-40009",
+      "province": "Comunidad Valenciana (DOGV)",
+      "title": "RESOLUCIÓN de 15 de diciembre de 2026, por la que se hace público el resultado del concurso para la provisión de una plaza de profesor permanente laboral, convocada por la Resolución de 25 de agosto de 2026, del Rectorado (DOGV 31.08.2026).",
+      "entity": "Universitat Jaume I de Castelló",
+      "date": "23/12/2026",
+      "bulletin": "10520",
+      "type": "Plaza / oposición",
+      "url": "https://dogv.gva.es/datos/2026/12/23/pdf/2026_40009_es.pdf"
+    },
+    {
+      "id": "DV-2026-39821",
+      "province": "Comunidad Valenciana (DOGV)",
+      "title": "RESOLUCIÓN de 15 de diciembre de 2026, del Rectorado, por la que se convoca un proceso selectivo para una plaza de personal investigador junior para colaborar en el proyecto de investigación «26I232 Victor-XR - Virtual-Physical Integration and Consistency Through Multimodal, Open, Real-Time XR». Grupo de investigación: LABPSITEC - Psicopatología, Evaluación y Tratamiento de los Trastornos Emocionales.",
+      "entity": "Universitat Jaume I de Castelló",
+      "date": "23/12/2026",
+      "bulletin": "10520",
+      "type": "Plaza / oposición",
+      "url": "https://dogv.gva.es/datos/2026/12/23/pdf/2026_39821_es.pdf"
+    },
+    {
+      "id": "DV-2026-38283",
+      "province": "Comunidad Valenciana (DOGV)",
+      "title": "ANUNCIO de la convocatoria de dos plazas en propiedad de psicólogo o psicóloga, por promoción interna.",
+      "entity": "Ayuntamiento de La Vall d'Uixó",
+      "date": "23/12/2026",
+      "bulletin": "10520",
+      "type": "Plaza / oposición",
+      "url": "https://dogv.gva.es/datos/2026/12/23/pdf/2026_38283_es.pdf"
+    },
+    {
+      "id": "DV-2026-36465",
+      "province": "Comunidad Valenciana (DOGV)",
+      "title": "ANUNCIO de las bases específicas de la convocatoria que ha de regir la provisión en propiedad de siete plazas de administrativo o administrativa integradas en la escala de administración general, subescala administrativa, por el sistema de oposición en turno libre.",
+      "entity": "Ayuntamiento de Quart de Poblet",
+      "date": "23/12/2026",
+      "bulletin": "10520",
+      "type": "Plaza / oposición",
+      "url": "https://dogv.gva.es/datos/2026/12/23/pdf/2026_36465_es.pdf"
+    },
     {
       "id": "DV-2026-40561",
       "province": "Comunidad Valenciana (DOGV)",
@@ -2394,186 +2446,6 @@
       "bulletin": "10500",
       "type": "Bolsa de trabajo",
       "url": "https://dogv.gva.es/datos/2026/11/24/pdf/2026_34404_es.pdf"
-    },
-    {
-      "id": "DV-2026-36302",
-      "province": "Comunidad Valenciana (DOGV)",
-      "title": "ANUNCIO de la convocatoria del proceso selectivo para la provisión definitiva de tres plazas de técnico o técnica de administración general.",
-      "entity": "Ayuntamiento de Crevillent",
-      "date": "23/11/2026",
-      "bulletin": "10499",
-      "type": "Plaza / oposición",
-      "url": "https://dogv.gva.es/datos/2026/11/23/pdf/2026_36302_es.pdf"
-    },
-    {
-      "id": "DV-2026-36101",
-      "province": "Comunidad Valenciana (DOGV)",
-      "title": "RESOLUCIÓN de 13 de noviembre de 2026, del Rectorado, por la que se convoca un proceso selectivo para la contratación indefinida de personal de investigación de la categoría de personal tecnólogo superior para colaborar con la línea de investigación financiada «Productividad, riesgo y políticas macroeconómicas». Referencia: I-PTGAI 58-26.",
-      "entity": "Universidad de Alicante",
-      "date": "23/11/2026",
-      "bulletin": "10499",
-      "type": "Plaza / oposición",
-      "url": "https://dogv.gva.es/datos/2026/11/23/pdf/2026_36101_es.pdf"
-    },
-    {
-      "id": "DV-2026-36054",
-      "province": "Comunidad Valenciana (DOGV)",
-      "title": "RESOLUCIÓN de 11 de noviembre de 2026, de la Gerencia, por la que se convoca un proceso selectivo para el ingreso, por el sistema general de acceso libre, en la escala media de asesoramiento lingüístico.",
-      "entity": "Universitat Jaume I de Castelló",
-      "date": "23/11/2026",
-      "bulletin": "10499",
-      "type": "Plaza / oposición",
-      "url": "https://dogv.gva.es/datos/2026/11/23/pdf/2026_36054_es.pdf"
-    },
-    {
-      "id": "DV-2026-36051",
-      "province": "Comunidad Valenciana (DOGV)",
-      "title": "RESOLUCIÓN de 11 de noviembre de 2026, de la Gerencia, por la que se convoca un proceso selectivo para el ingreso, por el sistema general de acceso libre, en la escala técnica básica de laboratorios, en el Departamento de Ingeniería Mecánica y Construcción, perfil: Construcciones Arquitectónicas.",
-      "entity": "Universitat Jaume I de Castelló",
-      "date": "23/11/2026",
-      "bulletin": "10499",
-      "type": "Plaza / oposición",
-      "url": "https://dogv.gva.es/datos/2026/11/23/pdf/2026_36051_es.pdf"
-    },
-    {
-      "id": "DV-2026-36049",
-      "province": "Comunidad Valenciana (DOGV)",
-      "title": "RESOLUCIÓN de 11 de noviembre de 2026, de la Gerencia, por la que se convoca un proceso selectivo para el ingreso, por el sistema general de acceso libre, en la escala técnica básica de laboratorios. Departamento de Ingeniería Mecánica y Construcción, perfil: Mecánica de Medios Continuos y Teoría de las Estructuras.",
-      "entity": "Universitat Jaume I de Castelló",
-      "date": "23/11/2026",
-      "bulletin": "10499",
-      "type": "Plaza / oposición",
-      "url": "https://dogv.gva.es/datos/2026/11/23/pdf/2026_36049_es.pdf"
-    },
-    {
-      "id": "DV-2026-36021",
-      "province": "Comunidad Valenciana (DOGV)",
-      "title": "RESOLUCIÓN de 11 de octubre de 2026, de la Dirección General, por la que se convoca el proceso de selección de los puestos de naturaleza laboral número 4075 y número 4106, grupo profesional M2, nivel 5, «tutti» de violín, correspondientes a las ofertas públicas de empleo de 2025 y 2026, por turno libre y por el sistema de oposición. Convocatoria 10/2026.",
-      "entity": "Palau de Les Arts Reina Sofía, Fundación de la Comunitat Valenciana",
-      "date": "23/11/2026",
-      "bulletin": "10499",
-      "type": "Plaza / oposición",
-      "url": "https://dogv.gva.es/datos/2026/11/23/pdf/2026_36021_es.pdf"
-    },
-    {
-      "id": "DV-2026-36003",
-      "province": "Comunidad Valenciana (DOGV)",
-      "title": "RESOLUCIÓN de 13 de noviembre de 2026, del Rectorado, por la que se convoca un proceso selectivo de preselección para la contratación indefinida de personal de investigación de la categoría de personal investigador sénior para colaborar con la línea de investigación financiada «Zeolitas jerarquizadas para aplicaciones relacionadas con la energía». Referencia: I-PI 81-26.",
-      "entity": "Universidad de Alicante",
-      "date": "23/11/2026",
-      "bulletin": "10499",
-      "type": "Plaza / oposición",
-      "url": "https://dogv.gva.es/datos/2026/11/23/pdf/2026_36003_es.pdf"
-    },
-    {
-      "id": "DV-2026-35983",
-      "province": "Comunidad Valenciana (DOGV)",
-      "title": "RESOLUCIÓN de 13 de noviembre de 2026, del Rectorado, por la que se convoca un proceso selectivo para la contratación temporal de personal de investigación de la categoría de personal investigador en formación para colaborar con el proyecto «Addressing the temporal dimension of virus-host interactions in nature» del Departamento de Fisiología, Genética y Microbiología. Referencia: I-PI 94-26.",
-      "entity": "Universidad de Alicante",
-      "date": "23/11/2026",
-      "bulletin": "10499",
-      "type": "Plaza / oposición",
-      "url": "https://dogv.gva.es/datos/2026/11/23/pdf/2026_35983_es.pdf"
-    },
-    {
-      "id": "DV-2026-35941",
-      "province": "Comunidad Valenciana (DOGV)",
-      "title": "RESOLUCIÓN de 12 de noviembre de 2026, del Rectorado, por la que se convoca un proceso selectivo para la contratación indefinida de personal de investigación de la categoría de personal investigador júnior para colaborar con la línea de investigación financiada «Tecnologías y servicios basados en vídeo, adecuados y conscientes con la privacidad, para una vida activa y saludable». Referencia: I-PI 88-26.",
-      "entity": "Universidad de Alicante",
-      "date": "23/11/2026",
-      "bulletin": "10499",
-      "type": "Plaza / oposición",
-      "url": "https://dogv.gva.es/datos/2026/11/23/pdf/2026_35941_es.pdf"
-    },
-    {
-      "id": "DV-2026-35814",
-      "province": "Comunidad Valenciana (DOGV)",
-      "title": "RESOLUCIÓN de 12 de noviembre de 2026, del Rectorado, por la que se nombra personal funcionario de carrera del grupo A, subgrupo A1, sector administración especial, técnico superior de laboratorio en el Área Ingeniería Textil y Papelera en el Campus de Alcoy, a la persona aspirante que ha aprobado las pruebas selectivas convocadas por la Resolución de 2 de marzo de 2026 (DOGV 25.03.2026), por el sistema de concurso-oposición (código 2026/P/FC/C/3).",
-      "entity": "Universitat Politècnica de València",
-      "date": "23/11/2026",
-      "bulletin": "10499",
-      "type": "Plaza / oposición",
-      "url": "https://dogv.gva.es/datos/2026/11/23/pdf/2026_35814_es.pdf"
-    },
-    {
-      "id": "DV-2026-35741",
-      "province": "Comunidad Valenciana (DOGV)",
-      "title": "RESOLUCIÓN de 11 de noviembre de 2026, del Rectorado, por la que se convoca un proceso selectivo de preselección para la contratación indefinida de personal de investigación de la categoría de personal investigador colaborador para colaborar con la línea de investigación financiada «Análisis del movimiento de rotación terrestre mediante observaciones geodésicas VLBI». Referencia: I-PI 96-26.",
-      "entity": "Universidad de Alicante",
-      "date": "23/11/2026",
-      "bulletin": "10499",
-      "type": "Plaza / oposición",
-      "url": "https://dogv.gva.es/datos/2026/11/23/pdf/2026_35741_es.pdf"
-    },
-    {
-      "id": "DV-2026-34625",
-      "province": "Comunidad Valenciana (DOGV)",
-      "title": "ANUNCIO de las bases específicas que han de regir el proceso de selección para la cobertura definitiva de una plaza de técnico o técnica auxiliares de servicios sociales, por turno de diversidad funcional, incluida en la oferta pública de empleo para el ejercicio 2023.",
-      "entity": "Ayuntamiento de Utiel",
-      "date": "23/11/2026",
-      "bulletin": "10499",
-      "type": "Plaza / oposición",
-      "url": "https://dogv.gva.es/datos/2026/11/23/pdf/2026_34625_es.pdf"
-    },
-    {
-      "id": "DV-2026-34481",
-      "province": "Comunidad Valenciana (DOGV)",
-      "title": "RESOLUCIÓN de 2 de noviembre de 2026, del Rectorado, por la que se convocan pruebas selectivas de acceso al grupo A (subgrupo A1), por promoción interna, sector de administración especial, escala técnica superior de lingüística, subescala de asesoramiento en valenciano (A1_2681PIOC).",
-      "entity": "Universitat de València",
-      "date": "23/11/2026",
-      "bulletin": "10499",
-      "type": "Plaza / oposición",
-      "url": "https://dogv.gva.es/datos/2026/11/23/pdf/2026_34481_es.pdf"
-    },
-    {
-      "id": "DV-2026-34449",
-      "province": "Comunidad Valenciana (DOGV)",
-      "title": "RESOLUCIÓN de 18 de septiembre de 2026, de la Dirección General, por la que se hacen públicas las bases de la convocatoria aprobadas para la constitución de la bolsa de empleo temporal para la contratación laboral temporal en la categoría profesional de ayudante de producción.",
-      "entity": "Corporación Audiovisual de la Comunitat Valenciana, SA",
-      "date": "23/11/2026",
-      "bulletin": "10499",
-      "type": "Bolsa de trabajo",
-      "url": "https://dogv.gva.es/datos/2026/11/23/pdf/2026_34449_es.pdf"
-    },
-    {
-      "id": "DV-2026-34447",
-      "province": "Comunidad Valenciana (DOGV)",
-      "title": "RESOLUCIÓN de 22 de octubre de 2026, de la Dirección General, por la que se hacen públicas las bases de la convocatoria aprobadas para la constitución de la bolsa de empleo temporal para la contratación laboral temporal en la categoría profesional de operador u operadora de cámara - montador o montadora.",
-      "entity": "Corporación Audiovisual de la Comunitat Valenciana, SA",
-      "date": "23/11/2026",
-      "bulletin": "10499",
-      "type": "Bolsa de trabajo",
-      "url": "https://dogv.gva.es/datos/2026/11/23/pdf/2026_34447_es.pdf"
-    },
-    {
-      "id": "DV-2026-34421",
-      "province": "Comunidad Valenciana (DOGV)",
-      "title": "ANUNCIO de la constitución de una bolsa de trabajo para contrataciones temporales de auxiliar administrativo o administrativa (C2).",
-      "entity": "Ayuntamiento de Alcàsser",
-      "date": "23/11/2026",
-      "bulletin": "10499",
-      "type": "Bolsa de trabajo",
-      "url": "https://dogv.gva.es/datos/2026/11/23/pdf/2026_34421_es.pdf"
-    },
-    {
-      "id": "DV-2026-34384",
-      "province": "Comunidad Valenciana (DOGV)",
-      "title": "RESOLUCIÓN de 29 de octubre de 2026, por la que se publica la relación definitiva de la persona aspirante que ha superado el proceso selectivo para el acceso a la escala técnica básica de comunicación, referencia 26/4936.",
-      "entity": "Universidad Miguel Hernández de Elche",
-      "date": "23/11/2026",
-      "bulletin": "10499",
-      "type": "Plaza / oposición",
-      "url": "https://dogv.gva.es/datos/2026/11/23/pdf/2026_34384_es.pdf"
-    },
-    {
-      "id": "DV-2026-34282",
-      "province": "Comunidad Valenciana (DOGV)",
-      "title": "ANUNCIO de la convocatoria del proceso selectivo para la cobertura en propiedad de una plaza de técnico o técnica de gestión de recursos humanos, mediante oposición, y constitución de bolsa de trabajo.",
-      "entity": "Ayuntamiento de San Antonio de Benagéber",
-      "date": "23/11/2026",
-      "bulletin": "10499",
-      "type": "Bolsa de trabajo",
-      "url": "https://dogv.gva.es/datos/2026/11/23/pdf/2026_34282_es.pdf"
     }
   ]
 }

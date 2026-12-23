@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Región de Murcia (BORM)",
   "source": "https://transparencia.carm.es/rest-services/services/restFile/BORMIndice.json",
-  "lastCheckedUTC": "2026-12-22T21:06:57.894728+00:00",
+  "lastCheckedUTC": "2026-12-23T12:39:30.098755+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "294",
-    "pagesVisited": 26,
-    "announcementsRead": 634,
-    "opportunities": 60
+    "bulletin": "295",
+    "pagesVisited": 27,
+    "announcementsRead": 651,
+    "opportunities": 58
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-23",
-    "rangeEnd": "2026-12-22",
+    "rangeStart": "2026-11-24",
+    "rangeEnd": "2026-12-23",
     "bulletins": [
-      "271",
       "272",
       "9E",
       "273",
@@ -41,10 +40,11 @@
       "292",
       "293",
       "10E",
-      "294"
+      "294",
+      "11E",
+      "295"
     ],
     "publicationDates": [
-      "2026-11-23",
       "2026-11-24",
       "2026-11-24",
       "2026-11-25",
@@ -69,7 +69,9 @@
       "2026-12-19",
       "2026-12-21",
       "2026-12-22",
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-23"
     ],
     "nonPublicationDates": [
       "2026-11-29",
@@ -79,11 +81,41 @@
       "2026-12-13",
       "2026-12-20"
     ],
-    "issuesRead": 26,
-    "announcementsRead": 634,
-    "opportunities": 60
+    "issuesRead": 27,
+    "announcementsRead": 651,
+    "opportunities": 58
   },
   "notices": [
+    {
+      "id": "MU-2026-6439",
+      "province": "Región de Murcia (BORM)",
+      "title": "Bases para la creación de una bolsa de trabajo de Técnico de Medio Ambiente en el Ayuntamiento de Mazarrón.",
+      "entity": "Mazarrón",
+      "date": "23/12/2026",
+      "bulletin": "295",
+      "type": "Bolsa de trabajo",
+      "url": "https://www.borm.es/services/anuncio/847123/pdf"
+    },
+    {
+      "id": "MU-2026-6438",
+      "province": "Región de Murcia (BORM)",
+      "title": "Acuerdo de Junta de Gobierno Local del Ayuntamiento de Lorca, de fecha 11 de diciembre de 2026, sobre aprobación de bases de la convocatoria de oposición para proveer interinamente una plaza de Técnico/a Medio de Empleo.",
+      "entity": "Lorca",
+      "date": "23/12/2026",
+      "bulletin": "295",
+      "type": "Plaza / oposición",
+      "url": "https://www.borm.es/services/anuncio/847122/pdf"
+    },
+    {
+      "id": "MU-2026-6419",
+      "province": "Región de Murcia (BORM)",
+      "title": "Resolución de 21 de diciembre de 2026 de la Secretaría General de la Consejería de Economía, Hacienda, Portavocía, Fondos Europeos y Transformación Digital, por la que se dispone la publicación en el Boletín Oficial de la Región de Murcia del Acuerdo de la Mesa Sectorial de Administración y Servicios de 4 de diciembre de 2026, sobre medidas en materia de selección, promoción profesional y oferta de empleo público 2026, ratificado por Acuerdo de Consejo de Gobierno de 17 de diciembre de 2026.",
+      "entity": "Consejería de Economía, Hacienda, Portavocía, Fondos Europeos y Transformación Digital",
+      "date": "23/12/2026",
+      "bulletin": "295",
+      "type": "Plaza / oposición",
+      "url": "https://www.borm.es/services/anuncio/847103/pdf"
+    },
     {
       "id": "MU-2026-6391",
       "province": "Región de Murcia (BORM)",
@@ -633,56 +665,6 @@
       "bulletin": "272",
       "type": "Plaza / oposición",
       "url": "https://www.borm.es/services/anuncio/846480/pdf"
-    },
-    {
-      "id": "MU-2026-5796",
-      "province": "Región de Murcia (BORM)",
-      "title": "Resolución rectificación error material bases proceso selectivo para la selección y provisión de 35 plazas de Bombero-Conductor Especialista del Consorcio de Extinción de Incendios y Salvamento de la Comunidad Autónoma de la Región de Murcia.",
-      "entity": "Consorcio de Extinción de Incendios y Salvamento de la Región de Murcia",
-      "date": "23/11/2026",
-      "bulletin": "271",
-      "type": "Plaza / oposición",
-      "url": "https://www.borm.es/services/anuncio/846478/pdf"
-    },
-    {
-      "id": "MU-2026-5783",
-      "province": "Región de Murcia (BORM)",
-      "title": "Anuncio de la Resolución del Rector de la Universidad de Murcia R-1504/2026 de 17 de noviembre, referente a la convocatoria para proveer una plaza de Técnico/a Especialista de la misma.",
-      "entity": "Consejería de Medio Ambiente, Industria, Universidades, Investigación y Mar Menor - Universidad de Murcia",
-      "date": "23/11/2026",
-      "bulletin": "271",
-      "type": "Plaza / oposición",
-      "url": "https://www.borm.es/services/anuncio/846465/pdf"
-    },
-    {
-      "id": "MU-2026-5782",
-      "province": "Región de Murcia (BORM)",
-      "title": "Resolución del Rector de la Universidad de Murcia (R-1516/2026) de 18 de noviembre, por la que se convoca concurso público para la provisión de plazas de profesorado asociado de Ciencias de la Salud.",
-      "entity": "Consejería de Medio Ambiente, Industria, Universidades, Investigación y Mar Menor - Universidad de Murcia",
-      "date": "23/11/2026",
-      "bulletin": "271",
-      "type": "Plaza / oposición",
-      "url": "https://www.borm.es/services/anuncio/846464/pdf"
-    },
-    {
-      "id": "MU-2026-5781",
-      "province": "Región de Murcia (BORM)",
-      "title": "Resolución del Rector de la Universidad de Murcia (R-1511/2026) de 18 de noviembre, por la que se convoca concurso público para la provisión de plazas de profesorado asociado de Ciencias de la Salud.",
-      "entity": "Consejería de Medio Ambiente, Industria, Universidades, Investigación y Mar Menor - Universidad de Murcia",
-      "date": "23/11/2026",
-      "bulletin": "271",
-      "type": "Plaza / oposición",
-      "url": "https://www.borm.es/services/anuncio/846463/pdf"
-    },
-    {
-      "id": "MU-2026-5780",
-      "province": "Región de Murcia (BORM)",
-      "title": "Resolución del Rector de la Universidad de Murcia (R-1508/2026 de 17 de noviembre de 2026, por la que se anuncia la apertura de plazo de presentación de nuevas solicitudes y aportación de méritos a bolsas de empleo de vigencia permanente constituidas en la Universidad de Murcia para contratación de profesorado sustituto.",
-      "entity": "Consejería de Medio Ambiente, Industria, Universidades, Investigación y Mar Menor - Universidad de Murcia",
-      "date": "23/11/2026",
-      "bulletin": "271",
-      "type": "Bolsa de trabajo",
-      "url": "https://www.borm.es/services/anuncio/846462/pdf"
     }
   ]
 }

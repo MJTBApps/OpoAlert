@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Aragón (BOA)",
   "source": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI",
-  "lastCheckedUTC": "2026-12-22T21:00:51.646695+00:00",
+  "lastCheckedUTC": "2026-12-23T12:35:02.976729+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "245",
+    "bulletin": "246",
     "pagesVisited": 21,
-    "announcementsRead": 617,
-    "opportunities": 147
+    "announcementsRead": 614,
+    "opportunities": 151
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-23",
-    "rangeEnd": "2026-12-22",
+    "rangeStart": "2026-11-24",
+    "rangeEnd": "2026-12-23",
     "bulletins": [
-      "226",
       "227",
       "228",
       "229",
@@ -36,10 +35,10 @@
       "242",
       "243",
       "244",
-      "245"
+      "245",
+      "246"
     ],
     "publicationDates": [
-      "2026-11-23",
       "2026-11-24",
       "2026-11-25",
       "2026-11-26",
@@ -59,7 +58,8 @@
       "2026-12-17",
       "2026-12-18",
       "2026-12-21",
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-23"
     ],
     "nonPublicationDates": [
       "2026-11-28",
@@ -74,10 +74,80 @@
       "2026-12-20"
     ],
     "issuesRead": 21,
-    "announcementsRead": 617,
-    "opportunities": 147
+    "announcementsRead": 614,
+    "opportunities": 151
   },
   "notices": [
+    {
+      "id": "AO-2026-007963326",
+      "province": "Aragón (BOA)",
+      "title": "RESOLUCIÓN de 3 de diciembre de 2026, de la Universidad de Zaragoza, por la que se convoca concurso público para la provisión de plazas de profesor/a permanente laboral, en los términos del inciso c) de la disposición transitoria octava de la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario. (Plazas número 709 a 719).",
+      "entity": "UNIVERSIDAD DE ZARAGOZA",
+      "date": "23/12/2026",
+      "bulletin": "246",
+      "type": "Plaza / oposición",
+      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1480621080505"
+    },
+    {
+      "id": "AO-2026-007963325",
+      "province": "Aragón (BOA)",
+      "title": "RESOLUCIÓN de 3 de diciembre de 2026, de la Universidad de Zaragoza, por la que se convoca concurso público para la provisión de plazas de profesor/a permanente laboral, correspondientes a las Ofertas de Empleo Público de 2024, 2025 y 2026. (Plazas número 720 a 779).",
+      "entity": "UNIVERSIDAD DE ZARAGOZA",
+      "date": "23/12/2026",
+      "bulletin": "246",
+      "type": "Plaza / oposición",
+      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1480619060404"
+    },
+    {
+      "id": "AO-2026-007963324",
+      "province": "Aragón (BOA)",
+      "title": "RESOLUCIÓN de 3 de diciembre de 2026, de la Universidad de Zaragoza, por la que se convoca concurso de acceso a plazas de Cuerpos docentes universitarios. Profesores Titulares de Universidad. (Plazas número 2026-344 a 2026-382).",
+      "entity": "UNIVERSIDAD DE ZARAGOZA",
+      "date": "23/12/2026",
+      "bulletin": "246",
+      "type": "Plaza / oposición",
+      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1480617040404"
+    },
+    {
+      "id": "AO-2026-007963323",
+      "province": "Aragón (BOA)",
+      "title": "RESOLUCIÓN de 3 de diciembre de 2026, de la Universidad de Zaragoza, por la que se convoca concurso de acceso a plazas de cuerpos docentes universitarios. Profesor Titular de Universidad. (Plazas número 2026-383 a 2026-387).",
+      "entity": "UNIVERSIDAD DE ZARAGOZA",
+      "date": "23/12/2026",
+      "bulletin": "246",
+      "type": "Plaza / oposición",
+      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1480615020404"
+    },
+    {
+      "id": "AO-2026-007963322",
+      "province": "Aragón (BOA)",
+      "title": "RESOLUCIÓN de 3 de diciembre de 2026, de la Universidad de Zaragoza, por la que se convoca concurso de acceso a plazas de cuerpos docentes universitarios. Catedráticos de Universidad, promoción interna (Plazas número 2026-290 a 2026-342).",
+      "entity": "UNIVERSIDAD DE ZARAGOZA",
+      "date": "23/12/2026",
+      "bulletin": "246",
+      "type": "Plaza / oposición",
+      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1480613000404"
+    },
+    {
+      "id": "AO-2026-007963321",
+      "province": "Aragón (BOA)",
+      "title": "RESOLUCIÓN de 3 de diciembre de 2026, de la Universidad de Zaragoza, por la que se convoca concurso de acceso a plazas de Cuerpos docentes universitarios. Catedráticos de Universidad, cupo i3/R3. (Plaza número 2026-343).",
+      "entity": "UNIVERSIDAD DE ZARAGOZA",
+      "date": "23/12/2026",
+      "bulletin": "246",
+      "type": "Plaza / oposición",
+      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1480611980404"
+    },
+    {
+      "id": "AO-2026-007963320",
+      "province": "Aragón (BOA)",
+      "title": "RESOLUCIÓN de 3 de diciembre de 2026, conjunta del Departamento de Sanidad del Gobierno de Aragón y la Universidad de Zaragoza, por la que se convoca concurso de acceso a plazas vinculadas de Cuerpos docentes universitarios. Profesores Titulares de Universidad con plaza vinculada a institución sanitaria. (Plazas número 2026-388V a 2026-389V).",
+      "entity": "UNIVERSIDAD DE ZARAGOZA",
+      "date": "23/12/2026",
+      "bulletin": "246",
+      "type": "Plaza / oposición",
+      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1480609960303"
+    },
     {
       "id": "AO-2026-007963300",
       "province": "Aragón (BOA)",
@@ -1517,36 +1587,6 @@
       "bulletin": "227",
       "type": "Plaza / oposición",
       "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1476221690303"
-    },
-    {
-      "id": "AO-2026-007962704",
-      "province": "Aragón (BOA)",
-      "title": "RESOLUCIÓN de 17 de noviembre de 2026, del Director General de la Función Pública, por la que se resuelve la convocatoria para la provisión, por el sistema de libre designación, de un puesto vacante en el Departamento de Medio Ambiente y Turismo. (Número RPT 15845).",
-      "entity": "DEPARTAMENTO DE HACIENDA, INTERIOR Y ADMINISTRACIÓN PÚBLICA",
-      "date": "23/11/2026",
-      "bulletin": "226",
-      "type": "Plaza / oposición",
-      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1476002790505"
-    },
-    {
-      "id": "AO-2026-007962703",
-      "province": "Aragón (BOA)",
-      "title": "ORDEN HAP/1687/2026, de 6 de noviembre, por la que se nombra personal funcionario de carrera del Cuerpo de Funcionarios Técnicos de la Administración de la Comunidad Autónoma de Aragón, Escala Técnica de Gestión, Técnicos de Gestión General. (Código de convocatoria 220030).",
-      "entity": "DEPARTAMENTO DE HACIENDA, INTERIOR Y ADMINISTRACIÓN PÚBLICA",
-      "date": "23/11/2026",
-      "bulletin": "226",
-      "type": "Plaza / oposición",
-      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1476000770404"
-    },
-    {
-      "id": "AO-2026-007962702",
-      "province": "Aragón (BOA)",
-      "title": "ORDEN HAP/1686/2026, de 5 noviembre, por la que se nombra personal funcionario de carrera del Cuerpo de Funcionarios Técnicos de la Administración de la Comunidad Autónoma de Aragón, Escala Técnica Facultativa, Trabajadores Sociales. (Código de convocatoria 220036).",
-      "entity": "DEPARTAMENTO DE HACIENDA, INTERIOR Y ADMINISTRACIÓN PÚBLICA",
-      "date": "23/11/2026",
-      "bulletin": "226",
-      "type": "Plaza / oposición",
-      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1475998750404"
     }
   ]
 }
