@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-23T13:52:03+00:00",
+ "updatedUTC": "2026-12-23T16:47:29+00:00",
  "items": {
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3261/anuncio.pdf": {
    "days": 20,
@@ -73,13 +73,11 @@
   }
  },
  "none": [
-  "https://app.dipalme.org/bop/services/manager/edicto/2026/3245/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3247/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3248/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3287/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3289/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3290/anuncio.pdf",
-  "https://app.dipalme.org/bop/services/manager/edicto/2026/3301/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3307/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3324/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3325/anuncio.pdf",
@@ -89,7 +87,6 @@
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3332/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3333/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3336/anuncio.pdf",
-  "https://app.dipalme.org/bop/services/manager/edicto/2026/3351/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3381/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3382/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3383/anuncio.pdf",
@@ -101,7 +98,9 @@
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3479/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3480/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3509/anuncio.pdf",
-  "https://app.dipalme.org/bop/services/manager/edicto/2026/3570/anuncio.pdf"
+  "https://app.dipalme.org/bop/services/manager/edicto/2026/3570/anuncio.pdf",
+  "https://app.dipalme.org/pandora/high.raw?id=0000392801&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+25%2F11%2F2026.pdf",
+  "https://app.dipalme.org/pandora/high.raw?id=0000392803&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+27%2F11%2F2026.pdf"
  ],
  "tries": {},
  "sedes": {
@@ -118,7 +117,8 @@
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3364/anuncio.pdf": "https://sede.seron.es/",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3447/anuncio.pdf": "https://www.sede.turre.es/",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3468/anuncio.pdf": "https://sede.castrodefilabres.es/",
-  "https://app.dipalme.org/bop/services/manager/edicto/2026/3480/anuncio.pdf": "https://sede.castrodefilabres.es/"
+  "https://app.dipalme.org/bop/services/manager/edicto/2026/3480/anuncio.pdf": "https://sede.castrodefilabres.es/",
+  "https://app.dipalme.org/pandora/high.raw?id=0000392803&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+27%2F11%2F2026.pdf": "https://pechina.sedelectronica.es/"
  },
  "sedeRaw": {
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3192/anuncio.pdf": [
@@ -164,14 +164,15 @@
   ],
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3480/anuncio.pdf": [
    "https://sede.castrodefilabres.es/"
+  ],
+  "https://app.dipalme.org/pandora/high.raw?id=0000392803&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+27%2F11%2F2026.pdf": [
+   "https://pechina.sedelectronica.es/"
   ]
  },
  "sinSede": [
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3227/anuncio.pdf",
-  "https://app.dipalme.org/bop/services/manager/edicto/2026/3245/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3247/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3248/anuncio.pdf",
-  "https://app.dipalme.org/bop/services/manager/edicto/2026/3301/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3302/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3324/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3325/anuncio.pdf",
@@ -181,7 +182,6 @@
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3332/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3333/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3336/anuncio.pdf",
-  "https://app.dipalme.org/bop/services/manager/edicto/2026/3351/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3381/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3382/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3383/anuncio.pdf",
@@ -192,6 +192,7 @@
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3466/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3479/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3509/anuncio.pdf",
-  "https://app.dipalme.org/bop/services/manager/edicto/2026/3570/anuncio.pdf"
+  "https://app.dipalme.org/bop/services/manager/edicto/2026/3570/anuncio.pdf",
+  "https://app.dipalme.org/pandora/high.raw?id=0000392801&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+25%2F11%2F2026.pdf"
  ]
 }
