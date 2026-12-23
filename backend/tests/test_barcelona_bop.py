@@ -3,7 +3,7 @@ import unittest
 from datetime import date,timedelta
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
-from barcelona_bop import parse_index,official_pdf,audit,publishes,ProvincialCoverageError
+from barcelona_bop import parse_index,official_pdf,checked_pdf,audit,publishes,ProvincialCoverageError
 
 
 def fixture(day:date,regs:list[str],total:int|None=None,page:int=1)->str:
@@ -44,6 +44,31 @@ class BopBarcelonaTests(unittest.TestCase):
         self.assertEqual(got,"https://bop.diba.cat/anunci/descarrega-pdf/4007735")
         with self.assertRaises(ProvincialCoverageError):
             official_pdf(html,"4007734","202610159954",self.day)
+
+    def test_detail_mismatch_retried_then_strict(self):
+        # 22-23/12/2026: desde GitHub la ficha no cuadraba y desde casa si.
+        good=("<p>Data de publicació: 28/10/2026</p>"
+              "<p>Número de Registre: 202610159954</p>"
+              "<a href='/anunci/descarrega-pdf/4007735'>PDF oficial</a>")
+        bad="<p>Data de publicació: 27/10/2026</p><p>Número de Registre: 202610150000</p>"
+        pages=[bad,good];waits=[]
+        got=checked_pdf(lambda url:pages.pop(0),"https://bop.diba.cat/anunci/4007735/x",
+                        "4007735","202610159954",self.day,wait=waits.append)
+        self.assertEqual(got,"https://bop.diba.cat/anunci/descarrega-pdf/4007735")
+        self.assertEqual(len(waits),1)
+        calls=[]
+        with self.assertRaises(ProvincialCoverageError) as ctx:
+            checked_pdf(lambda url:calls.append(url) or bad,"https://bop.diba.cat/anunci/4007735/x",
+                        "4007735","202610159954",self.day,wait=lambda s:None)
+        self.assertEqual(len(calls),3)
+        self.assertIn("27/10/2026",str(ctx.exception))
+        # Sin PDF original no se reintenta: falla enseguida.
+        nopdf=good.replace("descarrega-pdf/4007735","descarrega-pdf/1")
+        calls=[]
+        with self.assertRaises(ProvincialCoverageError):
+            checked_pdf(lambda url:calls.append(url) or nopdf,"https://bop.diba.cat/anunci/4007735/x",
+                        "4007735","202610159954",self.day,wait=lambda s:None)
+        self.assertEqual(len(calls),1)
 
     def test_2026_holiday_not_falsely_published(self):
         self.assertFalse(publishes(date(2026,10,12)))

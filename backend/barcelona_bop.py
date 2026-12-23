@@ -138,13 +138,39 @@ def parse_index(html:str,day:date,page:int=1)->tuple[int,list[dict]]:
     return total,rows
 
 
+class DetailMismatch(ProvincialCoverageError):
+    """La ficha descargada no trae la fecha o el registro del sumario."""
+
+
+# Desde GitHub el portal devuelve a veces una ficha que no cuadra con el
+# sumario (22 y 23/12/2026, un registro distinto cada vez) y desde casa la
+# misma ficha cuadra. Se vuelve a pedir; si sigue sin cuadrar, se falla.
+DETAIL_RETRIES=2
+DETAIL_RETRY_WAIT=5
+
+
+def checked_pdf(fetch,detail:str,detail_id:str,reg:str,day:date,wait=time.sleep)->str:
+    for attempt in range(DETAIL_RETRIES+1):
+        try:
+            url=official_pdf(fetch(detail),detail_id,reg,day)
+        except DetailMismatch as exc:
+            if attempt==DETAIL_RETRIES:raise
+            print(f"{exc}; se vuelve a pedir la ficha",flush=True)
+            wait(DETAIL_RETRY_WAIT*(attempt+1))
+            continue
+        if attempt:print(f"Barcelona {reg}: ficha correcta al reintentar",flush=True)
+        return url
+    raise AssertionError("inalcanzable")
+
+
 def official_pdf(html:str, detail_id:str, reg:str, day:date)->str:
     soup=BeautifulSoup(html,"html.parser")
     text=soup.get_text(" ",strip=True)
     posted=DATE_RE.search(text)
     number=DETAIL_REG_RE.search(text)
     if not posted or posted.group(1)!=day.strftime("%d/%m/%Y") or not number or number.group(1)!=reg:
-        raise ProvincialCoverageError(f"Barcelona {reg}: ficha y sumario discrepan")
+        seen=(posted.group(1) if posted else "sin fecha",number.group(1) if number else "sin registro")
+        raise DetailMismatch(f"Barcelona {reg}: ficha y sumario discrepan (ficha: {seen[0]}, {seen[1]})")
     url="https://bop.diba.cat"+PDF_PREFIX+detail_id
     links=[urljoin("https://bop.diba.cat",a.get("href","")) for a in soup.select('a[href*="/anunci/descarrega-pdf/"]')]
     if not official(url,PDF_PREFIX) or url not in links:
@@ -167,7 +193,7 @@ def scan(day:date,fetch=download)->dict:
         kind=classify(row["title"])
         if kind is None:continue
         ident=DETAIL_RE.fullmatch(urlsplit(row["detail"]).path)
-        pdf=official_pdf(fetch(row["detail"]),ident.group(1),row["reg"],day)
+        pdf=checked_pdf(fetch,row["detail"],ident.group(1),row["reg"],day)
         notices.append({
             "id":"BA-"+row["reg"],"title":row["title"],"entity":row["entity"],
             "date":day.strftime("%d/%m/%Y"),"bulletin":day.strftime("%d/%m/%Y"),
