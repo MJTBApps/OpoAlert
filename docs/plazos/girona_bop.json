@@ -1,13 +1,7 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-22T21:29:35+00:00",
+ "updatedUTC": "2026-12-23T13:52:03+00:00",
  "items": {
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/225/202622509965.pdf": {
-   "days": 20,
-   "kind": "naturales",
-   "text": "El termini per presentar sol·licituds serà de 20 dies naturals, a comptar des de l’endemà de la última publicació de l’anunci de la convocatòria, sense perjudici de la seva publicació a la seu electrònica.",
-   "page": 1
-  },
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/226/2026226010150.pdf": {
    "days": 20,
    "kind": "naturales",
@@ -396,6 +390,24 @@
    "kind": "hábiles",
    "text": "El termini de presentació d’instàncies serà de 20 dies hàbils des de l’endemà al de la publicació de la convocatòria en el Diari Oficial de la Generalitat de Catalunya (DOGC).",
    "page": 1
+  },
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/246/2026246011230.pdf": {
+   "days": 20,
+   "kind": "hábiles",
+   "text": "Obrir un termini de presentació d’instàncies de vint dies hàbils, comptats des de l’endemà de la publicació en el Butlletí Oficial de la Província de Girona i en el Diari Oficial de la Generalitat de Catalunya per tal que puguin presentar la seva sol·licitud totes aquelles noves persones interessades que ho considerin…",
+   "page": 4
+  },
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/246/2026246011222.pdf": {
+   "days": 10,
+   "kind": "hábiles",
+   "text": "Presentació de sol·licituds de participació: El termini de presentació de les sol·licituds serà de 10 dies hàbils, a comptar de l’endemà de la darrera publicació de l’anunci de la convocatòria al BOP.",
+   "page": 4
+  },
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/246/2026246011017.pdf": {
+   "days": 20,
+   "kind": "naturales",
+   "text": "El termini per a la presentació de sol·licituds de participació és de 20 dies naturals comptats a partir de la darrera publicació oficial.",
+   "page": 1
   }
  },
  "none": [
@@ -445,11 +457,12 @@
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/245/2026245010939.pdf",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/245/2026245010941.pdf",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/245/2026245010968.pdf",
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/245/2026245011077.pdf"
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/245/2026245011077.pdf",
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/246/2026246010991.pdf",
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/246/2026246011122.pdf"
  ],
  "tries": {},
  "sedes": {
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/225/202622509965.pdf": "https://seu-e.cat/ca/web/emdlestartit",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/226/2026226010150.pdf": "https://tauler.seu.cat/",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/227/2026227010019.pdf": "https://seu.palafrugell.cat/",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/227/2026227010205.pdf": "https://seu-e.cat/ca/web/sigma",
@@ -499,9 +512,6 @@
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/245/2026245010968.pdf": "https://seu.lloret.cat/"
  },
  "sedeRaw": {
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/225/202622509965.pdf": [
-   "https://seu-e.cat/ca/web/emdlestartit"
-  ],
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/226/2026226010150.pdf": [
    "https://tauler.seu.cat/"
   ],
@@ -706,6 +716,11 @@
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/245/2026245010925.pdf",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/245/2026245010939.pdf",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/245/2026245010952.pdf",
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/245/2026245011077.pdf"
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/245/2026245011077.pdf",
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/246/2026246010991.pdf",
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/246/2026246011017.pdf",
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/246/2026246011122.pdf",
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/246/2026246011222.pdf",
+  "https://ssl4.ddgi.cat/bopV1/pdf/2026/246/2026246011230.pdf"
  ]
 }

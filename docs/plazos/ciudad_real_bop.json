@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-22T21:29:35+00:00",
+ "updatedUTC": "2026-12-23T13:52:03+00:00",
  "items": {
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7905304": {
    "days": 20,
@@ -106,11 +106,15 @@
    "text": "El plazo de presentación de instancias será de quince días hábiles, contados a partir del día siguiente al de la publicación de la presente convocatoria en el Boletín Oficial de la Provincia.",
    "page": 2,
    "hasta": "2027-01-15"
+  },
+  "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7962636": {
+   "days": 20,
+   "kind": "hábiles",
+   "text": "Alcalde-Presidente, estableciéndose un plazo de presentación de solicitudes de 20 días hábiles, contados a partir del siguiente al de la publicación del anuncio en el Boletín Oficial del Estado, prorrogándose hasta el primer día hábil siguiente si el plazo terminase en día inhábil.",
+   "page": 2
   }
  },
  "none": [
-  "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7902907",
-  "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7902910",
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7905301",
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7912431",
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7914837",
@@ -136,8 +140,6 @@
  ],
  "tries": {},
  "sedes": {
-  "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7902907": "https://almodovardelcampo.sedelectronica.es/",
-  "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7902910": "https://cincocasas.sedelectronica.es/",
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7905304": "https://www.miguelturra.es/sede-electronica",
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7917660": "https://campodecriptana.sedelectronica.es/",
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7920204": "https://puebladedonrodrigo.sedelectronica.es/",
@@ -150,12 +152,6 @@
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7960046": "https://infantes.org/sede"
  },
  "sedeRaw": {
-  "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7902907": [
-   "https://almodovardelcampo.sedelectronica.es/"
-  ],
-  "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7902910": [
-   "https://cincocasas.sedelectronica.es/"
-  ],
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7905304": [
    "https://www.miguelturra.es/sede-electronica"
   ],
@@ -216,6 +212,7 @@
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7956936",
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7960028",
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7960029",
-  "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7960030"
+  "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7960030",
+  "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7962636"
  ]
 }
