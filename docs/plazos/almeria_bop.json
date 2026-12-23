@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-23T19:03:14+00:00",
+ "updatedUTC": "2026-12-23T21:20:30+00:00",
  "items": {
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3261/anuncio.pdf": {
    "days": 20,
@@ -64,6 +64,12 @@
    "text": "…2026/0176 de fecha 30/11/2026, se abre el plazo de presentación de solicitudes, que será de 10 días hábiles a contar desde el día siguiente a la publicación de este anuncio en el boletín oficial de la provincia.",
    "page": 1,
    "hasta": "2027-01-07"
+  },
+  "https://app.dipalme.org/bop/services/manager/edicto/2026/3364/anuncio.pdf": {
+   "days": 20,
+   "kind": "hábiles",
+   "text": "…promoción interna horizontal, se abre el plazo de presentación de solicitudes, que será de 20 días hábiles a contar desde el día siguiente a la publicación de este anuncio en el Boletín oficial del Estado.",
+   "page": 1
   }
  },
  "none": [
@@ -83,6 +89,7 @@
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3332/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3333/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3336/anuncio.pdf",
+  "https://app.dipalme.org/bop/services/manager/edicto/2026/3351/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3381/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3382/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3383/anuncio.pdf",
@@ -94,9 +101,7 @@
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3479/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3480/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3509/anuncio.pdf",
-  "https://app.dipalme.org/bop/services/manager/edicto/2026/3570/anuncio.pdf",
-  "https://app.dipalme.org/pandora/high.raw?id=0000392803&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+27%2F11%2F2026.pdf",
-  "https://app.dipalme.org/pandora/high.raw?id=0000392815&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+17%2F12%2F2026.pdf"
+  "https://app.dipalme.org/bop/services/manager/edicto/2026/3570/anuncio.pdf"
  ],
  "tries": {},
  "sedes": {
@@ -110,10 +115,10 @@
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3290/anuncio.pdf": "https://sede.elejido.es/",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3307/anuncio.pdf": "https://www.canjayar.es/",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3315/anuncio.pdf": "https://sede.dalias.es/",
+  "https://app.dipalme.org/bop/services/manager/edicto/2026/3364/anuncio.pdf": "https://sede.seron.es/",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3447/anuncio.pdf": "https://www.sede.turre.es/",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3468/anuncio.pdf": "https://sede.castrodefilabres.es/",
-  "https://app.dipalme.org/bop/services/manager/edicto/2026/3480/anuncio.pdf": "https://sede.castrodefilabres.es/",
-  "https://app.dipalme.org/pandora/high.raw?id=0000392803&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+27%2F11%2F2026.pdf": "https://pechina.sedelectronica.es/"
+  "https://app.dipalme.org/bop/services/manager/edicto/2026/3480/anuncio.pdf": "https://sede.castrodefilabres.es/"
  },
  "sedeRaw": {
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3192/anuncio.pdf": [
@@ -147,6 +152,10 @@
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3315/anuncio.pdf": [
    "https://sede.dalias.es/"
   ],
+  "https://app.dipalme.org/bop/services/manager/edicto/2026/3364/anuncio.pdf": [
+   "https://sede.seron.es/",
+   "https://www.seron.es/"
+  ],
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3447/anuncio.pdf": [
    "https://www.sede.turre.es/"
   ],
@@ -155,9 +164,6 @@
   ],
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3480/anuncio.pdf": [
    "https://sede.castrodefilabres.es/"
-  ],
-  "https://app.dipalme.org/pandora/high.raw?id=0000392803&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+27%2F11%2F2026.pdf": [
-   "https://pechina.sedelectronica.es/"
   ]
  },
  "sinSede": [
@@ -175,6 +181,7 @@
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3332/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3333/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3336/anuncio.pdf",
+  "https://app.dipalme.org/bop/services/manager/edicto/2026/3351/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3381/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3382/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3383/anuncio.pdf",
@@ -185,7 +192,6 @@
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3466/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3479/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3509/anuncio.pdf",
-  "https://app.dipalme.org/bop/services/manager/edicto/2026/3570/anuncio.pdf",
-  "https://app.dipalme.org/pandora/high.raw?id=0000392815&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+17%2F12%2F2026.pdf"
+  "https://app.dipalme.org/bop/services/manager/edicto/2026/3570/anuncio.pdf"
  ]
 }
