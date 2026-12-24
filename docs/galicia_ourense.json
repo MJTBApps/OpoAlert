@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Ourense",
   "source": "https://bop.depourense.es/portalapi/api/boletin/getFecha",
-  "lastCheckedUTC": "2026-12-23T20:56:24.175123+00:00",
+  "lastCheckedUTC": "2026-12-24T12:47:00.096377+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "245",
+    "bulletin": "246",
     "pagesVisited": 21,
     "announcementsRead": 236,
-    "opportunities": 28
+    "opportunities": 29
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-24",
-    "rangeEnd": "2026-12-23",
+    "rangeStart": "2026-11-25",
+    "rangeEnd": "2026-12-24",
     "bulletins": [
-      "225",
       "226",
       "227",
       "228",
@@ -36,10 +35,10 @@
       "242",
       "243",
       "244",
-      "245"
+      "245",
+      "246"
     ],
     "publicationDates": [
-      "2026-11-24",
       "2026-11-25",
       "2026-11-26",
       "2026-11-27",
@@ -59,7 +58,8 @@
       "2026-12-18",
       "2026-12-21",
       "2026-12-22",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
     ],
     "nonPublicationDates": [
       "2026-11-28",
@@ -74,9 +74,29 @@
     ],
     "issuesRead": 21,
     "announcementsRead": 236,
-    "opportunities": 28
+    "opportunities": 29
   },
   "notices": [
+    {
+      "id": "OU-2026-353927",
+      "province": "Ourense",
+      "title": "Anuncio de aprobación de la oferta de empleo público para el año 2026",
+      "entity": "CONCELLO DE MONTERREI",
+      "date": "24/12/2026",
+      "bulletin": "246",
+      "type": "Plaza / oposición",
+      "url": "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353927/idioma/gl"
+    },
+    {
+      "id": "OU-2026-353924",
+      "province": "Ourense",
+      "title": "Declaración de nulidad del anterior proceso selectivo y aprobación de una nueva convocatoria y de las bases reguladoras del proceso selectivo para la provisión del puesto de profesor/a de música y movimiento, incluido en la oferta de empleo público extraordinaria de estabilización del año 2022 del ayuntamiento de Barbadás.",
+      "entity": "CONCELLO DE BARBADÁS",
+      "date": "24/12/2026",
+      "bulletin": "246",
+      "type": "Plaza / oposición",
+      "url": "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353924/idioma/gl"
+    },
     {
       "id": "OU-2026-353860",
       "province": "Ourense",
@@ -346,16 +366,6 @@
       "bulletin": "228",
       "type": "Plaza / oposición",
       "url": "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353365/idioma/gl"
-    },
-    {
-      "id": "OU-2026-353311",
-      "province": "Ourense",
-      "title": "Bases proceso selectivo plazas oferta de empleo 2026",
-      "entity": "MANCOMUNIDADE DO RIBEIRO",
-      "date": "24/11/2026",
-      "bulletin": "225",
-      "type": "Plaza / oposición",
-      "url": "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353311/idioma/gl"
     }
   ]
 }

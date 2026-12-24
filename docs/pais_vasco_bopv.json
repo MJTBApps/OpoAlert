@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "País Vasco (BOPV)",
   "source": "https://api.euskadi.eus/bopv/administrative-acts",
-  "lastCheckedUTC": "2026-12-23T20:57:51.305129+00:00",
+  "lastCheckedUTC": "2026-12-24T12:47:53.663312+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "245",
+    "bulletin": "246",
     "pagesVisited": 21,
-    "announcementsRead": 248,
-    "opportunities": 20
+    "announcementsRead": 237,
+    "opportunities": 18
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-24",
-    "rangeEnd": "2026-12-23",
+    "rangeStart": "2026-11-25",
+    "rangeEnd": "2026-12-24",
     "bulletins": [
-      "225",
       "226",
       "227",
       "228",
@@ -36,10 +35,10 @@
       "242",
       "243",
       "244",
-      "245"
+      "245",
+      "246"
     ],
     "publicationDates": [
-      "2026-11-24",
       "2026-11-25",
       "2026-11-26",
       "2026-11-27",
@@ -59,7 +58,8 @@
       "2026-12-18",
       "2026-12-21",
       "2026-12-22",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
     ],
     "nonPublicationDates": [
       "2026-11-28",
@@ -73,8 +73,8 @@
       "2026-12-20"
     ],
     "issuesRead": 21,
-    "announcementsRead": 248,
-    "opportunities": 20
+    "announcementsRead": 237,
+    "opportunities": 18
   },
   "notices": [
     {
@@ -256,26 +256,6 @@
       "bulletin": "226",
       "type": "Plaza / oposición",
       "url": "https://www.euskadi.eus/bopv2/datos/2026/11/2605036a.pdf"
-    },
-    {
-      "id": "PV-2026-5019",
-      "province": "País Vasco (BOPV)",
-      "title": "RESOLUCIÓN 1629/2026, de 5 de noviembre, del director gerente de la Organización Sanitaria Integrada Debabarrena, por la que se declara desierta la convocatoria para la provisión, mediante libre designación, del puesto de supervisor/a de Docencia, Formación Continuada y Calidad Asistencial, en la Organización Sanitaria Integrada Debabarrena de Osakidetza-Servicio vasco de salud.",
-      "entity": "Osakidetza-Servicio vasco de salud",
-      "date": "24/11/2026",
-      "bulletin": "225",
-      "type": "Plaza / oposición",
-      "url": "https://www.euskadi.eus/bopv2/datos/2026/11/2605019a.pdf"
-    },
-    {
-      "id": "PV-2026-5017",
-      "province": "País Vasco (BOPV)",
-      "title": "ORDEN de 13 de noviembre de 2026, del consejero de Industria, Transición Energética y Sostenibilidad, por la que se anuncia la convocatoria pública para la provisión, por el sistema de libre designación, del puesto de trabajo «delegado/a territorial», código 511786, dotación 12, en la Delegación Territorial de Administración Industrial de Bizkaia.",
-      "entity": "Industria, Transición Energética y Sostenibilidad",
-      "date": "24/11/2026",
-      "bulletin": "225",
-      "type": "Plaza / oposición",
-      "url": "https://www.euskadi.eus/bopv2/datos/2026/11/2605017a.pdf"
     }
   ]
 }

@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Ciudad Real",
   "source": "https://bop.dipucr.es/",
-  "lastCheckedUTC": "2026-12-23T20:53:30.654355+00:00",
+  "lastCheckedUTC": "2026-12-24T12:42:39.729374+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "247",
+    "bulletin": "248",
     "pagesVisited": 21,
-    "announcementsRead": 332,
-    "opportunities": 40
+    "announcementsRead": 339,
+    "opportunities": 47
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-24",
-    "rangeEnd": "2026-12-23",
+    "rangeStart": "2026-11-25",
+    "rangeEnd": "2026-12-24",
     "bulletins": [
-      "227",
       "228",
       "229",
       "230",
@@ -36,10 +35,10 @@
       "244",
       "245",
       "246",
-      "247"
+      "247",
+      "248"
     ],
     "publicationDates": [
-      "2026-11-24",
       "2026-11-25",
       "2026-11-26",
       "2026-11-27",
@@ -59,7 +58,8 @@
       "2026-12-18",
       "2026-12-21",
       "2026-12-22",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
     ],
     "nonPublicationDates": [
       "2026-11-28",
@@ -73,10 +73,100 @@
       "2026-12-20"
     ],
     "issuesRead": 21,
-    "announcementsRead": 332,
-    "opportunities": 40
+    "announcementsRead": 339,
+    "opportunities": 47
   },
   "notices": [
+    {
+      "id": "CR-2026-4154",
+      "province": "Ciudad Real",
+      "title": "Bases de la convocatoria para la provisión de una plaza de Auxiliar Administrativo, personal laboral fijo.",
+      "entity": "CONSORCIO PARA EL SERVICIO CONTRA INCENDIOS Y DE SALVAMENTO DE LA PROVINCIA DE CIUDAD REAL",
+      "date": "24/12/2026",
+      "bulletin": "248",
+      "type": "Plaza / oposición",
+      "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7965475"
+    },
+    {
+      "id": "CR-2026-4153",
+      "province": "Ciudad Real",
+      "title": "Bases de la convocatoria para la provisión de seis plazas de Jefe de Unidad, personal laboral fijo.",
+      "entity": "CONSORCIO PARA EL SERVICIO CONTRA INCENDIOS Y DE SALVAMENTO DE LA PROVINCIA DE CIUDAD REAL",
+      "date": "24/12/2026",
+      "bulletin": "248",
+      "type": "Plaza / oposición",
+      "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7965474"
+    },
+    {
+      "id": "CR-2026-4152",
+      "province": "Ciudad Real",
+      "title": "Bases de la convocatoria para la provisión de cuatro plazas de Jefe de Grupo, personal laboral fijo.",
+      "entity": "CONSORCIO PARA EL SERVICIO CONTRA INCENDIOS Y DE SALVAMENTO DE LA PROVINCIA DE CIUDAD REAL",
+      "date": "24/12/2026",
+      "bulletin": "248",
+      "type": "Plaza / oposición",
+      "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7965473"
+    },
+    {
+      "id": "CR-2026-4150",
+      "province": "Ciudad Real",
+      "title": "Bases de la convocatoria mediante oposición libre para la provisión de una plaza de Ingeniero/a Técnico Industrial.",
+      "entity": "PUERTOLLANO",
+      "date": "24/12/2026",
+      "bulletin": "248",
+      "type": "Plaza / oposición",
+      "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7965471"
+    },
+    {
+      "id": "CR-2026-4149",
+      "province": "Ciudad Real",
+      "title": "Bases de la convocatoria mediante concurso-oposición y promoción interna, para la provisión de una plaza de Oficial Conductor-Jardines.",
+      "entity": "PUERTOLLANO",
+      "date": "24/12/2026",
+      "bulletin": "248",
+      "type": "Plaza / oposición",
+      "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7965470"
+    },
+    {
+      "id": "CR-2026-4146",
+      "province": "Ciudad Real",
+      "title": "Bases de la convocatoria para la cobertura por el sistema de movilidad de una plaza de Policía Local.",
+      "entity": "MORAL DE CALATRAVA",
+      "date": "24/12/2026",
+      "bulletin": "248",
+      "type": "Plaza / oposición",
+      "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7965467"
+    },
+    {
+      "id": "CR-2026-4145",
+      "province": "Ciudad Real",
+      "title": "Bases de la convocatoria para la cobertura por el sistema de oposición libre de dos plazas de Policía Local.",
+      "entity": "MORAL DE CALATRAVA",
+      "date": "24/12/2026",
+      "bulletin": "248",
+      "type": "Plaza / oposición",
+      "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7965466"
+    },
+    {
+      "id": "CR-2026-4143",
+      "province": "Ciudad Real",
+      "title": "Bases de la convocatoria, mediante promoción interna, de dos plazas de Oficiales del Cuerpo de Policía Local.",
+      "entity": "MANZANARES",
+      "date": "24/12/2026",
+      "bulletin": "248",
+      "type": "Plaza / oposición",
+      "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7965464"
+    },
+    {
+      "id": "CR-2026-4142",
+      "province": "Ciudad Real",
+      "title": "Bases de la convocatoria, mediante promoción interna, de una plaza de Subinspector/a del Cuerpo de Policía Local.",
+      "entity": "MANZANARES",
+      "date": "24/12/2026",
+      "bulletin": "248",
+      "type": "Plaza / oposición",
+      "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7965463"
+    },
     {
       "id": "CR-2026-4127",
       "province": "Ciudad Real",
@@ -456,26 +546,6 @@
       "bulletin": "229",
       "type": "Plaza / oposición",
       "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7912426"
-    },
-    {
-      "id": "CR-2026-3809",
-      "province": "Ciudad Real",
-      "title": "Bases que han de regir el proceso selectivo para la provisión como personal laboral fijo, mediante el sistema de concurso-oposición de una plaza de Técnico/a de Educación Infantil Itinerante.",
-      "entity": "MIGUELTURRA",
-      "date": "24/11/2026",
-      "bulletin": "227",
-      "type": "Plaza / oposición",
-      "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7905304"
-    },
-    {
-      "id": "CR-2026-3806",
-      "province": "Ciudad Real",
-      "title": "Corrección en anuncio publicado en el BOP n.º 224, relativo a bases de la convocatoria de proceso selectivo para la constitución de una bolsa de empleo de Administrativo de Personal y otros servicios.",
-      "entity": "ALDEA DEL REY",
-      "date": "24/11/2026",
-      "bulletin": "227",
-      "type": "Bolsa de trabajo",
-      "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7905301"
     }
   ]
 }

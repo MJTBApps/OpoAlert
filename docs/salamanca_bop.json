@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Salamanca",
   "source": "https://www.lasalina.es/documentacion/bop/",
-  "lastCheckedUTC": "2026-12-23T20:59:11.278364+00:00",
+  "lastCheckedUTC": "2026-12-24T12:49:54.082405+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "246",
+    "bulletin": "247",
     "pagesVisited": 20,
-    "announcementsRead": 330,
-    "opportunities": 10
+    "announcementsRead": 348,
+    "opportunities": 12
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-24",
-    "rangeEnd": "2026-12-23",
+    "rangeStart": "2026-11-25",
+    "rangeEnd": "2026-12-24",
     "bulletins": [
-      "227",
       "228",
       "229",
       "230",
@@ -35,10 +34,10 @@
       "243",
       "244",
       "245",
-      "246"
+      "246",
+      "247"
     ],
     "publicationDates": [
-      "2026-11-24",
       "2026-11-25",
       "2026-11-26",
       "2026-11-27",
@@ -57,7 +56,8 @@
       "2026-12-18",
       "2026-12-21",
       "2026-12-22",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
     ],
     "nonPublicationDates": [
       "2026-11-28",
@@ -72,10 +72,9 @@
       "2026-12-20"
     ],
     "issuesRead": 20,
-    "announcementsRead": 330,
-    "opportunities": 10,
+    "announcementsRead": 348,
+    "opportunities": 12,
     "summaryPDFs": [
-      "https://www.lasalina.es/documentacion/bop/2026/20261124/BOP-SA-20261124-000.pdf",
       "https://www.lasalina.es/documentacion/bop/2026/20261125/BOP-SA-20261125-000.pdf",
       "https://www.lasalina.es/documentacion/bop/2026/20261126/BOP-SA-20261126-000.pdf",
       "https://www.lasalina.es/documentacion/bop/2026/20261127/BOP-SA-20261127-000.pdf",
@@ -94,10 +93,10 @@
       "https://www.lasalina.es/documentacion/bop/2026/20261218/BOP-SA-20261218-000.pdf",
       "https://www.lasalina.es/documentacion/bop/2026/20261221/BOP-SA-20261221-000.pdf",
       "https://www.lasalina.es/documentacion/bop/2026/20261222/BOP-SA-20261222-000.pdf",
-      "https://www.lasalina.es/documentacion/bop/2026/20261223/BOP-SA-20261223-000.pdf"
+      "https://www.lasalina.es/documentacion/bop/2026/20261223/BOP-SA-20261223-000.pdf",
+      "https://www.lasalina.es/documentacion/bop/2026/20261224/BOP-SA-20261224-000.pdf"
     ],
     "CVECounts": [
-      21,
       17,
       22,
       17,
@@ -116,11 +115,32 @@
       20,
       18,
       23,
-      20
+      20,
+      39
     ],
-    "originalPDFsChecked": 330
+    "originalPDFsChecked": 348
   },
   "notices": [
+    {
+      "id": "SA-20261224-030",
+      "province": "Salamanca",
+      "title": "Anuncio. Por Resolución de Alcaldía n.º 2026-3588 de fecha 17 de diciembre de 2026, se ha aprobado la fecha de la realización del primer ejercicio para proveer en propiedad mediante concurso-oposición 1 plaza de Técnico de Turismo (Laboral Fijo)",
+      "entity": "Ayuntamiento de Béjar",
+      "date": "24/12/2026",
+      "bulletin": "247",
+      "type": "Plaza / oposición",
+      "url": "https://www.lasalina.es/documentacion/bop/2026/20261224/BOP-SA-20261224-030.pdf"
+    },
+    {
+      "id": "SA-20261224-029",
+      "province": "Salamanca",
+      "title": "Anuncio. Mediante Resolución de Alcaldía n.º 2026-3954 de fecha 17 de diciembre de 2026, se ha declarado desierto el proceso selectivo de la Plaza de Ofi cial de Policía Local por promoción interna",
+      "entity": "Ayuntamiento de Béjar",
+      "date": "24/12/2026",
+      "bulletin": "247",
+      "type": "Plaza / oposición",
+      "url": "https://www.lasalina.es/documentacion/bop/2026/20261224/BOP-SA-20261224-029.pdf"
+    },
     {
       "id": "SA-20261221-002",
       "province": "Salamanca",

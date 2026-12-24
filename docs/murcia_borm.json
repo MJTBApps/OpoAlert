@@ -2,22 +2,20 @@
   "schemaVersion": 1,
   "province": "Región de Murcia (BORM)",
   "source": "https://transparencia.carm.es/rest-services/services/restFile/BORMIndice.json",
-  "lastCheckedUTC": "2026-12-23T20:57:56.329714+00:00",
+  "lastCheckedUTC": "2026-12-24T12:47:58.788441+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "295",
-    "pagesVisited": 27,
-    "announcementsRead": 651,
-    "opportunities": 58
+    "bulletin": "296",
+    "pagesVisited": 26,
+    "announcementsRead": 654,
+    "opportunities": 57
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-24",
-    "rangeEnd": "2026-12-23",
+    "rangeStart": "2026-11-25",
+    "rangeEnd": "2026-12-24",
     "bulletins": [
-      "272",
-      "9E",
       "273",
       "274",
       "275",
@@ -42,11 +40,10 @@
       "10E",
       "294",
       "11E",
-      "295"
+      "295",
+      "296"
     ],
     "publicationDates": [
-      "2026-11-24",
-      "2026-11-24",
       "2026-11-25",
       "2026-11-26",
       "2026-11-27",
@@ -71,7 +68,8 @@
       "2026-12-22",
       "2026-12-22",
       "2026-12-23",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
     ],
     "nonPublicationDates": [
       "2026-11-29",
@@ -81,11 +79,31 @@
       "2026-12-13",
       "2026-12-20"
     ],
-    "issuesRead": 27,
-    "announcementsRead": 651,
-    "opportunities": 58
+    "issuesRead": 26,
+    "announcementsRead": 654,
+    "opportunities": 57
   },
   "notices": [
+    {
+      "id": "MU-2026-6477",
+      "province": "Región de Murcia (BORM)",
+      "title": "Anuncio de bases reguladoras del procedimiento de selección de funcionario/a de carrera, mediante el sistema de concurso-oposición y turno libre, de una plaza de Ingeniero/a Técnico/a Industrial, Especialidad Mecánica, encuadrada en la Escala de Administración Especial, Subescala Técnica, clasificada en el Subgrupo A2, vacante en la plantilla de personal funcionario del Excmo. Ayuntamiento de Puerto Lumbreras.",
+      "entity": "Puerto Lumbreras",
+      "date": "24/12/2026",
+      "bulletin": "296",
+      "type": "Plaza / oposición",
+      "url": "https://www.borm.es/services/anuncio/847161/pdf"
+    },
+    {
+      "id": "MU-2026-6474",
+      "province": "Región de Murcia (BORM)",
+      "title": "Anuncio de convocatoria y bases específicas para la provisión de una plaza de Periodista, mediante concurso-oposición libre, vacante en la plantilla de personal funcionario del Ayuntamiento de Archena.",
+      "entity": "Archena",
+      "date": "24/12/2026",
+      "bulletin": "296",
+      "type": "Plaza / oposición",
+      "url": "https://www.borm.es/services/anuncio/847158/pdf"
+    },
     {
       "id": "MU-2026-6439",
       "province": "Región de Murcia (BORM)",
@@ -635,36 +653,6 @@
       "bulletin": "273",
       "type": "Plaza / oposición",
       "url": "https://www.borm.es/services/anuncio/846519/pdf"
-    },
-    {
-      "id": "MU-2026-5806",
-      "province": "Región de Murcia (BORM)",
-      "title": "Anuncio de la Resolución del Rector de la Universidad de Murcia R-1507/2026 de 17 de noviembre, referente a la convocatoria para proveer una plaza de Investigador/a Licenciado/a de la misma.",
-      "entity": "Consejería de Medio Ambiente, Industria, Universidades, Investigación y Mar Menor - Universidad de Murcia",
-      "date": "24/11/2026",
-      "bulletin": "272",
-      "type": "Plaza / oposición",
-      "url": "https://www.borm.es/services/anuncio/846488/pdf"
-    },
-    {
-      "id": "MU-2026-5805",
-      "province": "Región de Murcia (BORM)",
-      "title": "Acuerdo de Consejo de Administración de fecha 21 de octubre de 2026, por la que se aprueba la oferta de empleo público del personal técnico para el año 2026, de la sociedad instrumental y medio propio de la Universidad de Murcia, Tecnologías de la Información y la Comunicación, Aplicaciones y Redes para la Universidad de Murcia (TICARUM) SLU-MP.",
-      "entity": "Consejería de Medio Ambiente, Industria, Universidades, Investigación y Mar Menor - Universidad de Murcia",
-      "date": "24/11/2026",
-      "bulletin": "272",
-      "type": "Plaza / oposición",
-      "url": "https://www.borm.es/services/anuncio/846487/pdf"
-    },
-    {
-      "id": "MU-2026-5798",
-      "province": "Región de Murcia (BORM)",
-      "title": "Orden de la Consejería de Empresa, Empleo y Economía Social por la que se aprueban las bases reguladoras de las ayudas del Instituto de Fomento de la Región de Murcia para I+D+I dirigidas a los centros tecnológicos para la dotación y mejora de las infraestructuras de ensayo y experimentación para la especialización inteligente, cofinanciadas por el Fondo Europeo de Desarrollo Regional (FEDER).",
-      "entity": "Consejería de Empresa, Empleo y Economía Social",
-      "date": "24/11/2026",
-      "bulletin": "272",
-      "type": "Plaza / oposición",
-      "url": "https://www.borm.es/services/anuncio/846480/pdf"
     }
   ]
 }
