@@ -2,23 +2,21 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Tarragona",
-  "lastCheckedUTC": "2026-12-22T21:01:29.485451+00:00",
+  "lastCheckedUTC": "2026-12-24T17:22:59.114710+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 146,
-    "opportunities": 146,
+    "announcementsRead": 148,
+    "opportunities": 148,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-11-23",
-    "rangeEnd": "2026-12-22",
+    "rangeStart": "2026-11-25",
+    "rangeEnd": "2026-12-24",
     "publicationDates": [
-      "2026-11-23",
-      "2026-11-24",
       "2026-11-26",
       "2026-11-27",
       "2026-11-30",
@@ -36,7 +34,9 @@
       "2026-12-18",
       "2026-12-19",
       "2026-12-21",
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24"
     ],
     "nonPublicationDates": [
       "2026-11-25",
@@ -52,10 +52,310 @@
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 146,
-    "opportunities": 146
+    "announcementsRead": 148,
+    "opportunities": 148
   },
   "notices": [
+    {
+      "id": "CIDO8-22716463",
+      "title": "Borsa de treball de places d'Agents d'ocupació i desenvolupament local",
+      "entity": "Ajuntament de Tarragona",
+      "date": "24/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22716463"
+    },
+    {
+      "id": "CIDO8-22085820",
+      "title": "1 plaça d'Arquitecte",
+      "entity": "Ajuntament de Vallmoll",
+      "date": "24/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22085820"
+    },
+    {
+      "id": "CIDO8-21272084",
+      "title": "1 plaça d'Arquitecte",
+      "entity": "Ajuntament de la Nou de Gaià",
+      "date": "24/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/21272084"
+    },
+    {
+      "id": "CIDO8-18684507",
+      "title": "2 places d'Administratiu",
+      "entity": "Ajuntament de Banyeres del Penedès",
+      "date": "24/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/18684507"
+    },
+    {
+      "id": "CIDO8-22708455",
+      "title": "1 plaça d'Administratiu per a l'Àrea Econòmica",
+      "entity": "Ajuntament de Vila-seca",
+      "date": "23/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22708455"
+    },
+    {
+      "id": "CIDO8-22706892",
+      "title": "1 plaça de Netejador",
+      "entity": "Ajuntament de Reus - Reus Transport Públics, SA",
+      "date": "23/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22706892"
+    },
+    {
+      "id": "CIDO8-22706670",
+      "title": "1 plaça de Conductor perceptor",
+      "entity": "Ajuntament de Reus - Reus Transport Públics, SA",
+      "date": "23/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22706670"
+    },
+    {
+      "id": "CIDO8-22704674",
+      "title": "1 plaça d'Operari de brigada",
+      "entity": "Ajuntament de la Bisbal del Penedès",
+      "date": "23/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22704674"
+    },
+    {
+      "id": "CIDO8-22704657",
+      "title": "1 plaça de Tècnic de Recursos Humans",
+      "entity": "Ajuntament de la Bisbal del Penedès",
+      "date": "23/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22704657"
+    },
+    {
+      "id": "CIDO8-22689608",
+      "title": "1 plaça d'Enginyer Industrial",
+      "entity": "Ajuntament de Riudoms",
+      "date": "23/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22689608"
+    },
+    {
+      "id": "CIDO8-22689605",
+      "title": "1 plaça de Coordinador de Serveis Públics",
+      "entity": "Ajuntament de Riudoms",
+      "date": "23/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22689605"
+    },
+    {
+      "id": "CIDO8-22689602",
+      "title": "1 plaça de Tècnic Promoció Municipal",
+      "entity": "Ajuntament de Riudoms",
+      "date": "23/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22689602"
+    },
+    {
+      "id": "CIDO8-22689584",
+      "title": "1 plaça de Guàrdia municipal",
+      "entity": "Ajuntament de Riudoms",
+      "date": "23/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22689584"
+    },
+    {
+      "id": "CIDO8-22689548",
+      "title": "1 plaça d'Operari serveis diversos - peó",
+      "entity": "Ajuntament de Riudoms - Riudoms Gestió",
+      "date": "23/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22689548"
+    },
+    {
+      "id": "CIDO8-22689523",
+      "title": "1 plaça de Professor de violí",
+      "entity": "Ajuntament de Riudoms - Riudoms Serveis",
+      "date": "23/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22689523"
+    },
+    {
+      "id": "CIDO8-22689509",
+      "title": "1 plaça de Professor flauta travessera",
+      "entity": "Ajuntament de Riudoms - Riudoms Serveis",
+      "date": "23/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22689509"
+    },
+    {
+      "id": "CIDO8-22663994",
+      "title": "4 places d'Oficial de neteja viària",
+      "entity": "Ajuntament de Vandellòs i l'Hospitalet de l'Infant",
+      "date": "23/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22663994"
+    },
+    {
+      "id": "CIDO8-22647644",
+      "title": "1 plaça de Director",
+      "entity": "Ajuntament de Cambrils - Patronat Municipal de Turisme",
+      "date": "23/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22647644"
+    },
+    {
+      "id": "CIDO8-22646272",
+      "title": "1 plaça de Tècnic auxiliar (Unitat d'Obra Pública)",
+      "entity": "Ajuntament de Cambrils",
+      "date": "23/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22646272"
+    },
+    {
+      "id": "CIDO8-22563286",
+      "title": "1 plaça de Tècnic superior de projectes",
+      "entity": "Ajuntament de Reus",
+      "date": "23/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22563286"
+    },
+    {
+      "id": "CIDO8-22525032",
+      "title": "Borsa de treball de places de Tècnic mitjà en gestió cultural i cicle festiu",
+      "entity": "Ajuntament de Tarragona",
+      "date": "23/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22525032"
+    },
+    {
+      "id": "CIDO8-22421571",
+      "title": "1 plaça de Tècnic mitjà - joventut",
+      "entity": "Ajuntament de Reus",
+      "date": "23/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22421571"
+    },
+    {
+      "id": "CIDO8-22421568",
+      "title": "1 plaça de Tècnic mitjà - promoció econòmica",
+      "entity": "Ajuntament de Reus",
+      "date": "23/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22421568"
+    },
+    {
+      "id": "CIDO8-22421565",
+      "title": "1 plaça de Tècnic mitjà gestió de projectes i programes serveis territorials (medi ambient)",
+      "entity": "Ajuntament de Reus",
+      "date": "23/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22421565"
+    },
+    {
+      "id": "CIDO8-22421559",
+      "title": "1 plaça de Tècnic superior - salut pública",
+      "entity": "Ajuntament de Reus",
+      "date": "23/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22421559"
+    },
+    {
+      "id": "CIDO8-22421553",
+      "title": "1 plaça de Tècnic superior - benestar social",
+      "entity": "Ajuntament de Reus",
+      "date": "23/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22421553"
+    },
+    {
+      "id": "CIDO8-22421550",
+      "title": "7 places de Tècnic especialista comeses especials - integrador social",
+      "entity": "Ajuntament de Reus",
+      "date": "23/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22421550"
+    },
+    {
+      "id": "CIDO8-22421539",
+      "title": "1 plaça de Tècnic especialista de comeses especials - tècnic auxiliar dinamitzador",
+      "entity": "Ajuntament de Reus",
+      "date": "23/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22421539"
+    },
+    {
+      "id": "CIDO8-17035490",
+      "title": "1 plaça d'Educador social",
+      "entity": "Ajuntament de Tarragona - Institut Municipal de Serveis Socials",
+      "date": "23/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/17035490"
+    },
+    {
+      "id": "CIDO8-17035473",
+      "title": "3 places de Treballador social",
+      "entity": "Ajuntament de Tarragona - Institut Municipal de Serveis Socials",
+      "date": "23/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/17035473"
+    },
     {
       "id": "CIDO8-22698805",
       "title": "2 places d'Oficial de manteniment",
@@ -197,76 +497,6 @@
       "url": "https://cido.diba.cat/oposicions/22696758"
     },
     {
-      "id": "CIDO8-22689608",
-      "title": "1 plaça d'Enginyer Industrial",
-      "entity": "Ajuntament de Riudoms",
-      "date": "21/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22689608"
-    },
-    {
-      "id": "CIDO8-22689605",
-      "title": "1 plaça de Coordinador de Serveis Públics",
-      "entity": "Ajuntament de Riudoms",
-      "date": "21/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22689605"
-    },
-    {
-      "id": "CIDO8-22689602",
-      "title": "1 plaça de Tècnic Promoció Municipal",
-      "entity": "Ajuntament de Riudoms",
-      "date": "21/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22689602"
-    },
-    {
-      "id": "CIDO8-22689584",
-      "title": "1 plaça de Guàrdia municipal",
-      "entity": "Ajuntament de Riudoms",
-      "date": "21/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22689584"
-    },
-    {
-      "id": "CIDO8-22689548",
-      "title": "1 plaça d'Operari serveis diversos - peó",
-      "entity": "Ajuntament de Riudoms - Riudoms Gestió",
-      "date": "21/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22689548"
-    },
-    {
-      "id": "CIDO8-22689523",
-      "title": "1 plaça de Professor de violí",
-      "entity": "Ajuntament de Riudoms - Riudoms Serveis",
-      "date": "21/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22689523"
-    },
-    {
-      "id": "CIDO8-22689509",
-      "title": "1 plaça de Professor flauta travessera",
-      "entity": "Ajuntament de Riudoms - Riudoms Serveis",
-      "date": "21/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22689509"
-    },
-    {
       "id": "CIDO8-22673782",
       "title": "Borsa de treball de places d'Auxiliar administratiu",
       "entity": "Ajuntament de Roquetes",
@@ -397,16 +627,6 @@
       "url": "https://cido.diba.cat/oposicions/21654421"
     },
     {
-      "id": "CIDO8-18684507",
-      "title": "2 places d'Administratiu",
-      "entity": "Ajuntament de Banyeres del Penedès",
-      "date": "17/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/18684507"
-    },
-    {
       "id": "CIDO8-22671152",
       "title": "1 plaça de Tècnic de laboratori analista de l'Àrea d'Infraestructures a la divisió d'aigües de Reus",
       "entity": "Ajuntament de Reus - Reus Serveis Municipals, SA",
@@ -425,16 +645,6 @@
       "province": "Tarragona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22664183"
-    },
-    {
-      "id": "CIDO8-22663994",
-      "title": "2 places d'Oficial de neteja viària",
-      "entity": "Ajuntament de Vandellòs i l'Hospitalet de l'Infant",
-      "date": "16/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22663994"
     },
     {
       "id": "CIDO8-22613894",
@@ -527,16 +737,6 @@
       "url": "https://cido.diba.cat/oposicions/22647662"
     },
     {
-      "id": "CIDO8-22647644",
-      "title": "1 plaça de Director",
-      "entity": "Ajuntament de Cambrils - Patronat Municipal de Turisme",
-      "date": "11/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22647644"
-    },
-    {
       "id": "CIDO8-22647636",
       "title": "1 plaça de Conserge",
       "entity": "Ajuntament de Cambrils - Escola Municipal de Música",
@@ -558,7 +758,7 @@
     },
     {
       "id": "CIDO8-22647606",
-      "title": "1 plaça de Conserge",
+      "title": "3 places de Conserge",
       "entity": "Ajuntament de Cambrils",
       "date": "11/12/2026",
       "bulletin": "CIDO",
@@ -695,16 +895,6 @@
       "province": "Tarragona",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/22646288"
-    },
-    {
-      "id": "CIDO8-22646272",
-      "title": "1 plaça de Delineant",
-      "entity": "Ajuntament de Cambrils",
-      "date": "11/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22646272"
     },
     {
       "id": "CIDO8-22646238",
@@ -977,16 +1167,6 @@
       "url": "https://cido.diba.cat/oposicions/22628786"
     },
     {
-      "id": "CIDO8-22627505",
-      "title": "Borsa de treball de places de Tècnic superior en l'àmbit de suport en la gestió",
-      "entity": "Ajuntament de Reus - Institut Municipal de Formació i Empresa Mas Carandell",
-      "date": "09/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22627505"
-    },
-    {
       "id": "CIDO8-22582097",
       "title": "Borsa de treball de places d'Administratiu de gestió",
       "entity": "Ajuntament de la Sénia",
@@ -1015,16 +1195,6 @@
       "province": "Tarragona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/18012454"
-    },
-    {
-      "id": "CIDO8-22621093",
-      "title": "Borsa de treball de places de Tècnic superior en l'àmbit d'ocupació",
-      "entity": "Ajuntament de Reus - Institut Municipal de Formació i Empresa Mas Carandell",
-      "date": "07/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22621093"
     },
     {
       "id": "CIDO8-22621001",
@@ -1257,96 +1427,6 @@
       "url": "https://cido.diba.cat/oposicions/22604958"
     },
     {
-      "id": "CIDO8-22563286",
-      "title": "1 plaça de Tècnic superior de projectes",
-      "entity": "Ajuntament de Reus",
-      "date": "03/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22563286"
-    },
-    {
-      "id": "CIDO8-22421571",
-      "title": "1 plaça de Tècnic mitjà - joventut",
-      "entity": "Ajuntament de Reus",
-      "date": "03/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22421571"
-    },
-    {
-      "id": "CIDO8-22421568",
-      "title": "1 plaça de Tècnic mitjà - promoció econòmica",
-      "entity": "Ajuntament de Reus",
-      "date": "03/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22421568"
-    },
-    {
-      "id": "CIDO8-22421565",
-      "title": "1 plaça de Tècnic mitjà gestió de projectes i programes serveis territorials (medi ambient)",
-      "entity": "Ajuntament de Reus",
-      "date": "03/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22421565"
-    },
-    {
-      "id": "CIDO8-22421559",
-      "title": "1 plaça de Tècnic superior - salut pública",
-      "entity": "Ajuntament de Reus",
-      "date": "03/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22421559"
-    },
-    {
-      "id": "CIDO8-22421553",
-      "title": "1 plaça de Tècnic superior - benestar social",
-      "entity": "Ajuntament de Reus",
-      "date": "03/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22421553"
-    },
-    {
-      "id": "CIDO8-22421550",
-      "title": "7 places de Tècnic especialista comeses especials - integrador social",
-      "entity": "Ajuntament de Reus",
-      "date": "03/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22421550"
-    },
-    {
-      "id": "CIDO8-22421539",
-      "title": "1 plaça de Tècnic especialista de comeses especials - tècnic auxiliar dinamitzador",
-      "entity": "Ajuntament de Reus",
-      "date": "03/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22421539"
-    },
-    {
-      "id": "CIDO8-22581985",
-      "title": "1 plaça d'Administratiu de serveis territorials",
-      "entity": "Ajuntament de Roda de Berà",
-      "date": "02/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22581985"
-    },
-    {
       "id": "CIDO8-22553811",
       "title": "2 places d'Oficial 1a",
       "entity": "Ajuntament de Prades",
@@ -1455,66 +1535,6 @@
       "province": "Tarragona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22524818"
-    },
-    {
-      "id": "CIDO8-22547468",
-      "title": "1 plaça d'Administratiu",
-      "entity": "Ajuntament de Riudecols",
-      "date": "24/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22547468"
-    },
-    {
-      "id": "CIDO8-15229734",
-      "title": "1 plaça de Tècnic mitjà de gestió local",
-      "entity": "Ajuntament de Tarragona - Institut Municipal de Serveis Socials",
-      "date": "24/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/15229734"
-    },
-    {
-      "id": "CIDO8-22538628",
-      "title": "1 plaça de Peó de brigada",
-      "entity": "Ajuntament de Vinebre",
-      "date": "23/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22538628"
-    },
-    {
-      "id": "CIDO8-22538624",
-      "title": "1 plaça d'Administratiu",
-      "entity": "Ajuntament de Vinebre",
-      "date": "23/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22538624"
-    },
-    {
-      "id": "CIDO8-22538597",
-      "title": "1 plaça de Peó",
-      "entity": "Ajuntament de Capafonts",
-      "date": "23/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22538597"
-    },
-    {
-      "id": "CIDO8-22484439",
-      "title": "Borsa de treball de places de Personal de neteja de les dependències municipals",
-      "entity": "Ajuntament d'Alcover",
-      "date": "23/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22484439"
     }
   ]
 }

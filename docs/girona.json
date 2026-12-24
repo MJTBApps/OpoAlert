@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Girona",
-  "lastCheckedUTC": "2026-12-22T21:01:29.485451+00:00",
+  "lastCheckedUTC": "2026-12-24T17:22:59.114710+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
@@ -14,11 +14,9 @@
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-11-23",
-    "rangeEnd": "2026-12-22",
+    "rangeStart": "2026-11-25",
+    "rangeEnd": "2026-12-24",
     "publicationDates": [
-      "2026-11-23",
-      "2026-11-24",
       "2026-11-25",
       "2026-11-26",
       "2026-11-27",
@@ -34,7 +32,9 @@
       "2026-12-17",
       "2026-12-18",
       "2026-12-21",
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24"
     ],
     "nonPublicationDates": [
       "2026-11-28",
@@ -56,6 +56,66 @@
     "opportunities": 79
   },
   "notices": [
+    {
+      "id": "CIDO6-22714770",
+      "title": "Borsa de treball de places d'Educador social",
+      "entity": "Ajuntament de Torroella de Montgrí",
+      "date": "24/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22714770"
+    },
+    {
+      "id": "CIDO6-22714731",
+      "title": "Borsa de treball de places d'Arquitecte",
+      "entity": "Ajuntament de Vidreres",
+      "date": "24/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22714731"
+    },
+    {
+      "id": "CIDO6-22706378",
+      "title": "1 plaça de Cap de Serveis Públics",
+      "entity": "Ajuntament de Salt",
+      "date": "23/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22706378"
+    },
+    {
+      "id": "CIDO6-22620617",
+      "title": "1 plaça de Tècnic de gestió cultural",
+      "entity": "Ajuntament de Girona - Patronat Call de Girona",
+      "date": "23/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22620617"
+    },
+    {
+      "id": "CIDO6-21739689",
+      "title": "2 places d'Agent de la Policia Local",
+      "entity": "Ajuntament de Ripoll",
+      "date": "23/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/21739689"
+    },
+    {
+      "id": "CIDO6-17215532",
+      "title": "1 plaça d'Operari d'oficis diversos",
+      "entity": "Ajuntament de l'Armentera",
+      "date": "23/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/17215532"
+    },
     {
       "id": "CIDO6-22696844",
       "title": "Borsa de treball de places d'Administratiu",
@@ -547,16 +607,6 @@
       "url": "https://cido.diba.cat/oposicions/22389617"
     },
     {
-      "id": "CIDO6-22620617",
-      "title": "1 plaça de Tècnic de gestió cultural",
-      "entity": "Ajuntament de Girona - Patronat Call de Girona",
-      "date": "07/12/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22620617"
-    },
-    {
       "id": "CIDO6-22620420",
       "title": "Borsa de treball de places de Tècnic mitjà",
       "entity": "Ajuntament de Santa Cristina d'Aro",
@@ -615,16 +665,6 @@
       "province": "Girona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22581048"
-    },
-    {
-      "id": "CIDO6-22580828",
-      "title": "Borsa de treball de places de Tècnic mitjà pel Pla Educatiu d'Entorn",
-      "entity": "Ajuntament d'Anglès",
-      "date": "03/12/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22580828"
     },
     {
       "id": "CIDO6-16486751",
@@ -805,46 +845,6 @@
       "province": "Girona",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/15199257"
-    },
-    {
-      "id": "CIDO6-22547333",
-      "title": "1 plaça d'Auxiliar administratiu",
-      "entity": "Ajuntament de Peralada",
-      "date": "24/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22547333"
-    },
-    {
-      "id": "CIDO6-22500135",
-      "title": "Borsa de treball de places d'Educador d'escola bressol",
-      "entity": "Ajuntament de les Preses",
-      "date": "23/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22500135"
-    },
-    {
-      "id": "CIDO6-22500132",
-      "title": "Borsa de treball de places de Mestre d'escola bressol",
-      "entity": "Ajuntament de les Preses",
-      "date": "23/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22500132"
-    },
-    {
-      "id": "CIDO6-22450110",
-      "title": "4 places d'Agent de la Policia local",
-      "entity": "Ajuntament de Puigcerdà",
-      "date": "23/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22450110"
     }
   ]
 }
