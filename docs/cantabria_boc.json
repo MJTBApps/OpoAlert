@@ -2,22 +2,21 @@
   "schemaVersion": 1,
   "province": "Cantabria (BOC)",
   "source": "https://boc.cantabria.es/boces/",
-  "lastCheckedUTC": "2026-12-23T20:57:34.303559+00:00",
+  "lastCheckedUTC": "2026-12-24T13:01:15.320700+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "245",
+    "bulletin": "246",
     "pagesVisited": 23,
-    "announcementsRead": 938,
-    "opportunities": 62,
+    "announcementsRead": 968,
+    "opportunities": 61,
     "announcementsReadMeaning": "anuncios (CVE) del sumario de cada BOC, ordinarios y extraordinarios, contrastados con el XML oficial del boletín"
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-24",
-    "rangeEnd": "2026-12-23",
+    "rangeStart": "2026-11-25",
+    "rangeEnd": "2026-12-24",
     "bulletins": [
-      "226",
       "227",
       "228",
       "229",
@@ -39,10 +38,10 @@
       "243",
       "Ext. 37",
       "244",
-      "245"
+      "245",
+      "246"
     ],
     "publicationDates": [
-      "2026-11-24",
       "2026-11-25",
       "2026-11-26",
       "2026-11-27",
@@ -64,7 +63,8 @@
       "2026-12-21",
       "2026-12-21",
       "2026-12-22",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
     ],
     "nonPublicationDates": [
       "2026-11-28",
@@ -79,10 +79,9 @@
       "2026-12-20"
     ],
     "issuesRead": 23,
-    "announcementsRead": 938,
-    "opportunities": 62,
+    "announcementsRead": 968,
+    "opportunities": 61,
     "regularBulletins": [
-      "226",
       "227",
       "228",
       "229",
@@ -101,7 +100,8 @@
       "242",
       "243",
       "244",
-      "245"
+      "245",
+      "246"
     ],
     "extraordinaryBulletins": [
       "Ext. 35",
@@ -109,7 +109,6 @@
       "Ext. 37"
     ],
     "officialIssueIds": [
-      47705,
       47725,
       47745,
       47765,
@@ -131,10 +130,31 @@
       48045,
       48105,
       48065,
-      48067
+      48067,
+      48085
     ]
   },
   "notices": [
+    {
+      "id": "CN-2026-10189",
+      "province": "Cantabria (BOC)",
+      "title": "Bases reguladoras y convocatoria de una (1) plaza de Administrativo/a, de Administración General, subgrupo C1, mediante oposición libre, vacante en la Plantilla Municipal. Expediente 2026/2927.",
+      "entity": "Ayuntamiento de Santoña",
+      "date": "24/12/2026",
+      "bulletin": "246",
+      "type": "Plaza / oposición",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=444984"
+    },
+    {
+      "id": "CN-2026-10146",
+      "province": "Cantabria (BOC)",
+      "title": "Bases y convocatoria para la provisión de una plaza de funcionario denominada Operario de Cometidos Múltiples. Expediente 2550/2026.",
+      "entity": "Ayuntamiento de Polanco",
+      "date": "24/12/2026",
+      "bulletin": "246",
+      "type": "Plaza / oposición",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=444916"
+    },
     {
       "id": "CN-2026-10125",
       "province": "Cantabria (BOC)",
@@ -724,36 +744,6 @@
       "bulletin": "227",
       "type": "Plaza / oposición",
       "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=443648"
-    },
-    {
-      "id": "CN-2026-9171",
-      "province": "Cantabria (BOC)",
-      "title": "Ampliación a dos (2) el número de plazas de la convocatoria para proveer en propiedad, como Ayudante de Oficios de Limpieza Viaria, personal laboral fijo, contrato de relevo, mediante concurso-oposición. Expediente 2026/8880S.",
-      "entity": "Ayuntamiento de Torrelavega",
-      "date": "24/11/2026",
-      "bulletin": "226",
-      "type": "Plaza / oposición",
-      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=443562"
-    },
-    {
-      "id": "CN-2026-9169",
-      "province": "Cantabria (BOC)",
-      "title": "Ampliación a cuatro (4) del número de plazas de la convocatoria para proveer en propiedad, como Conserje, personal laboral fijo, contrato de relevo, mediante oposición libre. Expediente 2026/8857S.",
-      "entity": "Ayuntamiento de Torrelavega",
-      "date": "24/11/2026",
-      "bulletin": "226",
-      "type": "Plaza / oposición",
-      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=443559"
-    },
-    {
-      "id": "CN-2026-9166",
-      "province": "Cantabria (BOC)",
-      "title": "Bases reguladoras y convocatoria para la provisión, mediante concurso interno de méritos, de un puesto de trabajo de Administrativo, personal funcionario.",
-      "entity": "Ayuntamiento de Bárcena de Cicero",
-      "date": "24/11/2026",
-      "bulletin": "226",
-      "type": "Plaza / oposición",
-      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=443556"
     }
   ]
 }

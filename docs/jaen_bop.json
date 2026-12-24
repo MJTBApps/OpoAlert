@@ -2,23 +2,22 @@
   "schemaVersion": 1,
   "province": "Jaén",
   "source": "https://bop.dipujaen.es/",
-  "lastCheckedUTC": "2026-12-23T21:00:30.140949+00:00",
+  "lastCheckedUTC": "2026-12-24T13:06:22.335541+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
     "bulletin": "247",
-    "pagesVisited": 19,
-    "announcementsRead": 527,
-    "opportunities": 30,
+    "pagesVisited": 18,
+    "announcementsRead": 506,
+    "opportunities": 28,
     "announcementsReadMeaning": "edictos del sumario de cada BOP (web y sumario PDF coinciden)",
-    "pdfLinksVerified": 30
+    "pdfLinksVerified": 28
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-24",
-    "rangeEnd": "2026-12-23",
+    "rangeStart": "2026-11-25",
+    "rangeEnd": "2026-12-24",
     "bulletins": [
-      "229",
       "230",
       "231",
       "232",
@@ -39,7 +38,6 @@
       "247"
     ],
     "publicationDates": [
-      "2026-11-24",
       "2026-11-26",
       "2026-11-27",
       "2026-11-30",
@@ -70,15 +68,16 @@
       "2026-12-12",
       "2026-12-13",
       "2026-12-19",
-      "2026-12-20"
+      "2026-12-20",
+      "2026-12-24"
     ],
-    "issuesRead": 19,
-    "announcementsRead": 527,
-    "opportunities": 30,
+    "issuesRead": 18,
+    "announcementsRead": 506,
+    "opportunities": 28,
     "daysRequested": 30,
     "previousBulletin": {
-      "number": "228",
-      "date": "2026-11-23"
+      "number": "229",
+      "date": "2026-11-24"
     }
   },
   "notices": [
@@ -361,26 +360,6 @@
       "bulletin": "230",
       "type": "Plaza / oposición",
       "url": "https://bop.dipujaen.es/descargarws.dip?fechaBoletin=2026-11-26&numeroEdicto=5335&boletinSuplemento=0&ejercicioBop=2026&tipo=bop&anioExpedienteEdicto=2026"
-    },
-    {
-      "id": "JA-2026-5491",
-      "province": "Jaén",
-      "title": "Aprobación de las bases y convocatoria de procedimiento selectivo para la constitución de varias Bolsas de Trabajo en el ámbito de los Servicios Sociales del Ayuntamiento de Alcalá la Real, mediante el sistema de concurso-oposición y turno libre.",
-      "entity": "AYUNTAMIENTO DE ALCALÁ LA REAL (JAÉN)",
-      "date": "24/11/2026",
-      "bulletin": "229",
-      "type": "Bolsa de trabajo",
-      "url": "https://bop.dipujaen.es/descargarws.dip?fechaBoletin=2026-11-24&numeroEdicto=5491&boletinSuplemento=0&ejercicioBop=2026&tipo=bop&anioExpedienteEdicto=2026"
-    },
-    {
-      "id": "JA-2026-5310",
-      "province": "Jaén",
-      "title": "Aprobación de las Bases y convocatoria para la provisión del puesto de trabajo de Jefe de la Policía Local, mediante sistema de libre designación.",
-      "entity": "AYUNTAMIENTO DE CAZORLA (JAÉN)",
-      "date": "24/11/2026",
-      "bulletin": "229",
-      "type": "Plaza / oposición",
-      "url": "https://bop.dipujaen.es/descargarws.dip?fechaBoletin=2026-11-24&numeroEdicto=5310&boletinSuplemento=0&ejercicioBop=2026&tipo=bop&anioExpedienteEdicto=2026"
     }
   ]
 }

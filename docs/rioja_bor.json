@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "La Rioja (BOR)",
   "source": "https://ias1.larioja.org/boletin/ExportarBoletinServlet",
-  "lastCheckedUTC": "2026-12-23T21:08:54.061069+00:00",
+  "lastCheckedUTC": "2026-12-24T13:12:16.544251+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "246",
+    "bulletin": "247",
     "pagesVisited": 20,
-    "announcementsRead": 607,
-    "opportunities": 39
+    "announcementsRead": 614,
+    "opportunities": 36
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-24",
-    "rangeEnd": "2026-12-23",
+    "rangeStart": "2026-11-25",
+    "rangeEnd": "2026-12-24",
     "bulletins": [
-      "227",
       "228",
       "229",
       "230",
@@ -35,10 +34,10 @@
       "243",
       "244",
       "245",
-      "246"
+      "246",
+      "247"
     ],
     "publicationDates": [
-      "2026-11-24",
       "2026-11-25",
       "2026-11-26",
       "2026-11-27",
@@ -57,7 +56,8 @@
       "2026-12-18",
       "2026-12-21",
       "2026-12-22",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
     ],
     "nonPublicationDates": [
       "2026-11-28",
@@ -72,10 +72,22 @@
       "2026-12-20"
     ],
     "issuesRead": 20,
-    "announcementsRead": 607,
-    "opportunities": 39
+    "announcementsRead": 614,
+    "opportunities": 36
   },
   "notices": [
+    {
+      "id": "RI-2026-8b74f2399b91335d3e",
+      "province": "La Rioja (BOR)",
+      "title": "PROFESOR/A TITULAR: se declara concluido el procedimiento del concurso de acceso de una plaza",
+      "entity": "UNIVERSIDAD DE LA RIOJA",
+      "date": "24/12/2026",
+      "bulletin": "247",
+      "type": "Plaza / oposición",
+      "url": "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=44066473-1-PDF-581801",
+      "officialHtml": "https://ias1.larioja.org/boletin/ExportarBoletinServlet?tipo=2&fecha=2026%2F12%2F24&referencia=44049667-2-HTML-581801-X",
+      "originalFormat": "pdf"
+    },
     {
       "id": "RI-2026-871b59b4740623cbb2",
       "province": "La Rioja (BOR)",
@@ -494,54 +506,6 @@
       "type": "Plaza / oposición",
       "url": "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=43529251-1-PDF-581078",
       "officialHtml": "https://ias1.larioja.org/boletin/ExportarBoletinServlet?tipo=2&fecha=2026%2F11%2F25&referencia=43500069-4-HTML-581078-X",
-      "originalFormat": "pdf"
-    },
-    {
-      "id": "RI-2026-f7da5162716bafb14f",
-      "province": "La Rioja (BOR)",
-      "title": "OFERTA DE EMPLEO PÚBLICO: del personal de la Universidad de La Rioja para el ejercicio 2026",
-      "entity": "UNIVERSIDAD DE LA RIOJA",
-      "date": "24/11/2026",
-      "bulletin": "227",
-      "type": "Plaza / oposición",
-      "url": "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=43498363-1-PDF-581087",
-      "officialHtml": "https://ias1.larioja.org/boletin/ExportarBoletinServlet?tipo=2&fecha=2026%2F11%2F24&referencia=43466015-2-HTML-581087-X",
-      "originalFormat": "pdf"
-    },
-    {
-      "id": "RI-2026-f513965e0e6cb8b931",
-      "province": "La Rioja (BOR)",
-      "title": "PINCHE: corrección de error en la convocatoria específica del proceso selectivo para el acceso a la condición de personal estatutario fijo, OEP 2025 y 2026",
-      "entity": "SERVICIO RIOJANO DE SALUD",
-      "date": "24/11/2026",
-      "bulletin": "227",
-      "type": "Plaza / oposición",
-      "url": "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=43498414-1-PDF-581113",
-      "officialHtml": "https://ias1.larioja.org/boletin/ExportarBoletinServlet?tipo=2&fecha=2026%2F11%2F24&referencia=43467856-2-HTML-581113-X",
-      "originalFormat": "pdf"
-    },
-    {
-      "id": "RI-2026-e2d4115cee05f85721",
-      "province": "La Rioja (BOR)",
-      "title": "MÉDICO ESPECIALISTA MEDICINA DEL TRABAJO: convocatoria pruebas selectivas (F.12/25)",
-      "entity": "CONSEJERÍA DE HACIENDA, GOBERNANZA PÚBLICA, SOCIEDAD DIGITAL Y PORTAVOCÍA DEL GOBIERNO",
-      "date": "24/11/2026",
-      "bulletin": "227",
-      "type": "Plaza / oposición",
-      "url": "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=43498460-1-PDF-581110",
-      "officialHtml": "https://ias1.larioja.org/boletin/ExportarBoletinServlet?tipo=2&fecha=2026%2F11%2F24&referencia=43467498-5-HTML-581110-X",
-      "originalFormat": "pdf"
-    },
-    {
-      "id": "RI-2026-a8b6a8cf28c084ddf1",
-      "province": "La Rioja (BOR)",
-      "title": "ENFERMERO/A ESPECIALISTA EN SALUD MENTAL: relación definitiva de personas que han superado el proceso selectivo para la provisión de plazas vacantes, turno de promoción interna, OEP 2023 y 2024, así como las plazas vacantes ofertadas a las mismas",
-      "entity": "SERVICIO RIOJANO DE SALUD",
-      "date": "24/11/2026",
-      "bulletin": "227",
-      "type": "Plaza / oposición",
-      "url": "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=43498450-1-PDF-581097",
-      "officialHtml": "https://ias1.larioja.org/boletin/ExportarBoletinServlet?tipo=2&fecha=2026%2F11%2F24&referencia=43463456-4-HTML-581097-X",
       "originalFormat": "pdf"
     }
   ]

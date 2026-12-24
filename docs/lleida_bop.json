@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Lleida (BOP)",
   "source": "https://ebop.diputaciolleida.cat/bop/",
-  "lastCheckedUTC": "2026-12-23T21:00:53.660830+00:00",
+  "lastCheckedUTC": "2026-12-24T13:07:55.608575+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "245",
+    "bulletin": "246",
     "pagesVisited": 22,
-    "announcementsRead": 1001,
-    "opportunities": 56
+    "announcementsRead": 1050,
+    "opportunities": 62
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-24",
-    "rangeEnd": "2026-12-23",
+    "rangeStart": "2026-11-25",
+    "rangeEnd": "2026-12-24",
     "bulletins": [
-      "225",
       "226",
       "227",
       "228",
@@ -36,10 +35,10 @@
       "242",
       "243",
       "244",
-      "245"
+      "245",
+      "246"
     ],
     "publicationDates": [
-      "2026-11-24",
       "2026-11-25",
       "2026-11-26",
       "2026-11-27",
@@ -59,7 +58,8 @@
       "2026-12-18",
       "2026-12-21",
       "2026-12-22",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
     ],
     "nonPublicationDates": [
       "2026-11-28",
@@ -73,10 +73,80 @@
       "2026-12-20"
     ],
     "issuesRead": 21,
-    "announcementsRead": 1001,
-    "opportunities": 56
+    "announcementsRead": 1050,
+    "opportunities": 62
   },
   "notices": [
+    {
+      "id": "LE-2026246011058",
+      "province": "Lleida (BOP)",
+      "title": "Anunci convocatòria i bases concurs oposició (lliure) per a la cobertura de places dels subgrups A1, A2, C2 i AP",
+      "entity": "AJUNTAMENT DE LLEIDA (LLEIDA)",
+      "date": "24/12/2026",
+      "bulletin": "246",
+      "type": "Plaza / oposición",
+      "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/246/2026246011058.pdf"
+    },
+    {
+      "id": "LE-2026246011057",
+      "province": "Lleida (BOP)",
+      "title": "Anunci convocatòria i bases concurs oposició (promoció interna) una plaça Tècnic/a Mitjà d'Arxius",
+      "entity": "AJUNTAMENT DE LLEIDA (LLEIDA)",
+      "date": "24/12/2026",
+      "bulletin": "246",
+      "type": "Plaza / oposición",
+      "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/246/2026246011057.pdf"
+    },
+    {
+      "id": "LE-2026246011056",
+      "province": "Lleida (BOP)",
+      "title": "Anunci convocatòria i bases concurs oposició (promoció interna) dues places de Monitor/a CET",
+      "entity": "AJUNTAMENT DE LLEIDA (LLEIDA)",
+      "date": "24/12/2026",
+      "bulletin": "246",
+      "type": "Plaza / oposición",
+      "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/246/2026246011056.pdf"
+    },
+    {
+      "id": "LE-2026246011052",
+      "province": "Lleida (BOP)",
+      "title": "Anunci convocatòria i bases concurs oposició (promoció interna) de 4 places de Tècnic/a Superior Gestió Cultural",
+      "entity": "AJUNTAMENT DE LLEIDA (LLEIDA)",
+      "date": "24/12/2026",
+      "bulletin": "246",
+      "type": "Plaza / oposición",
+      "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/246/2026246011052.pdf"
+    },
+    {
+      "id": "LE-2026246011046",
+      "province": "Lleida (BOP)",
+      "title": "Anunci convocatòria i bases per a la creació d'una borsa de treball d'Auxiliar Inspecció",
+      "entity": "AJUNTAMENT DE LLEIDA (LLEIDA)",
+      "date": "24/12/2026",
+      "bulletin": "246",
+      "type": "Bolsa de trabajo",
+      "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/246/2026246011046.pdf"
+    },
+    {
+      "id": "LE-2026246011042",
+      "province": "Lleida (BOP)",
+      "title": "ANUNCI DE LES BASES DEL PROCÉS DE PROVISIÓ MITJANÇANT NOMENAMENT PROVISIONAL, COMISSIÓ DE SERVEIS O ACUMULACIÓ DEL LLOC DE TREBALL DE SECRETARIA-INTERVENCIÓ DE L’AJUNTAMENT DE VERDÚ",
+      "entity": "AJUNTAMENT DE VERDÚ (VERDÚ)",
+      "date": "24/12/2026",
+      "bulletin": "246",
+      "type": "Plaza / oposición",
+      "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/246/2026246011042.pdf"
+    },
+    {
+      "id": "LE-2026246011028",
+      "province": "Lleida (BOP)",
+      "title": "ANUNCI Convocatòria i bases del procés selectiu per a la constitució d'una borsa de treball de peó de brigada, destinada a la cobertura temporal de llocs de treball de personal laboral de l'Ajuntament de Torà",
+      "entity": "AJUNTAMENT DE TORÀ (TORÀ)",
+      "date": "24/12/2026",
+      "bulletin": "246",
+      "type": "Bolsa de trabajo",
+      "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/246/2026246011028.pdf"
+    },
     {
       "id": "LE-2026245011010",
       "province": "Lleida (BOP)",
@@ -626,16 +696,6 @@
       "bulletin": "226",
       "type": "Bolsa de trabajo",
       "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/226/202622609973.pdf"
-    },
-    {
-      "id": "LE-202622509826",
-      "province": "Lleida (BOP)",
-      "title": "Anunci aprovació Text Refós bases reguladores dels processos selectius per a la cobertura de places de Subgrups A1, A2, C1 i C2",
-      "entity": "AJUNTAMENT DE LLEIDA (LLEIDA)",
-      "date": "24/11/2026",
-      "bulletin": "225",
-      "type": "Plaza / oposición",
-      "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/225/202622509826.pdf"
     }
   ]
 }

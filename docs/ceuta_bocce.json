@@ -2,25 +2,23 @@
   "schemaVersion": 1,
   "province": "Ceuta (BOCCE)",
   "source": "https://www.ceuta.es/ceuta/bocce",
-  "lastCheckedUTC": "2026-12-23T20:57:01.216849+00:00",
+  "lastCheckedUTC": "2026-12-24T13:00:43.272025+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
     "bulletin": "6680",
-    "pagesVisited": 14,
-    "announcementsRead": 98,
-    "opportunities": 20,
+    "pagesVisited": 12,
+    "announcementsRead": 86,
+    "opportunities": 17,
     "announcementsReadMeaning": "edictos del sumario de cada BOCCE (ordinarios y extraordinarios), todos localizados en el PDF completo",
-    "originalFullPdfIssues": 14,
-    "pdfPagesRead": 482
+    "originalFullPdfIssues": 12,
+    "pdfPagesRead": 452
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-24",
-    "rangeEnd": "2026-12-23",
+    "rangeStart": "2026-11-25",
+    "rangeEnd": "2026-12-24",
     "bulletins": [
-      "6672",
-      "EXTRA57",
       "6673",
       "EXTRA58",
       "EXTRA59",
@@ -35,8 +33,6 @@
       "6680"
     ],
     "publicationDates": [
-      "2026-11-24",
-      "2026-11-24",
       "2026-11-27",
       "2026-11-27",
       "2026-11-30",
@@ -69,13 +65,13 @@
       "2026-12-19",
       "2026-12-20",
       "2026-12-21",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
     ],
-    "issuesRead": 14,
-    "announcementsRead": 98,
-    "opportunities": 20,
+    "issuesRead": 12,
+    "announcementsRead": 86,
+    "opportunities": 17,
     "regularBulletins": [
-      "6672",
       "6673",
       "6674",
       "6675",
@@ -86,37 +82,12 @@
       "6680"
     ],
     "extraordinaryBulletins": [
-      "EXTRA57",
       "EXTRA58",
       "EXTRA59",
       "EXTRA60",
       "EXTRA61"
     ],
     "pdfEvidence": [
-      {
-        "number": "6672",
-        "date": "2026-11-24",
-        "url": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1983-noviembre/23332-bocce-6672-24-11-2026?Itemid=534",
-        "sha256": "0e0933fa5ff7fe236ea68caf2922bf8379ec3541c0f6f270d2750c8851ca2cc3",
-        "bytes": 4950008,
-        "pages": 19,
-        "edicts": [
-          781,
-          788
-        ]
-      },
-      {
-        "number": "EXTRA57",
-        "date": "2026-11-24",
-        "url": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1983-noviembre/23333-bocce-extra57-24-11-2026?Itemid=534",
-        "sha256": "480e1b7573db87eab0811d805a9f58decf1aab51250bbb37c725a73aa1e9ca13",
-        "bytes": 3754032,
-        "pages": 11,
-        "edicts": [
-          112,
-          115
-        ]
-      },
       {
         "number": "6673",
         "date": "2026-11-27",
@@ -450,39 +421,6 @@
       "type": "Plaza / oposición",
       "url": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1983-noviembre/23339-bocce-6673-27-11-2026?Itemid=534",
       "publisherArticle": "795"
-    },
-    {
-      "id": "CE-2026-788",
-      "province": "Ceuta (BOCCE)",
-      "title": "Información pública de la oferta de empleo que remitirá la Ciudad Autónoma de Ceuta a la Oficina del SEPE, al objeto de solicitar 20 candidatos/as de Educador/a para la creación de una bolsa de trabajo.",
-      "entity": "Ciudad Autónoma de Ceuta",
-      "date": "24/11/2026",
-      "bulletin": "6672",
-      "type": "Bolsa de trabajo",
-      "url": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1983-noviembre/23332-bocce-6672-24-11-2026?Itemid=534",
-      "publisherArticle": "788"
-    },
-    {
-      "id": "CE-2026-787",
-      "province": "Ceuta (BOCCE)",
-      "title": "Información pública de la oferta de empleo que remitirá la Ciudad Autónoma de Ceuta a la Oficina del SEPE, al objeto de solicitar 12 candidatos/as de Licenciados/as en Derecho para la creación de una bolsa de trabajo.",
-      "entity": "Ciudad Autónoma de Ceuta",
-      "date": "24/11/2026",
-      "bulletin": "6672",
-      "type": "Bolsa de trabajo",
-      "url": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1983-noviembre/23332-bocce-6672-24-11-2026?Itemid=534",
-      "publisherArticle": "787"
-    },
-    {
-      "id": "CE-2026-786",
-      "province": "Ceuta (BOCCE)",
-      "title": "Información pública de la oferta de empleo que remitirá la Ciudad Autónoma de Ceuta a la Oficina del SEPE, al objeto de solicitar 20 candidatos/as de Auxiliar de Enfermería para la creación de una bolsa de trabajo.",
-      "entity": "Ciudad Autónoma de Ceuta",
-      "date": "24/11/2026",
-      "bulletin": "6672",
-      "type": "Bolsa de trabajo",
-      "url": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1983-noviembre/23332-bocce-6672-24-11-2026?Itemid=534",
-      "publisherArticle": "786"
     }
   ]
 }
