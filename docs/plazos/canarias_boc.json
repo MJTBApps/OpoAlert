@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-23T21:20:30+00:00",
+ "updatedUTC": "2026-12-24T13:55:48+00:00",
  "items": {
   "https://sede.gobiernodecanarias.org/boc/boc-a-2026-238-4155.pdf": {
    "days": 10,
@@ -107,10 +107,15 @@
    "kind": "hábiles",
    "text": "El plazo de presentación de solicitudes será de veinte días hábiles, contados a partir del siguiente al de la publicación del anuncio en el Boletín Oficial del Estado.",
    "page": 1
+  },
+  "https://sede.gobiernodecanarias.org/boc/boc-a-2026-258-4546.pdf": {
+   "days": 10,
+   "kind": "hábiles",
+   "text": "…electrónica de la Universidad de La Laguna en el plazo de diez días hábiles a partir del siguiente a la publicación de la presente convocatoria en el Boletín Oficial del Estado.",
+   "page": 3
   }
  },
  "none": [
-  "https://sede.gobiernodecanarias.org/boc/boc-a-2026-236-4107.pdf",
   "https://sede.gobiernodecanarias.org/boc/boc-a-2026-237-4126.pdf",
   "https://sede.gobiernodecanarias.org/boc/boc-a-2026-237-4127.pdf",
   "https://sede.gobiernodecanarias.org/boc/boc-a-2026-237-4128.pdf",
@@ -169,7 +174,13 @@
   "https://sede.gobiernodecanarias.org/boc/boc-a-2026-256-4490.pdf",
   "https://sede.gobiernodecanarias.org/boc/boc-a-2026-256-4506.pdf",
   "https://sede.gobiernodecanarias.org/boc/boc-a-2026-257-4513.pdf",
-  "https://sede.gobiernodecanarias.org/boc/boc-a-2026-257-4525.pdf"
+  "https://sede.gobiernodecanarias.org/boc/boc-a-2026-257-4525.pdf",
+  "https://sede.gobiernodecanarias.org/boc/boc-a-2026-258-4539.pdf",
+  "https://sede.gobiernodecanarias.org/boc/boc-a-2026-258-4540.pdf",
+  "https://sede.gobiernodecanarias.org/boc/boc-a-2026-258-4553.pdf",
+  "https://sede.gobiernodecanarias.org/boc/boc-a-2026-258-4567.pdf",
+  "https://sede.gobiernodecanarias.org/boc/boc-a-2026-258-4568.pdf",
+  "https://sede.gobiernodecanarias.org/boc/boc-a-2026-258-4569.pdf"
  ],
  "tries": {},
  "sedes": {
@@ -183,12 +194,10 @@
   "https://sede.gobiernodecanarias.org/boc/boc-a-2026-254-4452.pdf": "https://administracion.ulpgc.es/",
   "https://sede.gobiernodecanarias.org/boc/boc-a-2026-254-4465.pdf": "https://buenavistadelnorte.sedelectronica.es/",
   "https://sede.gobiernodecanarias.org/boc/boc-a-2026-254-4466.pdf": "https://sede.losrelejos.es/",
-  "https://sede.gobiernodecanarias.org/boc/boc-a-2026-257-4513.pdf": "https://sede.ull.es/"
+  "https://sede.gobiernodecanarias.org/boc/boc-a-2026-257-4513.pdf": "https://sede.ull.es/",
+  "https://sede.gobiernodecanarias.org/boc/boc-a-2026-258-4546.pdf": "https://sede.ull.es/"
  },
  "sedeRaw": {
-  "https://sede.gobiernodecanarias.org/boc/boc-a-2026-236-4107.pdf": [
-   "https://sede.gobiernodecanarias.org/"
-  ],
   "https://sede.gobiernodecanarias.org/boc/boc-a-2026-237-4126.pdf": [
    "https://sede.gobiernodecanarias.org/"
   ],
@@ -428,6 +437,28 @@
    "https://sede.gobiernodecanarias.org/"
   ],
   "https://sede.gobiernodecanarias.org/boc/boc-a-2026-257-4537.pdf": [
+   "https://sede.gobiernodecanarias.org/"
+  ],
+  "https://sede.gobiernodecanarias.org/boc/boc-a-2026-258-4539.pdf": [
+   "https://sede.gobiernodecanarias.org/"
+  ],
+  "https://sede.gobiernodecanarias.org/boc/boc-a-2026-258-4540.pdf": [
+   "https://sede.gobiernodecanarias.org/"
+  ],
+  "https://sede.gobiernodecanarias.org/boc/boc-a-2026-258-4546.pdf": [
+   "https://sede.gobiernodecanarias.org/",
+   "https://sede.ull.es/"
+  ],
+  "https://sede.gobiernodecanarias.org/boc/boc-a-2026-258-4553.pdf": [
+   "https://sede.gobiernodecanarias.org/"
+  ],
+  "https://sede.gobiernodecanarias.org/boc/boc-a-2026-258-4567.pdf": [
+   "https://sede.gobiernodecanarias.org/"
+  ],
+  "https://sede.gobiernodecanarias.org/boc/boc-a-2026-258-4568.pdf": [
+   "https://sede.gobiernodecanarias.org/"
+  ],
+  "https://sede.gobiernodecanarias.org/boc/boc-a-2026-258-4569.pdf": [
    "https://sede.gobiernodecanarias.org/"
   ]
  },

@@ -1,14 +1,7 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-23T21:20:30+00:00",
+ "updatedUTC": "2026-12-24T13:55:48+00:00",
  "items": {
-  "https://www.borm.es/services/anuncio/846488/pdf": {
-   "days": 10,
-   "kind": "hábiles",
-   "text": "El plazo de presentación de solicitudes será de 10 días hábiles a partir del siguiente al de la publicación de este anuncio en el “Boletín Oficial de la Región de Murcia”.",
-   "page": 1,
-   "hasta": "2026-12-10"
-  },
   "https://www.borm.es/services/anuncio/846528/pdf": {
    "days": 10,
    "kind": "hábiles",
@@ -97,11 +90,15 @@
    "kind": "naturales",
    "text": "Las solicitudes de participación en el proceso selectivo se presentarán, en el plazo de 10 días naturales contados a partir del siguiente a la publicación de esta convocatoria en el BORM, en cualquiera de las formas establecidas en el artículo 16.4 de la Ley 39/2015, de Procedimiento Administrativo Común de las…",
    "page": 3
+  },
+  "https://www.borm.es/services/anuncio/847161/pdf": {
+   "days": 20,
+   "kind": "naturales",
+   "text": "El plazo de presentación de solicitudes será de veinte (20) días naturales contados desde el día siguiente al de la publicación del anuncio extractado en el Boletín Oficial del Estado.",
+   "page": 1
   }
  },
  "none": [
-  "https://www.borm.es/services/anuncio/846480/pdf",
-  "https://www.borm.es/services/anuncio/846487/pdf",
   "https://www.borm.es/services/anuncio/846519/pdf",
   "https://www.borm.es/services/anuncio/846520/pdf",
   "https://www.borm.es/services/anuncio/846554/pdf",
@@ -143,7 +140,8 @@
   "https://www.borm.es/services/anuncio/847063/pdf",
   "https://www.borm.es/services/anuncio/847064/pdf",
   "https://www.borm.es/services/anuncio/847103/pdf",
-  "https://www.borm.es/services/anuncio/847122/pdf"
+  "https://www.borm.es/services/anuncio/847122/pdf",
+  "https://www.borm.es/services/anuncio/847158/pdf"
  ],
  "tries": {},
  "sedes": {
@@ -157,7 +155,8 @@
   "https://www.borm.es/services/anuncio/846768/pdf": "https://sedeelectronica.molinadesegura.es/",
   "https://www.borm.es/services/anuncio/846779/pdf": "https://sede.um.es/",
   "https://www.borm.es/services/anuncio/846878/pdf": "https://sede.blanca.regiondemurcia.es/",
-  "https://www.borm.es/services/anuncio/847074/pdf": "https://institutofomentomurcia.es/"
+  "https://www.borm.es/services/anuncio/847074/pdf": "https://institutofomentomurcia.es/",
+  "https://www.borm.es/services/anuncio/847161/pdf": "https://sede.puertolumbreras.regiondemurcia.es/"
  },
  "sedeRaw": {
   "https://www.borm.es/services/anuncio/846519/pdf": [
@@ -192,12 +191,12 @@
   ],
   "https://www.borm.es/services/anuncio/847074/pdf": [
    "https://institutofomentomurcia.es/"
+  ],
+  "https://www.borm.es/services/anuncio/847161/pdf": [
+   "https://sede.puertolumbreras.regiondemurcia.es/"
   ]
  },
  "sinSede": [
-  "https://www.borm.es/services/anuncio/846480/pdf",
-  "https://www.borm.es/services/anuncio/846487/pdf",
-  "https://www.borm.es/services/anuncio/846488/pdf",
   "https://www.borm.es/services/anuncio/846528/pdf",
   "https://www.borm.es/services/anuncio/846554/pdf",
   "https://www.borm.es/services/anuncio/846555/pdf",
@@ -241,6 +240,7 @@
   "https://www.borm.es/services/anuncio/847075/pdf",
   "https://www.borm.es/services/anuncio/847103/pdf",
   "https://www.borm.es/services/anuncio/847122/pdf",
-  "https://www.borm.es/services/anuncio/847123/pdf"
+  "https://www.borm.es/services/anuncio/847123/pdf",
+  "https://www.borm.es/services/anuncio/847158/pdf"
  ]
 }
