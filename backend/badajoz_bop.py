@@ -15,9 +15,32 @@ PDF_RE=re.compile(r"^/ficheros/bop/bopedictos/(\d{4})-(\d{2})-(\d{2})(000000|150
 TLS=threading.local()
 MONTHS={1:"enero",2:"febrero",3:"marzo",4:"abril",5:"mayo",6:"junio",
     7:"julio",8:"agosto",9:"septiembre",10:"octubre",11:"noviembre",12:"diciembre"}
+# 24/12/2026: el portal renovó su certificado (emisor «GEANT TLS ECC 1») pero sigue
+# enviando el intermedio antiguo «GEANT TLS RSA 1», así que Python no puede completar
+# la cadena. Se añade el intermedio público oficial de HARICA
+# (http://crt.harica.gr/HARICA-GEANT-TLS-E1.cer, SHA-256 6C:DF:0B:A1:…:7E:C5:3C), firmado
+# por «HARICA TLS ECC Root CA 2021», que ya está en certifi. La verificación del
+# certificado y del nombre sigue activada: solo se completa la cadena.
+INTERMEDIATE=Path(__file__).with_name("certs")/"harica_geant_tls_ecc_1.pem"
+INTERMEDIATE_SHA256="6cdf0ba1711e856d228ba00ca04c5c1c3d79944c037b713b155a4ee4b47ec53c"
+_BUNDLE=None
+def ca_bundle():
+    """certifi + el intermedio GEANT TLS ECC 1 (comprobada su huella)."""
+    global _BUNDLE
+    if _BUNDLE is None:
+        import certifi,hashlib,ssl,tempfile
+        pem=INTERMEDIATE.read_text()
+        if hashlib.sha256(ssl.PEM_cert_to_DER_cert(pem)).hexdigest()!=INTERMEDIATE_SHA256:
+            invalid("Badajoz: certificado intermedio alterado")
+        f=tempfile.NamedTemporaryFile("w",suffix=".pem",delete=False)
+        f.write(Path(certifi.where()).read_text()+"\n"+pem)
+        f.close()
+        _BUNDLE=f.name
+    return _BUNDLE
 def session():
     if not hasattr(TLS,"s"):
         s=requests.Session()
+        s.verify=ca_bundle()
         s.headers.update({"User-Agent":"Mozilla/5.0","Accept-Language":"es-ES,es;q=0.9"})
         TLS.s=s
     return TLS.s
