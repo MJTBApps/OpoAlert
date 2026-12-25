@@ -2,22 +2,21 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Girona",
-  "lastCheckedUTC": "2026-12-24T18:04:39.348664+00:00",
+  "lastCheckedUTC": "2026-12-25T16:05:48.336388+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 79,
-    "opportunities": 79,
+    "announcementsRead": 75,
+    "opportunities": 75,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-11-25",
-    "rangeEnd": "2026-12-24",
+    "rangeStart": "2026-11-26",
+    "rangeEnd": "2026-12-25",
     "publicationDates": [
-      "2026-11-25",
       "2026-11-26",
       "2026-11-27",
       "2026-12-01",
@@ -25,7 +24,6 @@
       "2026-12-04",
       "2026-12-07",
       "2026-12-09",
-      "2026-12-10",
       "2026-12-11",
       "2026-12-15",
       "2026-12-16",
@@ -44,16 +42,18 @@
       "2026-12-05",
       "2026-12-06",
       "2026-12-08",
+      "2026-12-10",
       "2026-12-12",
       "2026-12-13",
       "2026-12-14",
       "2026-12-19",
-      "2026-12-20"
+      "2026-12-20",
+      "2026-12-25"
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 79,
-    "opportunities": 79
+    "announcementsRead": 75,
+    "opportunities": 75
   },
   "notices": [
     {
@@ -577,16 +577,6 @@
       "url": "https://cido.diba.cat/oposicions/22644101"
     },
     {
-      "id": "CIDO6-22612413",
-      "title": "Borsa de treball de places d'Administratiu",
-      "entity": "Ajuntament de Sant Llorenç de la Muga",
-      "date": "10/12/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22612413"
-    },
-    {
       "id": "CIDO6-22589141",
       "title": "Borsa de treball de places de Tècnic d'ocupació laboral",
       "entity": "Ajuntament de Banyoles",
@@ -635,16 +625,6 @@
       "province": "Girona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22612575"
-    },
-    {
-      "id": "CIDO6-22612483",
-      "title": "1 plaça d'Auxiliar de serveis d'equipaments esportius - Programa treball i formació - Línia Acol",
-      "entity": "Ajuntament de Castell d'Aro, Platja d'Aro i s'Agaró",
-      "date": "04/12/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22612483"
     },
     {
       "id": "CIDO6-22570629",
@@ -825,26 +805,6 @@
       "province": "Girona",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/21869844"
-    },
-    {
-      "id": "CIDO6-22368620",
-      "title": "1 plaça d'Ajudant d'agutzil",
-      "entity": "Ajuntament de Ventalló",
-      "date": "25/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22368620"
-    },
-    {
-      "id": "CIDO6-15199257",
-      "title": "1 plaça d'Auxiliar administratiu recepcionista",
-      "entity": "Ajuntament d'Olot",
-      "date": "25/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/15199257"
     }
   ]
 }

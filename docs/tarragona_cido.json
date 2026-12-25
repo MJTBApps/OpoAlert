@@ -2,20 +2,20 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Tarragona",
-  "lastCheckedUTC": "2026-12-24T18:04:39.348664+00:00",
+  "lastCheckedUTC": "2026-12-25T16:05:48.336388+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 148,
-    "opportunities": 148,
+    "announcementsRead": 146,
+    "opportunities": 146,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-11-25",
-    "rangeEnd": "2026-12-24",
+    "rangeStart": "2026-11-26",
+    "rangeEnd": "2026-12-25",
     "publicationDates": [
       "2026-11-26",
       "2026-11-27",
@@ -26,7 +26,6 @@
       "2026-12-04",
       "2026-12-07",
       "2026-12-09",
-      "2026-12-10",
       "2026-12-11",
       "2026-12-14",
       "2026-12-16",
@@ -39,21 +38,22 @@
       "2026-12-24"
     ],
     "nonPublicationDates": [
-      "2026-11-25",
       "2026-11-28",
       "2026-11-29",
       "2026-12-05",
       "2026-12-06",
       "2026-12-08",
+      "2026-12-10",
       "2026-12-12",
       "2026-12-13",
       "2026-12-15",
-      "2026-12-20"
+      "2026-12-20",
+      "2026-12-25"
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 148,
-    "opportunities": 148
+    "announcementsRead": 146,
+    "opportunities": 146
   },
   "notices": [
     {
@@ -1087,16 +1087,6 @@
       "url": "https://cido.diba.cat/oposicions/119114"
     },
     {
-      "id": "CIDO8-22644724",
-      "title": "Borsa de treball de places d'Inspector de mercats, mercats de venda no sedentària i fires",
-      "entity": "Ajuntament de Tarragona - Mercats de Tarragona, SA",
-      "date": "10/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22644724"
-    },
-    {
       "id": "CIDO8-22628805",
       "title": "1 plaça de Tècnic mitjà",
       "entity": "Ajuntament de Camarles",
@@ -1365,16 +1355,6 @@
       "province": "Tarragona",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/22605487"
-    },
-    {
-      "id": "CIDO8-22605085",
-      "title": "1 plaça de Tècnic d'educació infantil (TEI) per a les llars d'infants municipals",
-      "entity": "Ajuntament de Cambrils - Infraestructures i Gestió de Sòl (INGESOL)",
-      "date": "04/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22605085"
     },
     {
       "id": "CIDO8-22323088",

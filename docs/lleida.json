@@ -2,20 +2,20 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Lleida",
-  "lastCheckedUTC": "2026-12-24T18:04:39.348664+00:00",
+  "lastCheckedUTC": "2026-12-25T16:05:48.336388+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 65,
-    "opportunities": 65,
+    "announcementsRead": 63,
+    "opportunities": 63,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-11-25",
-    "rangeEnd": "2026-12-24",
+    "rangeStart": "2026-11-26",
+    "rangeEnd": "2026-12-25",
     "publicationDates": [
       "2026-11-27",
       "2026-11-30",
@@ -35,7 +35,6 @@
       "2026-12-24"
     ],
     "nonPublicationDates": [
-      "2026-11-25",
       "2026-11-26",
       "2026-11-28",
       "2026-11-29",
@@ -48,12 +47,13 @@
       "2026-12-12",
       "2026-12-13",
       "2026-12-19",
-      "2026-12-20"
+      "2026-12-20",
+      "2026-12-25"
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 65,
-    "opportunities": 65
+    "announcementsRead": 63,
+    "opportunities": 63
   },
   "notices": [
     {
@@ -535,26 +535,6 @@
       "province": "Lleida",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/21809890"
-    },
-    {
-      "id": "CIDO7-22612873",
-      "title": "1 plaça d'Arquitecte",
-      "entity": "Ajuntament d'Alpicat",
-      "date": "04/12/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22612873"
-    },
-    {
-      "id": "CIDO7-22612701",
-      "title": "2 places de Peó de brigada municipal",
-      "entity": "Ajuntament d'Alpicat",
-      "date": "04/12/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22612701"
     },
     {
       "id": "CIDO7-16724684",
