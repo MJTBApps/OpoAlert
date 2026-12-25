@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Región de Murcia (BORM)",
   "source": "https://transparencia.carm.es/rest-services/services/restFile/BORMIndice.json",
-  "lastCheckedUTC": "2026-12-24T20:54:30.261202+00:00",
+  "lastCheckedUTC": "2026-12-25T12:34:12.218592+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
     "bulletin": "296",
-    "pagesVisited": 26,
-    "announcementsRead": 654,
-    "opportunities": 57
+    "pagesVisited": 25,
+    "announcementsRead": 632,
+    "opportunities": 55
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-25",
-    "rangeEnd": "2026-12-24",
+    "rangeStart": "2026-11-26",
+    "rangeEnd": "2026-12-25",
     "bulletins": [
-      "273",
       "274",
       "275",
       "276",
@@ -44,7 +43,6 @@
       "296"
     ],
     "publicationDates": [
-      "2026-11-25",
       "2026-11-26",
       "2026-11-27",
       "2026-11-28",
@@ -77,11 +75,12 @@
       "2026-12-07",
       "2026-12-08",
       "2026-12-13",
-      "2026-12-20"
+      "2026-12-20",
+      "2026-12-25"
     ],
-    "issuesRead": 26,
-    "announcementsRead": 654,
-    "opportunities": 57
+    "issuesRead": 25,
+    "announcementsRead": 632,
+    "opportunities": 55
   },
   "notices": [
     {
@@ -633,26 +632,6 @@
       "bulletin": "274",
       "type": "Plaza / oposición",
       "url": "https://www.borm.es/services/anuncio/846528/pdf"
-    },
-    {
-      "id": "MU-2026-5838",
-      "province": "Región de Murcia (BORM)",
-      "title": "Bases para la provisión en propiedad de una plaza de Técnico Administrativo del Ayuntamiento de Bullas mediante concurso-oposición, por el sistema de promoción interna.",
-      "entity": "Bullas",
-      "date": "25/11/2026",
-      "bulletin": "273",
-      "type": "Plaza / oposición",
-      "url": "https://www.borm.es/services/anuncio/846520/pdf"
-    },
-    {
-      "id": "MU-2026-5837",
-      "province": "Región de Murcia (BORM)",
-      "title": "Bases para la provisión en propiedad de una plaza de Jefe de Sección de Mobiliario Urbano y Parque Móvil del Ayuntamiento de Bullas mediante concurso-oposición, por el sistema de promoción interna.",
-      "entity": "Bullas",
-      "date": "25/11/2026",
-      "bulletin": "273",
-      "type": "Plaza / oposición",
-      "url": "https://www.borm.es/services/anuncio/846519/pdf"
     }
   ]
 }

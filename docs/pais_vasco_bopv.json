@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "País Vasco (BOPV)",
   "source": "https://api.euskadi.eus/bopv/administrative-acts",
-  "lastCheckedUTC": "2026-12-24T20:54:43.029266+00:00",
+  "lastCheckedUTC": "2026-12-25T12:34:10.243785+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
     "bulletin": "246",
-    "pagesVisited": 21,
-    "announcementsRead": 237,
-    "opportunities": 18
+    "pagesVisited": 20,
+    "announcementsRead": 226,
+    "opportunities": 17
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-25",
-    "rangeEnd": "2026-12-24",
+    "rangeStart": "2026-11-26",
+    "rangeEnd": "2026-12-25",
     "bulletins": [
-      "226",
       "227",
       "228",
       "229",
@@ -39,7 +38,6 @@
       "246"
     ],
     "publicationDates": [
-      "2026-11-25",
       "2026-11-26",
       "2026-11-27",
       "2026-11-30",
@@ -70,11 +68,12 @@
       "2026-12-12",
       "2026-12-13",
       "2026-12-19",
-      "2026-12-20"
+      "2026-12-20",
+      "2026-12-25"
     ],
-    "issuesRead": 21,
-    "announcementsRead": 237,
-    "opportunities": 18
+    "issuesRead": 20,
+    "announcementsRead": 226,
+    "opportunities": 17
   },
   "notices": [
     {
@@ -246,16 +245,6 @@
       "bulletin": "227",
       "type": "Plaza / oposición",
       "url": "https://www.euskadi.eus/bopv2/datos/2026/11/2605056a.pdf"
-    },
-    {
-      "id": "PV-2026-5036",
-      "province": "País Vasco (BOPV)",
-      "title": "RESOLUCIÓN 1995/2026, de 20 de octubre, de la directora gerente de la Red de Salud Mental de Bizkaia, por la que se convoca concurso para la provisión de un puesto de trabajo de jefe/a de Sección Sanitaria de Rehabilitación del Hospital de Zamudio, en la Red de Salud Mental de Bizkaia de Osakidetza-Servicio vasco de salud.",
-      "entity": "Osakidetza-Servicio vasco de salud",
-      "date": "25/11/2026",
-      "bulletin": "226",
-      "type": "Plaza / oposición",
-      "url": "https://www.euskadi.eus/bopv2/datos/2026/11/2605036a.pdf"
     }
   ]
 }
