@@ -2,22 +2,21 @@
   "schemaVersion": 1,
   "province": "Cantabria (BOC)",
   "source": "https://boc.cantabria.es/boces/",
-  "lastCheckedUTC": "2026-12-24T20:56:31.578704+00:00",
+  "lastCheckedUTC": "2026-12-25T12:49:24.622499+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
     "bulletin": "246",
-    "pagesVisited": 23,
-    "announcementsRead": 968,
-    "opportunities": 61,
+    "pagesVisited": 22,
+    "announcementsRead": 935,
+    "opportunities": 59,
     "announcementsReadMeaning": "anuncios (CVE) del sumario de cada BOC, ordinarios y extraordinarios, contrastados con el XML oficial del boletín"
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-25",
-    "rangeEnd": "2026-12-24",
+    "rangeStart": "2026-11-26",
+    "rangeEnd": "2026-12-25",
     "bulletins": [
-      "227",
       "228",
       "229",
       "230",
@@ -42,7 +41,6 @@
       "246"
     ],
     "publicationDates": [
-      "2026-11-25",
       "2026-11-26",
       "2026-11-27",
       "2026-11-30",
@@ -76,13 +74,13 @@
       "2026-12-12",
       "2026-12-13",
       "2026-12-19",
-      "2026-12-20"
+      "2026-12-20",
+      "2026-12-25"
     ],
-    "issuesRead": 23,
-    "announcementsRead": 968,
-    "opportunities": 61,
+    "issuesRead": 22,
+    "announcementsRead": 935,
+    "opportunities": 59,
     "regularBulletins": [
-      "227",
       "228",
       "229",
       "230",
@@ -109,7 +107,6 @@
       "Ext. 37"
     ],
     "officialIssueIds": [
-      47725,
       47745,
       47765,
       47786,
@@ -724,26 +721,6 @@
       "bulletin": "228",
       "type": "Plaza / oposición",
       "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=443674"
-    },
-    {
-      "id": "CN-2026-9235",
-      "province": "Cantabria (BOC)",
-      "title": "Ampliación a dos (2) el número de plazas de la convocatoria para proveer en propiedad, como Oficial de 1ª Matarife, personal laboral fijo, mediante concurso-oposición. Expediente 2026/67Z.",
-      "entity": "Ayuntamiento de Torrelavega",
-      "date": "25/11/2026",
-      "bulletin": "227",
-      "type": "Plaza / oposición",
-      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=443669"
-    },
-    {
-      "id": "CN-2026-9234",
-      "province": "Cantabria (BOC)",
-      "title": "Ampliación a cinco (5) el número de plazas de la convocatoria para proveer en propiedad, como Cabo del Servicio Contra Incendios y Salvamento, promoción interna, mediante concurso-oposición. Expediente 2023/842A.",
-      "entity": "Ayuntamiento de Torrelavega",
-      "date": "25/11/2026",
-      "bulletin": "227",
-      "type": "Plaza / oposición",
-      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=443648"
     }
   ]
 }

@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Lleida (BOP)",
   "source": "https://ebop.diputaciolleida.cat/bop/",
-  "lastCheckedUTC": "2026-12-24T21:00:08.980827+00:00",
+  "lastCheckedUTC": "2026-12-25T12:54:12.897868+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
     "bulletin": "246",
-    "pagesVisited": 22,
-    "announcementsRead": 1050,
-    "opportunities": 62
+    "pagesVisited": 21,
+    "announcementsRead": 1029,
+    "opportunities": 60
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-25",
-    "rangeEnd": "2026-12-24",
+    "rangeStart": "2026-11-26",
+    "rangeEnd": "2026-12-25",
     "bulletins": [
-      "226",
       "227",
       "228",
       "229",
@@ -39,7 +38,6 @@
       "246"
     ],
     "publicationDates": [
-      "2026-11-25",
       "2026-11-26",
       "2026-11-27",
       "2026-11-30",
@@ -70,11 +68,12 @@
       "2026-12-12",
       "2026-12-13",
       "2026-12-19",
-      "2026-12-20"
+      "2026-12-20",
+      "2026-12-25"
     ],
-    "issuesRead": 21,
-    "announcementsRead": 1050,
-    "opportunities": 62
+    "issuesRead": 20,
+    "announcementsRead": 1029,
+    "opportunities": 60
   },
   "notices": [
     {
@@ -676,26 +675,6 @@
       "bulletin": "227",
       "type": "Bolsa de trabajo",
       "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/227/202622709888.pdf"
-    },
-    {
-      "id": "LE-202622609980",
-      "province": "Lleida (BOP)",
-      "title": "Aprovació inicial del pressupost general, de les bases d’execució i plantilla de personal de l’exercici 2027",
-      "entity": "AJUNTAMENT DE GUISSONA (GUISSONA)",
-      "date": "25/11/2026",
-      "bulletin": "226",
-      "type": "Plaza / oposición",
-      "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/226/202622609980.pdf"
-    },
-    {
-      "id": "LE-202622609973",
-      "province": "Lleida (BOP)",
-      "title": "Bases i convocatòria del procés selectiu per a la cobertura definitiva de dues places de peó de la brigada municipal, grup AP, de la plantilla de personal laboral fix de l'Ajuntament d’Alguaire i creació d'una borsa de treball (1/2026)",
-      "entity": "AJUNTAMENT D'ALGUAIRE (ALGUAIRE)",
-      "date": "25/11/2026",
-      "bulletin": "226",
-      "type": "Bolsa de trabajo",
-      "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/226/202622609973.pdf"
     }
   ]
 }

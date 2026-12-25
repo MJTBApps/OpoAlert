@@ -2,22 +2,22 @@
   "schemaVersion": 1,
   "province": "Ceuta (BOCCE)",
   "source": "https://www.ceuta.es/ceuta/bocce",
-  "lastCheckedUTC": "2026-12-24T20:54:54.381575+00:00",
+  "lastCheckedUTC": "2026-12-25T12:48:52.666806+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "6680",
-    "pagesVisited": 12,
-    "announcementsRead": 86,
-    "opportunities": 17,
+    "bulletin": "6681",
+    "pagesVisited": 13,
+    "announcementsRead": 96,
+    "opportunities": 18,
     "announcementsReadMeaning": "edictos del sumario de cada BOCCE (ordinarios y extraordinarios), todos localizados en el PDF completo",
-    "originalFullPdfIssues": 12,
-    "pdfPagesRead": 452
+    "originalFullPdfIssues": 13,
+    "pdfPagesRead": 489
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-25",
-    "rangeEnd": "2026-12-24",
+    "rangeStart": "2026-11-26",
+    "rangeEnd": "2026-12-25",
     "bulletins": [
       "6673",
       "EXTRA58",
@@ -30,7 +30,8 @@
       "6678",
       "6679",
       "EXTRA61",
-      "6680"
+      "6680",
+      "6681"
     ],
     "publicationDates": [
       "2026-11-27",
@@ -44,10 +45,10 @@
       "2026-12-15",
       "2026-12-18",
       "2026-12-18",
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-25"
     ],
     "nonPublicationDates": [
-      "2026-11-25",
       "2026-11-26",
       "2026-11-28",
       "2026-11-29",
@@ -68,9 +69,9 @@
       "2026-12-23",
       "2026-12-24"
     ],
-    "issuesRead": 12,
-    "announcementsRead": 86,
-    "opportunities": 17,
+    "issuesRead": 13,
+    "announcementsRead": 96,
+    "opportunities": 18,
     "regularBulletins": [
       "6673",
       "6674",
@@ -79,7 +80,8 @@
       "6677",
       "6678",
       "6679",
-      "6680"
+      "6680",
+      "6681"
     ],
     "extraordinaryBulletins": [
       "EXTRA58",
@@ -231,10 +233,33 @@
           861,
           869
         ]
+      },
+      {
+        "number": "6681",
+        "date": "2026-12-25",
+        "url": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1984-diciembre/23356-bocce-6681-25-12-2026?Itemid=534",
+        "sha256": "b80dd61b361d4e7f0887bb8d4a66919e92c7c24555ce6b8b779e8c8d9e0e0759",
+        "bytes": 5185877,
+        "pages": 37,
+        "edicts": [
+          870,
+          879
+        ]
       }
     ]
   },
   "notices": [
+    {
+      "id": "CE-2026-875",
+      "province": "Ceuta (BOCCE)",
+      "title": "Decreto del Consejero de Presidencia y Gobernación, D. Alberto Ramón Gaitán Rodríguez, por el que se aprueban las bases de la convocatoria para la provisión de 4 plazas de Médico/a, mediante el sistema de concurso-oposición en turno libre.",
+      "entity": "Ciudad Autónoma de Ceuta",
+      "date": "25/12/2026",
+      "bulletin": "6681",
+      "type": "Plaza / oposición",
+      "url": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1984-diciembre/23356-bocce-6681-25-12-2026?Itemid=534",
+      "publisherArticle": "875"
+    },
     {
       "id": "CE-2026-869",
       "province": "Ceuta (BOCCE)",
