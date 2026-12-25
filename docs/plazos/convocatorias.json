@@ -1,19 +1,7 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-25T13:53:54+00:00",
+ "updatedUTC": "2026-12-25T16:42:08+00:00",
  "items": {
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14395&lang=es": {
-   "days": 20,
-   "kind": "hábiles",
-   "text": "El plazo de presentación de solicitudes será de veinte días hábiles, contados desde el día siguiente al de la publicación del anuncio de la convocatoria en el «Boletín Oficial del Estado».",
-   "page": 5
-  },
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14365&lang=es": {
-   "days": 10,
-   "kind": "hábiles",
-   "text": "Las solicitudes se presentarán por medios electrónicos, en el Registro Electrónico del Ayuntamiento de Utiel, en el plazo de 10 días hábiles, contados desde el día siguiente al de la publicación del anuncio de la convocatoria en el Boletín Oficial del Estado.",
-   "page": 4
-  },
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14410&lang=es": {
    "days": 10,
    "kind": "hábiles",
@@ -208,8 +196,6 @@
   }
  },
  "none": [
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14363&lang=es",
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14368&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14422&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14440&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14506&lang=es",
@@ -255,8 +241,6 @@
  ],
  "tries": {},
  "sedes": {
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14363&lang=es": "https://tavernesblanques.sede.dival.es/",
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14365&lang=es": "https://utiel.sedelectronica.es/",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14410&lang=es": "https://lolleria.sedelectronica.es/",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14422&lang=es": "https://requena.sedipualba.es/",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14511&lang=es": "https://sede.valencia.es/",
@@ -290,12 +274,6 @@
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15928&lang=es": "https://sollana.sedelectronica.es/"
  },
  "sedeRaw": {
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14363&lang=es": [
-   "https://tavernesblanques.sede.dival.es/"
-  ],
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14365&lang=es": [
-   "https://utiel.sedelectronica.es/"
-  ],
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14410&lang=es": [
    "https://lolleria.sedelectronica.es/",
    "https://lolleria.convoca.online/"
@@ -398,8 +376,6 @@
   ]
  },
  "sinSede": [
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14368&lang=es",
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14395&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14440&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14483&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14506&lang=es",
