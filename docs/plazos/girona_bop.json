@@ -1,26 +1,7 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-24T21:23:45+00:00",
+ "updatedUTC": "2026-12-25T13:53:54+00:00",
  "items": {
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/227/2026227010205.pdf": {
-   "days": 20,
-   "kind": "hábiles",
-   "text": "Termini El termini de presentació de sol·licituds serà de 20 dies hàbils comptats a partir de l'endemà de la darrera publicació de l’anunci de les bases i la convocatòria al Butlletí Oficial de la Província de Girona.",
-   "page": 5
-  },
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/227/2026227010034.pdf": {
-   "days": 20,
-   "kind": "hábiles",
-   "text": "Termini El termini de presentació de sol·licituds serà de 20 dies hàbils comptats a partir de l'endemà de la darrera publicació de l’anunci de les bases i la convocatòria al Butlletí Oficial de la Província de Girona i al Diari Oficial de la Generalitat de Catalunya.",
-   "page": 4
-  },
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/227/2026227010019.pdf": {
-   "days": 20,
-   "kind": "naturales",
-   "text": "El termini de presentació de sol·licituds serà de 20 dies naturals, comptadors a partir de l’endemà de la publicació de l’anunci de la convocatòria en el BOP de Girona.",
-   "page": 6,
-   "hasta": "2026-12-15"
-  },
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/228/2026228010261.pdf": {
    "days": 10,
    "kind": "naturales",
@@ -404,7 +385,6 @@
   }
  },
  "none": [
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/227/2026227010220.pdf",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/228/2026228010323.pdf",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/228/2026228010325.pdf",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/229/2026229010377.pdf",
@@ -457,8 +437,6 @@
  ],
  "tries": {},
  "sedes": {
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/227/2026227010019.pdf": "https://seu.palafrugell.cat/",
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/227/2026227010205.pdf": "https://seu-e.cat/ca/web/sigma",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/228/2026228010225.pdf": "https://seu-e.cat/ca/web/terrades",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/228/2026228010261.pdf": "https://seu-e.cat/ca/web/cassadelaselva",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/229/2026229010276.pdf": "https://ajribesdefreser.cat/",
@@ -505,12 +483,6 @@
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/245/2026245010968.pdf": "https://seu.lloret.cat/"
  },
  "sedeRaw": {
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/227/2026227010019.pdf": [
-   "https://seu.palafrugell.cat/"
-  ],
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/227/2026227010205.pdf": [
-   "https://seu-e.cat/ca/web/sigma"
-  ],
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/228/2026228010225.pdf": [
    "https://seu-e.cat/ca/web/terrades"
   ],
@@ -645,8 +617,6 @@
   ]
  },
  "sinSede": [
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/227/2026227010034.pdf",
-  "https://ssl4.ddgi.cat/bopV1/pdf/2026/227/2026227010220.pdf",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/228/2026228010323.pdf",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/228/2026228010325.pdf",
   "https://ssl4.ddgi.cat/bopV1/pdf/2026/229/2026229010186.pdf",

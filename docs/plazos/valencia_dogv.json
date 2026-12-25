@@ -1,27 +1,7 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-24T21:23:45+00:00",
+ "updatedUTC": "2026-12-25T13:53:54+00:00",
  "items": {
-  "https://dogv.gva.es/datos/2026/11/25/pdf/2026_36526_es.pdf": {
-   "days": 10,
-   "kind": "hábiles",
-   "text": "Plazo de presentación: diez días hábiles a contar desde el día siguiente de la publicación de esta convocatoria en el DOGV.",
-   "page": 2,
-   "hasta": "2026-12-10"
-  },
-  "https://dogv.gva.es/datos/2026/11/25/pdf/2026_34731_es.pdf": {
-   "days": 10,
-   "kind": "hábiles",
-   "text": "El plazo de presentación de instancias será de diez días hábiles, contados desde el día siguiente al de la publicación de la convocatoria en el Boletín Oficial del Estado (BOE).",
-   "page": 1
-  },
-  "https://dogv.gva.es/datos/2026/11/25/pdf/2026_34632_es.pdf": {
-   "days": 10,
-   "kind": "hábiles",
-   "text": "3.3 El plazo de presentación de solicitudes de participación será de 10 días hábiles, contados a partir del día siguiente a la publicación de esta convocatoria en el Diari Oficial de la Generalitat Valenciana (DOGV).",
-   "page": 4,
-   "hasta": "2026-12-10"
-  },
   "https://dogv.gva.es/datos/2026/11/26/pdf/2026_36690_es.pdf": {
    "days": 10,
    "kind": "hábiles",
@@ -676,10 +656,6 @@
   }
  },
  "none": [
-  "https://dogv.gva.es/datos/2026/11/25/pdf/2026_34764_es.pdf",
-  "https://dogv.gva.es/datos/2026/11/25/pdf/2026_36446_es.pdf",
-  "https://dogv.gva.es/datos/2026/11/25/pdf/2026_36518_es.pdf",
-  "https://dogv.gva.es/datos/2026/11/25/pdf/2026_36535_es.pdf",
   "https://dogv.gva.es/datos/2026/11/26/pdf/2026_36661_es.pdf",
   "https://dogv.gva.es/datos/2026/11/26/pdf/2026_36662_es.pdf",
   "https://dogv.gva.es/datos/2026/11/26/pdf/2026_36663_es.pdf",
@@ -802,11 +778,6 @@
  ],
  "tries": {},
  "sedes": {
-  "https://dogv.gva.es/datos/2026/11/25/pdf/2026_34632_es.pdf": "https://www.uv.es/sede-electronica",
-  "https://dogv.gva.es/datos/2026/11/25/pdf/2026_36446_es.pdf": "https://seuelectronica.ua.es/",
-  "https://dogv.gva.es/datos/2026/11/25/pdf/2026_36518_es.pdf": "https://seuelectronica.ua.es/",
-  "https://dogv.gva.es/datos/2026/11/25/pdf/2026_36526_es.pdf": "https://seu.uv.es/",
-  "https://dogv.gva.es/datos/2026/11/25/pdf/2026_36535_es.pdf": "https://seuelectronica.ua.es/",
   "https://dogv.gva.es/datos/2026/11/26/pdf/2026_36661_es.pdf": "https://sede.gva.es/",
   "https://dogv.gva.es/datos/2026/11/26/pdf/2026_36690_es.pdf": "https://www.uji.es/seu",
   "https://dogv.gva.es/datos/2026/11/26/pdf/2026_36726_es.pdf": "https://seuelectronica.ua.es/",
@@ -895,24 +866,6 @@
   "https://dogv.gva.es/datos/2026/12/24/pdf/2026_37510_es.pdf": "https://www.uv.es/sede-electronica"
  },
  "sedeRaw": {
-  "https://dogv.gva.es/datos/2026/11/25/pdf/2026_34632_es.pdf": [
-   "https://www.uv.es/sede-electronica"
-  ],
-  "https://dogv.gva.es/datos/2026/11/25/pdf/2026_36446_es.pdf": [
-   "https://seuelectronica.ua.es/",
-   "https://universidades.sede.gob.es/"
-  ],
-  "https://dogv.gva.es/datos/2026/11/25/pdf/2026_36518_es.pdf": [
-   "https://seuelectronica.ua.es/",
-   "https://universidades.sede.gob.es/"
-  ],
-  "https://dogv.gva.es/datos/2026/11/25/pdf/2026_36526_es.pdf": [
-   "https://seu.uv.es/"
-  ],
-  "https://dogv.gva.es/datos/2026/11/25/pdf/2026_36535_es.pdf": [
-   "https://seuelectronica.ua.es/",
-   "https://universidades.sede.gob.es/"
-  ],
   "https://dogv.gva.es/datos/2026/11/26/pdf/2026_36661_es.pdf": [
    "https://sede.gva.es/"
   ],
@@ -1193,8 +1146,6 @@
   ]
  },
  "sinSede": [
-  "https://dogv.gva.es/datos/2026/11/25/pdf/2026_34731_es.pdf",
-  "https://dogv.gva.es/datos/2026/11/25/pdf/2026_34764_es.pdf",
   "https://dogv.gva.es/datos/2026/11/26/pdf/2026_36662_es.pdf",
   "https://dogv.gva.es/datos/2026/11/26/pdf/2026_36663_es.pdf",
   "https://dogv.gva.es/datos/2026/11/26/pdf/2026_36666_es.pdf",
