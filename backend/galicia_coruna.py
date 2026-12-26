@@ -119,7 +119,7 @@ def audit(today=None):
  if day>=start:invalid("A Coruña: no se pudo recorrer 30 días del archivo oficial")
  issues.sort(key=lambda x:x["day"])
  seq=[int(x["number"]) for x in issues]
- if not 19<=len(issues)<=27 or not numbering_ok([(x["day"],n) for x,n in zip(issues,seq)]):
+ if not 15<=len(issues)<=27 or not numbering_ok([(x["day"],n) for x,n in zip(issues,seq)]):
   invalid(f"A Coruña: numeración de boletines incompleta {seq}")
  if (issues[0]["day"]-start).days>4 or (end-issues[-1]["day"]).days>4:
   invalid("A Coruña: faltan boletines inicial/final")

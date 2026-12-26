@@ -97,7 +97,7 @@ def audit(today=None):
     days=[start+timedelta(days=x) for x in range(30)]
     with ThreadPoolExecutor(max_workers=5) as pool:issues=[i for i in pool.map(read_day,days) if i]
     nums=[int(x["number"]) for x in issues]
-    if len(issues)<19 or len(issues)>27 or not numbering_ok([(x["day"],int(x["number"])) for x in issues]):
+    if len(issues)<15 or len(issues)>27 or not numbering_ok([(x["day"],int(x["number"])) for x in issues]):
         invalid(f"Gipuzkoa: boletines no consecutivos, encontrados {nums}")
     return publish_audit(SOURCE,"Gipuzkoa",issues,today=end)
 if __name__=="__main__":

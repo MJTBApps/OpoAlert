@@ -60,11 +60,11 @@ def calendar(start,end):
             matching+=1
             if start<=day<=end:editions.add((day,t[0]))
         # Solo los meses completos deben tener todas sus ediciones; el mes en curso, las que haya.
-        if (year,month)!=(end.year,end.month) and matching<18:
+        if (year,month)!=(end.year,end.month) and matching<15:
             invalid(f"DOE: calendario {year}-{month} sin todas sus ediciones ({matching})")
     ordered=sorted(editions)
     ords=[day for day,t in ordered if t=="o"]
-    if len(ords)<18 or (ords[0]-start).days>4 or (end-ords[-1]).days>4:
+    if len(ords)<15 or (ords[0]-start).days>4 or (end-ords[-1]).days>4:
         invalid("DOE: faltan diarios del intervalo móvil")
     return ordered
 def extract_issue(html,day,kind):

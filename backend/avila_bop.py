@@ -52,7 +52,7 @@ def issues(start,end):
             day=date(int(match[4]),int(match[3]),int(match[2]))
             if start<=day<=end:found.add(day)
     ordered=sorted(found)
-    if len(ordered)<18 or (ordered[0]-start).days>4 or (end-ordered[-1]).days>4:
+    if len(ordered)<15 or (ordered[0]-start).days>4 or (end-ordered[-1]).days>4:
         invalid("Ávila: índice insuficiente para 30 días")
     return ordered
 

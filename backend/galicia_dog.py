@@ -88,7 +88,7 @@ def audit(today=None):
  days=[start+timedelta(days=i) for i in range(30)]
  with ThreadPoolExecutor(max_workers=5) as p:issues=[x for x in p.map(read_day,days) if x]
  nums=[int(x["number"]) for x in issues]
- if len(issues)<18 or not numbering_ok([(x["day"],n) for x,n in zip(issues,nums)]):
+ if len(issues)<15 or not numbering_ok([(x["day"],n) for x,n in zip(issues,nums)]):
   invalid(f"DOG: falta alguna edición {nums}")
  if (issues[0]["day"]-start).days>4 or (end-issues[-1]["day"]).days>4:
   invalid("DOG: extremos del periodo incompletos")

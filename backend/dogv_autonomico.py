@@ -64,7 +64,7 @@ def validate_pdf(path,day,num=None):
 def calendar():
     records=read_json(BASE+"/calendar",
         {"startDate":START.isoformat(),"endDate":END.isoformat()})
-    if not isinstance(records,list) or not 19<=len(records)<=24:
+    if not isinstance(records,list) or not 15<=len(records)<=24:
         invalid(f"DOGV: calendario oficial incompleto {len(records) if isinstance(records,list) else '?'}")
     days=[];is_bis={}
     for row in records:

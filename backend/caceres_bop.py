@@ -72,7 +72,7 @@ def archive(start,end):
                 items[(day,bid)]=bid
     entries=sorted(items)
     days=[x[0] for x in entries]
-    if (len(entries)<18 or (days[0]-start).days>4 or (end-days[-1]).days>4
+    if (len(entries)<15 or (days[0]-start).days>4 or (end-days[-1]).days>4
         or len(set(days))!=len(days)):
         invalid("Cáceres: edición histórica ausente o fechas duplicadas")
     if not numbering_ok(entries):

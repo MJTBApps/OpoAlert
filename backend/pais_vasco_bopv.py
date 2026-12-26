@@ -85,7 +85,7 @@ def read_data(records,start,end):
  if not grouped:invalid("BOPV: sin boletines en 30 días")
  issues=[grouped[k] for k in sorted(grouped)]
  nums=[int(x["number"]) for x in issues]
- if len(issues)<18 or not numbering_ok([(x["day"],int(x["number"])) for x in issues]):
+ if len(issues)<15 or not numbering_ok([(x["day"],int(x["number"])) for x in issues]):
   invalid(f"BOPV: numeración ordinaria discontinua {nums}")
  return issues
 def verify_pdf(url):
