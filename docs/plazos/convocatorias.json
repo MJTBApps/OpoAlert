@@ -1,13 +1,7 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-26T13:05:44+00:00",
+ "updatedUTC": "2026-12-26T15:45:58+00:00",
  "items": {
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14410&lang=es": {
-   "days": 10,
-   "kind": "hábiles",
-   "text": "El plazo de presentación de solicitudes es de 10 días hábiles contados desde el día siguiente en la publicación del extracto de la presente convocatoria en el Boletín Oficial del Estado.",
-   "page": 1
-  },
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14511&lang=es": {
    "days": 20,
    "kind": "hábiles",
@@ -196,8 +190,6 @@
   }
  },
  "none": [
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14422&lang=es",
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14440&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14506&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14545&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14603&lang=es",
@@ -241,8 +233,6 @@
  ],
  "tries": {},
  "sedes": {
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14410&lang=es": "https://lolleria.sedelectronica.es/",
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14422&lang=es": "https://requena.sedipualba.es/",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14511&lang=es": "https://sede.valencia.es/",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14534&lang=es": "https://alfarb.sede.dival.es/",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14543&lang=es": "https://www.valencia.es/",
@@ -274,13 +264,6 @@
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15928&lang=es": "https://sollana.sedelectronica.es/"
  },
  "sedeRaw": {
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14410&lang=es": [
-   "https://lolleria.sedelectronica.es/",
-   "https://lolleria.convoca.online/"
-  ],
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14422&lang=es": [
-   "https://requena.sedipualba.es/"
-  ],
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14511&lang=es": [
    "https://sede.valencia.es/"
   ],
@@ -376,7 +359,6 @@
   ]
  },
  "sinSede": [
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14440&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14483&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14506&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14603&lang=es",
