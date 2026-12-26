@@ -2,25 +2,24 @@
   "schemaVersion": 1,
   "source": "https://www.bocm.es/listado-de-boletines",
   "province": "Madrid",
-  "lastCheckedUTC": "2026-12-25T21:04:08.133318+00:00",
+  "lastCheckedUTC": "2026-12-26T08:52:45.463161+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "308",
+    "bulletin": "309",
     "pagesVisited": 25,
-    "announcementsRead": 1736,
-    "opportunities": 228
+    "announcementsRead": 1679,
+    "opportunities": 224
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-26",
-    "rangeEnd": "2026-12-25",
+    "rangeStart": "2026-11-27",
+    "rangeEnd": "2026-12-26",
     "issuesRead": 25,
     "pagesVisited": 25,
-    "announcementsRead": 1736,
-    "opportunities": 228,
+    "announcementsRead": 1679,
+    "opportunities": 224,
     "bulletins": [
-      "284",
       "285",
       "286",
       "287",
@@ -44,10 +43,10 @@
       "305",
       "306",
       "307",
-      "308"
+      "308",
+      "309"
     ],
     "publicationDates": [
-      "2026-11-26",
       "2026-11-27",
       "2026-11-28",
       "2026-11-30",
@@ -71,7 +70,8 @@
       "2026-12-21",
       "2026-12-22",
       "2026-12-23",
-      "2026-12-24"
+      "2026-12-24",
+      "2026-12-26"
     ],
     "nonPublicationDates": [
       "2026-11-29",
@@ -81,7 +81,6 @@
       "2026-12-25"
     ],
     "editionPDFs": [
-      "https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/11/26/28400.PDF",
       "https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/11/27/28500.PDF",
       "https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/11/28/28600.PDF",
       "https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/11/30/28700.PDF",
@@ -105,7 +104,8 @@
       "https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/12/21/30500.PDF",
       "https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/12/22/30600.PDF",
       "https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/12/23/30700.PDF",
-      "https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/12/24/30800.PDF"
+      "https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/12/24/30800.PDF",
+      "https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/12/26/30900.PDF"
     ],
     "parseMethods": [
       "xml",
@@ -2374,46 +2374,6 @@
       "date": "27/11/2026",
       "bulletin": "285",
       "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/27/BOCM-20261127-2.PDF",
-      "type": "Plaza / oposición"
-    },
-    {
-      "id": "MD-20261126-66",
-      "province": "Madrid",
-      "title": "– Paracuellos de Jarama. Ofertas de empleo. Proceso selectivo",
-      "entity": "PARACUELLOS DE JARAMA",
-      "date": "26/11/2026",
-      "bulletin": "284",
-      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/26/BOCM-20261126-66.PDF",
-      "type": "Plaza / oposición"
-    },
-    {
-      "id": "MD-20261126-59",
-      "province": "Madrid",
-      "title": "– Loeches. Ofertas de empleo. Proceso selectivo",
-      "entity": "LOECHES",
-      "date": "26/11/2026",
-      "bulletin": "284",
-      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/26/BOCM-20261126-59.PDF",
-      "type": "Plaza / oposición"
-    },
-    {
-      "id": "MD-20261126-54",
-      "province": "Madrid",
-      "title": "– Fuenlabrada. Ofertas de empleo. Proceso selectivo",
-      "entity": "FUENLABRADA",
-      "date": "26/11/2026",
-      "bulletin": "284",
-      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/26/BOCM-20261126-54.PDF",
-      "type": "Plaza / oposición"
-    },
-    {
-      "id": "MD-20261126-46",
-      "province": "Madrid",
-      "title": "– Alcobendas. Ofertas de empleo. Proceso selectivo",
-      "entity": "ALCOBENDAS",
-      "date": "26/11/2026",
-      "bulletin": "284",
-      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/26/BOCM-20261126-46.PDF",
       "type": "Plaza / oposición"
     }
   ]
