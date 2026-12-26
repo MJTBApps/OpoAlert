@@ -2,22 +2,21 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Barcelona",
-  "lastCheckedUTC": "2026-12-25T18:08:58.909082+00:00",
+  "lastCheckedUTC": "2026-12-26T12:04:30.965046+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 298,
-    "opportunities": 298,
+    "announcementsRead": 286,
+    "opportunities": 286,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-11-26",
-    "rangeEnd": "2026-12-25",
+    "rangeStart": "2026-11-27",
+    "rangeEnd": "2026-12-26",
     "publicationDates": [
-      "2026-11-26",
       "2026-11-27",
       "2026-11-30",
       "2026-12-01",
@@ -48,12 +47,13 @@
       "2026-12-12",
       "2026-12-13",
       "2026-12-20",
-      "2026-12-25"
+      "2026-12-25",
+      "2026-12-26"
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 298,
-    "opportunities": 298
+    "announcementsRead": 286,
+    "opportunities": 286
   },
   "notices": [
     {
@@ -2915,126 +2915,6 @@
       "province": "Barcelona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/16716846"
-    },
-    {
-      "id": "CIDO5-22561119",
-      "title": "1 plaça de Cap del negociat d'informàtica",
-      "entity": "Ajuntament de Molins de Rei",
-      "date": "26/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22561119"
-    },
-    {
-      "id": "CIDO5-22555676",
-      "title": "2 places d'Administratiu OAC",
-      "entity": "Ajuntament de Subirats",
-      "date": "26/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22555676"
-    },
-    {
-      "id": "CIDO5-22555673",
-      "title": "1 plaça de Vigilant",
-      "entity": "Ajuntament de Subirats",
-      "date": "26/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22555673"
-    },
-    {
-      "id": "CIDO5-22555670",
-      "title": "1 plaça de Tècnic de medi ambient",
-      "entity": "Ajuntament de Subirats",
-      "date": "26/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22555670"
-    },
-    {
-      "id": "CIDO5-22555667",
-      "title": "1 plaça d'Oficial de 1a",
-      "entity": "Ajuntament de Subirats",
-      "date": "26/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22555667"
-    },
-    {
-      "id": "CIDO5-22555664",
-      "title": "1 plaça de Peó oficis varis",
-      "entity": "Ajuntament de Subirats",
-      "date": "26/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22555664"
-    },
-    {
-      "id": "CIDO5-22555661",
-      "title": "1 plaça de Guia informador turístic",
-      "entity": "Ajuntament de Subirats",
-      "date": "26/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22555661"
-    },
-    {
-      "id": "CIDO5-22555652",
-      "title": "1 plaça d'Administratiu d'intervenció",
-      "entity": "Ajuntament de Subirats",
-      "date": "26/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22555652"
-    },
-    {
-      "id": "CIDO5-21818790",
-      "title": "2 places d'Oficial lampista",
-      "entity": "Ajuntament de Vic - Xarxa de Serveis Urbans",
-      "date": "26/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/21818790"
-    },
-    {
-      "id": "CIDO5-21485829",
-      "title": "1 plaça de Tècnic mitjà - Tresoreria",
-      "entity": "Ajuntament de Vallirana",
-      "date": "26/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/21485829"
-    },
-    {
-      "id": "CIDO5-21485826",
-      "title": "1 plaça de Tècnic mitjà - Intervenció",
-      "entity": "Ajuntament de Vallirana",
-      "date": "26/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/21485826"
-    },
-    {
-      "id": "CIDO5-18050707",
-      "title": "1 plaça de Tècnic mitjà reactivació econòmica",
-      "entity": "Ajuntament de Vallirana",
-      "date": "26/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/18050707"
     }
   ]
 }

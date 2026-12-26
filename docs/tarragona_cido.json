@@ -2,22 +2,21 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Tarragona",
-  "lastCheckedUTC": "2026-12-25T18:08:58.909082+00:00",
+  "lastCheckedUTC": "2026-12-26T12:04:30.965046+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 146,
-    "opportunities": 146,
+    "announcementsRead": 144,
+    "opportunities": 144,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-11-26",
-    "rangeEnd": "2026-12-25",
+    "rangeStart": "2026-11-27",
+    "rangeEnd": "2026-12-26",
     "publicationDates": [
-      "2026-11-26",
       "2026-11-27",
       "2026-11-30",
       "2026-12-01",
@@ -48,12 +47,13 @@
       "2026-12-13",
       "2026-12-15",
       "2026-12-20",
-      "2026-12-25"
+      "2026-12-25",
+      "2026-12-26"
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 146,
-    "opportunities": 146
+    "announcementsRead": 144,
+    "opportunities": 144
   },
   "notices": [
     {
@@ -1495,26 +1495,6 @@
       "province": "Tarragona",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/22547478"
-    },
-    {
-      "id": "CIDO8-22555819",
-      "title": "2 places de Vigilant",
-      "entity": "Ajuntament de la Secuita",
-      "date": "26/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22555819"
-    },
-    {
-      "id": "CIDO8-22524818",
-      "title": "Borsa de treball de places de Tècnic de dinamització de joventut",
-      "entity": "Ajuntament de la Ràpita",
-      "date": "26/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22524818"
     }
   ]
 }

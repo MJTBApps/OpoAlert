@@ -2,22 +2,21 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Girona",
-  "lastCheckedUTC": "2026-12-25T18:08:58.909082+00:00",
+  "lastCheckedUTC": "2026-12-26T12:04:30.965046+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 75,
-    "opportunities": 75,
+    "announcementsRead": 66,
+    "opportunities": 66,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-11-26",
-    "rangeEnd": "2026-12-25",
+    "rangeStart": "2026-11-27",
+    "rangeEnd": "2026-12-26",
     "publicationDates": [
-      "2026-11-26",
       "2026-11-27",
       "2026-12-01",
       "2026-12-03",
@@ -48,12 +47,13 @@
       "2026-12-14",
       "2026-12-19",
       "2026-12-20",
-      "2026-12-25"
+      "2026-12-25",
+      "2026-12-26"
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 75,
-    "opportunities": 75
+    "announcementsRead": 66,
+    "opportunities": 66
   },
   "notices": [
     {
@@ -715,96 +715,6 @@
       "province": "Girona",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/22563492"
-    },
-    {
-      "id": "CIDO6-22547360",
-      "title": "1 plaça d'Administratiu a l'oficina de turisme",
-      "entity": "Ajuntament de Peralada",
-      "date": "26/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22547360"
-    },
-    {
-      "id": "CIDO6-22525243",
-      "title": "4 places d'Agent de la Policia Local",
-      "entity": "Ajuntament de Roses",
-      "date": "26/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22525243"
-    },
-    {
-      "id": "CIDO6-22180701",
-      "title": "1 plaça d'Administratiu",
-      "entity": "Ajuntament d'Alp",
-      "date": "26/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22180701"
-    },
-    {
-      "id": "CIDO6-21869860",
-      "title": "2 places d'Auxiliar administratiu",
-      "entity": "Ajuntament de Torroella de Montgrí",
-      "date": "26/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/21869860"
-    },
-    {
-      "id": "CIDO6-21869857",
-      "title": "1 plaça de Tècnic de serveis públics",
-      "entity": "Ajuntament de Torroella de Montgrí",
-      "date": "26/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/21869857"
-    },
-    {
-      "id": "CIDO6-21869854",
-      "title": "1 plaça d'Informador turístic",
-      "entity": "Ajuntament de Torroella de Montgrí",
-      "date": "26/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/21869854"
-    },
-    {
-      "id": "CIDO6-21869851",
-      "title": "1 plaça d'Oficial de la brigada",
-      "entity": "Ajuntament de Torroella de Montgrí",
-      "date": "26/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/21869851"
-    },
-    {
-      "id": "CIDO6-21869848",
-      "title": "1 plaça d'Operari d'activitats culturals i esportives",
-      "entity": "Ajuntament de Torroella de Montgrí",
-      "date": "26/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/21869848"
-    },
-    {
-      "id": "CIDO6-21869844",
-      "title": "1 plaça d'Administratiu",
-      "entity": "Ajuntament de Torroella de Montgrí",
-      "date": "26/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/21869844"
     }
   ]
 }
