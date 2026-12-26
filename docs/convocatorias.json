@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "https://bop.dival.es/bop/xhtml/portal.xhtml",
-  "lastCheckedUTC": "2026-12-25T20:50:04.038501+00:00",
+  "lastCheckedUTC": "2026-12-26T15:15:56.106857+00:00",
   "coverage": {
     "bulletin": "247",
     "pagesVisited": 3,
@@ -633,45 +633,17 @@
       "bulletin": "229",
       "type": "Plaza / oposición",
       "url": "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14483&lang=es"
-    },
-    {
-      "id": "2026/14440",
-      "title": "Anuncio del Ayuntamiento de Gandia sobre la aprobación de las bases de la convocatoria para la provisión de una plaza de topógrafo/a, mediante el sistema de concurso-oposición, por promoción interna. Expediente 425/2026.",
-      "entity": "Ayuntamiento de Gandia",
-      "date": "26/11/2026",
-      "bulletin": "228",
-      "type": "Plaza / oposición",
-      "url": "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14440&lang=es"
-    },
-    {
-      "id": "2026/14422",
-      "title": "Anuncio del Ayuntamiento de Requena sobre la aprobación de las bases para cubrir una plaza de informático/a subgrupo C1, correspondiente a la oferta de empleo público de 2024, mediante el sistema de concurso-oposición por promoción interna.",
-      "entity": "Ayuntamiento de Requena",
-      "date": "26/11/2026",
-      "bulletin": "228",
-      "type": "Plaza / oposición",
-      "url": "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14422&lang=es"
-    },
-    {
-      "id": "2026/14410",
-      "title": "Anuncio del Ayuntamiento de l'Olleria sobre la aprobación de las bases de la convocatoria para la provisión de una plaza de técnico/a auxiliar de informática, grupo B, mediante oposición libre.",
-      "entity": "Ayuntamiento de l'Olleria",
-      "date": "26/11/2026",
-      "bulletin": "228",
-      "type": "Plaza / oposición",
-      "url": "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14410&lang=es"
     }
   ],
   "warning": "Verifica siempre el anuncio oficial. Los plazos pueden abrirse en el BOE.",
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-26",
-    "rangeEnd": "2026-12-25",
-    "pagesVisited": 50,
-    "announcementsRead": 1186,
-    "opportunities": 72,
+    "rangeStart": "2026-11-27",
+    "rangeEnd": "2026-12-26",
+    "pagesVisited": 48,
+    "announcementsRead": 1145,
+    "opportunities": 69,
     "bulletins": [
-      "228",
       "229",
       "230",
       "231",
@@ -693,15 +665,14 @@
       "247"
     ],
     "status": "windows_ajax_verified",
-    "verifiedUTC": "2026-12-25T20:50:04.038513+00:00",
+    "verifiedUTC": "2026-12-26T15:15:56.106871+00:00",
     "chunks": [
       {
-        "start": "2026-11-26",
+        "start": "2026-11-27",
         "end": "2026-11-30",
-        "requestedStart": "2026-11-26",
+        "requestedStart": "2026-11-27",
         "requestedEnd": "2026-11-30",
         "publishedDates": [
-          "2026-11-26",
           "2026-11-27",
           "2026-11-30"
         ],
@@ -709,14 +680,13 @@
           "2026-11-28",
           "2026-11-29"
         ],
-        "pagesVisited": 7,
-        "announcementsRead": 157,
+        "pagesVisited": 5,
+        "announcementsRead": 116,
         "bulletins": [
-          "228",
           "229",
           "230"
         ],
-        "opportunities": 10,
+        "opportunities": 7,
         "complete": true
       },
       {
@@ -840,6 +810,22 @@
         ],
         "opportunities": 21,
         "complete": true
+      },
+      {
+        "start": "2026-12-26",
+        "end": "2026-12-26",
+        "requestedStart": "2026-12-26",
+        "requestedEnd": "2026-12-26",
+        "publishedDates": [],
+        "nonPublicationDates": [
+          "2026-12-26"
+        ],
+        "pagesVisited": 0,
+        "announcementsRead": 0,
+        "bulletins": [],
+        "opportunities": 0,
+        "complete": true,
+        "status": "no_issues_in_official_calendar"
       }
     ]
   }
