@@ -1,20 +1,7 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-26T20:08:42+00:00",
+ "updatedUTC": "2026-12-27T13:19:17+00:00",
  "items": {
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14511&lang=es": {
-   "days": 20,
-   "kind": "hábiles",
-   "text": "El plazo de presentación de instancias será de veinte días hábiles, que se iniciará a partir del día siguiente a aquel en el que tenga lugar la publicación de la convocatoria en el Boletín Oficial de la Provincia de Valencia.",
-   "page": 1,
-   "hasta": "2026-12-29"
-  },
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14483&lang=es": {
-   "days": 10,
-   "kind": "hábiles",
-   "text": "CUARTA.- SOLICITUDES DE PARTICIPACIÓN 4.1.- Las instancias solicitando formar parte en la convocatoria se dirigirán a la Alcaldía Presidencia del Ayuntamiento de Bétera en el plazo de 10 días hábiles contados a partir del día siguiente al de la publicación de la convocatoria en el Boletín Oficial del Estado.",
-   "page": 4
-  },
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14543&lang=es": {
    "days": 10,
    "kind": "hábiles",
@@ -190,7 +177,6 @@
   }
  },
  "none": [
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14506&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14545&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14603&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14691&lang=es",
@@ -233,7 +219,6 @@
  ],
  "tries": {},
  "sedes": {
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14511&lang=es": "https://sede.valencia.es/",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14534&lang=es": "https://alfarb.sede.dival.es/",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14543&lang=es": "https://www.valencia.es/",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14545&lang=es": "https://requena.sedipualba.es/",
@@ -264,9 +249,6 @@
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15928&lang=es": "https://sollana.sedelectronica.es/"
  },
  "sedeRaw": {
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14511&lang=es": [
-   "https://sede.valencia.es/"
-  ],
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14534&lang=es": [
    "https://alfarb.sede.dival.es/"
   ],
@@ -359,8 +341,6 @@
   ]
  },
  "sinSede": [
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14483&lang=es",
-  "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14506&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14603&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14652&lang=es",
   "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F14691&lang=es",
