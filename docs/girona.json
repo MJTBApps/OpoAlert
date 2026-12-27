@@ -2,22 +2,21 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Girona",
-  "lastCheckedUTC": "2026-12-26T19:59:44.076198+00:00",
+  "lastCheckedUTC": "2026-12-27T12:15:57.116952+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 66,
-    "opportunities": 66,
+    "announcementsRead": 64,
+    "opportunities": 64,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-11-27",
-    "rangeEnd": "2026-12-26",
+    "rangeStart": "2026-11-28",
+    "rangeEnd": "2026-12-27",
     "publicationDates": [
-      "2026-11-27",
       "2026-12-01",
       "2026-12-03",
       "2026-12-04",
@@ -48,12 +47,13 @@
       "2026-12-19",
       "2026-12-20",
       "2026-12-25",
-      "2026-12-26"
+      "2026-12-26",
+      "2026-12-27"
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 66,
-    "opportunities": 66
+    "announcementsRead": 64,
+    "opportunities": 64
   },
   "notices": [
     {
@@ -695,26 +695,6 @@
       "province": "Girona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/18390714"
-    },
-    {
-      "id": "CIDO6-22570655",
-      "title": "Borsa de treball de places d'Auxiliar administratiu",
-      "entity": "Ajuntament de Llançà",
-      "date": "27/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22570655"
-    },
-    {
-      "id": "CIDO6-22563492",
-      "title": "1 plaça d'Arquitecte -TP",
-      "entity": "Ajuntament de Palau-saverdera",
-      "date": "27/11/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22563492"
     }
   ]
 }

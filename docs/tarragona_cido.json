@@ -2,22 +2,21 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Tarragona",
-  "lastCheckedUTC": "2026-12-26T19:59:44.076198+00:00",
+  "lastCheckedUTC": "2026-12-27T12:15:57.116952+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 144,
-    "opportunities": 144,
+    "announcementsRead": 143,
+    "opportunities": 143,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-11-27",
-    "rangeEnd": "2026-12-26",
+    "rangeStart": "2026-11-28",
+    "rangeEnd": "2026-12-27",
     "publicationDates": [
-      "2026-11-27",
       "2026-11-30",
       "2026-12-01",
       "2026-12-02",
@@ -48,12 +47,13 @@
       "2026-12-15",
       "2026-12-20",
       "2026-12-25",
-      "2026-12-26"
+      "2026-12-26",
+      "2026-12-27"
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 144,
-    "opportunities": 144
+    "announcementsRead": 143,
+    "opportunities": 143
   },
   "notices": [
     {
@@ -1485,16 +1485,6 @@
       "province": "Tarragona",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/22547660"
-    },
-    {
-      "id": "CIDO8-22547478",
-      "title": "1 plaça d'Auxiliar administratiu",
-      "entity": "Ajuntament de Renau",
-      "date": "27/11/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22547478"
     }
   ]
 }
