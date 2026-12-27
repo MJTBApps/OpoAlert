@@ -2,22 +2,20 @@
   "schemaVersion": 1,
   "province": "Cataluña (DOGC)",
   "source": "https://portaldogc.gencat.cat/eadop-rest/api/dogc/summaryDOGC",
-  "lastCheckedUTC": "2026-12-26T19:40:41.422279+00:00",
+  "lastCheckedUTC": "2026-12-27T12:01:06.115922+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
     "bulletin": "9822SN",
-    "pagesVisited": 39,
-    "announcementsRead": 2032,
-    "opportunities": 500
+    "pagesVisited": 37,
+    "announcementsRead": 1952,
+    "opportunities": 483
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-27",
-    "rangeEnd": "2026-12-26",
+    "rangeStart": "2026-11-28",
+    "rangeEnd": "2026-12-27",
     "bulletins": [
-      "9804",
-      "9804SN",
       "9805",
       "9805SN",
       "9806",
@@ -57,8 +55,6 @@
       "9822SN"
     ],
     "publicationDates": [
-      "2026-11-27",
-      "2026-11-27",
       "2026-11-30",
       "2026-11-30",
       "2026-12-01",
@@ -108,16 +104,13 @@
       "2026-12-19",
       "2026-12-20",
       "2026-12-25",
-      "2026-12-26"
+      "2026-12-26",
+      "2026-12-27"
     ],
-    "issuesRead": 39,
-    "announcementsRead": 2032,
-    "opportunities": 500,
+    "issuesRead": 37,
+    "announcementsRead": 1952,
+    "opportunities": 483,
     "calendarEvidence": [
-      {
-        "date": "2026-11-27",
-        "mainBulletin": "9804"
-      },
       {
         "date": "2026-11-28",
         "mainBulletin": null
@@ -233,105 +226,13 @@
       {
         "date": "2026-12-26",
         "mainBulletin": null
+      },
+      {
+        "date": "2026-12-27",
+        "mainBulletin": null
       }
     ],
     "sumariosVerificados": [
-      {
-        "date": "2026-11-27",
-        "main": "9804",
-        "editions": [
-          "9804"
-        ],
-        "counts": [
-          77
-        ],
-        "originalIds": [
-          "1060347",
-          "1060274",
-          "1060331",
-          "1060282",
-          "1060306",
-          "1060335",
-          "1060337",
-          "1060292",
-          "1060334",
-          "1060281",
-          "1060332",
-          "1060344",
-          "1060301",
-          "1060316",
-          "1060294",
-          "1060308",
-          "1060318",
-          "1060297",
-          "1060325",
-          "1060285",
-          "1060345",
-          "1060289",
-          "1060278",
-          "1060300",
-          "1060313",
-          "1060284",
-          "1060276",
-          "1060343",
-          "1060303",
-          "1060323",
-          "1060314",
-          "1060348",
-          "1060339",
-          "1060349",
-          "1060291",
-          "1060315",
-          "1060280",
-          "1060312",
-          "1060333",
-          "1060299",
-          "1060293",
-          "1060296",
-          "1060328",
-          "1060309",
-          "1060340",
-          "1060317",
-          "1060279",
-          "1060311",
-          "1060319",
-          "1060283",
-          "1060288",
-          "1060287",
-          "1060307",
-          "1060273",
-          "1060277",
-          "1060324",
-          "1060290",
-          "1060275",
-          "1060326",
-          "1060327",
-          "1060302",
-          "1060310",
-          "1060304",
-          "1060329",
-          "1060295",
-          "1060286",
-          "1060298",
-          "1060342",
-          "1060341",
-          "1060320",
-          "1060305",
-          "1060346",
-          "1060336",
-          "1060322",
-          "1060330",
-          "1060338",
-          "1060321"
-        ],
-        "supplement": "9804SN",
-        "supplementCount": 3,
-        "supplementIds": [
-          "1060351",
-          "1060352",
-          "1060350"
-        ]
-      },
       {
         "date": "2026-11-30",
         "main": "9805",
@@ -2575,142 +2476,6 @@
       }
     ],
     "candidateOriginalEvidence": [
-      {
-        "id": "1060285",
-        "cve": "CVE-DOGC-A-26323078-2026",
-        "issue": "9804",
-        "date": "2026-11-27",
-        "textChars": 67392,
-        "authenticityVerified": true
-      },
-      {
-        "id": "1060289",
-        "cve": "CVE-DOGC-A-26328037-2026",
-        "issue": "9804",
-        "date": "2026-11-27",
-        "textChars": 129462,
-        "authenticityVerified": true
-      },
-      {
-        "id": "1060276",
-        "cve": "CVE-DOGC-A-26324093-2026",
-        "issue": "9804",
-        "date": "2026-11-27",
-        "textChars": 4205,
-        "authenticityVerified": true
-      },
-      {
-        "id": "1060333",
-        "cve": "CVE-DOGC-A-26327096-2026",
-        "issue": "9804",
-        "date": "2026-11-27",
-        "textChars": 60974,
-        "authenticityVerified": true
-      },
-      {
-        "id": "1060296",
-        "cve": "CVE-DOGC-A-26324081-2026",
-        "issue": "9804",
-        "date": "2026-11-27",
-        "textChars": 1849,
-        "authenticityVerified": true
-      },
-      {
-        "id": "1060311",
-        "cve": "CVE-DOGC-A-26327097-2026",
-        "issue": "9804",
-        "date": "2026-11-27",
-        "textChars": 4281,
-        "authenticityVerified": true
-      },
-      {
-        "id": "1060319",
-        "cve": "CVE-DOGC-A-26328069-2026",
-        "issue": "9804",
-        "date": "2026-11-27",
-        "textChars": 576,
-        "authenticityVerified": true
-      },
-      {
-        "id": "1060307",
-        "cve": "CVE-DOGC-A-26324069-2026",
-        "issue": "9804",
-        "date": "2026-11-27",
-        "textChars": 853,
-        "authenticityVerified": true
-      },
-      {
-        "id": "1060273",
-        "cve": "CVE-DOGC-A-26324055-2026",
-        "issue": "9804",
-        "date": "2026-11-27",
-        "textChars": 1136,
-        "authenticityVerified": true
-      },
-      {
-        "id": "1060277",
-        "cve": "CVE-DOGC-A-26324051-2026",
-        "issue": "9804",
-        "date": "2026-11-27",
-        "textChars": 1291,
-        "authenticityVerified": true
-      },
-      {
-        "id": "1060324",
-        "cve": "CVE-DOGC-A-26324009-2026",
-        "issue": "9804",
-        "date": "2026-11-27",
-        "textChars": 2393,
-        "authenticityVerified": true
-      },
-      {
-        "id": "1060304",
-        "cve": "CVE-DOGC-A-26324023-2026",
-        "issue": "9804",
-        "date": "2026-11-27",
-        "textChars": 1831,
-        "authenticityVerified": true
-      },
-      {
-        "id": "1060329",
-        "cve": "CVE-DOGC-A-26328052-2026",
-        "issue": "9804",
-        "date": "2026-11-27",
-        "textChars": 1054,
-        "authenticityVerified": true
-      },
-      {
-        "id": "1060305",
-        "cve": "CVE-DOGC-A-26324046-2026",
-        "issue": "9804",
-        "date": "2026-11-27",
-        "textChars": 42789,
-        "authenticityVerified": true
-      },
-      {
-        "id": "1060346",
-        "cve": "CVE-DOGC-A-26328014-2026",
-        "issue": "9804",
-        "date": "2026-11-27",
-        "textChars": 2472,
-        "authenticityVerified": true
-      },
-      {
-        "id": "1060338",
-        "cve": "CVE-DOGC-A-26328053-2026",
-        "issue": "9804",
-        "date": "2026-11-27",
-        "textChars": 1011,
-        "authenticityVerified": true
-      },
-      {
-        "id": "1060321",
-        "cve": "CVE-DOGC-A-26328026-2026",
-        "issue": "9804",
-        "date": "2026-11-27",
-        "textChars": 5840,
-        "authenticityVerified": true
-      },
       {
         "id": "1060444",
         "cve": "CVE-DOGC-A-26330035-2026",
@@ -6576,10 +6341,10 @@
         "authenticityVerified": true
       }
     ],
-    "originalCandidateDocumentsVerified": 500,
-    "mainIssues": 19,
+    "originalCandidateDocumentsVerified": 483,
+    "mainIssues": 18,
     "annexIssues": 2,
-    "supplementsAudited": 18
+    "supplementsAudited": 17
   },
   "notices": [
     {
@@ -11411,176 +11176,6 @@
       "bulletin": "9805",
       "type": "Plaza / oposición",
       "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1060353"
-    },
-    {
-      "id": "DC-2026-1060346",
-      "province": "Cataluña (DOGC)",
-      "title": "Anunci sobre convocatòria de personal del perfil professional de tècnic/a superior en educació i constitució d'una borsa de treball (R-18/26)",
-      "entity": "Diputació de Barcelona",
-      "date": "27/11/2026",
-      "bulletin": "9804",
-      "type": "Bolsa de trabajo",
-      "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1060346"
-    },
-    {
-      "id": "DC-2026-1060338",
-      "province": "Cataluña (DOGC)",
-      "title": "Anunci sobre convocatòria del procés de selecció de personal per constituir una borsa de treball relativa al lloc de treball de pianista repertorista",
-      "entity": "Patronat de la Música de Badalona",
-      "date": "27/11/2026",
-      "bulletin": "9804",
-      "type": "Bolsa de trabajo",
-      "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1060338"
-    },
-    {
-      "id": "DC-2026-1060333",
-      "province": "Cataluña (DOGC)",
-      "title": "Anunci sobre bases i convocatòria del procés selectiu per a la cobertura definitiva de dues places de peó de la brigada municipal, grup AP, de la plantilla de personal laboral fix de l'Ajuntament d’Alguaire, i la creació d'una borsa de treball (1/2026)",
-      "entity": "Ajuntament d'Alguaire",
-      "date": "27/11/2026",
-      "bulletin": "9804",
-      "type": "Bolsa de trabajo",
-      "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1060333"
-    },
-    {
-      "id": "DC-2026-1060329",
-      "province": "Cataluña (DOGC)",
-      "title": "Edicte sobre selecció per concurs oposició en règim de contracte laboral per jubilació parcial d'un/a administratiu/iva C1 de serveis generals (RRH/2026/55)",
-      "entity": "Ajuntament de Tona",
-      "date": "27/11/2026",
-      "bulletin": "9804",
-      "type": "Plaza / oposición",
-      "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1060329"
-    },
-    {
-      "id": "DC-2026-1060324",
-      "province": "Cataluña (DOGC)",
-      "title": "Anunci sobre la relació provisional de persones aspirants admeses i excloses del concurs oposició per cobrir places de tècnic/a superior en règim laboral fix, de diverses categories professionals, derivades de peticions de jubilació parcial (exp. RRH/2026/6085)",
-      "entity": "Ajuntament de Sabadell",
-      "date": "27/11/2026",
-      "bulletin": "9804",
-      "type": "Plaza / oposición",
-      "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1060324"
-    },
-    {
-      "id": "DC-2026-1060321",
-      "province": "Cataluña (DOGC)",
-      "title": "Resolució de 19 de novembre de 2026, per la qual s’amplia l’import màxim que preveu la Resolució de 17 de desembre de 2025, per la qual s'obre la convocatòria anticipada per a l'any 2026 d'ajuts i beques a les persones treballadores desocupades que participen en accions de formació professional per a l'ocupació promogudes pel Consorci per a la Formació Contínua de Catalunya (ref. BDNS 876258)",
-      "entity": "Consorci per a la Formació Contínua de Catalunya",
-      "date": "27/11/2026",
-      "bulletin": "9804",
-      "type": "Plaza / oposición",
-      "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1060321"
-    },
-    {
-      "id": "DC-2026-1060319",
-      "province": "Cataluña (DOGC)",
-      "title": "Anunci sobre convocatòria del procés selectiu d'una plaça de tècnic/a superior de serveis econòmics, subgrup A1, com a personal funcionari de carrera de l'Ajuntament de Masquefa",
-      "entity": "Ajuntament de Masquefa",
-      "date": "27/11/2026",
-      "bulletin": "9804",
-      "type": "Plaza / oposición",
-      "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1060319"
-    },
-    {
-      "id": "DC-2026-1060311",
-      "province": "Cataluña (DOGC)",
-      "title": "Anunci sobre aprovació de l'oferta pública d'ocupació parcial per a l'any 2026",
-      "entity": "Ajuntament d'Igualada",
-      "date": "27/11/2026",
-      "bulletin": "9804",
-      "type": "Plaza / oposición",
-      "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1060311"
-    },
-    {
-      "id": "DC-2026-1060307",
-      "province": "Cataluña (DOGC)",
-      "title": "Anunci sobre aprovació de l'oferta pública d'ocupació",
-      "entity": "Ajuntament de Renau",
-      "date": "27/11/2026",
-      "bulletin": "9804",
-      "type": "Plaza / oposición",
-      "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1060307"
-    },
-    {
-      "id": "DC-2026-1060305",
-      "province": "Cataluña (DOGC)",
-      "title": "Edicte sobre bases i convocatòria del procés selectiu per a la provisió del lloc de treball de director/a de l'Àrea d'Acció Climàtica i Territori",
-      "entity": "Consell Comarcal del Maresme",
-      "date": "27/11/2026",
-      "bulletin": "9804",
-      "type": "Plaza / oposición",
-      "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1060305"
-    },
-    {
-      "id": "DC-2026-1060304",
-      "province": "Cataluña (DOGC)",
-      "title": "Anunci relatiu a la convocatòria d'una plaça d'administratiu/iva laboral",
-      "entity": "Ajuntament de Sitges",
-      "date": "27/11/2026",
-      "bulletin": "9804",
-      "type": "Plaza / oposición",
-      "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1060304"
-    },
-    {
-      "id": "DC-2026-1060296",
-      "province": "Cataluña (DOGC)",
-      "title": "Anunci sobre aprovació de les bases i la convocatòria d'una plaça de mestre/a de la llar d'infants",
-      "entity": "Ajuntament d'Ascó",
-      "date": "27/11/2026",
-      "bulletin": "9804",
-      "type": "Plaza / oposición",
-      "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1060296"
-    },
-    {
-      "id": "DC-2026-1060289",
-      "province": "Cataluña (DOGC)",
-      "title": "Resolució ESP/4370/2026, de 23 de novembre, de convocatòria del procés de selecció de nou accés, mitjançant el sistema de concurs oposició, per proveir 11 places de les categories professionals A1 Periodista, B1 Programador/a informàtic/a, C1 Tècnic/a especialista-manteniment, C1 Tècnic/a especialista-so i imatge, C1 Tècnic/a especialista-informàtic/a i D1 Oficial/a de 1a-manteniment, en règim de personal laboral fix, de l'Institut Nacional d'Educació Física de Catalunya, del Departament d'Esports (convocatòria núm. ES/L003/26)",
-      "entity": "Institut Nacional d'Educació Física de Catalunya",
-      "date": "27/11/2026",
-      "bulletin": "9804",
-      "type": "Plaza / oposición",
-      "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1060289"
-    },
-    {
-      "id": "DC-2026-1060285",
-      "province": "Cataluña (DOGC)",
-      "title": "Resolució DSI/4299/2026, de 16 de novembre, de convocatòria, mitjançant el sistema selectiu de concurs oposició, de l'oferta pública corresponent a la taxa de reposició de l'any 2025 i a places que van quedar vacants en convocatòries d'oferta pública anteriors en el marc del I Conveni col·lectiu de l'Agència Catalana de la Joventut, d'acord amb el Decret 254/2025, de 25 de novembre, d'agilització i simplificació dels processos selectius d'accés a l'ocupació pública de l'Administració de la Generalitat",
-      "entity": "Agència Catalana de la Joventut",
-      "date": "27/11/2026",
-      "bulletin": "9804",
-      "type": "Plaza / oposición",
-      "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1060285"
-    },
-    {
-      "id": "DC-2026-1060277",
-      "province": "Cataluña (DOGC)",
-      "title": "Anunci sobre convocatòria del procés selectiu per a l'ocupació de dues places d'operari/ària de consergeria i manteniment (CEM), subgrup AP, vacants a la plantilla de personal laboral de l'Ajuntament de la Roca del Vallès, en la modalitat d'accés lliure mitjançant el sistema selectiu de concurs oposició, i la constitució d'una borsa de treball (codi 224459Z)",
-      "entity": "Ajuntament de la Roca del Vallès",
-      "date": "27/11/2026",
-      "bulletin": "9804",
-      "type": "Bolsa de trabajo",
-      "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1060277"
-    },
-    {
-      "id": "DC-2026-1060276",
-      "province": "Cataluña (DOGC)",
-      "title": "Resolució de 19 de novembre de 2026, per la qual es convoca la provisió de diverses places de professorat laboral permanent, de professorat catedràtic, per concurs de mèrits i promoció interna (convocatòria 015/2026_PCAT)",
-      "entity": "Universitat de Girona",
-      "date": "27/11/2026",
-      "bulletin": "9804",
-      "type": "Plaza / oposición",
-      "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1060276"
-    },
-    {
-      "id": "DC-2026-1060273",
-      "province": "Cataluña (DOGC)",
-      "title": "Anunci sobre convocatòria per a la provisió de dos llocs de treball d'agent de la Policia Local de la Roca de Vallès, per comissió de serveis, entre persones funcionàries de carrera, subgrup C1, mitjançant concurs (codi de convocatòria 244528Y)",
-      "entity": "Ajuntament de la Roca del Vallès",
-      "date": "27/11/2026",
-      "bulletin": "9804",
-      "type": "Plaza / oposición",
-      "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1060273"
     }
   ]
 }

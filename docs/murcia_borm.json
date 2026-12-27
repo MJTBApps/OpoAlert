@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Región de Murcia (BORM)",
   "source": "https://transparencia.carm.es/rest-services/services/restFile/BORMIndice.json",
-  "lastCheckedUTC": "2026-12-26T19:42:13.818839+00:00",
+  "lastCheckedUTC": "2026-12-27T12:02:33.135504+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
     "bulletin": "297",
-    "pagesVisited": 25,
-    "announcementsRead": 637,
-    "opportunities": 55
+    "pagesVisited": 24,
+    "announcementsRead": 610,
+    "opportunities": 51
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-27",
-    "rangeEnd": "2026-12-26",
+    "rangeStart": "2026-11-28",
+    "rangeEnd": "2026-12-27",
     "bulletins": [
-      "275",
       "276",
       "277",
       "278",
@@ -43,7 +42,6 @@
       "297"
     ],
     "publicationDates": [
-      "2026-11-27",
       "2026-11-28",
       "2026-11-30",
       "2026-12-01",
@@ -76,11 +74,12 @@
       "2026-12-08",
       "2026-12-13",
       "2026-12-20",
-      "2026-12-25"
+      "2026-12-25",
+      "2026-12-27"
     ],
-    "issuesRead": 25,
-    "announcementsRead": 637,
-    "opportunities": 55
+    "issuesRead": 24,
+    "announcementsRead": 610,
+    "opportunities": 51
   },
   "notices": [
     {
@@ -592,46 +591,6 @@
       "bulletin": "276",
       "type": "Plaza / oposición",
       "url": "https://www.borm.es/services/anuncio/846584/pdf"
-    },
-    {
-      "id": "MU-2026-5887",
-      "province": "Región de Murcia (BORM)",
-      "title": "Resolución del Excmo. Ayuntamiento de Murcia sobre convocatoria de oposición para proveer en propiedad 50 plazas de Agente de Policía Local (OEP 2024 y 2025). (Ampliación número de plazas convocadas). Expte. 2026/01303/000032.",
-      "entity": "Murcia",
-      "date": "27/11/2026",
-      "bulletin": "275",
-      "type": "Plaza / oposición",
-      "url": "https://www.borm.es/services/anuncio/846569/pdf"
-    },
-    {
-      "id": "MU-2026-5886",
-      "province": "Región de Murcia (BORM)",
-      "title": "Resolución del Ayuntamiento de Murcia por la que se aprueba la instrucción para la creación de listas de espera preferentes resultantes de los procedimientos de concurso correspondientes a la convocatoria de la oferta de empleo público extraordinaria de estabilización de empleo temporal de 2022 del Ayuntamiento de Murcia.",
-      "entity": "Murcia",
-      "date": "27/11/2026",
-      "bulletin": "275",
-      "type": "Plaza / oposición",
-      "url": "https://www.borm.es/services/anuncio/846568/pdf"
-    },
-    {
-      "id": "MU-2026-5873",
-      "province": "Región de Murcia (BORM)",
-      "title": "Corrección de error en Resolución R-151/26 de 6 de noviembre de 2026, del Director del Centro Universitario de la Defensa ubicado en la Academia General del Aire y del Espacio, por la que se convoca concurso de contratación de personal docente e investigador en la modalidad de Profesor Ayudante Doctor (CPD_04/2026).",
-      "entity": "Ministerio de Defensa - Centro Universitario de la Defensa en la Academia General del Aire y del Espacio de San Javier",
-      "date": "27/11/2026",
-      "bulletin": "275",
-      "type": "Plaza / oposición",
-      "url": "https://www.borm.es/services/anuncio/846555/pdf"
-    },
-    {
-      "id": "MU-2026-5872",
-      "province": "Región de Murcia (BORM)",
-      "title": "Resolución R-152/26 de 13 de noviembre de 2026, del Director del Centro Universitario de la Defensa ubicado en la Academia General del Aire y del Espacio, por la que se convoca concurso de contratación de personal docente e investigador en la modalidad de Profesor Permanente Laboral (CPD_03/2026).",
-      "entity": "Ministerio de Defensa - Centro Universitario de la Defensa en la Academia General del Aire y del Espacio de San Javier",
-      "date": "27/11/2026",
-      "bulletin": "275",
-      "type": "Plaza / oposición",
-      "url": "https://www.borm.es/services/anuncio/846554/pdf"
     }
   ]
 }

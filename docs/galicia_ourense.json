@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Ourense",
   "source": "https://bop.depourense.es/portalapi/api/boletin/getFecha",
-  "lastCheckedUTC": "2026-12-26T19:41:12.658387+00:00",
+  "lastCheckedUTC": "2026-12-27T12:01:48.346287+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
     "bulletin": "246",
-    "pagesVisited": 19,
-    "announcementsRead": 216,
-    "opportunities": 29
+    "pagesVisited": 18,
+    "announcementsRead": 205,
+    "opportunities": 27
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-27",
-    "rangeEnd": "2026-12-26",
+    "rangeStart": "2026-11-28",
+    "rangeEnd": "2026-12-27",
     "bulletins": [
-      "228",
       "229",
       "230",
       "231",
@@ -37,7 +36,6 @@
       "246"
     ],
     "publicationDates": [
-      "2026-11-27",
       "2026-11-30",
       "2026-12-01",
       "2026-12-02",
@@ -68,11 +66,12 @@
       "2026-12-19",
       "2026-12-20",
       "2026-12-25",
-      "2026-12-26"
+      "2026-12-26",
+      "2026-12-27"
     ],
-    "issuesRead": 19,
-    "announcementsRead": 216,
-    "opportunities": 29
+    "issuesRead": 18,
+    "announcementsRead": 205,
+    "opportunities": 27
   },
   "notices": [
     {
@@ -344,26 +343,6 @@
       "bulletin": "229",
       "type": "Plaza / oposición",
       "url": "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353444/idioma/gl"
-    },
-    {
-      "id": "OU-2026-353491",
-      "province": "Ourense",
-      "title": "ANUNCIO APROBACIÓN DEFINITIVA BAREMACIÓN E PRELACIÓN DE ASPIRANTES, ASÍ COMO CONSTITUCIÓN DE BOLSA DE TRABALLO DE DOCENTES DE SAXOFÓN CONSERVATORIO DE XINZO DE LIMIA POR ORDE DE CHAMAMENTO",
-      "entity": "CONCELLO DE XINZO DE LIMIA",
-      "date": "27/11/2026",
-      "bulletin": "228",
-      "type": "Bolsa de trabajo",
-      "url": "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353491/idioma/gl"
-    },
-    {
-      "id": "OU-2026-353365",
-      "province": "Ourense",
-      "title": "ANUNCIO de la aprobación de la Oferta de Empleo Público para el ejercicio 2026. Exp: 9118/2025",
-      "entity": "CONCELLO DO CARBALLIÑO",
-      "date": "27/11/2026",
-      "bulletin": "228",
-      "type": "Plaza / oposición",
-      "url": "https://bop.depourense.es/portalapi/api/edicto/descargar/pdf/353365/idioma/gl"
     }
   ]
 }

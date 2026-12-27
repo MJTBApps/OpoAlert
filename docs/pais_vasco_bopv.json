@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "País Vasco (BOPV)",
   "source": "https://api.euskadi.eus/bopv/administrative-acts",
-  "lastCheckedUTC": "2026-12-26T19:42:06.761839+00:00",
+  "lastCheckedUTC": "2026-12-27T12:02:37.098755+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
     "bulletin": "246",
-    "pagesVisited": 19,
-    "announcementsRead": 212,
-    "opportunities": 16
+    "pagesVisited": 18,
+    "announcementsRead": 198,
+    "opportunities": 15
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-27",
-    "rangeEnd": "2026-12-26",
+    "rangeStart": "2026-11-28",
+    "rangeEnd": "2026-12-27",
     "bulletins": [
-      "228",
       "229",
       "230",
       "231",
@@ -37,7 +36,6 @@
       "246"
     ],
     "publicationDates": [
-      "2026-11-27",
       "2026-11-30",
       "2026-12-01",
       "2026-12-02",
@@ -68,11 +66,12 @@
       "2026-12-19",
       "2026-12-20",
       "2026-12-25",
-      "2026-12-26"
+      "2026-12-26",
+      "2026-12-27"
     ],
-    "issuesRead": 19,
-    "announcementsRead": 212,
-    "opportunities": 16
+    "issuesRead": 18,
+    "announcementsRead": 198,
+    "opportunities": 15
   },
   "notices": [
     {
@@ -224,16 +223,6 @@
       "bulletin": "229",
       "type": "Plaza / oposición",
       "url": "https://www.euskadi.eus/bopv2/datos/2026/11/2605104a.pdf"
-    },
-    {
-      "id": "PV-2026-5083",
-      "province": "País Vasco (BOPV)",
-      "title": "ORDEN de 19 de noviembre de 2026, de la consejera de Justicia y Derechos Humanos, por la que se nombran miembros de la comisión de valoración de méritos para el concurso específico en razón de puesto y/o idioma, para la cobertura de los puestos singularizados de los Cuerpos de Gestión Procesal y Administrativa, Tramitación Procesal y Administrativa y Auxilio Judicial de los partidos judiciales de Amurrio, Azpeitia, Balmaseda, Bergara, Durango, Gernika-Lumo, Getxo, Irun, Tolosa, Eibar y Barakaldo, así como del Instituto Vasco de Medicina Legal, de Secretaría de Gobierno y de Oficina Fiscal de Vitoria-Gasteiz y Donostia / San Sebastián, y Juzgados de Paz del partido judicial de Bilbao, convocado mediante Orden de 28 de septiembre de 2026.",
-      "entity": "Justicia y Derechos Humanos",
-      "date": "27/11/2026",
-      "bulletin": "228",
-      "type": "Plaza / oposición",
-      "url": "https://www.euskadi.eus/bopv2/datos/2026/11/2605083a.pdf"
     }
   ]
 }
