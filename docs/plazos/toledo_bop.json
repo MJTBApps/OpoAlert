@@ -1,19 +1,7 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-27T13:19:17+00:00",
+ "updatedUTC": "2026-12-27T16:21:58+00:00",
  "items": {
-  "https://bop.diputoledo.es/webEbop/DocGet?id=26115440;0&insert_number=5455&insert_year=2026": {
-   "days": 15,
-   "kind": "hábiles",
-   "text": "Las solicitudes se presentarán en el plazo de quince días hábiles, contados desde el día siguiente al de la publicación del anuncio de la convocatoria en el “Boletín Oficial del Estado”, sin perjuicio de la publicación íntegra de las bases en el “Boletín Oficial” de la provincia de Toledo y en la sede electrónica…",
-   "page": 2
-  },
-  "https://bop.diputoledo.es/webEbop/DocGet?id=26115426;0&insert_number=5441&insert_year=2026": {
-   "days": 20,
-   "kind": "hábiles",
-   "text": "El plazo de presentación de solicitudes será de veinte días hábiles, contados a partir del día siguiente al de la publicación de la convocatoria en el “Boletín Oficial” de la provincia de Toledo.",
-   "page": 1
-  },
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115467;0&insert_number=5484&insert_year=2026": {
    "days": 20,
    "kind": "hábiles",
@@ -120,7 +108,6 @@
   }
  },
  "none": [
-  "https://bop.diputoledo.es/webEbop/DocGet?id=26115429;0&insert_number=5434&insert_year=2026",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115451;0&insert_number=5467&insert_year=2026",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115481;0&insert_number=5491&insert_year=2026",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115498;0&insert_number=5506&insert_year=2026",
@@ -136,7 +123,6 @@
  ],
  "tries": {},
  "sedes": {
-  "https://bop.diputoledo.es/webEbop/DocGet?id=26115426;0&insert_number=5441&insert_year=2026": "https://mascaraque.sedelectronica.es/",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115451;0&insert_number=5467&insert_year=2026": "https://ocana.sedelectronica.es/",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115452;0&insert_number=5468&insert_year=2026": "https://quintanardelaorden.sedelectronica.es/",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115467;0&insert_number=5484&insert_year=2026": "https://quintanardelaorden.sedelectronica.es/",
@@ -152,9 +138,6 @@
   "https://bop.diputoledo.es/webEbop/DocGet?id=26125844;0&insert_number=5854&insert_year=2026": "https://sede.toledo.es/"
  },
  "sedeRaw": {
-  "https://bop.diputoledo.es/webEbop/DocGet?id=26115426;0&insert_number=5441&insert_year=2026": [
-   "https://mascaraque.sedelectronica.es/"
-  ],
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115451;0&insert_number=5467&insert_year=2026": [
    "https://ocana.sedelectronica.es/"
   ],
@@ -197,8 +180,6 @@
   ]
  },
  "sinSede": [
-  "https://bop.diputoledo.es/webEbop/DocGet?id=26115429;0&insert_number=5434&insert_year=2026",
-  "https://bop.diputoledo.es/webEbop/DocGet?id=26115440;0&insert_number=5455&insert_year=2026",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115478;0&insert_number=5494&insert_year=2026",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115498;0&insert_number=5506&insert_year=2026",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115504;0&insert_number=5521&insert_year=2026",

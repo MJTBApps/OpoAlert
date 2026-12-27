@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-27T13:19:17+00:00",
+ "updatedUTC": "2026-12-27T16:21:58+00:00",
  "items": {
   "https://www.caib.es/eboibfront/pdf/es/2026/153/1234160": {
    "days": 20,
@@ -62,12 +62,6 @@
    "text": "…Ayuntamiento de Sant Josep de sa Talaia dentro del plazo de 10 días hábiles a contar desde el siguiente al de la publicación de esta convocatoria en el Boletín Oficial de las Illes Balears (BOIB).",
    "page": 2,
    "hasta": "2026-12-14"
-  },
-  "https://www.caib.es/eboibfront/pdf/es/2026/153/1233680": {
-   "days": 20,
-   "kind": "hábiles",
-   "text": "El plazo general de presentación de solicitudes será de veinte días hábiles a partir del día siguiente a aquel en que se publique la convocatoria en el Boletín Oficial del Estado.",
-   "page": 2
   },
   "https://www.caib.es/eboibfront/pdf/es/2026/154/1234319": {
    "days": 7,
@@ -237,12 +231,6 @@
    "text": "El plazo general de presentación de solicitudes es de veinte días hábiles a partir del día siguiente al día en que se publique la convocatoria en el Boletín Oficial del Estado.",
    "page": 2
   },
-  "https://www.caib.es/eboibfront/pdf/es/2026/160/1235257": {
-   "days": 20,
-   "kind": "hábiles",
-   "text": "Noveno.- Acordar que el plazo de presentación de instancias será de veinte días hábiles, a contar a partir del día siguiente a la publicación de la convocatoria en el Boletíń Oficial del Estado.",
-   "page": 1
-  },
   "https://www.caib.es/eboibfront/pdf/es/2026/161/1235588": {
    "days": 10,
    "kind": "hábiles",
@@ -361,11 +349,22 @@
    "text": "…la Ley 39/2015, según el anexo I, en el plazo de diez días hábiles contados desde el día siguiente al de la publicación en el BOIB.",
    "page": 2,
    "hasta": "2027-01-12"
+  },
+  "https://www.caib.es/eboibfront/pdf/es/2012/160/1235257": {
+   "days": 20,
+   "kind": "hábiles",
+   "text": "Noveno.- Acordar que el plazo de presentación de instancias será de veinte días hábiles, a contar a partir del día siguiente a la publicación de la convocatoria en el Boletíń Oficial del Estado.",
+   "page": 1
+  },
+  "https://www.caib.es/eboibfront/pdf/es/2015/153/1233680": {
+   "days": 20,
+   "kind": "hábiles",
+   "text": "El plazo general de presentación de solicitudes será de veinte días hábiles a partir del día siguiente a aquel en que se publique la convocatoria en el Boletín Oficial del Estado.",
+   "page": 2
   }
  },
  "none": [
   "https://www.caib.es/eboibfront/eli/es-ib-01070504/odnz/2026/12/05/(2)/dof/spa/pdf",
-  "https://www.caib.es/eboibfront/pdf/es/2018/163/1235980",
   "https://www.caib.es/eboibfront/pdf/es/2026/153/1233596",
   "https://www.caib.es/eboibfront/pdf/es/2026/153/1234030",
   "https://www.caib.es/eboibfront/pdf/es/2026/153/1234060",
@@ -512,6 +511,7 @@
   "https://www.caib.es/eboibfront/pdf/es/2026/162/1235884",
   "https://www.caib.es/eboibfront/pdf/es/2026/162/1235885",
   "https://www.caib.es/eboibfront/pdf/es/2026/162/1235894",
+  "https://www.caib.es/eboibfront/pdf/es/2026/163/1235980",
   "https://www.caib.es/eboibfront/pdf/es/2026/163/1235990",
   "https://www.caib.es/eboibfront/pdf/es/2026/163/1235991",
   "https://www.caib.es/eboibfront/pdf/es/2026/163/1235993",
@@ -537,6 +537,7 @@
  ],
  "tries": {},
  "sedes": {
+  "https://www.caib.es/eboibfront/pdf/es/2012/160/1235257": "https://seu.llucmajor.org/",
   "https://www.caib.es/eboibfront/pdf/es/2026/153/1233828": "https://santjosep.sedelectronica.es/",
   "https://www.caib.es/eboibfront/pdf/es/2026/154/1234238": "https://palma.sedipualba.es/",
   "https://www.caib.es/eboibfront/pdf/es/2026/155/1234471": "https://ajfelanitx.eadministracio.cat/",
@@ -550,7 +551,6 @@
   "https://www.caib.es/eboibfront/pdf/es/2026/159/1235129": "https://seu.conselldemallorca.net/",
   "https://www.caib.es/eboibfront/pdf/es/2026/159/1235162": "https://andratx.sedelectronica.es/",
   "https://www.caib.es/eboibfront/pdf/es/2026/159/1235164": "https://andratx.sedelectronica.es/",
-  "https://www.caib.es/eboibfront/pdf/es/2026/160/1235257": "https://seu.llucmajor.org/",
   "https://www.caib.es/eboibfront/pdf/es/2026/161/1235332": "https://oposicions.caib.es/",
   "https://www.caib.es/eboibfront/pdf/es/2026/161/1235347": "https://eivissa.sedelectronica.es/",
   "https://www.caib.es/eboibfront/pdf/es/2026/161/1235416": "https://palma.sedipualba.es/",
@@ -568,6 +568,9 @@
   "https://www.caib.es/eboibfront/pdf/es/2026/164/1236353": "https://palma.sedipualba.es/"
  },
  "sedeRaw": {
+  "https://www.caib.es/eboibfront/pdf/es/2012/160/1235257": [
+   "https://seu.llucmajor.org/"
+  ],
   "https://www.caib.es/eboibfront/pdf/es/2026/153/1233596": [
    "https://www.caib.es/"
   ],
@@ -637,9 +640,6 @@
   "https://www.caib.es/eboibfront/pdf/es/2026/159/1235164": [
    "https://andratx.sedelectronica.es/",
    "https://andratx.sedeelectronica.es/"
-  ],
-  "https://www.caib.es/eboibfront/pdf/es/2026/160/1235257": [
-   "https://seu.llucmajor.org/"
   ],
   "https://www.caib.es/eboibfront/pdf/es/2026/161/1235332": [
    "https://www.caib.es/",
@@ -746,8 +746,7 @@
  },
  "sinSede": [
   "https://www.caib.es/eboibfront/eli/es-ib-01070504/odnz/2026/12/05/(2)/dof/spa/pdf",
-  "https://www.caib.es/eboibfront/pdf/es/2018/163/1235980",
-  "https://www.caib.es/eboibfront/pdf/es/2026/153/1233680",
+  "https://www.caib.es/eboibfront/pdf/es/2015/153/1233680",
   "https://www.caib.es/eboibfront/pdf/es/2026/153/1234030",
   "https://www.caib.es/eboibfront/pdf/es/2026/153/1234060",
   "https://www.caib.es/eboibfront/pdf/es/2026/153/1234064",
@@ -893,6 +892,7 @@
   "https://www.caib.es/eboibfront/pdf/es/2026/162/1235884",
   "https://www.caib.es/eboibfront/pdf/es/2026/162/1235885",
   "https://www.caib.es/eboibfront/pdf/es/2026/163/1235934",
+  "https://www.caib.es/eboibfront/pdf/es/2026/163/1235980",
   "https://www.caib.es/eboibfront/pdf/es/2026/163/1235991",
   "https://www.caib.es/eboibfront/pdf/es/2026/163/1235993",
   "https://www.caib.es/eboibfront/pdf/es/2026/163/1235998",
