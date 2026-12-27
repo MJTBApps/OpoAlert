@@ -2,25 +2,23 @@
   "schemaVersion": 1,
   "province": "Ceuta (BOCCE)",
   "source": "https://www.ceuta.es/ceuta/bocce",
-  "lastCheckedUTC": "2026-12-26T19:48:33.038717+00:00",
+  "lastCheckedUTC": "2026-12-27T12:12:34.508355+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
     "bulletin": "6681",
-    "pagesVisited": 13,
-    "announcementsRead": 96,
-    "opportunities": 18,
+    "pagesVisited": 11,
+    "announcementsRead": 86,
+    "opportunities": 17,
     "announcementsReadMeaning": "edictos del sumario de cada BOCCE (ordinarios y extraordinarios), todos localizados en el PDF completo",
-    "originalFullPdfIssues": 13,
-    "pdfPagesRead": 489
+    "originalFullPdfIssues": 11,
+    "pdfPagesRead": 394
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-27",
-    "rangeEnd": "2026-12-26",
+    "rangeStart": "2026-11-28",
+    "rangeEnd": "2026-12-27",
     "bulletins": [
-      "6673",
-      "EXTRA58",
       "EXTRA59",
       "6674",
       "6675",
@@ -34,8 +32,6 @@
       "6681"
     ],
     "publicationDates": [
-      "2026-11-27",
-      "2026-11-27",
       "2026-11-30",
       "2026-12-01",
       "2026-12-04",
@@ -67,13 +63,13 @@
       "2026-12-21",
       "2026-12-23",
       "2026-12-24",
-      "2026-12-26"
+      "2026-12-26",
+      "2026-12-27"
     ],
-    "issuesRead": 13,
-    "announcementsRead": 96,
-    "opportunities": 18,
+    "issuesRead": 11,
+    "announcementsRead": 86,
+    "opportunities": 17,
     "regularBulletins": [
-      "6673",
       "6674",
       "6675",
       "6676",
@@ -84,36 +80,11 @@
       "6681"
     ],
     "extraordinaryBulletins": [
-      "EXTRA58",
       "EXTRA59",
       "EXTRA60",
       "EXTRA61"
     ],
     "pdfEvidence": [
-      {
-        "number": "6673",
-        "date": "2026-11-27",
-        "url": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1983-noviembre/23339-bocce-6673-27-11-2026?Itemid=534",
-        "sha256": "785199614c6e221131c28ea717397b8929fb074654f86b95742810bd36d0888f",
-        "bytes": 1732248,
-        "pages": 88,
-        "edicts": [
-          789,
-          796
-        ]
-      },
-      {
-        "number": "EXTRA58",
-        "date": "2026-11-27",
-        "url": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1983-noviembre/23340-bocce-extra58-27-11-2026?Itemid=534",
-        "sha256": "f841d42500b76102a1b1530ef3810fed5db2e989acda0711b29420a4f8c187eb",
-        "bytes": 3626577,
-        "pages": 7,
-        "edicts": [
-          116,
-          117
-        ]
-      },
       {
         "number": "EXTRA59",
         "date": "2026-11-30",
@@ -435,17 +406,6 @@
       "type": "Plaza / oposición",
       "url": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1984-diciembre/23341-bocce-6674-01-12-2026?Itemid=534",
       "publisherArticle": "800"
-    },
-    {
-      "id": "CE-2026-795",
-      "province": "Ceuta (BOCCE)",
-      "title": "Decreto del Consejero de Presidencia y Gobernación, D. Alberto Ramón Gaitán Rodríguez, por el que se aprueba la convocatoria de 2 puestos de Policía Local de la Ciudad de Ceuta para la Unidad de Atestados, por el procedimiento de concurso de méritos.",
-      "entity": "Ciudad Autónoma de Ceuta",
-      "date": "27/11/2026",
-      "bulletin": "6673",
-      "type": "Plaza / oposición",
-      "url": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1983-noviembre/23339-bocce-6673-27-11-2026?Itemid=534",
-      "publisherArticle": "795"
     }
   ]
 }

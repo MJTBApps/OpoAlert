@@ -2,22 +2,21 @@
   "schemaVersion": 1,
   "province": "Cantabria (BOC)",
   "source": "https://boc.cantabria.es/boces/",
-  "lastCheckedUTC": "2026-12-26T19:49:50.218012+00:00",
+  "lastCheckedUTC": "2026-12-27T12:13:02.174814+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
     "bulletin": "246",
-    "pagesVisited": 21,
-    "announcementsRead": 886,
-    "opportunities": 56,
+    "pagesVisited": 20,
+    "announcementsRead": 834,
+    "opportunities": 48,
     "announcementsReadMeaning": "anuncios (CVE) del sumario de cada BOC, ordinarios y extraordinarios, contrastados con el XML oficial del boletín"
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-27",
-    "rangeEnd": "2026-12-26",
+    "rangeStart": "2026-11-28",
+    "rangeEnd": "2026-12-27",
     "bulletins": [
-      "229",
       "230",
       "231",
       "232",
@@ -40,7 +39,6 @@
       "246"
     ],
     "publicationDates": [
-      "2026-11-27",
       "2026-11-30",
       "2026-12-01",
       "2026-12-02",
@@ -74,13 +72,13 @@
       "2026-12-19",
       "2026-12-20",
       "2026-12-25",
-      "2026-12-26"
+      "2026-12-26",
+      "2026-12-27"
     ],
-    "issuesRead": 21,
-    "announcementsRead": 886,
-    "opportunities": 56,
+    "issuesRead": 20,
+    "announcementsRead": 834,
+    "opportunities": 48,
     "regularBulletins": [
-      "229",
       "230",
       "231",
       "232",
@@ -105,7 +103,6 @@
       "Ext. 37"
     ],
     "officialIssueIds": [
-      47765,
       47786,
       47785,
       47805,
@@ -608,86 +605,6 @@
       "bulletin": "231",
       "type": "Plaza / oposición",
       "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=443548"
-    },
-    {
-      "id": "CN-2026-9349",
-      "province": "Cantabria (BOC)",
-      "title": "Resolución de 23 de noviembre de 2026, por la que se convoca concurso específico, para la provisión de puestos de trabajo en la Oficina Fiscal, de la Comunidad Autónoma de Cantabria.",
-      "entity": "Consejería de Presidencia, Justicia, Seguridad y Simplificación Administrativa. Dirección General de Justicia y Victimas del Terrorismo",
-      "date": "27/11/2026",
-      "bulletin": "229",
-      "type": "Plaza / oposición",
-      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=443806"
-    },
-    {
-      "id": "CN-2026-9342",
-      "province": "Cantabria (BOC)",
-      "title": "Resolución Rectoral (R.R. 1488/26), por la que se convoca concurso público para la provisión de plazas de personal docente contratado temporal, en régimen de derecho laboral, en la figura de Profesor Permanente Laboral I3. Concurso número 1 P3 2026-2027.",
-      "entity": "Universidad de Cantabria",
-      "date": "27/11/2026",
-      "bulletin": "229",
-      "type": "Plaza / oposición",
-      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=443799"
-    },
-    {
-      "id": "CN-2026-9341",
-      "province": "Cantabria (BOC)",
-      "title": "Resolución Rectoral (R.R. 1486/26), por la que se convoca concurso público para la provisión de plazas de personal docente contratado temporal, en régimen de derecho laboral, en la figura de Profesorado Asociado del ámbito sanitario (Facultad de Medicina). Concurso número 4 AS 2026-2027.",
-      "entity": "Universidad de Cantabria",
-      "date": "27/11/2026",
-      "bulletin": "229",
-      "type": "Plaza / oposición",
-      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=443798"
-    },
-    {
-      "id": "CN-2026-9340",
-      "province": "Cantabria (BOC)",
-      "title": "Resolución Rectoral (R.R. 1469/26), por la que se convoca concurso público para la provisión de plazas de personal docente contratado, en régimen de derecho laboral, en la figura de Profesorado Permanente Laboral. Concurso número 2 PP 2026-2027.",
-      "entity": "Universidad de Cantabria",
-      "date": "27/11/2026",
-      "bulletin": "229",
-      "type": "Plaza / oposición",
-      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=443797"
-    },
-    {
-      "id": "CN-2026-9339",
-      "province": "Cantabria (BOC)",
-      "title": "Resolución Rectoral (R.R. 1459/26), por la que se convocan concursos de acceso a cuerpos de funcionarios docentes universitarios. Concursos número 24/26 a 45/26.",
-      "entity": "Universidad de Cantabria",
-      "date": "27/11/2026",
-      "bulletin": "229",
-      "type": "Plaza / oposición",
-      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=443796"
-    },
-    {
-      "id": "CN-2026-9338",
-      "province": "Cantabria (BOC)",
-      "title": "Resolución Rectoral (R.R. 1458/26), por la que se convocan concursos de acceso a cuerpos de funcionarios docentes universitarios. Concursos número 17/26 a 23/26 I3.",
-      "entity": "Universidad de Cantabria",
-      "date": "27/11/2026",
-      "bulletin": "229",
-      "type": "Plaza / oposición",
-      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=443795"
-    },
-    {
-      "id": "CN-2026-9337",
-      "province": "Cantabria (BOC)",
-      "title": "Resolución Rectoral (R.R. 1457/26), por la que se convoca concurso de acceso a cuerpo de funcionario docente universitario. Concurso número 16/26.",
-      "entity": "Universidad de Cantabria",
-      "date": "27/11/2026",
-      "bulletin": "229",
-      "type": "Plaza / oposición",
-      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=443794"
-    },
-    {
-      "id": "CN-2026-9336",
-      "province": "Cantabria (BOC)",
-      "title": "Resolución Rectoral (R.R. 1456/26), por la que se convocan concursos de acceso a cuerpos de funcionarios docentes universitarios. Concursos número 1/26 a 15/26.",
-      "entity": "Universidad de Cantabria",
-      "date": "27/11/2026",
-      "bulletin": "229",
-      "type": "Plaza / oposición",
-      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=443793"
     }
   ]
 }
