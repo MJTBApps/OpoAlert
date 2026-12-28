@@ -8,6 +8,7 @@ from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import urlsplit
 from xml.etree import ElementTree as ET
+from huecos import tail_gap
 from clm_common import employment,publish_audit,write_output,invalid,numbering_ok
 from provincial_common import ProvincialCoverageError
 SOURCE="https://api.euskadi.eus/bopv/administrative-acts"
@@ -103,6 +104,15 @@ def verify_pdf(url):
   r.close()
   if not good:invalid("BOPV: archivo PDF no auténtico")
  except requests.RequestException as e:invalid("BOPV: no se puede comprobar PDF "+str(e)[:200])
+def summary_codes(day,number):
+    """Códigos de los anuncios del sumario oficial del último boletín."""
+    url="https://www.euskadi.eus/bopv2/datos/Ultimo.shtml"
+    r=session().get(url,timeout=(12,34),allow_redirects=False)
+    if r.status_code!=200:invalid(f"BOPV: sumario oficial HTTP {r.status_code}")
+    html=r.content.decode("iso-8859-1")
+    if f'"{day:%Y/%m}/s{day:%y}_{int(number):04d}.pdf"' not in html:
+        invalid("BOPV: el sumario oficial no es el del boletín del RSS")
+    return set(re.findall(rf'href="{day:%Y/%m}/(\d{{7}})a\.shtml"',html))
 def latest_rss(day,previous_number,previous=None):
     """Use the official RSS only for today's issue if OpenData REST is a day behind."""
     rss="https://www.euskadi.eus/bopv2/datos/Ultimo.xml"
@@ -123,7 +133,7 @@ def latest_rss(day,previous_number,previous=None):
             invalid("BOPV: RSS más reciente no coincide con el día o número oficial")
         number=mm[1]
         items=channel.findall("item")
-        if not 5<=len(items)<=250:invalid("BOPV: índice RSS sin todos los anuncios")
+        if not 1<=len(items)<=250:invalid("BOPV: índice RSS sin todos los anuncios")
         seen=set();notices=[]
         for item in items:
             caption=" ".join((item.findtext("title") or "").split())
@@ -146,6 +156,10 @@ def latest_rss(day,previous_number,previous=None):
                     "title":caption,"entity":"Emisor: consultar anuncio oficial (BOPV)",
                     "date":day.strftime("%d/%m/%Y"),"bulletin":number,
                     "type":kind,"url":pdf})
+        # 28/12/2026: el boletín 247 solo tenía 4 anuncios. Uno tan corto se acepta si
+        # el sumario oficial lleva exactamente los mismos.
+        if len(items)<5 and summary_codes(day,number)!=seen:
+            invalid("BOPV: índice RSS sin todos los anuncios del sumario oficial")
         print("BOPV RSS",day,number,"anuncios",len(items),"candidatas",len(notices),flush=True)
         return {"day":day,"number":number,"read":len(items),"notices":notices}
     except (requests.RequestException,ET.ParseError) as ex:
@@ -160,7 +174,7 @@ def audit(today=None):
  # The REST export can trail the daily BOPV by one day: verify the official RSS
  # publication and all its metadata instead of silently omitting the new issue.
  if issues[-1]["day"]<end:
-  gap=(end-issues[-1]["day"]).days
+  gap=tail_gap(issues[-1]["day"],end)
   if gap>3:invalid("BOPV: índice oficial atrasado más de tres días")
   # Fines de semana y festivos no hay BOPV: solo se exige el RSS de hoy en día laborable.
   if end.weekday()<5:

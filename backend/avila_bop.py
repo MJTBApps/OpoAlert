@@ -10,6 +10,7 @@ from datetime import date,datetime,timedelta
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 from clm_common import employment,publish_audit,invalid,write_output,numbering_ok
+from provincial_common import ProvincialCoverageError
 
 HOST="www.diputacionavila.es"
 # Fuente estable (la app la compara); el archivo se publica en una página por año.
@@ -70,6 +71,9 @@ def official_pdf(u,day):
         return u._replace(netloc=HOST)
     return u
 
+class ListingPending(ProvincialCoverageError):
+    """La ficha existe, pero aún como «B.O.P. 0/26» y sin ningún anuncio."""
+
 def parse(html,day):
     soup=BeautifulSoup(html,"html.parser")
     h=soup.find("h3")
@@ -82,7 +86,12 @@ def parse(html,day):
     print("AVILA_NUM",day,number,"TEXT",body[body.find("B.O.P.")-80:body.find("B.O.P.")+65],flush=True)
     notices=[];all_ids=set()
     lists=soup.select("div.listado")
-    if not lists:invalid("Ávila: faltan bloques de anuncios")
+    if not lists:
+        # 28/12/2026: a las 15:50 la ficha de hoy seguía con el número 0 y sin anuncios.
+        if int(number)==0:
+            raise ListingPending(f"Ávila: ficha del {day} todavía sin número ni anuncios")
+        invalid("Ávila: faltan bloques de anuncios")
+    if int(number)==0:invalid("Ávila: boletín con anuncios y sin número")
     for block in lists:
         org=block.find("span")
         agency=org.get_text(" ",strip=True) if org else ""
@@ -139,8 +148,15 @@ def scan(day):
 def audit(today=None):
     end=today or date.today();start=end-timedelta(days=29)
     days=issues(start,end)
+    def read(day):
+        try:return scan(day)
+        except ListingPending as ex:
+            # Solo puede faltar el boletín de hoy: se leerá en la siguiente ronda.
+            if day!=end:raise
+            print("AVILA PENDIENTE",day,ex,flush=True)
+            return None
     with ThreadPoolExecutor(max_workers=5) as pool:
-        rows=list(pool.map(scan,days))
+        rows=[x for x in pool.map(read,days) if x]
     if not numbering_ok([(x["day"],int(x["number"])) for x in rows]):
         invalid("Ávila: faltan ediciones ordinarias o extraordinarias")
     return publish_audit(SOURCE,"Ávila",rows,today=end)
