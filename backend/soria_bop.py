@@ -6,6 +6,7 @@ from pathlib import Path
 from datetime import date,datetime,timedelta,timezone
 from concurrent.futures import ThreadPoolExecutor
 from bs4 import BeautifulSoup
+from huecos import tail_gap
 from urllib.parse import urljoin,urlsplit
 from clm_common import employment,invalid,numbering_ok
 
@@ -59,7 +60,7 @@ def archive(html,start,end):
         if start<=d<=end:
             links.append((d,int(m[1]),u))
     links=sorted(set(links))
-    if len(links)<10 or (links[0][0]-start).days>4 or (end-links[-1][0]).days>4:
+    if len(links)<10 or (links[0][0]-start).days>4 or tail_gap(links[-1][0],end)>4:
         invalid(f"Soria: índice insuficiente: {len(links)} ediciones; primera {links[0][0] if links else None}; última {links[-1][0] if links else None}")
     if not numbering_ok([(d,n) for d,n,_ in links]):
         invalid("Soria: falta número de boletín en archivo oficial")

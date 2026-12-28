@@ -34,6 +34,7 @@ import argparse,re,ssl,sys,threading,time,warnings
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date,timedelta
 from pathlib import Path
+from huecos import tail_gap
 from urllib.parse import urljoin,urlsplit
 
 import requests
@@ -311,7 +312,7 @@ def audit(today=None,get=None,workers=WORKERS,check_pdfs=True):
             fail(f"huecos en la numeración de {'extraordinarios' if extra else 'ordinarios'}: {[n for _,n in serie]}")
         check_predecessor(portal,extra,(serie[0][1],serie[0][0]),start)
     ordinary=[x for x in issues if not x["extra"]]
-    if (end-ordinary[-1]["day"]).days>4:fail(f"la hemeroteca no tiene boletines desde el {ordinary[-1]['day']}")
+    if tail_gap(ordinary[-1]["day"],end)>4:fail(f"la hemeroteca no tiene boletines desde el {ordinary[-1]['day']}")
     seen={};issue_data=[];checks=[]
     for x in issues:
         number=label(x["extra"],x["number"]);notices=[]

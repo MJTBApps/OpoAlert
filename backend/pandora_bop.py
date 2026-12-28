@@ -19,6 +19,7 @@ import json
 from math import ceil
 from pathlib import Path
 import re
+from huecos import tail_gap
 from urllib.parse import urlsplit,parse_qs,urljoin
 import requests
 from bs4 import BeautifulSoup
@@ -164,7 +165,7 @@ def fetch_index(g:Gazette,start:date,end:date,s:requests.Session)->tuple[list[di
         if offset==0:raise ProvincialCoverageError(f"{g.name}: no alcanza fecha inicial de auditoria")
         offset=max(0,offset-15)
     else:raise ProvincialCoverageError(f"{g.name}: demasiadas páginas sin alcanzar inicio")
-    if not all_entries or all_entries[-1]["date"]>end or (end-all_entries[-1]["date"]).days>4:
+    if not all_entries or all_entries[-1]["date"]>end or tail_gap(all_entries[-1]["date"],end)>4:
         raise ProvincialCoverageError(f"{g.name}: última edición ausente/desactualizada")
     if all_entries[0]["date"]>start:
         raise ProvincialCoverageError(f"{g.name}: inicio histórico no encontrado")
@@ -333,7 +334,7 @@ def audit(g:Gazette,days:int=30,today:date|None=None,
     try: issues,total,index_pages=indexer(g,start,end,s)
     finally:s.close()
     dates=[x["date"] for x in issues]
-    if dates!=sorted(set(dates)) or (end-dates[-1]).days>4 or dates[0]>start+timedelta(days=4):
+    if dates!=sorted(set(dates)) or tail_gap(dates[-1],end)>4 or dates[0]>start+timedelta(days=4):
         raise ProvincialCoverageError(f"{g.name}: indice de ediciones con huecos")
     errors=[]
     def checked(issue:dict):

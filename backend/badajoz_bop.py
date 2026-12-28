@@ -5,6 +5,7 @@ import argparse,json,re,requests,threading
 from pathlib import Path
 from datetime import date,datetime,timedelta
 from concurrent.futures import ThreadPoolExecutor
+from huecos import tail_gap
 from urllib.parse import urlsplit,urljoin,parse_qs
 from bs4 import BeautifulSoup
 from clm_common import employment,publish_audit,invalid,numbering_ok
@@ -82,7 +83,7 @@ def archive(start,end):
                 if a.get_text(" ",strip=True)!=str(day.day):invalid("Badajoz: enlace calendario inconsistente")
                 results.add(day)
     result=sorted(results)
-    if len(result)<15 or (result[0]-start).days>4 or (end-result[-1]).days>4:
+    if len(result)<15 or (result[0]-start).days>4 or tail_gap(result[-1],end)>4:
         invalid(f"Badajoz: falta histórico de 30 días: {len(result)} días")
     return result
 def normalize_code(code):

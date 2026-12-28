@@ -11,6 +11,7 @@ import argparse,re,requests,threading
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date,datetime,timedelta
 from pathlib import Path
+from huecos import tail_gap
 from urllib.parse import urlsplit
 from clm_common import employment,publish_audit,write_output,invalid,numbering_ok
 HOST="dogv.gva.es"
@@ -74,7 +75,7 @@ def calendar():
         except Exception as e:invalid("DOGV: fecha del calendario mal formada")
         if day<START or day>END or day in is_bis:invalid("DOGV: calendario duplicado o externo")
         days.append(day);is_bis[day]=row["esBis"]
-    if days!=sorted(days) or (days[0]-START).days>4 or (END-days[-1]).days>4:
+    if days!=sorted(days) or (days[0]-START).days>4 or tail_gap(days[-1],END)>4:
         invalid("DOGV: faltan primera/última edición")
     return days,is_bis
 def original_path_from_export(did,day,code):

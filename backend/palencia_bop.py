@@ -10,6 +10,7 @@ import fitz
 from datetime import date,datetime,timedelta,timezone
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
+from huecos import tail_gap
 from urllib.parse import urljoin,urlsplit
 from bs4 import BeautifulSoup
 from clm_common import employment,invalid,numbering_ok
@@ -56,7 +57,7 @@ def index_pages(start,end):
                 if key in rows and rows[key]!=full:invalid("Palencia: dos PDF para una edición")
                 rows[key]=full
     ordered=sorted(rows.items())
-    if len(ordered)<12 or (ordered[0][0][0]-start).days>4 or (end-ordered[-1][0][0]).days>4:
+    if len(ordered)<12 or (ordered[0][0][0]-start).days>4 or tail_gap(ordered[-1][0][0],end)>4:
         invalid("Palencia: faltan ediciones del último mes")
     ords=[(day,n) for (day,n,kind),url in ordered if kind=="ordinario"]
     if not numbering_ok(ords):

@@ -4,6 +4,7 @@ from __future__ import annotations
 import argparse,json,re
 from datetime import date,datetime,timedelta,timezone
 from pathlib import Path
+from huecos import tail_gap
 from provincial_common import ProvincialCoverageError
 from madrid_bocm import CATALOG,PROVINCE,pdf_ok
 
@@ -38,7 +39,7 @@ def validate(path:Path,today:date|None=None)->dict:
         or unique_dates & set(absent)
         or unique_dates | set(absent)!={(start+timedelta(days=i)).isoformat() for i in range(30)}):
         bad("días publicados/no publicados no suman 30")
-    if (end-date.fromisoformat(dates[-1])).days>4:
+    if tail_gap(date.fromisoformat(dates[-1]),end)>4:
         bad("falta la publicación más reciente")
     if any(int(n)<1 or int(n)>366 for n in numbers):bad("números imposibles")
     if any(int(b)!=int(a)+1 for a,b in zip(numbers,numbers[1:])):

@@ -5,6 +5,7 @@ import argparse,json,re,requests,threading
 from pathlib import Path
 from datetime import date,datetime,timedelta,timezone
 from concurrent.futures import ThreadPoolExecutor
+from huecos import tail_gap
 from urllib.parse import urljoin,urlsplit
 from bs4 import BeautifulSoup
 from clm_common import employment,invalid,numbering_ok
@@ -112,7 +113,7 @@ def audit(today=None):
     # Lunes, miércoles y viernes: unas 13 ediciones en 30 días, pero los festivos
     # (2/11/2026: 11) las reducen. Los huecos los detecta la numeración consecutiva.
     if len(current)<10:invalid("Zamora: faltan días de publicación de las últimas cuatro semanas")
-    if (end-current[0][0]).days>4 or (current[-1][0]-start).days>4:
+    if tail_gap(current[0][0],end)>4 or (current[-1][0]-start).days>4:
         invalid("Zamora: no se cubren los límites del periodo")
     # La lista va de la más reciente a la más antigua.
     if (any(day1<day2 for (day1,_,_),(day2,_,_) in zip(current,current[1:]))

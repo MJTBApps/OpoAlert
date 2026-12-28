@@ -12,6 +12,7 @@ from math import ceil
 from pathlib import Path
 from urllib.request import Request,urlopen
 from urllib.error import HTTPError,URLError
+from huecos import tail_gap
 from urllib.parse import urlsplit,urljoin
 from bs4 import BeautifulSoup
 import argparse,json,re,time
@@ -195,7 +196,7 @@ def audit(days:int=30,today:date|None=None,reader=scan,fetch_home=fetch)->dict:
     end=today or date.today()
     start=end-timedelta(days=days-1)
     last=latest_issue_date(fetch_home(HOME))
-    if last>end or (end-last).days>4:
+    if last>end or tail_gap(last,end)>4:
         raise ProvincialCoverageError(f"Huesca: el ultimo numero en portada es {last}")
     issues=[]
     absent=[]

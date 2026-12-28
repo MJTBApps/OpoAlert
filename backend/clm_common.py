@@ -4,6 +4,7 @@ from __future__ import annotations
 import json,re,requests,time,threading
 from pathlib import Path
 from datetime import date,datetime,timedelta,timezone
+from huecos import tail_gap
 from urllib.parse import urlsplit
 from provincial_common import ProvincialCoverageError,fold,classify
 _HTTP_THREADS=threading.local()
@@ -98,7 +99,7 @@ def publish_audit(source,province,issue_data,days=30,today=None,min_issues=15,st
     issue_data=sorted(issue_data,key=lambda x:(x["day"],str(x["number"])))
     if any(x["day"]<start or x["day"]>end for x in issue_data):
         invalid("edición fuera del intervalo de 30 días")
-    if len(issue_data)<min_issues or (end-issue_data[-1]["day"]).days>max_gap or (issue_data[0]["day"]-start).days>max_gap:
+    if len(issue_data)<min_issues or tail_gap(issue_data[-1]["day"],end)>max_gap or (issue_data[0]["day"]-start).days>max_gap:
         invalid("intervalo incompleto o boletines ausentes")
     seen=set()
     notices=[]

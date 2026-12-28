@@ -3,6 +3,7 @@
 from __future__ import annotations
 from datetime import date,timedelta,datetime
 from pathlib import Path
+from huecos import tail_gap
 from urllib.parse import urlsplit,urljoin
 from bs4 import BeautifulSoup
 from concurrent.futures import ThreadPoolExecutor
@@ -127,7 +128,7 @@ def audit(today=None):
  seq=[int(x["number"]) for x in items]
  if not 16<=len(items)<=25 or not numbering_ok([(x["day"],n) for x,n in zip(items,seq)]):
   invalid(f"Pontevedra: número de boletines incompleto: {seq}")
- if (items[0]["day"]-start).days>4 or (end-items[-1]["day"]).days>4:
+ if (items[0]["day"]-start).days>4 or tail_gap(items[-1]["day"],end)>4:
   invalid("Pontevedra: fechas inicial/final sin validar")
  return publish_audit(SOURCE,"Pontevedra",items,today=end)
 if __name__=="__main__":

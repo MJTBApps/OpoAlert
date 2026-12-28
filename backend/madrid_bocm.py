@@ -9,6 +9,7 @@ import argparse,json,re,time,threading,xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date,datetime,timedelta,timezone
 from pathlib import Path
+from huecos import tail_gap
 from urllib.parse import urljoin,urlsplit
 import requests
 from bs4 import BeautifulSoup
@@ -117,7 +118,7 @@ def archive(html:str,start:date,end:date)->list[tuple[date,int]]:
     data=sorted(found)
     if len(data)<17 or any(v>2 for v in found.values()):
         fail("catálogo no cubre 30 días o tiene duplicaciones")
-    if (end-data[-1][0]).days>4 or (data[0][0]-start).days>4:
+    if tail_gap(data[-1][0],end)>4 or (data[0][0]-start).days>4:
         fail("faltan boletines al inicio o fin de los 30 días")
     if not numbering_ok(data):
         fail("faltan números de BOCM en el calendario oficial")

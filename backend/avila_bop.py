@@ -4,6 +4,7 @@ from __future__ import annotations
 import argparse,re,requests,threading
 import fitz
 from bs4 import BeautifulSoup
+from huecos import tail_gap
 from urllib.parse import urljoin,urlsplit
 from datetime import date,datetime,timedelta
 from pathlib import Path
@@ -52,7 +53,7 @@ def issues(start,end):
             day=date(int(match[4]),int(match[3]),int(match[2]))
             if start<=day<=end:found.add(day)
     ordered=sorted(found)
-    if len(ordered)<15 or (ordered[0]-start).days>4 or (end-ordered[-1]).days>4:
+    if len(ordered)<15 or (ordered[0]-start).days>4 or tail_gap(ordered[-1],end)>4:
         invalid("Ávila: índice insuficiente para 30 días")
     return ordered
 

@@ -18,6 +18,7 @@ from datetime import date,datetime,timedelta,timezone
 import json
 from pathlib import Path
 import re
+from huecos import tail_gap
 from urllib.parse import urlsplit,parse_qs
 import xml.etree.ElementTree as ET
 import requests
@@ -266,7 +267,7 @@ def audit(days:int=30,today:date|None=None,scanner=fetch_day)->dict:
               f"{len(data['sections'])} secciones, {len(data['notices'])} candidatas",flush=True)
     if errors:
         raise ProvincialCoverageError(f"Zaragoza: {len(errors)} fechas no auditadas: "+" | ".join(errors))
-    if len(issues)<20 or (end-issues[-1]["date"]).days>4:
+    if len(issues)<20 or tail_gap(issues[-1]["date"],end)>4:
         raise ProvincialCoverageError("Zaragoza: faltan ediciones o no se ha consultado la mas reciente")
     if issues[0]["date"]>start+timedelta(days=3):
         raise ProvincialCoverageError("Zaragoza: faltan boletines al inicio del historico")

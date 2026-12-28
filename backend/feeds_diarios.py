@@ -18,6 +18,7 @@ from __future__ import annotations
 import argparse,collections,json,os,re,subprocess,sys,shutil
 from datetime import date,datetime,timedelta,timezone
 from pathlib import Path
+from huecos import tail_gap
 from urllib.parse import urlsplit
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -162,7 +163,7 @@ def validate(code,path,previous=None,today=None):
     except Exception:fail(code,"fecha de edición ilegible")
     if days!=sorted(days) or days[0]<start or days[-1]>end:fail(code,"ediciones fuera de orden o del periodo")
     gap=MAX_EDITION_GAP.get(code,4)
-    if (days[0]-start).days>gap or (end-days[-1]).days>gap:fail(code,"faltan ediciones al principio o al final")
+    if (days[0]-start).days>gap or tail_gap(days[-1],end)>gap:fail(code,"faltan ediciones al principio o al final")
     if len(set(zip(dates,map(str,numbers))))!=len(dates):fail(code,"edición duplicada")
     issues=len(dates)
     # pagesVisited puede incluir páginas de control (p. ej. el boletín anterior a la ventana).

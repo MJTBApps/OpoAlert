@@ -5,6 +5,7 @@ import argparse
 from datetime import date,datetime,timedelta,timezone
 import json,re
 from pathlib import Path
+from huecos import tail_gap
 from provincial_common import ProvincialCoverageError
 from zaragoza_bop import PROVINCE,SOURCE,safe_pdf
 
@@ -35,7 +36,7 @@ def validate(path:Path,expected_end:date|None=None)->dict:
         or set(pub)&set(absent)
         or set(pub)|set(absent)!={(start+timedelta(days=i)).isoformat() for i in range(30)}
         or hist.get("issuesRead")!=len(issue_dates)
-        or end-date.fromisoformat(pub[-1])>timedelta(days=4)):
+        or tail_gap(date.fromisoformat(pub[-1]),end)>4):
         raise ProvincialCoverageError("Zaragoza: calendario de boletines incompleto")
     numbers=[int(n) for n in nums]
     if (not all(1<=n<=366 for n in numbers) or cov.get("bulletin")!=nums[-1]):

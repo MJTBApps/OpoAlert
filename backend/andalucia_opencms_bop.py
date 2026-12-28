@@ -7,6 +7,7 @@ from dataclasses import dataclass
 from datetime import date,datetime,timedelta,timezone
 from math import ceil
 from pathlib import Path
+from huecos import tail_gap
 from urllib.parse import urljoin,urlsplit
 import requests
 from bs4 import BeautifulSoup
@@ -227,7 +228,7 @@ def audit(s:Source,days:int=30,today:date|None=None,reader=scan)->dict:
         print(s.province,day,"BOP",data["number"],"anuncios",data["read"],
               "candidatas",len(data["notices"]),flush=True)
     if (len(issues)<15 or (issues[0]["date"]-start).days>4
-        or (end-issues[-1]["date"]).days>4):
+        or tail_gap(issues[-1]["date"],end)>4):
         raise ProvincialCoverageError(f"{s.province}: cobertura mensual insuficiente")
     notices=[n for x in issues for n in x["notices"]]
     if not notices or len({x["id"] for x in notices})!=len(notices):

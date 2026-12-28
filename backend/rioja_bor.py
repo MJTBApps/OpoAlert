@@ -18,6 +18,7 @@ import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta
 from pathlib import Path
+from huecos import tail_gap
 from urllib.parse import urlencode, urlsplit
 import requests
 from defusedxml import ElementTree as ET
@@ -129,7 +130,7 @@ def calendar(end):
     items=[r for r in rows if start<=r[0]<=end]
     if len(items)<MIN_ISSUES:
         invalid(f"Histórico 30 días incompleto: {len(items)} boletines")
-    if (items[0][0]-start).days>4 or (end-items[-1][0]).days>4:
+    if (items[0][0]-start).days>4 or tail_gap(items[-1][0],end)>4:
         invalid(f"Faltan boletines al principio o al final: {items[0][0]}–{items[-1][0]} para {start}–{end}")
     print(f"BOR: calendario {start}–{end}, {len(items)} ediciones {items[0][1]}-{items[-1][1]}",flush=True)
     return items

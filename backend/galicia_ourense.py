@@ -4,6 +4,7 @@ from __future__ import annotations
 from datetime import date,timedelta
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+from huecos import tail_gap
 from urllib.parse import urlsplit
 import requests,threading,re,argparse
 from clm_common import publish_audit,write_output,invalid,numbering_ok
@@ -101,7 +102,7 @@ def audit(today=None):
     ordinarias=[x for x in editions if not x["number"].endswith("E")]
     numbers=[int(x["number"]) for x in ordinarias]
     if (len(editions)<15 or len(editions)>28 or
-        (ordinarias[0]["day"]-start).days>4 or (end-ordinarias[-1]["day"]).days>4 or
+        (ordinarias[0]["day"]-start).days>4 or tail_gap(ordinarias[-1]["day"],end)>4 or
         not numbering_ok([(x["day"],n) for x,n in zip(ordinarias,numbers)])):
         invalid(f"Ourense: BOP ordinarios no cubren 30 días: {numbers}")
     return publish_audit(SOURCE,"Ourense",editions,today=end)

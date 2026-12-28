@@ -5,6 +5,7 @@ import argparse,json,re,time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date,datetime,timedelta,timezone
 from pathlib import Path
+from huecos import tail_gap
 from urllib.parse import urlsplit,urljoin
 import requests
 from bs4 import BeautifulSoup
@@ -166,7 +167,7 @@ def audit(days:int=30,today:date|None=None,reader=scan)->dict:
         print("Cordoba",day,"BOP",row["number"],"anuncios",row["read"],
            "candidatas",len(row["notices"]),flush=True)
     if (len(issues)<15 or (issues[0]["date"]-start).days>4
-        or (end-issues[-1]["date"]).days>4):
+        or tail_gap(issues[-1]["date"],end)>4):
         raise ProvincialCoverageError("Córdoba: ediciones insuficientes")
     notices=[x for row in issues for x in row["notices"]]
     if not notices or len({x["id"] for x in notices})!=len(notices):

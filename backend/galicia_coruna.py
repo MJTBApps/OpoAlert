@@ -4,6 +4,7 @@ from __future__ import annotations
 from datetime import date,timedelta,datetime
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
+from huecos import tail_gap
 from urllib.parse import urlsplit,parse_qs,urljoin
 from bs4 import BeautifulSoup
 from clm_common import publish_audit,write_output,invalid,numbering_ok
@@ -107,7 +108,7 @@ def audit(today=None):
  result=read_day(day,leading=True)
  while result is None:
   day-=timedelta(days=1)
-  if (end-day).days>4:invalid("A Coruña: sin boletín en los últimos cinco días")
+  if tail_gap(day,end)>4:invalid("A Coruña: sin boletín en los últimos cinco días")
   result=read_day(day,leading=True)
  for i in range(30):
   if day<start:break
@@ -121,7 +122,7 @@ def audit(today=None):
  seq=[int(x["number"]) for x in issues]
  if not 15<=len(issues)<=27 or not numbering_ok([(x["day"],n) for x,n in zip(issues,seq)]):
   invalid(f"A Coruña: numeración de boletines incompleta {seq}")
- if (issues[0]["day"]-start).days>4 or (end-issues[-1]["day"]).days>4:
+ if (issues[0]["day"]-start).days>4 or tail_gap(issues[-1]["day"],end)>4:
   invalid("A Coruña: faltan boletines inicial/final")
  return publish_audit(SOURCE,"A Coruña",issues,today=end)
 if __name__=="__main__":

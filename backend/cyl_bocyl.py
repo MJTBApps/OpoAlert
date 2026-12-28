@@ -3,6 +3,7 @@
 from __future__ import annotations
 import argparse,re,requests,threading
 from bs4 import BeautifulSoup
+from huecos import tail_gap
 from urllib.parse import urlsplit,urljoin,parse_qs
 from datetime import date,datetime,timedelta
 from pathlib import Path
@@ -107,7 +108,7 @@ def audit(today=None):
         u=SOURCE+f"portada.do?m={month-1}&an={year}"
         entries |=days_in_calendar(get(u),start,end)
     ordered=sorted(entries)
-    if len(ordered)<15 or (ordered[0]-start).days>4 or (end-ordered[-1]).days>4:
+    if len(ordered)<15 or (ordered[0]-start).days>4 or tail_gap(ordered[-1],end)>4:
         invalid("BOCYL: faltan días o número de boletines")
     with ThreadPoolExecutor(max_workers=4) as pool:
         issues=list(pool.map(scan,ordered))

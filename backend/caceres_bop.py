@@ -5,6 +5,7 @@ import argparse,json,re,requests,threading,time
 from pathlib import Path
 from datetime import date,datetime,timedelta,timezone
 from concurrent.futures import ThreadPoolExecutor
+from huecos import tail_gap
 from urllib.parse import urlencode,urlsplit,parse_qs
 from clm_common import employment,publish_audit,invalid,numbering_ok
 
@@ -72,7 +73,7 @@ def archive(start,end):
                 items[(day,bid)]=bid
     entries=sorted(items)
     days=[x[0] for x in entries]
-    if (len(entries)<15 or (days[0]-start).days>4 or (end-days[-1]).days>4
+    if (len(entries)<15 or (days[0]-start).days>4 or tail_gap(days[-1],end)>4
         or len(set(days))!=len(days)):
         invalid("Cáceres: edición histórica ausente o fechas duplicadas")
     if not numbering_ok(entries):

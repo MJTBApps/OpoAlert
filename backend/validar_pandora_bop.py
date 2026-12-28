@@ -4,6 +4,7 @@ from __future__ import annotations
 import argparse,json,re
 from datetime import date,datetime,timedelta,timezone
 from pathlib import Path
+from huecos import tail_gap
 from urllib.parse import urlsplit
 from provincial_common import ProvincialCoverageError
 from pandora_bop import GAZETTES,archive_url,is_almeria_edict,pdf_url
@@ -37,7 +38,7 @@ def validate(path:Path,province:str,required_day:date|None=None)->dict:
         or hist.get("issuesRead")!=len(pub)
         or set(pub)&set(absent)
         or set(pub)|set(absent)!={(start+timedelta(days=i)).isoformat() for i in range(30)}
-        or end-date.fromisoformat(pub[-1])>timedelta(days=4)
+        or tail_gap(date.fromisoformat(pub[-1]),end)>4
         or date.fromisoformat(pub[0])-start>timedelta(days=4)):
         raise ProvincialCoverageError(f"{g.name}: archivo mensual tiene fechas incompletas")
     numbers=[int(x) for x in nums]

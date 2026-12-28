@@ -17,6 +17,7 @@ from __future__ import annotations
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date,timedelta
 from pathlib import Path
+from huecos import tail_gap
 from urllib.parse import urlsplit
 import argparse,html,re,threading,time
 import requests
@@ -120,7 +121,7 @@ def calendar(end):
     if not issues:invalid("ningún boletín en la ventana")
     if not numbering_ok([(d,n) for d,n,_ in issues]):
         invalid("numeración no consecutiva: "+", ".join(str(n) for _,n,_ in issues))
-    if (issues[0][0]-start).days>4 or (end-issues[-1][0]).days>4:
+    if (issues[0][0]-start).days>4 or tail_gap(issues[-1][0],end)>4:
         invalid(f"faltan boletines al principio o al final de {start}–{end}")
     return start,issues
 

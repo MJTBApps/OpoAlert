@@ -28,6 +28,7 @@ import argparse,hashlib,re,sys,threading,time,unicodedata
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date,timedelta
 from pathlib import Path
+from huecos import tail_gap
 from urllib.parse import urljoin,urlsplit
 
 import requests
@@ -199,7 +200,7 @@ def calendar(end,listing=None):
     ordinary=[(v[2],v[1]) for _,v in window if not v[0]]
     extras=[(v[2],v[1]) for _,v in window if v[0]]
     if len(ordinary)<MIN_ORDINARY:fail(f"solo {len(ordinary)} boletines ordinarios en 30 días")
-    if (end-ordinary[-1][0]).days>4:fail(f"el archivo no tiene boletines desde el {ordinary[-1][0]}")
+    if tail_gap(ordinary[-1][0],end)>4:fail(f"el archivo no tiene boletines desde el {ordinary[-1][0]}")
     if any(b[1]!=a[1]+1 for a,b in zip(ordinary,ordinary[1:])):fail("huecos en la numeración de ordinarios")
     if not clm_common.numbering_ok(extras):fail("huecos en la numeración de extraordinarios")
     def exists(extra,n,year=None):

@@ -5,6 +5,7 @@ import argparse,json,re,requests,threading
 from pathlib import Path
 from datetime import date,datetime,timedelta
 from concurrent.futures import ThreadPoolExecutor
+from huecos import tail_gap
 from urllib.parse import urlsplit,urljoin,parse_qs
 from bs4 import BeautifulSoup
 from clm_common import employment,publish_audit,invalid,numbering_ok
@@ -64,7 +65,7 @@ def calendar(start,end):
             invalid(f"DOE: calendario {year}-{month} sin todas sus ediciones ({matching})")
     ordered=sorted(editions)
     ords=[day for day,t in ordered if t=="o"]
-    if len(ords)<15 or (ords[0]-start).days>4 or (end-ords[-1]).days>4:
+    if len(ords)<15 or (ords[0]-start).days>4 or tail_gap(ords[-1],end)>4:
         invalid("DOE: faltan diarios del intervalo móvil")
     return ordered
 def extract_issue(html,day,kind):

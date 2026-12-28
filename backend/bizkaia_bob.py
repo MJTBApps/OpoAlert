@@ -5,6 +5,7 @@ import argparse,re,requests,threading,time
 from datetime import date,timedelta
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
+from huecos import tail_gap
 from urllib.parse import urlsplit
 from bs4 import BeautifulSoup
 from clm_common import employment,publish_audit,write_output,invalid
@@ -109,7 +110,7 @@ def audit(today=None):
    n=find_number(last_day) if last_day.weekday()<5 else None
    if n is None:last_day-=timedelta(days=1)
   if n is None:invalid("Bizkaia: no se localiza el último boletín del periodo")
- if last_day>end or (end-last_day).days>4:invalid(f"Bizkaia: último boletín {n} del {last_day} fuera del periodo")
+ if last_day>end or tail_gap(last_day,end)>4:invalid(f"Bizkaia: último boletín {n} del {last_day} fuera del periodo")
  # Recorrer hacia atrás los días laborables: cada BOB tiene el número anterior.
  # Un día laborable sin boletín (festivo) no consume número; se admiten pocos.
  # Al pasar al año anterior la numeración no sigue: se localiza de nuevo.

@@ -5,6 +5,7 @@ from datetime import date,timedelta,datetime
 from pathlib import Path
 from bs4 import BeautifulSoup
 from concurrent.futures import ThreadPoolExecutor
+from huecos import tail_gap
 from urllib.parse import urlsplit,urljoin
 from clm_common import publish_audit,write_output,invalid,numbering_ok
 from galicia_common import galicia_employment
@@ -90,7 +91,7 @@ def audit(today=None):
  nums=[int(x["number"]) for x in issues]
  if len(issues)<15 or not numbering_ok([(x["day"],n) for x,n in zip(issues,nums)]):
   invalid(f"DOG: falta alguna edición {nums}")
- if (issues[0]["day"]-start).days>4 or (end-issues[-1]["day"]).days>4:
+ if (issues[0]["day"]-start).days>4 or tail_gap(issues[-1]["day"],end)>4:
   invalid("DOG: extremos del periodo incompletos")
  return publish_audit(SOURCE,"Galicia (DOG)",issues,today=end)
 if __name__=="__main__":

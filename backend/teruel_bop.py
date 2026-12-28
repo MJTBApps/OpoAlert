@@ -16,6 +16,7 @@ from math import ceil
 from pathlib import Path
 import re
 import time
+from huecos import tail_gap
 from urllib.parse import urlsplit
 import requests
 from bs4 import BeautifulSoup
@@ -240,7 +241,7 @@ def audit(days:int=30,today:date|None=None,scanner=scan,session_factory=official
         latest,latest_number=parse_home(request(s,HOME))
     finally:
         s.close()
-    if latest>end or (end-latest).days>4:
+    if latest>end or tail_gap(latest,end)>4:
         raise ProvincialCoverageError(f"Teruel: BOP portada desactualizado {latest}")
     issues=[]
     absent=[]

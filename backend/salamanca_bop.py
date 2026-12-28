@@ -11,6 +11,7 @@ import argparse,io,re,threading,time,unicodedata
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date,timedelta
 from pathlib import Path
+from huecos import tail_gap
 from urllib.parse import urlsplit
 import requests
 from pypdf import PdfReader
@@ -248,7 +249,7 @@ def check_calendar(pub,control,start,end):
     if len(pub)<MIN_ISSUES:bad(f"Histórico 30 días incompleto: {len(pub)} boletines")
     # publish_audit admits up to 4 days at each end (e.g. Holy Thursday/Good Friday
     # before a weekend); the control edition proves nothing is missing at the start.
-    if (pub[0]["day"]-start).days>4 or (end-pub[-1]["day"]).days>4:
+    if (pub[0]["day"]-start).days>4 or tail_gap(pub[-1]["day"],end)>4:
         bad(f"Primer o último boletín demasiado lejos de la ventana: {pub[0]['day']}–{pub[-1]['day']}")
     seq=[control]+[(x["day"],x["number"]) for x in pub]
     if not numbering_ok(seq):

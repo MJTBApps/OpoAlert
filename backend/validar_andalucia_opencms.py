@@ -4,6 +4,7 @@ from __future__ import annotations
 import argparse,json,re
 from datetime import date,datetime,timedelta,timezone
 from pathlib import Path
+from huecos import tail_gap
 from provincial_common import ProvincialCoverageError
 from andalucia_opencms_bop import SOURCES,home,pdf_url_ok
 from clm_common import numbering_ok
@@ -37,7 +38,7 @@ def validate(path:Path,province:str,today:date|None=None)->dict:
         or not isinstance(numbers,list) or len(numbers)!=len(published)
         or len(pdfs)!=len(published) or len(set(pdfs))!=len(pdfs)
         or history.get("issuesRead")!=len(published)
-        or (end-date.fromisoformat(published[-1])).days>4):
+        or tail_gap(date.fromisoformat(published[-1]),end)>4):
         raise ProvincialCoverageError(f"{s.province}: historial o PDF faltantes")
     for x in pdfs:
         if not pdf_url_ok(s,x,True):raise ProvincialCoverageError(f"{s.province}: PDF de boletin no oficial")

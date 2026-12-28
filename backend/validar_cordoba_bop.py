@@ -4,6 +4,7 @@ from __future__ import annotations
 import argparse,json,re
 from datetime import date,datetime,timedelta,timezone
 from pathlib import Path
+from huecos import tail_gap
 from provincial_common import ProvincialCoverageError
 from cordoba_bop import HOME,PROVINCE,pdf_valid
 from clm_common import numbering_ok
@@ -31,7 +32,7 @@ def validate(path:Path,today:date|None=None)->dict:
   or set(absent)|set(dates)!={(start+timedelta(days=i)).isoformat() for i in range(30)}
   or len(nums)!=len(dates) or len(pdfs)!=len(dates)
   or len(set(pdfs))!=len(pdfs) or hist.get("issuesRead")!=len(dates)
-  or (end-date.fromisoformat(dates[-1])).days>4):
+  or tail_gap(date.fromisoformat(dates[-1]),end)>4):
   raise ProvincialCoverageError("Cordoba: faltan boletines o fechas")
  if not numbering_ok([(date.fromisoformat(d),int(n)) for d,n in zip(dates,nums)]):
   raise ProvincialCoverageError("Cordoba: salto de número BOP")

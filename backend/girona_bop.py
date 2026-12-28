@@ -10,6 +10,7 @@ from datetime import date, datetime, timedelta, timezone
 import json
 from pathlib import Path
 import re
+from huecos import tail_gap
 from urllib.parse import urlsplit
 from urllib.request import Request, urlopen
 from urllib.error import HTTPError, URLError
@@ -125,7 +126,7 @@ def audit(days:int=30, today:date|None=None, fetch=download) -> dict:
     start=end-timedelta(days=29)
     current=parse_issue(fetch(BASE))
     latest=current["date"]
-    if latest>end or (end-latest).days>4:
+    if latest>end or tail_gap(latest,end)>4:
         raise ProvincialCoverageError(f"Girona: ultimo boletin muy antiguo o futuro: {latest}")
     if current["number"]<3:
         raise ProvincialCoverageError("Girona: cruce de año pendiente de comprobacion")
