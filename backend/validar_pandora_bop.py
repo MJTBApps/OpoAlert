@@ -52,6 +52,14 @@ def validate(path:Path,province:str,required_day:date|None=None)->dict:
             raise ProvincialCoverageError(f"{g.name}: faltan ediciones entre fechas")
     if cov.get("bulletin")!=nums[-1]:
         raise ProvincialCoverageError(f"{g.name}: el ultimo numero BOP no coincide")
+    # Solo los últimos boletines de Almería pueden venir del buscador oficial, sin el PDF
+    # del boletín entero, mientras la hemeroteca no los tenga.
+    searched=hist.get("officialSearchDates",[])
+    if (not isinstance(searched,list) or (searched and not g.almeria)
+        or searched!=pub[len(pub)-len(searched):] or len(searched)>11
+        or any((u is None)!=(d in searched) for d,u in zip(pub,pdfs))):
+        raise ProvincialCoverageError(f"{g.name}: boletines del buscador oficial incoherentes")
+    pdfs=[u for u in pdfs if u is not None]
     for u in pdfs:
         pdf_url(g,u)
     if len(set(pdfs))!=len(pdfs):
@@ -85,6 +93,7 @@ def validate(path:Path,province:str,required_day:date|None=None)->dict:
             or not str(notice.get("title","")).strip()
             or not str(notice.get("entity","")).strip()
             or notice.get("type") not in ("Plaza / oposición","Bolsa de trabajo")
+            or (day.isoformat() in searched and not is_almeria_edict(url))
             or not (is_almeria_edict(url) if g.almeria and "/bop/services/manager/edicto/" in url else pdf_url_ok(g,url))):
             raise ProvincialCoverageError(f"{g.name}: anuncio o PDF original no valido {ident}")
         seen.add(ident)

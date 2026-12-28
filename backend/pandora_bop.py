@@ -19,6 +19,7 @@ import json
 from math import ceil
 from pathlib import Path
 import re
+from almeria_buscador import missing_issues
 from huecos import tail_gap
 from urllib.parse import urlsplit,parse_qs,urljoin
 import requests
@@ -61,6 +62,9 @@ AL_AGENCY=re.compile(
     r"(?:AYUNTAMIENTO|DIPUTACI[ÓO]N|MANCOMUNIDAD|CONSORCIO|"
     r"JUNTA DE ANDALUC[ÍI]A|ENTIDAD LOCAL|UNIVERSIDAD|"
     r"C[ÁA]MARA OFICIAL|COMUNIDAD DE REGANTES|TRIBUNAL|MINISTERIO|GESTI[ÓO]N DE AGUAS|EMPRESA MUNICIPAL|SOCIEDAD P[ÚU]BLICA)\b",re.I)
+
+CANCELLED=("anulacion de la convocatoria","anulacion del proceso",
+           "cancelacion de la convocatoria","desistimiento de la convocatoria")
 
 def archive_url(g:Gazette)->str:
     return f"https://{g.host}{g.folder}results.vm?q=parent:{g.archive_id}&view={g.view}"
@@ -165,7 +169,13 @@ def fetch_index(g:Gazette,start:date,end:date,s:requests.Session)->tuple[list[di
         if offset==0:raise ProvincialCoverageError(f"{g.name}: no alcanza fecha inicial de auditoria")
         offset=max(0,offset-15)
     else:raise ProvincialCoverageError(f"{g.name}: demasiadas páginas sin alcanzar inicio")
-    if not all_entries or all_entries[-1]["date"]>end or tail_gap(all_entries[-1]["date"],end)>4:
+    if not all_entries or all_entries[-1]["date"]>end:
+        raise ProvincialCoverageError(f"{g.name}: última edición posterior a hoy o ausente")
+    if g.almeria and tail_gap(all_entries[-1]["date"],end)>1:
+        # Falta algún día laborable: la hemeroteca va atrasada (28/12/2026) o fue
+        # festivo local. Lo aclara el buscador oficial, que se actualiza cada día.
+        all_entries+=missing_issues(all_entries[-1]["date"],end,session)
+    if tail_gap(all_entries[-1]["date"],end)>4:
         raise ProvincialCoverageError(f"{g.name}: última edición ausente/desactualizada")
     if all_entries[0]["date"]>start:
         raise ProvincialCoverageError(f"{g.name}: inicio histórico no encontrado")
@@ -228,7 +238,7 @@ def split_ocr(g:Gazette,text:str,day:date)->tuple[list[dict],int]:
         fragment=text[match.end():end]
         before=text[max(0,match.start()-850):match.start()]
         agency,title=identify(g,fragment,before,match.group(0))
-        if any(x in fold(title) for x in ("anulacion de la convocatoria","anulacion del proceso","cancelacion de la convocatoria","desistimiento de la convocatoria")):
+        if any(x in fold(title) for x in CANCELLED):
             continue
         kind=classify(title)
         if kind is None:continue
@@ -303,7 +313,35 @@ def candidate_url(g:Gazette,day:date,code:int,edition_pdf:str,s:requests.Session
             return edition_pdf
     return edition_pdf
 
+def scan_searched(g:Gazette,issue:dict,session_factory=session)->dict:
+    """Boletín leído en el buscador oficial: cada candidata enlaza con el PDF de su edicto."""
+    day,number=issue["date"],issue["number"]
+    out=[]
+    s=session_factory()
+    try:
+        for x in issue["rows"]:
+            title=x["title"]
+            if any(w in fold(title) for w in CANCELLED):continue
+            kind=classify(title)
+            if kind is None:continue
+            if not x["agency"]:
+                raise ProvincialCoverageError(f"{g.name} {day}: emisor de convocatoria ausente {x['code']}")
+            if len(title)>225:title=title[:225].rsplit(" ",1)[0]+"…"
+            link=f"https://{g.host}/bop/services/manager/edicto/{day.year}/{x['code']}/anuncio.pdf"
+            checked_pdf(g,link,s)
+            out.append({
+                "id":f"{g.code}-{day.year}-{x['code']:05d}",
+                "province":g.name,"title":title,"entity":x["agency"][:140],
+                "date":day.strftime("%d/%m/%Y"),"bulletin":str(number),
+                "type":kind,"url":link,
+            })
+    finally:s.close()
+    # El buscador no dice las páginas ni da un enlace fijo al boletín entero.
+    return {"date":day,"number":number,"read":len(issue["rows"]),"pages":0,
+            "notices":out,"pdf":None}
+
 def scan_issue(g:Gazette,issue:dict,session_factory=session)->dict:
+    if "rows" in issue:return scan_searched(g,issue,session_factory)
     s=session_factory()
     try:
         day=issue["date"]
@@ -349,7 +387,7 @@ def audit(g:Gazette,days:int=30,today:date|None=None,
             errors.append(f"{issue['date']}: {error}")
             print(f"{g.name} ERROR {errors[-1]}",flush=True)
             continue
-        if res["date"]!=issue["date"] or res["pages"]!=issue["pages"]:
+        if res["date"]!=issue["date"] or res["pages"]!=issue.get("pages",0):
             raise ProvincialCoverageError(f"{g.name}: fecha/numero páginas cambiantes")
         results.append(res)
         print(f"{g.name} {res['date']}: BOP {res['number']} · "
@@ -391,7 +429,8 @@ def audit(g:Gazette,days:int=30,today:date|None=None,
                    "originalPdfPagesRead":pages,
                    "archiveIndexPagesRead":index_pages,
                    "archiveTotalIssues":total,
-                   "editionPDFs":[x["pdf"] for x in results]},
+                   "editionPDFs":[x["pdf"] for x in results],
+                   "officialSearchDates":[x["date"].isoformat() for x in results if x["pdf"] is None]},
        "notices":notices,
     }
 
