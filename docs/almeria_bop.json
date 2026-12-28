@@ -2,26 +2,24 @@
   "schemaVersion": 1,
   "source": "https://app.dipalme.org/pandora/results.vm?q=parent:0000010919&view=boletines",
   "province": "Almería",
-  "lastCheckedUTC": "2026-12-25T21:25:47.815863+00:00",
+  "lastCheckedUTC": "2026-12-28T18:48:36.948519+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "244",
-    "pagesVisited": 544,
-    "announcementsRead": 247,
-    "opportunities": 29
+    "bulletin": "247",
+    "pagesVisited": 446,
+    "announcementsRead": 288,
+    "opportunities": 27
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-26",
-    "rangeEnd": "2026-12-25",
-    "issuesRead": 16,
-    "pagesVisited": 544,
-    "announcementsRead": 247,
-    "opportunities": 29,
+    "rangeStart": "2026-11-29",
+    "rangeEnd": "2026-12-28",
+    "issuesRead": 17,
+    "pagesVisited": 446,
+    "announcementsRead": 288,
+    "opportunities": 27,
     "bulletins": [
-      "229",
-      "230",
       "231",
       "232",
       "233",
@@ -35,11 +33,12 @@
       "241",
       "242",
       "243",
-      "244"
+      "244",
+      "245",
+      "246",
+      "247"
     ],
     "publicationDates": [
-      "2026-11-26",
-      "2026-11-27",
       "2026-11-30",
       "2026-12-01",
       "2026-12-02",
@@ -53,10 +52,12 @@
       "2026-12-16",
       "2026-12-17",
       "2026-12-18",
-      "2026-12-21"
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-28"
     ],
     "nonPublicationDates": [
-      "2026-11-28",
       "2026-11-29",
       "2026-12-05",
       "2026-12-06",
@@ -66,17 +67,15 @@
       "2026-12-13",
       "2026-12-19",
       "2026-12-20",
-      "2026-12-22",
-      "2026-12-23",
       "2026-12-24",
-      "2026-12-25"
+      "2026-12-25",
+      "2026-12-26",
+      "2026-12-27"
     ],
-    "originalPdfPagesRead": 544,
+    "originalPdfPagesRead": 446,
     "archiveIndexPagesRead": 2,
     "archiveTotalIssues": 48219,
     "editionPDFs": [
-      "https://app.dipalme.org/pandora/high.raw?id=0000392802&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+26%2F11%2F2026.pdf",
-      "https://app.dipalme.org/pandora/high.raw?id=0000392803&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+27%2F11%2F2026.pdf",
       "https://app.dipalme.org/pandora/high.raw?id=0000392804&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+30%2F11%2F2026.pdf",
       "https://app.dipalme.org/pandora/high.raw?id=0000392805&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+1%2F12%2F2026.pdf",
       "https://app.dipalme.org/pandora/high.raw?id=0000392806&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+2%2F12%2F2026.pdf",
@@ -90,10 +89,48 @@
       "https://app.dipalme.org/pandora/high.raw?id=0000392814&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+16%2F12%2F2026.pdf",
       "https://app.dipalme.org/pandora/high.raw?id=0000392815&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+17%2F12%2F2026.pdf",
       "https://app.dipalme.org/pandora/high.raw?id=0000392816&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+18%2F12%2F2026.pdf",
-      "https://app.dipalme.org/pandora/high.raw?id=0000392817&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+21%2F12%2F2026.pdf"
+      "https://app.dipalme.org/pandora/high.raw?id=0000392817&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+21%2F12%2F2026.pdf",
+      null,
+      null,
+      null
+    ],
+    "officialSearchDates": [
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-28"
     ]
   },
   "notices": [
+    {
+      "id": "AM-2026-03476",
+      "province": "Almería",
+      "title": "BASES DE CONVOCATORIA PARA LA PROVISIÓN COMO PERSONAL LABORAL FIJO Y MEDIANTE OPOSICIÓN DE UNA PLAZA DE OPERARIO DE SERVICIOS MÚLTIPLES",
+      "entity": "AYUNTAMIENTO DE LIJAR",
+      "date": "28/12/2026",
+      "bulletin": "247",
+      "type": "Plaza / oposición",
+      "url": "https://app.dipalme.org/bop/services/manager/edicto/2026/3476/anuncio.pdf"
+    },
+    {
+      "id": "AM-2026-03591",
+      "province": "Almería",
+      "title": "BASES DE CONVOCATORIA PARA LA PROVISIÓN COMO PERSONAL LABORAL, MEDIANTE CONCURSO-OPOSICIÓN Y PROMOCIÓN INTERNA DE UNA PLAZA DE OFICIAL",
+      "entity": "AYUNTAMIENTO DE EL EJIDO",
+      "date": "22/12/2026",
+      "bulletin": "245",
+      "type": "Plaza / oposición",
+      "url": "https://app.dipalme.org/bop/services/manager/edicto/2026/3591/anuncio.pdf"
+    },
+    {
+      "id": "AM-2026-03423",
+      "province": "Almería",
+      "title": "BASES DE CONVOCATORIA PARA LA PROVISIÓN CON CARÁCTER INTERINO Y MEDIANTE CONCURSO-OPOSICIÓN DE UNA PLAZA DE CAPATAZ DE OBRAS Y SERVICIOS",
+      "entity": "AYUNTAMIENTO DE BERJA",
+      "date": "22/12/2026",
+      "bulletin": "245",
+      "type": "Plaza / oposición",
+      "url": "https://app.dipalme.org/bop/services/manager/edicto/2026/3423/anuncio.pdf"
+    },
     {
       "id": "AM-2026-03570",
       "province": "Almería",
@@ -162,7 +199,7 @@
       "date": "15/12/2026",
       "bulletin": "240",
       "type": "Plaza / oposición",
-      "url": "https://app.dipalme.org/bop/services/manager/edicto/2026/3331/anuncio.pdf"
+      "url": "https://app.dipalme.org/pandora/high.raw?id=0000392813&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+15%2F12%2F2026.pdf"
     },
     {
       "id": "AM-2026-03330",
@@ -333,56 +370,6 @@
       "bulletin": "231",
       "type": "Plaza / oposición",
       "url": "https://app.dipalme.org/bop/services/manager/edicto/2026/3192/anuncio.pdf"
-    },
-    {
-      "id": "AM-2026-03351",
-      "province": "Almería",
-      "title": "De conformidad con lo establecido en las bases de la convocatoria de oposición para la provisión en propiedad de cuatro plazas de administrativo/a de administración general, se ha dictado resolución de la Presidencia núm.…",
-      "entity": "DIPUTACIÓN PROVINCIAL DE ALMERÍA AREA DE RECURSOS HUMANOS Y CONTRATACION",
-      "date": "27/11/2026",
-      "bulletin": "230",
-      "type": "Plaza / oposición",
-      "url": "https://app.dipalme.org/bop/services/manager/edicto/2026/3351/anuncio.pdf"
-    },
-    {
-      "id": "AM-2026-03336",
-      "province": "Almería",
-      "title": "De conformidad con lo establecido en las bases de la convocatoria de concurso oposición para la provisión en propiedad de dos plazas de auxiliar de formación universitaria e informática, se ha dictado resolución de la…",
-      "entity": "DIPUTACIÓN PROVINCIAL DE ALMERÍA AREA DE RECURSOS HUMANOS Y CONTRATACION",
-      "date": "26/11/2026",
-      "bulletin": "229",
-      "type": "Plaza / oposición",
-      "url": "https://app.dipalme.org/bop/services/manager/edicto/2026/3336/anuncio.pdf"
-    },
-    {
-      "id": "AM-2026-03315",
-      "province": "Almería",
-      "title": "RESOLUCIÓN DE ALCALDÍA N.º 853/2026, DE FECHA 13 DE NOVIEMBRE, DEL AYUNTAMIENTO DE DALÍAS POR LA QUE SE APRUEBAN LAS BASES Y LA CONVOCATORIA PARA LA SELECCIÓN EN RÉGIMEN DE INTERINIDAD MEDIANTE SISTEMA DE CONCURSO-OPOSICIÓN,…",
-      "entity": "AYUNTAMIENTO DE DALIAS",
-      "date": "26/11/2026",
-      "bulletin": "229",
-      "type": "Plaza / oposición",
-      "url": "https://app.dipalme.org/bop/services/manager/edicto/2026/3315/anuncio.pdf"
-    },
-    {
-      "id": "AM-2026-03302",
-      "province": "Almería",
-      "title": "ANUNCIO RELATIVO A RECTIFICACIÓN DE LAS BASES DE LA CONVOCATORIA PARA LA PROVISIÓN EN PROPIEDAD DE UNA PLAZA DE ADMINISTRATIVO COMO FUNCIONARIO DE CARRERA, Y LA CREACIÓN DE UNA LISTA DE ESPERA, MEDIANTE EL SISTEMA DE…",
-      "entity": "AYUNTAMIENTO DE MARIA",
-      "date": "26/11/2026",
-      "bulletin": "229",
-      "type": "Plaza / oposición",
-      "url": "https://app.dipalme.org/bop/services/manager/edicto/2026/3302/anuncio.pdf"
-    },
-    {
-      "id": "AM-2026-03287",
-      "province": "Almería",
-      "title": "Expediente nº: 144/2026 Unidad Gestora: LM04. PERSONAL/RRHH Asunto: Provisión de una plaza de funcionario de carrera Ingeniero Industrial y creación de bolsa Documento firmado electrónicamente. Verificable en…",
-      "entity": "AYUNTAMIENTO DE LA MOJONERA",
-      "date": "26/11/2026",
-      "bulletin": "229",
-      "type": "Bolsa de trabajo",
-      "url": "https://app.dipalme.org/bop/services/manager/edicto/2026/3287/anuncio.pdf"
     }
   ]
 }
