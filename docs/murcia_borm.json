@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Región de Murcia (BORM)",
   "source": "https://transparencia.carm.es/rest-services/services/restFile/BORMIndice.json",
-  "lastCheckedUTC": "2026-12-27T20:03:25.315978+00:00",
+  "lastCheckedUTC": "2026-12-28T12:04:04.875624+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "297",
+    "bulletin": "298",
     "pagesVisited": 24,
-    "announcementsRead": 610,
-    "opportunities": 51
+    "announcementsRead": 625,
+    "opportunities": 55
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-28",
-    "rangeEnd": "2026-12-27",
+    "rangeStart": "2026-11-29",
+    "rangeEnd": "2026-12-28",
     "bulletins": [
-      "276",
       "277",
       "278",
       "279",
@@ -39,10 +38,10 @@
       "11E",
       "295",
       "296",
-      "297"
+      "297",
+      "298"
     ],
     "publicationDates": [
-      "2026-11-28",
       "2026-11-30",
       "2026-12-01",
       "2026-12-02",
@@ -65,7 +64,8 @@
       "2026-12-23",
       "2026-12-23",
       "2026-12-24",
-      "2026-12-26"
+      "2026-12-26",
+      "2026-12-28"
     ],
     "nonPublicationDates": [
       "2026-11-29",
@@ -78,10 +78,60 @@
       "2026-12-27"
     ],
     "issuesRead": 24,
-    "announcementsRead": 610,
-    "opportunities": 51
+    "announcementsRead": 625,
+    "opportunities": 55
   },
   "notices": [
+    {
+      "id": "MU-2026-6512",
+      "province": "Región de Murcia (BORM)",
+      "title": "Resolución de la Directora Gerente del Servicio Murciano de Salud por la que se convoca para su provisión, mediante el sistema de concurso de méritos, un puesto de Jefatura de Servicio de Oftalmología en el Complejo Hospitalario Universitario de Cartagena de la Gerencia del Área de Salud II (Cartagena).",
+      "entity": "Consejería de Salud - Servicio Murciano de Salud",
+      "date": "28/12/2026",
+      "bulletin": "298",
+      "type": "Plaza / oposición",
+      "url": "https://www.borm.es/services/anuncio/847196/pdf"
+    },
+    {
+      "id": "MU-2026-6511",
+      "province": "Región de Murcia (BORM)",
+      "title": "Resolución de la Directora Gerente del Servicio Murciano de Salud por la que se convoca para su provisión, mediante el sistema de concurso de méritos, un puesto de Jefatura de Servicio de Neurología en el Complejo Hospitalario Universitario de Cartagena de la Gerencia del Área de Salud II (Cartagena).",
+      "entity": "Consejería de Salud - Servicio Murciano de Salud",
+      "date": "28/12/2026",
+      "bulletin": "298",
+      "type": "Plaza / oposición",
+      "url": "https://www.borm.es/services/anuncio/847195/pdf"
+    },
+    {
+      "id": "MU-2026-6508",
+      "province": "Región de Murcia (BORM)",
+      "title": "Resolución Rectoral de la Universidad Politécnica de Cartagena, por la que se convocan pruebas selectivas para la provisión de cinco plazas de la Escala de Gestión de esta Universidad, mediante el sistema de promoción interna.",
+      "entity": "Consejería de Medio Ambiente, Industria, Universidades, Investigación y Mar Menor - Universidad Politécnica de Cartagena",
+      "date": "28/12/2026",
+      "bulletin": "298",
+      "type": "Plaza / oposición",
+      "url": "https://www.borm.es/services/anuncio/847192/pdf"
+    },
+    {
+      "id": "MU-2026-6507",
+      "province": "Región de Murcia (BORM)",
+      "title": "Anuncio de la Resolución del Rector de la Universidad de Murcia R-1729/2026 de 21 de diciembre, referente a la convocatoria para proveer una plaza de Titulado/a Superior de la misma.",
+      "entity": "Consejería de Medio Ambiente, Industria, Universidades, Investigación y Mar Menor - Universidad de Murcia",
+      "date": "28/12/2026",
+      "bulletin": "298",
+      "type": "Plaza / oposición",
+      "url": "https://www.borm.es/services/anuncio/847191/pdf"
+    },
+    {
+      "id": "MU-2026-6506",
+      "province": "Región de Murcia (BORM)",
+      "title": "Anuncio de la Resolución del Rector de la Universidad de Murcia R-1728/2026 de 21 de diciembre, referente a la convocatoria para proveer cinco plazas de Investigador/a Licenciado/a de la misma.",
+      "entity": "Consejería de Medio Ambiente, Industria, Universidades, Investigación y Mar Menor - Universidad de Murcia",
+      "date": "28/12/2026",
+      "bulletin": "298",
+      "type": "Plaza / oposición",
+      "url": "https://www.borm.es/services/anuncio/847190/pdf"
+    },
     {
       "id": "MU-2026-6501",
       "province": "Región de Murcia (BORM)",
@@ -581,16 +631,6 @@
       "bulletin": "278",
       "type": "Plaza / oposición",
       "url": "https://www.borm.es/services/anuncio/846615/pdf"
-    },
-    {
-      "id": "MU-2026-5902",
-      "province": "Región de Murcia (BORM)",
-      "title": "Anuncio de bases para la provisión en propiedad de una plaza de Técnico Responsable de Actividades, Mantenimiento y Riesgos Laborales del Ayuntamiento de Bullas, mediante concurso-oposición libre.",
-      "entity": "Bullas",
-      "date": "28/11/2026",
-      "bulletin": "276",
-      "type": "Plaza / oposición",
-      "url": "https://www.borm.es/services/anuncio/846584/pdf"
     }
   ]
 }
