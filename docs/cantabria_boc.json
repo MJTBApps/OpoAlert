@@ -2,20 +2,20 @@
   "schemaVersion": 1,
   "province": "Cantabria (BOC)",
   "source": "https://boc.cantabria.es/boces/",
-  "lastCheckedUTC": "2026-12-27T20:08:27.747661+00:00",
+  "lastCheckedUTC": "2026-12-28T11:50:07.864505+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "246",
-    "pagesVisited": 20,
-    "announcementsRead": 834,
-    "opportunities": 48,
+    "bulletin": "247",
+    "pagesVisited": 21,
+    "announcementsRead": 876,
+    "opportunities": 50,
     "announcementsReadMeaning": "anuncios (CVE) del sumario de cada BOC, ordinarios y extraordinarios, contrastados con el XML oficial del boletín"
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-28",
-    "rangeEnd": "2026-12-27",
+    "rangeStart": "2026-11-29",
+    "rangeEnd": "2026-12-28",
     "bulletins": [
       "230",
       "231",
@@ -36,7 +36,8 @@
       "Ext. 37",
       "244",
       "245",
-      "246"
+      "246",
+      "247"
     ],
     "publicationDates": [
       "2026-11-30",
@@ -58,10 +59,10 @@
       "2026-12-21",
       "2026-12-22",
       "2026-12-23",
-      "2026-12-24"
+      "2026-12-24",
+      "2026-12-28"
     ],
     "nonPublicationDates": [
-      "2026-11-28",
       "2026-11-29",
       "2026-12-05",
       "2026-12-06",
@@ -75,9 +76,9 @@
       "2026-12-26",
       "2026-12-27"
     ],
-    "issuesRead": 20,
-    "announcementsRead": 834,
-    "opportunities": 48,
+    "issuesRead": 21,
+    "announcementsRead": 876,
+    "opportunities": 50,
     "regularBulletins": [
       "230",
       "231",
@@ -95,7 +96,8 @@
       "243",
       "244",
       "245",
-      "246"
+      "246",
+      "247"
     ],
     "extraordinaryBulletins": [
       "Ext. 35",
@@ -122,10 +124,31 @@
       48105,
       48065,
       48067,
-      48085
+      48085,
+      48066
     ]
   },
   "notices": [
+    {
+      "id": "CN-2026-10249",
+      "province": "Cantabria (BOC)",
+      "title": "Bases específicas de la convocatoria para la cobertura en propiedad, mediante el sistema de oposición libre, de una (1) plaza de Ingeniero/a Técnico Industrial. Expediente 2026/3039.",
+      "entity": "Ayuntamiento de Reinosa",
+      "date": "28/12/2026",
+      "bulletin": "247",
+      "type": "Plaza / oposición",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=445092"
+    },
+    {
+      "id": "CN-2026-10248",
+      "province": "Cantabria (BOC)",
+      "title": "Bases reguladoras y convocatoria del proceso selectivo, mediante concurso-oposición, para la cobertura de una plaza de Administrativo de la escala de Administración General en régimen de personal funcionario de carrera.",
+      "entity": "Ayuntamiento de Argoños",
+      "date": "28/12/2026",
+      "bulletin": "247",
+      "type": "Plaza / oposición",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=445091"
+    },
     {
       "id": "CN-2026-10189",
       "province": "Cantabria (BOC)",
