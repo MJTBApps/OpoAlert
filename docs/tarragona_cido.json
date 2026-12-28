@@ -2,20 +2,20 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Tarragona",
-  "lastCheckedUTC": "2026-12-27T20:03:34.839360+00:00",
+  "lastCheckedUTC": "2026-12-28T21:47:46.144951+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 143,
-    "opportunities": 143,
+    "announcementsRead": 152,
+    "opportunities": 152,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-11-28",
-    "rangeEnd": "2026-12-27",
+    "rangeStart": "2026-11-29",
+    "rangeEnd": "2026-12-28",
     "publicationDates": [
       "2026-11-30",
       "2026-12-01",
@@ -33,10 +33,11 @@
       "2026-12-21",
       "2026-12-22",
       "2026-12-23",
-      "2026-12-24"
+      "2026-12-24",
+      "2026-12-25",
+      "2026-12-28"
     ],
     "nonPublicationDates": [
-      "2026-11-28",
       "2026-11-29",
       "2026-12-05",
       "2026-12-06",
@@ -46,16 +47,135 @@
       "2026-12-13",
       "2026-12-15",
       "2026-12-20",
-      "2026-12-25",
       "2026-12-26",
       "2026-12-27"
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 143,
-    "opportunities": 143
+    "announcementsRead": 152,
+    "opportunities": 152
   },
   "notices": [
+    {
+      "id": "CIDO8-22723814",
+      "title": "1 plaça de Tècnic de recursos humans",
+      "entity": "Ajuntament de Móra d'Ebre",
+      "date": "28/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22723814"
+    },
+    {
+      "id": "CIDO8-22723463",
+      "title": "1 plaça d'Oficial administratiu per a l'Àrea Ecofinancera",
+      "entity": "Ajuntament de Reus - Reus Serveis Municipals, SA",
+      "date": "28/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22723463"
+    },
+    {
+      "id": "CIDO8-22723401",
+      "title": "1 plaça de Lletrat per a l'assessoria jurídica",
+      "entity": "Ajuntament de Reus - Reus Serveis Municipals, SA",
+      "date": "28/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22723401"
+    },
+    {
+      "id": "CIDO8-22723247",
+      "title": "Borsa de treball de places de Gerocultor per al Servei d'Atenció Integral a la Gent Gran en l'Àmbit Rural (SAIAR)",
+      "entity": "Ajuntament de la Torre de l'Espanyol",
+      "date": "28/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22723247"
+    },
+    {
+      "id": "CIDO8-22329601",
+      "title": "6 places d'Agent de la Policia Local",
+      "entity": "Ajuntament de l'Ametlla de Mar",
+      "date": "28/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22329601"
+    },
+    {
+      "id": "CIDO8-22085820",
+      "title": "1 plaça d'Arquitecte",
+      "entity": "Ajuntament de Vallmoll",
+      "date": "28/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22085820"
+    },
+    {
+      "id": "CIDO8-21162231",
+      "title": "1 plaça d'Arquitecte",
+      "entity": "Ajuntament de Vila-seca",
+      "date": "25/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/21162231"
+    },
+    {
+      "id": "CIDO8-22724081",
+      "title": "1 plaça de Netejador hospitalari",
+      "entity": "Ajuntament de Tortosa - Gestió Sanitària i Assistencial de Tortosa, SAM (GESAT, SAM)",
+      "date": "24/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22724081"
+    },
+    {
+      "id": "CIDO8-22724067",
+      "title": "10 places d'Infermer",
+      "entity": "Ajuntament de Tortosa - Gestió Sanitària i Assistencial de Tortosa, SAM (GESAT, SAM)",
+      "date": "24/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22724067"
+    },
+    {
+      "id": "CIDO8-22724051",
+      "title": "1 plaça de Metge nefròleg",
+      "entity": "Ajuntament de Tortosa - Gestió Sanitària i Assistencial de Tortosa, SAM (GESAT, SAM)",
+      "date": "24/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22724051"
+    },
+    {
+      "id": "CIDO8-22724030",
+      "title": "5 places de Tècnic en cures auxiliars d'infermeria",
+      "entity": "Ajuntament de Tortosa - Gestió Sanitària i Assistencial de Tortosa, SAM (GESAT, SAM)",
+      "date": "24/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22724030"
+    },
+    {
+      "id": "CIDO8-22724001",
+      "title": "2 places de Zelador",
+      "entity": "Ajuntament de Tortosa - Gestió Sanitària i Assistencial de Tortosa, SAM (GESAT, SAM)",
+      "date": "24/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22724001"
+    },
     {
       "id": "CIDO8-22716463",
       "title": "Borsa de treball de places d'Agents d'ocupació i desenvolupament local",
@@ -65,16 +185,6 @@
       "province": "Tarragona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22716463"
-    },
-    {
-      "id": "CIDO8-22085820",
-      "title": "1 plaça d'Arquitecte",
-      "entity": "Ajuntament de Vallmoll",
-      "date": "24/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22085820"
     },
     {
       "id": "CIDO8-21272084",
@@ -555,16 +665,6 @@
       "province": "Tarragona",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/21385467"
-    },
-    {
-      "id": "CIDO8-21162231",
-      "title": "1 plaça d'Arquitecte",
-      "entity": "Ajuntament de Vila-seca",
-      "date": "21/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/21162231"
     },
     {
       "id": "CIDO8-16759159",
@@ -1165,16 +1265,6 @@
       "province": "Tarragona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22582097"
-    },
-    {
-      "id": "CIDO8-22329601",
-      "title": "6 places d'Agent de la Policia Local",
-      "entity": "Ajuntament de l'Ametlla de Mar",
-      "date": "09/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22329601"
     },
     {
       "id": "CIDO8-18012454",
