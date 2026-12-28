@@ -1,18 +1,54 @@
 {
   "schemaVersion": 1,
   "source": "https://bop.dival.es/bop/xhtml/portal.xhtml",
-  "lastCheckedUTC": "2026-12-27T20:01:09.428439+00:00",
+  "lastCheckedUTC": "2026-12-28T19:26:38.917019+00:00",
   "coverage": {
-    "bulletin": "247",
+    "bulletin": "248",
     "pagesVisited": 3,
-    "announcementsRead": 58,
-    "opportunities": 8,
+    "announcementsRead": 67,
+    "opportunities": 4,
     "complete": true,
     "status": "paginator_last_page",
     "details": "Se alcanzo la ultima pagina del paginador visible."
   },
-  "countNewBulletin": 8,
+  "countNewBulletin": 4,
   "notices": [
+    {
+      "id": "2026/15742",
+      "title": "Anuncio del Ayuntamiento de Navarrés sobre la aprobación de las bases de la convocatoria de bolsa de empleo para educador/a infantil de la escuela infantil municipal.",
+      "entity": "Ayuntamiento de Navarrés",
+      "date": "28/12/2026",
+      "bulletin": "248",
+      "type": "Bolsa de trabajo",
+      "url": "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15742&lang=es"
+    },
+    {
+      "id": "2026/15739",
+      "title": "Anuncio del Ayuntamiento del Genovés sobre la aprobación de las bases de la convocatoria para la provisión en propiedad de una plaza de agente de la Policía Local, personal funcionario, por el sistema de oposición. Expediente 2528/2026.",
+      "entity": "Ayuntamiento de l Genovés",
+      "date": "28/12/2026",
+      "bulletin": "248",
+      "type": "Plaza / oposición",
+      "url": "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15739&lang=es"
+    },
+    {
+      "id": "2026/15724",
+      "title": "Anuncio del Ayuntamiento de Rafelbunyol sobre la aprobación de las bases de la convocatoria de tres plazas de administrativo/a, por promoción interna.",
+      "entity": "Ayuntamiento de Rafelbunyol",
+      "date": "28/12/2026",
+      "bulletin": "248",
+      "type": "Plaza / oposición",
+      "url": "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15724&lang=es"
+    },
+    {
+      "id": "2026/15650",
+      "title": "Anuncio del Ayuntamiento de Canet d'en Berenguer sobre la aprobación de las bases para la ampliación en dos plazas del proceso selectivo convocado inicialmente para la provisión en propiedad de una plaza de administrativo/a C1, mediante oposición por turno libre.",
+      "entity": "Ayuntamiento de Canet d'en Berenguer",
+      "date": "28/12/2026",
+      "bulletin": "248",
+      "type": "Plaza / oposición",
+      "url": "https://bop.dival.es/bop/downloads?anuncioNumReg=2026%2F15650&lang=es"
+    },
     {
       "id": "2026/15700",
       "title": "Anuncio del Ayuntamiento de Chella sobre la modificación de las bases aprobadas reguladoras y la convocatoria del proceso selectivo para la provisión en propiedad, por sistema de oposición libre, de una plaza vacante de agente de la Policía Local, oferta de empleo público del año 2023.",
@@ -611,11 +647,11 @@
   "warning": "Verifica siempre el anuncio oficial. Los plazos pueden abrirse en el BOE.",
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-28",
-    "rangeEnd": "2026-12-27",
-    "pagesVisited": 45,
-    "announcementsRead": 1073,
-    "opportunities": 66,
+    "rangeStart": "2026-11-29",
+    "rangeEnd": "2026-12-28",
+    "pagesVisited": 48,
+    "announcementsRead": 1140,
+    "opportunities": 70,
     "bulletins": [
       "230",
       "231",
@@ -634,21 +670,21 @@
       "244",
       "245",
       "246",
-      "247"
+      "247",
+      "248"
     ],
     "status": "windows_ajax_verified",
-    "verifiedUTC": "2026-12-27T20:01:09.428451+00:00",
+    "verifiedUTC": "2026-12-28T19:26:38.917031+00:00",
     "chunks": [
       {
         "start": "2026-11-30",
         "end": "2026-11-30",
-        "requestedStart": "2026-11-28",
+        "requestedStart": "2026-11-29",
         "requestedEnd": "2026-11-30",
         "publishedDates": [
           "2026-11-30"
         ],
         "nonPublicationDates": [
-          "2026-11-28",
           "2026-11-29"
         ],
         "pagesVisited": 2,
@@ -782,21 +818,24 @@
         "complete": true
       },
       {
-        "start": "2026-12-26",
-        "end": "2026-12-27",
+        "start": "2026-12-28",
+        "end": "2026-12-28",
         "requestedStart": "2026-12-26",
-        "requestedEnd": "2026-12-27",
-        "publishedDates": [],
+        "requestedEnd": "2026-12-28",
+        "publishedDates": [
+          "2026-12-28"
+        ],
         "nonPublicationDates": [
           "2026-12-26",
           "2026-12-27"
         ],
-        "pagesVisited": 0,
-        "announcementsRead": 0,
-        "bulletins": [],
-        "opportunities": 0,
-        "complete": true,
-        "status": "no_issues_in_official_calendar"
+        "pagesVisited": 3,
+        "announcementsRead": 67,
+        "bulletins": [
+          "248"
+        ],
+        "opportunities": 4,
+        "complete": true
       }
     ]
   }
