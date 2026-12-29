@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-29T00:38:26+00:00",
+ "updatedUTC": "2026-12-29T15:03:36+00:00",
  "items": {
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115467;0&insert_number=5484&insert_year=2026": {
    "days": 20,
@@ -105,6 +105,12 @@
    "kind": "naturales",
    "text": "…Anexo II de las presentes bases, dentro del plazo de veinte días naturales, contados a partir del siguiente al de la publicación del extracto de la convocatoria en el “Boletín Oficial del Estado”, la convocatoria y sus bases se publicarán íntegramente en el “Boletín Oficial” de la provincia de Toledo.",
    "page": 2
+  },
+  "https://bop.diputoledo.es/webEbop/DocGet?id=26125910;0&insert_number=5920&insert_year=2026": {
+   "days": 20,
+   "kind": "hábiles",
+   "text": "El plazo de presentación de solicitudes será de veinte días hábiles contados a partir del siguiente al de la publicación de la convocatoria en el “Boletín Oficial” de la provincia de Toledo.",
+   "page": 1
   }
  },
  "none": [
@@ -135,7 +141,8 @@
   "https://bop.diputoledo.es/webEbop/DocGet?id=26125770;0&insert_number=5784&insert_year=2026": "https://lapueblanueva.sedelectronica.es/",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26125805;0&insert_number=5814&insert_year=2026": "https://noves.sedelectronica.es/",
   "https://bop.diputoledo.es/webEbop/DocGet?id=26125814;0&insert_number=5825&insert_year=2026": "https://www.latorredestebanhambran.es/",
-  "https://bop.diputoledo.es/webEbop/DocGet?id=26125844;0&insert_number=5854&insert_year=2026": "https://sede.toledo.es/"
+  "https://bop.diputoledo.es/webEbop/DocGet?id=26125844;0&insert_number=5854&insert_year=2026": "https://sede.toledo.es/",
+  "https://bop.diputoledo.es/webEbop/DocGet?id=26125910;0&insert_number=5920&insert_year=2026": "https://sede.toledo.es/"
  },
  "sedeRaw": {
   "https://bop.diputoledo.es/webEbop/DocGet?id=26115451;0&insert_number=5467&insert_year=2026": [
@@ -177,6 +184,9 @@
   "https://bop.diputoledo.es/webEbop/DocGet?id=26125844;0&insert_number=5854&insert_year=2026": [
    "https://sede.toledo.es/",
    "https://www.toledo.es/"
+  ],
+  "https://bop.diputoledo.es/webEbop/DocGet?id=26125910;0&insert_number=5920&insert_year=2026": [
+   "https://sede.toledo.es/"
   ]
  },
  "sinSede": [

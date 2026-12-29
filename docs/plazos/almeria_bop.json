@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-29T00:38:26+00:00",
+ "updatedUTC": "2026-12-29T15:03:36+00:00",
  "items": {
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3192/anuncio.pdf": {
    "days": 20,
@@ -62,12 +62,12 @@
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3385/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3415/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3466/anuncio.pdf",
+  "https://app.dipalme.org/bop/services/manager/edicto/2026/3468/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3479/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3480/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3509/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3570/anuncio.pdf",
-  "https://app.dipalme.org/bop/services/manager/edicto/2026/3591/anuncio.pdf",
-  "https://app.dipalme.org/pandora/high.raw?id=0000392811&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+11%2F12%2F2026.pdf"
+  "https://app.dipalme.org/bop/services/manager/edicto/2026/3591/anuncio.pdf"
  ],
  "tries": {},
  "sedes": {
@@ -75,6 +75,7 @@
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3364/anuncio.pdf": "https://sede.seron.es/",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3423/anuncio.pdf": "https://www.berja.es/",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3447/anuncio.pdf": "https://www.sede.turre.es/",
+  "https://app.dipalme.org/bop/services/manager/edicto/2026/3468/anuncio.pdf": "https://sede.castrodefilabres.es/",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3480/anuncio.pdf": "https://sede.castrodefilabres.es/",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3591/anuncio.pdf": "https://sede.elejido.es/"
  },
@@ -91,6 +92,9 @@
   ],
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3447/anuncio.pdf": [
    "https://www.sede.turre.es/"
+  ],
+  "https://app.dipalme.org/bop/services/manager/edicto/2026/3468/anuncio.pdf": [
+   "https://sede.castrodefilabres.es/"
   ],
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3480/anuncio.pdf": [
    "https://sede.castrodefilabres.es/"
@@ -119,7 +123,6 @@
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3476/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3479/anuncio.pdf",
   "https://app.dipalme.org/bop/services/manager/edicto/2026/3509/anuncio.pdf",
-  "https://app.dipalme.org/bop/services/manager/edicto/2026/3570/anuncio.pdf",
-  "https://app.dipalme.org/pandora/high.raw?id=0000392811&name=00000001.original.pdf&attachment=Bolet%C3%ADn+Oficial+de+la+Provincia+de+Almer%C3%ADa+%28Almer%C3%ADa%29.+11%2F12%2F2026.pdf"
+  "https://app.dipalme.org/bop/services/manager/edicto/2026/3570/anuncio.pdf"
  ]
 }
