@@ -85,7 +85,7 @@ class FeedsDiariosTest(unittest.TestCase):
 class HomeBackupTest(unittest.TestCase):
     def test_respaldo_desde_casa(self):
         # Fuentes cuyos portales cortan a GitHub: también se leen desde casa.
-        for code in ("RI","CC","MD","PO","PL","BD"):
+        for code in ("RI","CC","MD","PO","PL","BD","LN"):
             self.assertIn(code,fd.HOME_BACKUP)
             self.assertIn(code,fd.SOURCES)
             self.assertNotIn(code,fd.HOME_ONLY)

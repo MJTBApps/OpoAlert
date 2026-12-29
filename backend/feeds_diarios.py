@@ -104,7 +104,9 @@ HIDDEN={"MA"}
 # (SSL UNEXPECTED_EOF); desde casa lee los 30 días y valida.
 # Badajoz desde el 21/12/2026: www.dip-badajoz.es no responde a GitHub (DNS y
 # tiempo agotado al conectar en las tres rondas del día); desde casa lee y valida.
-HOME_BACKUP={"RI","CC","MD","PO","PL","BD"}
+# León desde el 29/12/2026: desde las 14:50 bop.dipuleon.es contesta HTTP 503 a
+# GitHub en las tres rondas de la tarde; desde casa lee los 30 días y valida.
+HOME_BACKUP={"RI","CC","MD","PO","PL","BD","LN"}
 TYPES=("Bolsa de trabajo","Plaza / oposición")
 # Sedes oficiales que sirven sus documentos en un puerto propio.
 OFFICIAL_PORTS={"se1.dipucr.es":4443}
