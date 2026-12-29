@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-28T22:33:45+00:00",
+ "updatedUTC": "2026-12-29T00:38:26+00:00",
  "items": {
   "https://aplicacions.dipta.cat/bopt/web/anuncio/descargar-pdf/367074": {
    "days": 20,
@@ -367,6 +367,26 @@
    "text": "El termini de presentació de sol·licituds és de deu dies hàbils a comptar de l'endemà de la publicació d'aquest anunci al Butlletí Oficial de la Província de Tarragona.",
    "page": 1,
    "hasta": "2027-01-13"
+  },
+  "https://aplicacions.dipta.cat/bopt/web/anuncio/descargar-pdf/368265": {
+   "days": 3,
+   "kind": "hábiles",
+   "text": "Termini de presentació de sol·licituds El termini per presentar sol·licituds és de 3 dies hàbils a comptar des de l’endemà de la publicació de la convocatòria al Butlletí Oficial de la Província de Tarragona (BOPT), d’acord amb l’article 33 de la Llei 39/2015, d’1 d’octubre, per raons d’urgència inajornable.",
+   "page": 4,
+   "hasta": "2027-01-04"
+  },
+  "https://aplicacions.dipta.cat/bopt/web/anuncio/descargar-pdf/368255": {
+   "days": 10,
+   "kind": "hábiles",
+   "text": "S’estableix un nou termini de presentació de sol·licituds de deu (10) dies hàbils, a comptar de l’endemà de la publicació del present anunci de rectificació a la seu electrònica de Mercats de Tarragona, SA. v.",
+   "page": 1,
+   "hasta": "2027-01-14"
+  },
+  "https://aplicacions.dipta.cat/bopt/web/anuncio/descargar-pdf/367906": {
+   "days": 2,
+   "kind": "naturales",
+   "text": "Per assegurar la gestió de les sol·licituds presentades per aquesta via, cal avisar dins del termini de dos dies naturals posteriors a la presentació de la instància, enviant un correu electrònic a l’adreça consellcomarcal@priorat.cat adjuntant la sol·licitud degudament registrada.",
+   "page": 5
   }
  },
  "none": [
@@ -428,10 +448,12 @@
   "https://aplicacions.dipta.cat/bopt/web/anuncio/descargar-pdf/367810": "https://actio.dipta.cat/",
   "https://aplicacions.dipta.cat/bopt/web/anuncio/descargar-pdf/367844": "https://www.vallsgenera.cat/",
   "https://aplicacions.dipta.cat/bopt/web/anuncio/descargar-pdf/367880": "https://tauler.seu-e.cat/",
+  "https://aplicacions.dipta.cat/bopt/web/anuncio/descargar-pdf/367906": "https://priorat.eadministracio.cat/",
   "https://aplicacions.dipta.cat/bopt/web/anuncio/descargar-pdf/367928": "https://vila-seca.convoca.online/",
   "https://aplicacions.dipta.cat/bopt/web/anuncio/descargar-pdf/368023": "https://vallmoll.sedelectronica.es/",
   "https://aplicacions.dipta.cat/bopt/web/anuncio/descargar-pdf/368031": "https://seu.reus.cat/",
-  "https://aplicacions.dipta.cat/bopt/web/anuncio/descargar-pdf/368251": "https://seu.reus.cat/"
+  "https://aplicacions.dipta.cat/bopt/web/anuncio/descargar-pdf/368251": "https://seu.reus.cat/",
+  "https://aplicacions.dipta.cat/bopt/web/anuncio/descargar-pdf/368255": "https://tramits.mercatsdetarragona.cat/"
  },
  "sedeRaw": {
   "https://aplicacions.dipta.cat/bopt/web/anuncio/descargar-pdf/367074": [
@@ -498,6 +520,9 @@
   "https://aplicacions.dipta.cat/bopt/web/anuncio/descargar-pdf/367880": [
    "https://tauler.seu-e.cat/"
   ],
+  "https://aplicacions.dipta.cat/bopt/web/anuncio/descargar-pdf/367906": [
+   "https://priorat.eadministracio.cat/"
+  ],
   "https://aplicacions.dipta.cat/bopt/web/anuncio/descargar-pdf/367928": [
    "https://vila-seca.convoca.online/"
   ],
@@ -509,6 +534,9 @@
   ],
   "https://aplicacions.dipta.cat/bopt/web/anuncio/descargar-pdf/368251": [
    "https://seu.reus.cat/"
+  ],
+  "https://aplicacions.dipta.cat/bopt/web/anuncio/descargar-pdf/368255": [
+   "https://tramits.mercatsdetarragona.cat/"
   ]
  },
  "sinSede": [
@@ -579,6 +607,7 @@
   "https://aplicacions.dipta.cat/bopt/web/anuncio/descargar-pdf/368017",
   "https://aplicacions.dipta.cat/bopt/web/anuncio/descargar-pdf/368025",
   "https://aplicacions.dipta.cat/bopt/web/anuncio/descargar-pdf/368101",
-  "https://aplicacions.dipta.cat/bopt/web/anuncio/descargar-pdf/368118"
+  "https://aplicacions.dipta.cat/bopt/web/anuncio/descargar-pdf/368118",
+  "https://aplicacions.dipta.cat/bopt/web/anuncio/descargar-pdf/368265"
  ]
 }
