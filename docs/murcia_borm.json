@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "province": "Región de Murcia (BORM)",
   "source": "https://transparencia.carm.es/rest-services/services/restFile/BORMIndice.json",
-  "lastCheckedUTC": "2026-12-29T00:25:26.123664+00:00",
+  "lastCheckedUTC": "2026-12-29T07:38:22.066619+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "298",
-    "pagesVisited": 24,
-    "announcementsRead": 625,
-    "opportunities": 55
+    "bulletin": "299",
+    "pagesVisited": 26,
+    "announcementsRead": 700,
+    "opportunities": 66
   },
   "historyCoverage": {
     "complete": true,
@@ -39,7 +39,9 @@
       "295",
       "296",
       "297",
-      "298"
+      "298",
+      "12E",
+      "299"
     ],
     "publicationDates": [
       "2026-11-30",
@@ -65,7 +67,9 @@
       "2026-12-23",
       "2026-12-24",
       "2026-12-26",
-      "2026-12-28"
+      "2026-12-28",
+      "2026-12-29",
+      "2026-12-29"
     ],
     "nonPublicationDates": [
       "2026-12-06",
@@ -74,14 +78,123 @@
       "2026-12-13",
       "2026-12-20",
       "2026-12-25",
-      "2026-12-27",
-      "2026-12-29"
+      "2026-12-27"
     ],
-    "issuesRead": 24,
-    "announcementsRead": 625,
-    "opportunities": 55
+    "issuesRead": 26,
+    "announcementsRead": 700,
+    "opportunities": 66
   },
   "notices": [
+    {
+      "id": "MU-2026-6606",
+      "province": "Región de Murcia (BORM)",
+      "title": "Bases de la convocatoria del concurso de méritos para proveer mediante movilidad una plaza de Agente del Cuerpo de Policía Local más vacantes que se produzcan entre esta convocatoria y hasta la total finalización de la fase de valoración de méritos previa a la entrevista. SPER/0035/2026.",
+      "entity": "Mula",
+      "date": "29/12/2026",
+      "bulletin": "299",
+      "type": "Plaza / oposición",
+      "url": "https://www.borm.es/services/anuncio/847290/pdf"
+    },
+    {
+      "id": "MU-2026-6589",
+      "province": "Región de Murcia (BORM)",
+      "title": "Extracto de la Resolución de 23 de diciembre de 2026, del Director del Instituto de Fomento de la Región de Murcia, por delegación, por la que se modifica el plazo de la convocatoria Cheque de Innovación para la mejora de la salud financiera de las empresas.",
+      "entity": "Consejería de Empresa, Empleo y Economía Social - Instituto de Fomento de la Región de Murcia",
+      "date": "29/12/2026",
+      "bulletin": "299",
+      "type": "Plaza / oposición",
+      "url": "https://www.borm.es/services/anuncio/847273/pdf"
+    },
+    {
+      "id": "MU-2026-6588",
+      "province": "Región de Murcia (BORM)",
+      "title": "Extracto de la Resolución de 21 de diciembre de 2026, del Director del Instituto de Fomento de la Región de Murcia, por delegación, de convocatoria de tramitación anticipada de las ayudas del Instituto de Fomento de la Región de Murcia para I+D+I dirigidas a los centros tecnológicos para la dotación y mejora de las infraestructuras de ensayo y experimentación para la especialización inteligente.",
+      "entity": "Consejería de Empresa, Empleo y Economía Social - Instituto de Fomento de la Región de Murcia",
+      "date": "29/12/2026",
+      "bulletin": "299",
+      "type": "Plaza / oposición",
+      "url": "https://www.borm.es/services/anuncio/847272/pdf"
+    },
+    {
+      "id": "MU-2026-6563",
+      "province": "Región de Murcia (BORM)",
+      "title": "Resolución de la Dirección Gerencia del Servicio Murciano de Salud por la que se convocan pruebas selectivas para cubrir 2 plazas de la categoría de Personal de Servicios, opción Celador/a-Subalterno/a, por el turno especial de discapacidad intelectual.",
+      "entity": "Consejería de Salud - Servicio Murciano de Salud",
+      "date": "29/12/2026",
+      "bulletin": "299",
+      "type": "Plaza / oposición",
+      "url": "https://www.borm.es/services/anuncio/847247/pdf"
+    },
+    {
+      "id": "MU-2026-6562",
+      "province": "Región de Murcia (BORM)",
+      "title": "Anuncio de la Resolución del Rector de la Universidad de Murcia R-1754/2026 de 22 de diciembre, referente a la convocatoria para proveer una plaza de Investigador/a Licenciado/a de la misma.",
+      "entity": "Consejería de Medio Ambiente, Industria, Universidades, Investigación y Mar Menor - Universidad de Murcia",
+      "date": "29/12/2026",
+      "bulletin": "299",
+      "type": "Plaza / oposición",
+      "url": "https://www.borm.es/services/anuncio/847246/pdf"
+    },
+    {
+      "id": "MU-2026-6561",
+      "province": "Región de Murcia (BORM)",
+      "title": "Anuncio de la Resolución del Rector de la Universidad de Murcia R-1752/2026 de 22 de diciembre, referente a la convocatoria para proveer tres plazas de Titulado/a Grado Medio de la misma.",
+      "entity": "Consejería de Medio Ambiente, Industria, Universidades, Investigación y Mar Menor - Universidad de Murcia",
+      "date": "29/12/2026",
+      "bulletin": "299",
+      "type": "Plaza / oposición",
+      "url": "https://www.borm.es/services/anuncio/847245/pdf"
+    },
+    {
+      "id": "MU-2026-6560",
+      "province": "Región de Murcia (BORM)",
+      "title": "Resolución del Rector de la Universidad de Murcia R-1770/2026 de 23 de diciembre, por la que se publica la oferta de empleo público del Personal Docente e Investigador para el año 2026.",
+      "entity": "Consejería de Medio Ambiente, Industria, Universidades, Investigación y Mar Menor - Universidad de Murcia",
+      "date": "29/12/2026",
+      "bulletin": "299",
+      "type": "Plaza / oposición",
+      "url": "https://www.borm.es/services/anuncio/847244/pdf"
+    },
+    {
+      "id": "MU-2026-6558",
+      "province": "Región de Murcia (BORM)",
+      "title": "Resolución del Rector de la Universidad de Murcia R-1768/2026 de 23 de diciembre, por la que se publica la oferta de empleo público del Personal Técnico, de Gestión y de Administración y Servicios para el año 2026.",
+      "entity": "Consejería de Medio Ambiente, Industria, Universidades, Investigación y Mar Menor - Universidad de Murcia",
+      "date": "29/12/2026",
+      "bulletin": "299",
+      "type": "Plaza / oposición",
+      "url": "https://www.borm.es/services/anuncio/847242/pdf"
+    },
+    {
+      "id": "MU-2026-6545",
+      "province": "Región de Murcia (BORM)",
+      "title": "Resolución del Rector de la Universidad de Murcia (R-1753/2026) de 22 de diciembre, por la que se convoca concurso público para la provisión de plazas de Profesorado Ayudante Doctor.",
+      "entity": "Consejería de Medio Ambiente, Industria, Universidades, Investigación y Mar Menor - Universidad de Murcia",
+      "date": "29/12/2026",
+      "bulletin": "299",
+      "type": "Plaza / oposición",
+      "url": "https://www.borm.es/services/anuncio/847229/pdf"
+    },
+    {
+      "id": "MU-2026-6544",
+      "province": "Región de Murcia (BORM)",
+      "title": "Resolución del Rector de la Universidad de Murcia (R-1751/2026) 22 de diciembre, por la que se convoca concurso público para la provisión de plazas de Profesorado Ayudante Doctor.",
+      "entity": "Consejería de Medio Ambiente, Industria, Universidades, Investigación y Mar Menor - Universidad de Murcia",
+      "date": "29/12/2026",
+      "bulletin": "299",
+      "type": "Plaza / oposición",
+      "url": "https://www.borm.es/services/anuncio/847228/pdf"
+    },
+    {
+      "id": "MU-2026-6543",
+      "province": "Región de Murcia (BORM)",
+      "title": "Resolución del Rector de la Universidad de Murcia (R-1747/2026), de 22 de diciembre de 2026 por la que se convoca concurso público de méritos para la constitución de bolsas de empleo para la contratación de profesorado sustituto.",
+      "entity": "Consejería de Medio Ambiente, Industria, Universidades, Investigación y Mar Menor - Universidad de Murcia",
+      "date": "29/12/2026",
+      "bulletin": "299",
+      "type": "Bolsa de trabajo",
+      "url": "https://www.borm.es/services/anuncio/847227/pdf"
+    },
     {
       "id": "MU-2026-6512",
       "province": "Región de Murcia (BORM)",
