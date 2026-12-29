@@ -2,20 +2,20 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Barcelona",
-  "lastCheckedUTC": "2026-12-28T21:47:46.144951+00:00",
+  "lastCheckedUTC": "2026-12-29T19:12:45.781069+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 278,
-    "opportunities": 278,
+    "announcementsRead": 281,
+    "opportunities": 281,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-11-29",
-    "rangeEnd": "2026-12-28",
+    "rangeStart": "2026-11-30",
+    "rangeEnd": "2026-12-29",
     "publicationDates": [
       "2026-11-30",
       "2026-12-01",
@@ -38,10 +38,10 @@
       "2026-12-23",
       "2026-12-24",
       "2026-12-25",
-      "2026-12-28"
+      "2026-12-28",
+      "2026-12-29"
     ],
     "nonPublicationDates": [
-      "2026-11-29",
       "2026-12-05",
       "2026-12-06",
       "2026-12-12",
@@ -52,13 +52,303 @@
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 278,
-    "opportunities": 278
+    "announcementsRead": 281,
+    "opportunities": 281
   },
   "notices": [
     {
+      "id": "CIDO5-22729979",
+      "title": "Borsa de treball de places de Personal d'ofici qualificat (oficial 2a -Lampista)",
+      "entity": "Ajuntament de Vilanova del Vallès",
+      "date": "29/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22729979"
+    },
+    {
+      "id": "CIDO5-22729902",
+      "title": "1 plaça d'Operari de la brigada municipal",
+      "entity": "Ajuntament de Santa Maria d'Oló",
+      "date": "29/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22729902"
+    },
+    {
+      "id": "CIDO5-22728968",
+      "title": "Borsa de treball de places de Treballador social",
+      "entity": "Ajuntament de Sant Joan de Vilatorrada",
+      "date": "29/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22728968"
+    },
+    {
+      "id": "CIDO5-22728909",
+      "title": "1 plaça de Cap de Servei de Neteja Viària, Planificació, Prevenció i Gestió de Residus",
+      "entity": "Ajuntament de Sant Cugat del Vallès",
+      "date": "29/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22728909"
+    },
+    {
+      "id": "CIDO5-22728777",
+      "title": "Borsa de treball de places d'Operari polivalent",
+      "entity": "Ajuntament de Cervelló",
+      "date": "29/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22728777"
+    },
+    {
+      "id": "CIDO5-22728681",
+      "title": "1 plaça de Cap d'unitat de comptabilitat",
+      "entity": "Ajuntament de Castellar del Vallès",
+      "date": "29/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22728681"
+    },
+    {
+      "id": "CIDO5-22705783",
+      "title": "1 plaça de Tècnic mitjà de gestió",
+      "entity": "Ajuntament del Prat de Llobregat",
+      "date": "29/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22705783"
+    },
+    {
+      "id": "CIDO5-22535230",
+      "title": "1 plaça de Tècnic superior (f sub SE) a l'Àrea de Recursos Humans, servei de Prevenció de Riscos Laborals",
+      "entity": "Ajuntament de Badalona",
+      "date": "29/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22535230"
+    },
+    {
+      "id": "CIDO5-21996591",
+      "title": "1 plaça de Tècnic mitjà de residus",
+      "entity": "Ajuntament del Prat de Llobregat",
+      "date": "29/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/21996591"
+    },
+    {
+      "id": "CIDO5-21981441",
+      "title": "1 plaça d'Oficial mecànic",
+      "entity": "Ajuntament del Prat de Llobregat",
+      "date": "29/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/21981441"
+    },
+    {
+      "id": "CIDO5-21818636",
+      "title": "2 places de Treballador social",
+      "entity": "Ajuntament de Vic",
+      "date": "29/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/21818636"
+    },
+    {
+      "id": "CIDO5-21361043",
+      "title": "2 places de Tècnic mitjà en treball social",
+      "entity": "Ajuntament de Manlleu",
+      "date": "29/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/21361043"
+    },
+    {
+      "id": "CIDO5-20864534",
+      "title": "6 places de Conserge",
+      "entity": "Ajuntament del Prat de Llobregat",
+      "date": "29/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/20864534"
+    },
+    {
+      "id": "CIDO5-19940105",
+      "title": "1 plaça de Tècnic d'administració general (TAG) de Territori",
+      "entity": "Ajuntament de Viladecavalls",
+      "date": "29/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/19940105"
+    },
+    {
+      "id": "CIDO5-19115976",
+      "title": "1 plaça d'Educador social al Departament d'Acció i Promoció Social",
+      "entity": "Ajuntament de Badalona",
+      "date": "29/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/19115976"
+    },
+    {
+      "id": "CIDO5-18040716",
+      "title": "1 plaça d'Ordenança al Departament de Programes Territorials de Cultura",
+      "entity": "Ajuntament de Badalona",
+      "date": "29/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/18040716"
+    },
+    {
+      "id": "CIDO5-18040697",
+      "title": "1 plaça de Tècnic superior (f sub SE) al Servei de Disciplina i Sancions",
+      "entity": "Ajuntament de Badalona",
+      "date": "29/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/18040697"
+    },
+    {
+      "id": "CIDO5-18040689",
+      "title": "1 plaça d'Agent de Rendes i Exaccions al Departament de Gestió i Control d'Ingressos de Dret Públic",
+      "entity": "Ajuntament de Badalona",
+      "date": "29/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/18040689"
+    },
+    {
+      "id": "CIDO5-18040683",
+      "title": "1 plaça de Tècnic auxiliar al Departament d'Informàtica i TIC",
+      "entity": "Ajuntament de Badalona",
+      "date": "29/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/18040683"
+    },
+    {
+      "id": "CIDO5-18040670",
+      "title": "1 plaça de Tècnic auxiliar de biblioteca",
+      "entity": "Ajuntament de Badalona",
+      "date": "29/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/18040670"
+    },
+    {
+      "id": "CIDO5-18040664",
+      "title": "1 plaça de Treballador social al Departament de Programes d'Acció Social de Ciutat",
+      "entity": "Ajuntament de Badalona",
+      "date": "29/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/18040664"
+    },
+    {
+      "id": "CIDO5-18040660",
+      "title": "1 plaça d'Arquitecte tècnic al Departament de Projectes i Control d'Obres Municipals",
+      "entity": "Ajuntament de Badalona",
+      "date": "29/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/18040660"
+    },
+    {
+      "id": "CIDO5-18040653",
+      "title": "1 plaça d'Arquitecte al Departament de Llicències d'Obres",
+      "entity": "Ajuntament de Badalona",
+      "date": "29/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/18040653"
+    },
+    {
+      "id": "CIDO5-18040609",
+      "title": "1 plaça de Tècnic d'Administració Especial (TAE) al Servei Jurídic d'Administració General de l'Àmbit d'Impuls Econòmic i de Ciutat, Treball, Cultura, Ciutadania i Govern",
+      "entity": "Ajuntament de Badalona",
+      "date": "29/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/18040609"
+    },
+    {
+      "id": "CIDO5-18040602",
+      "title": "2 places d'Auxiliar administratiu",
+      "entity": "Ajuntament de Badalona",
+      "date": "29/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/18040602"
+    },
+    {
+      "id": "CIDO5-18040593",
+      "title": "12 places d'Administratiu",
+      "entity": "Ajuntament de Badalona",
+      "date": "29/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/18040593"
+    },
+    {
+      "id": "CIDO5-18040587",
+      "title": "2 places de Tècnic d'administració general (TAG)",
+      "entity": "Ajuntament de Badalona",
+      "date": "29/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/18040587"
+    },
+    {
+      "id": "CIDO5-22730733",
+      "title": "1 plaça d'Encarregat d'obra",
+      "entity": "Ajuntament de Badalona - Ens de Gestió Urbanística, SA (ENGESTUR, SA)",
+      "date": "28/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22730733"
+    },
+    {
+      "id": "CIDO5-22730704",
+      "title": "1 plaça d'Operari de neteja d'equipaments municipals a l'Escola Sant Jeroni",
+      "entity": "Ajuntament de Sant Pere de Riudebitlles",
+      "date": "28/12/2026",
+      "bulletin": "CIDO",
+      "province": "Barcelona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22730704"
+    },
+    {
       "id": "CIDO5-22722988",
-      "title": "Borsa de treball de places de Personal d'ofici qualificat (oficial 3a)",
+      "title": "Borsa de treball de places de Personal d'ofici qualificat (oficial 3a - Operari)",
       "entity": "Ajuntament de Vilanova del Vallès",
       "date": "28/12/2026",
       "bulletin": "CIDO",
@@ -155,16 +445,6 @@
       "province": "Barcelona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/21825933"
-    },
-    {
-      "id": "CIDO5-21361043",
-      "title": "2 places de Tècnic mitjà en treball social",
-      "entity": "Ajuntament de Manlleu",
-      "date": "28/12/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/21361043"
     },
     {
       "id": "CIDO5-21077490",
@@ -407,16 +687,6 @@
       "url": "https://cido.diba.cat/oposicions/21361052"
     },
     {
-      "id": "CIDO5-19940105",
-      "title": "1 plaça de Tècnic d'administració general (TAG) de Territori",
-      "entity": "Ajuntament de Viladecavalls",
-      "date": "24/12/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/19940105"
-    },
-    {
       "id": "CIDO5-16715731",
       "title": "1 plaça de Dinamitzador esdeveniments",
       "entity": "Ajuntament d'Igualada",
@@ -535,16 +805,6 @@
       "province": "Barcelona",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/22709051"
-    },
-    {
-      "id": "CIDO5-22705783",
-      "title": "1 plaça de Tècnic mitjà de gestió",
-      "entity": "Ajuntament del Prat de Llobregat",
-      "date": "23/12/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22705783"
     },
     {
       "id": "CIDO5-22705495",
@@ -687,26 +947,6 @@
       "url": "https://cido.diba.cat/oposicions/22250125"
     },
     {
-      "id": "CIDO5-21996591",
-      "title": "1 plaça de Tècnic mitjà de residus",
-      "entity": "Ajuntament del Prat de Llobregat",
-      "date": "23/12/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/21996591"
-    },
-    {
-      "id": "CIDO5-21981441",
-      "title": "1 plaça d'Oficial mecànic",
-      "entity": "Ajuntament del Prat de Llobregat",
-      "date": "23/12/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/21981441"
-    },
-    {
       "id": "CIDO5-21917170",
       "title": "3 places d'Auxiliar administratiu",
       "entity": "Ajuntament de Cardedeu",
@@ -765,16 +1005,6 @@
       "province": "Barcelona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/21039722"
-    },
-    {
-      "id": "CIDO5-20864534",
-      "title": "6 places de Conserge",
-      "entity": "Ajuntament del Prat de Llobregat",
-      "date": "23/12/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/20864534"
     },
     {
       "id": "CIDO5-19713022",
@@ -1007,16 +1237,6 @@
       "url": "https://cido.diba.cat/oposicions/22131133"
     },
     {
-      "id": "CIDO5-21818636",
-      "title": "2 places de Treballador social",
-      "entity": "Ajuntament de Vic",
-      "date": "22/12/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/21818636"
-    },
-    {
       "id": "CIDO5-21613904",
       "title": "2 places de Peó de la brigada d'obres i serveis",
       "entity": "Ajuntament de Canet de Mar",
@@ -1165,16 +1385,6 @@
       "province": "Barcelona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22483954"
-    },
-    {
-      "id": "CIDO5-22689849",
-      "title": "Borsa de treball de places de Peó de brigada municipal",
-      "entity": "Ajuntament de Soses",
-      "date": "18/12/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22689849"
     },
     {
       "id": "CIDO5-22678293",
@@ -1817,16 +2027,6 @@
       "url": "https://cido.diba.cat/oposicions/22649117"
     },
     {
-      "id": "CIDO5-22643124",
-      "title": "Borsa de treball de places de Tècnic de mitjans de comunicació - Periodista",
-      "entity": "Ajuntament de Parets del Vallès",
-      "date": "11/12/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22643124"
-    },
-    {
       "id": "CIDO5-22635669",
       "title": "1 plaça d'Educador llar d'infants",
       "entity": "Ajuntament de Bagà",
@@ -1855,16 +2055,6 @@
       "province": "Barcelona",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/22635658"
-    },
-    {
-      "id": "CIDO5-22629130",
-      "title": "1 plaça d'Arquitecte",
-      "entity": "Ajuntament de Sant Joan Despí",
-      "date": "11/12/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22629130"
     },
     {
       "id": "CIDO5-22628925",
@@ -2347,16 +2537,6 @@
       "url": "https://cido.diba.cat/oposicions/22560832"
     },
     {
-      "id": "CIDO5-22535230",
-      "title": "1 plaça de Tècnic superior (f sub SE) a l'Àrea de Recursos Humans, servei de Prevenció de Riscos Laborals",
-      "entity": "Ajuntament de Badalona",
-      "date": "04/12/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22535230"
-    },
-    {
       "id": "CIDO5-22521850",
       "title": "1 plaça de Cap del Departament de Comptabilitat",
       "entity": "Ajuntament de Badalona",
@@ -2365,146 +2545,6 @@
       "province": "Barcelona",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/22521850"
-    },
-    {
-      "id": "CIDO5-19115976",
-      "title": "1 plaça d'Educador social al Departament d'Acció i Promoció Social",
-      "entity": "Ajuntament de Badalona",
-      "date": "04/12/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/19115976"
-    },
-    {
-      "id": "CIDO5-18040716",
-      "title": "1 plaça d'Ordenança al Departament de Programes Territorials de Cultura",
-      "entity": "Ajuntament de Badalona",
-      "date": "04/12/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/18040716"
-    },
-    {
-      "id": "CIDO5-18040697",
-      "title": "1 plaça de Tècnic superior (f sub SE) al Servei de Disciplina i Sancions",
-      "entity": "Ajuntament de Badalona",
-      "date": "04/12/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/18040697"
-    },
-    {
-      "id": "CIDO5-18040689",
-      "title": "1 plaça d'Agent de Rendes i Exaccions al Departament de Gestió i Control d'Ingressos de Dret Públic",
-      "entity": "Ajuntament de Badalona",
-      "date": "04/12/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/18040689"
-    },
-    {
-      "id": "CIDO5-18040683",
-      "title": "1 plaça de Tècnic auxiliar al Departament d'Informàtica i TIC",
-      "entity": "Ajuntament de Badalona",
-      "date": "04/12/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/18040683"
-    },
-    {
-      "id": "CIDO5-18040670",
-      "title": "1 plaça de Tècnic auxiliar de biblioteca",
-      "entity": "Ajuntament de Badalona",
-      "date": "04/12/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/18040670"
-    },
-    {
-      "id": "CIDO5-18040664",
-      "title": "1 plaça de Treballador social al Departament de Programes d'Acció Social de Ciutat",
-      "entity": "Ajuntament de Badalona",
-      "date": "04/12/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/18040664"
-    },
-    {
-      "id": "CIDO5-18040660",
-      "title": "1 plaça d'Arquitecte tècnic al Departament de Projectes i Control d'Obres Municipals",
-      "entity": "Ajuntament de Badalona",
-      "date": "04/12/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/18040660"
-    },
-    {
-      "id": "CIDO5-18040653",
-      "title": "1 plaça d'Arquitecte al Departament de Llicències d'Obres",
-      "entity": "Ajuntament de Badalona",
-      "date": "04/12/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/18040653"
-    },
-    {
-      "id": "CIDO5-18040609",
-      "title": "1 plaça de Tècnic d'Administració Especial (TAE) al Servei Jurídic d'Administració General de l'Àmbit d'Impuls Econòmic i de Ciutat, Treball, Cultura, Ciutadania i Govern",
-      "entity": "Ajuntament de Badalona",
-      "date": "04/12/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/18040609"
-    },
-    {
-      "id": "CIDO5-18040602",
-      "title": "2 places d'Auxiliar administratiu",
-      "entity": "Ajuntament de Badalona",
-      "date": "04/12/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/18040602"
-    },
-    {
-      "id": "CIDO5-18040593",
-      "title": "12 places d'Administratiu",
-      "entity": "Ajuntament de Badalona",
-      "date": "04/12/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/18040593"
-    },
-    {
-      "id": "CIDO5-18040587",
-      "title": "2 places de Tècnic d'administració general (TAG)",
-      "entity": "Ajuntament de Badalona",
-      "date": "04/12/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/18040587"
-    },
-    {
-      "id": "CIDO5-22602621",
-      "title": "Borsa de treball de places d'Assessor jurídic",
-      "entity": "Ajuntament de Badalona - Institut Municipal de Serveis Personals (IMSP)",
-      "date": "03/12/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22602621"
     },
     {
       "id": "CIDO5-21485846",
@@ -2805,16 +2845,6 @@
       "province": "Barcelona",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/22580743"
-    },
-    {
-      "id": "CIDO5-22504985",
-      "title": "1 plaça de Tècnic superior - Arquitecte",
-      "entity": "Ajuntament de Gualba",
-      "date": "30/11/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22504985"
     },
     {
       "id": "CIDO5-22191242",

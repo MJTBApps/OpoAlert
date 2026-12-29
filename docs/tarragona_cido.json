@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Tarragona",
-  "lastCheckedUTC": "2026-12-28T21:47:46.144951+00:00",
+  "lastCheckedUTC": "2026-12-29T19:12:45.781069+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
@@ -14,8 +14,8 @@
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-11-29",
-    "rangeEnd": "2026-12-28",
+    "rangeStart": "2026-11-30",
+    "rangeEnd": "2026-12-29",
     "publicationDates": [
       "2026-11-30",
       "2026-12-01",
@@ -35,10 +35,10 @@
       "2026-12-23",
       "2026-12-24",
       "2026-12-25",
-      "2026-12-28"
+      "2026-12-28",
+      "2026-12-29"
     ],
     "nonPublicationDates": [
-      "2026-11-29",
       "2026-12-05",
       "2026-12-06",
       "2026-12-08",
@@ -56,6 +56,46 @@
     "opportunities": 152
   },
   "notices": [
+    {
+      "id": "CIDO8-22730323",
+      "title": "1 plaça d'Administratiu",
+      "entity": "Ajuntament de Mont-ral",
+      "date": "29/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22730323"
+    },
+    {
+      "id": "CIDO8-22673743",
+      "title": "1 plaça de Jardiner",
+      "entity": "Ajuntament de Falset",
+      "date": "29/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22673743"
+    },
+    {
+      "id": "CIDO8-22570850",
+      "title": "Borsa de treball de places d'Oficial 1a administratiu",
+      "entity": "Ajuntament de Tarragona - Mercats de Tarragona, SA",
+      "date": "29/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22570850"
+    },
+    {
+      "id": "CIDO8-16758560",
+      "title": "1 plaça de Tècnic de serveis econòmics",
+      "entity": "Ajuntament del Vendrell",
+      "date": "29/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/16758560"
+    },
     {
       "id": "CIDO8-22723814",
       "title": "1 plaça de Tècnic de recursos humans",
@@ -567,16 +607,6 @@
       "url": "https://cido.diba.cat/oposicions/22628837"
     },
     {
-      "id": "CIDO8-16758560",
-      "title": "1 plaça de Tècnic de serveis econòmics",
-      "entity": "Ajuntament del Vendrell",
-      "date": "22/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/16758560"
-    },
-    {
       "id": "CIDO8-22696785",
       "title": "1 plaça d'Administratiu d'acompanyament al Programa d'assessorament administratiu a entitats locals per reforçar el seu rol social - Treball als Barris DX-03",
       "entity": "Ajuntament de la Ràpita",
@@ -695,26 +725,6 @@
       "province": "Tarragona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22627390"
-    },
-    {
-      "id": "CIDO8-22677020",
-      "title": "8 places d'Auxiliar de peó d'obra i manteniment. TRFO Línia a joves tutelats i joves en situació d'alta vulnerabilitat",
-      "entity": "Ajuntament d'Amposta",
-      "date": "17/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22677020"
-    },
-    {
-      "id": "CIDO8-22673743",
-      "title": "1 plaça de Jardiner",
-      "entity": "Ajuntament de Falset",
-      "date": "17/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22673743"
     },
     {
       "id": "CIDO8-21654421",
@@ -1065,16 +1075,6 @@
       "province": "Tarragona",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/22646130"
-    },
-    {
-      "id": "CIDO8-22645429",
-      "title": "Borsa de treball de places de Professor de música de les especialitats de piano/llenguatge musical, violí i bateria",
-      "entity": "Ajuntament de Constantí",
-      "date": "11/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22645429"
     },
     {
       "id": "CIDO8-22635520",
