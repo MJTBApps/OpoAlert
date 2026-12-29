@@ -2,20 +2,20 @@
   "schemaVersion": 1,
   "province": "Cantabria (BOC)",
   "source": "https://boc.cantabria.es/boces/",
-  "lastCheckedUTC": "2026-12-28T21:45:30.134705+00:00",
+  "lastCheckedUTC": "2026-12-29T00:24:07.424197+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "247",
-    "pagesVisited": 21,
-    "announcementsRead": 876,
-    "opportunities": 50,
+    "bulletin": "248",
+    "pagesVisited": 22,
+    "announcementsRead": 904,
+    "opportunities": 52,
     "announcementsReadMeaning": "anuncios (CVE) del sumario de cada BOC, ordinarios y extraordinarios, contrastados con el XML oficial del boletín"
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-29",
-    "rangeEnd": "2026-12-28",
+    "rangeStart": "2026-11-30",
+    "rangeEnd": "2026-12-29",
     "bulletins": [
       "230",
       "231",
@@ -37,7 +37,8 @@
       "244",
       "245",
       "246",
-      "247"
+      "247",
+      "248"
     ],
     "publicationDates": [
       "2026-11-30",
@@ -60,10 +61,10 @@
       "2026-12-22",
       "2026-12-23",
       "2026-12-24",
-      "2026-12-28"
+      "2026-12-28",
+      "2026-12-29"
     ],
     "nonPublicationDates": [
-      "2026-11-29",
       "2026-12-05",
       "2026-12-06",
       "2026-12-07",
@@ -76,9 +77,9 @@
       "2026-12-26",
       "2026-12-27"
     ],
-    "issuesRead": 21,
-    "announcementsRead": 876,
-    "opportunities": 50,
+    "issuesRead": 22,
+    "announcementsRead": 904,
+    "opportunities": 52,
     "regularBulletins": [
       "230",
       "231",
@@ -97,7 +98,8 @@
       "244",
       "245",
       "246",
-      "247"
+      "247",
+      "248"
     ],
     "extraordinaryBulletins": [
       "Ext. 35",
@@ -125,10 +127,31 @@
       48065,
       48067,
       48085,
-      48066
+      48066,
+      48126
     ]
   },
   "notices": [
+    {
+      "id": "CN-2026-10268",
+      "province": "Cantabria (BOC)",
+      "title": "Bases para la convocatoria de cincuenta y siete (57) plazas de conductor perceptor del Servicio Municipal de Transportes Urbanos, Grupo C, Subgrupo C2, mediante el sistema de oposición, turno libre.",
+      "entity": "Ayuntamiento de Santander",
+      "date": "29/12/2026",
+      "bulletin": "248",
+      "type": "Plaza / oposición",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=445108"
+    },
+    {
+      "id": "CN-2026-10238",
+      "province": "Cantabria (BOC)",
+      "title": "Bases reguladoras que han de regir la convocatoria para la provisión en propiedad, mediante el sistema de concurso oposición por turno libre, de tres plazas de auxiliar administrativo y creación de bolsa de empleo.",
+      "entity": "Ayuntamiento de Miengo",
+      "date": "29/12/2026",
+      "bulletin": "248",
+      "type": "Bolsa de trabajo",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=445065"
+    },
     {
       "id": "CN-2026-10249",
       "province": "Cantabria (BOC)",
