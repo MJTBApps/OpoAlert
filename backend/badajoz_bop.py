@@ -5,14 +5,14 @@ import argparse,json,re,requests,threading
 from pathlib import Path
 from datetime import date,datetime,timedelta
 from concurrent.futures import ThreadPoolExecutor
-from huecos import tail_gap
+from huecos import closed,tail_gap
 from urllib.parse import urlsplit,urljoin,parse_qs
 from bs4 import BeautifulSoup
 from clm_common import employment,publish_audit,invalid,numbering_ok
 
 SOURCE="https://www.dip-badajoz.es/bop/"
 HOST="www.dip-badajoz.es"
-PDF_RE=re.compile(r"^/ficheros/bop/bopedictos/(\d{4})-(\d{2})-(\d{2})(000000|150000)_([Rr]?\d{1,8})\.pdf$",re.I)
+PDF_RE=re.compile(r"^/ficheros/bop/bopedictos/(\d{4})-(\d{2})-(\d{2})((?:[01]\d|2[0-3])[0-5]\d[0-5]\d)_([Rr]?\d{1,8})\.pdf$",re.I)
 TLS=threading.local()
 MONTHS={1:"enero",2:"febrero",3:"marzo",4:"abril",5:"mayo",6:"junio",
     7:"julio",8:"agosto",9:"septiembre",10:"octubre",11:"noviembre",12:"diciembre"}
@@ -65,6 +65,24 @@ def get(url,pdf=False):
         if not r.content or len(r.content)>2_000_000:invalid("Badajoz: HTML vacío o desmedido")
         return r.text
     except requests.RequestException as e:invalid("Badajoz: fallo de lectura oficial "+str(e)[:150])
+# 29/12/2026: tras el ciberataque del 21/12 a la Diputación (anuncios 5091 y 5092 del
+# suplemento del BOP 244) no hubo boletín el lunes 28, y del 23 al 29 van 6 días.
+# Un hueco de más de 4 días solo se admite si el portal dice, día a día, que no
+# publicó boletín en cada día laborable que falta, y nunca más de MAX_GAP.
+NO_ISSUE="No se publicó boletín en la fecha solicitada"
+MAX_GAP=8
+def no_issue(day):
+    soup=BeautifulSoup(get(SOURCE+"index.php?FechaSolicitada="+day.strftime("%Y%m%d")),"html.parser")
+    return (soup.select_one("#sumario_dinamico") is None and not soup.select("article")
+        and any(NO_ISSUE in " ".join(x.get_text(" ",strip=True).split()) for x in soup.select("div.informacion p")))
+def gap_ok(gap,missing):
+    """gap: días de hueco; missing: días sin boletín en el calendario oficial."""
+    if gap<=4:return True
+    if gap>MAX_GAP:return False
+    working=[d for d in missing if not closed(d)]
+    if not all(no_issue(d) for d in working):return False
+    print("BADAJOZ SIN BOLETÍN según el portal:",", ".join(map(str,working)),flush=True)
+    return True
 def archive(start,end):
     results=set()
     for year,month in sorted({(start.year,start.month),(end.year,end.month)}):
@@ -83,7 +101,10 @@ def archive(start,end):
                 if a.get_text(" ",strip=True)!=str(day.day):invalid("Badajoz: enlace calendario inconsistente")
                 results.add(day)
     result=sorted(results)
-    if len(result)<15 or (result[0]-start).days>4 or tail_gap(result[-1],end)>4:
+    if (len(result)<15
+        or not gap_ok((result[0]-start).days,[start+timedelta(days=i) for i in range((result[0]-start).days)])
+        or not gap_ok(tail_gap(result[-1],end),
+            [result[-1]+timedelta(days=i) for i in range(1,(end-result[-1]).days)])):
         invalid(f"Badajoz: falta histórico de 30 días: {len(result)} días")
     return result
 def normalize_code(code):
@@ -100,9 +121,11 @@ def parse_day(html,day):
     if not issues or len({int(m[2]) for m in issues})!=1:
         invalid(f"Badajoz {day}: boletín ordinario y suplemento no coinciden: {[(x.get_text(chr(32),strip=True)) for x in h.select(chr(104)+chr(51))]}")
     number=issues[0][2]
-    root=h.select_one("#sumario_dinamico")
-    if root is None:invalid("Badajoz: falta sumario oficial")
-    docs=root.select("article")
+    # Cada suplemento del día lleva su propio bloque con el mismo id (23/12/2026).
+    roots=h.select("#sumario_dinamico")
+    if not roots:invalid("Badajoz: falta sumario oficial")
+    if any(not r.select("article") for r in roots):invalid(f"Badajoz {day}: bloque del sumario sin anuncios")
+    docs=[x for r in roots for x in r.select("article")]
     if not docs:invalid("Badajoz: índice sin anuncios")
     seen=set();rows=[]
     for article in docs:
@@ -143,7 +166,7 @@ def audit(today=None):
         issues=list(pool.map(scan,days))
     if not numbering_ok([(x["day"],int(x["number"])) for x in issues]):
         invalid("Badajoz: números de boletín discontinuos o extraordinarios omitidos")
-    return publish_audit(SOURCE,"Badajoz",issues,today=end)
+    return publish_audit(SOURCE,"Badajoz",issues,today=end,max_gap=MAX_GAP)
 if __name__=="__main__":
     p=argparse.ArgumentParser();p.add_argument("--output",type=Path,required=True)
     a=p.parse_args();v=audit();a.output.parent.mkdir(parents=True,exist_ok=True)

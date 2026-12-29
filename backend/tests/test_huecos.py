@@ -20,6 +20,8 @@ DAYS = [d for d in (START + timedelta(days=i) for i in range(30))
 
 def calendar(days):
     def get(url, pdf=False):
+        if len(url.rsplit("=", 1)[1]) == 8:  # página de un día con boletín
+            return "<div id='sumario_dinamico'><article>anuncio</article></div>"
         month = url[-6:]
         links = "".join(f'<a href="index.php?FechaSolicitada={d:%Y%m%d}">{d.day}</a>'
                         for d in days if f"{d:%Y%m}" == month)

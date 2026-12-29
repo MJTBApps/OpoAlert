@@ -18,6 +18,7 @@ from datetime import date,datetime,timedelta,timezone
 import json
 from pathlib import Path
 import re
+import time
 from huecos import tail_gap
 from urllib.parse import urlsplit,parse_qs
 import xml.etree.ElementTree as ET
@@ -31,6 +32,8 @@ ID_RE=re.compile(r"[0-9]{9}")
 ORDINAL_RE=re.compile(r"(\d{1,5}) de (\d{1,5})")
 SECTION_RE=re.compile(r"(?i)bolet[ií]n oficial de la provincia de zaragoza")
 MAX_RESULTS=10_000
+ATTEMPTS=4
+RETRY_WAIT=5  # segundos: 5, 10 y 15 entre intentos
 BASE={
     "CMD":"VERLST","OUTPUTMODE":"JSON","BASE":"BZHT","DOCS":f"1-{MAX_RESULTS}",
     "SEC":"OPENDATABOAJSON","SORT":"-PUBL","SEPARADOR":"",
@@ -84,7 +87,7 @@ def official_session()->requests.Session:
     return s
 
 def get(session:requests.Session,params:dict)->requests.Response:
-    for attempt in range(3):
+    for attempt in range(ATTEMPTS):
         try:
             response=session.get(SOURCE,params=params,timeout=(12,45))
             if response.status_code!=200 or urlsplit(response.url).hostname!="www.boa.aragon.es":
@@ -94,8 +97,9 @@ def get(session:requests.Session,params:dict)->requests.Response:
             if response.encoding is None:response.encoding="ISO-8859-1"
             return response
         except requests.RequestException as exc:
-            if attempt==2:
+            if attempt==ATTEMPTS-1:
                 raise ProvincialCoverageError(f"Zaragoza: API oficial inaccesible: {exc}") from exc
+            time.sleep(RETRY_WAIT*(attempt+1))
     raise ProvincialCoverageError("Zaragoza: fallo desconocido")
 
 def parse_json(raw:bytes,day:date)->tuple[int|None,list[dict]]:
@@ -174,18 +178,25 @@ def compare_exports(day:date,number:int|None,rows:list[dict],xml:dict)->None:
         raise ProvincialCoverageError(f"Zaragoza {day}: numero de BOP y anuncios inconsistentes")
 
 def verify_pdf(session:requests.Session,url:str)->None:
+    """Un corte de red se reintenta: el 29/12/2026 un solo tiempo agotado entre unos
+    200 PDF tiraba la lectura. Un documento que no es PDF falla a la primera."""
     if not safe_pdf(url):raise ProvincialCoverageError("Zaragoza: PDF no oficial")
+    for attempt in range(ATTEMPTS):
+        try:return check_pdf(session,url)
+        except requests.RequestException as exc:
+            if attempt==ATTEMPTS-1:
+                raise ProvincialCoverageError(f"Zaragoza: PDF oficial inaccesible {exc}") from exc
+            time.sleep(RETRY_WAIT*(attempt+1))
+
+def check_pdf(session:requests.Session,url:str)->None:
+    r=session.get(url,headers={"Range":"bytes=0-64"},stream=True,timeout=(10,28))
     try:
-        r=session.get(url,headers={"Range":"bytes=0-64"},stream=True,timeout=(10,28))
-        try:
-            p=urlsplit(r.url)
-            if (r.status_code not in (200,206) or p.hostname!="www.boa.aragon.es"
-                or "pdf" not in r.headers.get("Content-Type","").lower()
-                or not next(r.iter_content(chunk_size=64),b"").startswith(b"%PDF-")):
-                raise ProvincialCoverageError(f"Zaragoza: documento oficial no es PDF {url}")
-        finally:r.close()
-    except requests.RequestException as exc:
-        raise ProvincialCoverageError(f"Zaragoza: PDF oficial inaccesible {exc}") from exc
+        p=urlsplit(r.url)
+        if (r.status_code not in (200,206) or p.hostname!="www.boa.aragon.es"
+            or "pdf" not in r.headers.get("Content-Type","").lower()
+            or not next(r.iter_content(chunk_size=64),b"").startswith(b"%PDF-")):
+            raise ProvincialCoverageError(f"Zaragoza: documento oficial no es PDF {url}")
+    finally:r.close()
 
 def classify_candidate(row:dict)->str|None:
     title=str(row["Titulo"]).strip()

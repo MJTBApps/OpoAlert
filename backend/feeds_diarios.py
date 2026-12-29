@@ -220,7 +220,9 @@ def validate(code,path,previous=None,today=None):
 # Días máximos entre un extremo del periodo y la edición más cercana (por defecto 4).
 # Cuenca sale lunes, miércoles y viernes: con un lunes festivo y el miércoles aún sin
 # colgar a primera hora, la última edición tiene 5 días (04/11/2026).
-MAX_EDITION_GAP={"CU":6}
+# Badajoz: sin boletín el 24 ni el 28/12/2026 (ciberataque a la Diputación). Su lector
+# solo admite más de 4 días si el portal confirma cada día laborable sin boletín.
+MAX_EDITION_GAP={"CU":6,"BD":8}
 
 def run(code,out,docs=None):
     script,extra,feed=SOURCES[code]
