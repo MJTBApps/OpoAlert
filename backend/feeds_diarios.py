@@ -90,6 +90,12 @@ HOME_ONLY={"NA","AS","CE","AB","CN","VD","BU","JA","LE","CU","MA"}
 # los 30 días el feed se valida y se publica como el de cualquier otra fuente.
 ACCUMULATING={"MA"}
 STILL_ACCUMULATING=3
+# Fuentes que se siguen leyendo pero NO se muestran en la app aunque tengan feed:
+# manifest() las deja fuera de fuentes_activas.json. Málaga desde el 29/12/2026: el
+# usuario comprobó que las fichas edicto.php dan error 403 en el navegador, y todo
+# anuncio debe llevar un enlace oficial que se abra (regla 3). No quitarla de aquí
+# hasta tener un enlace oficial comprobado.
+HIDDEN={"MA"}
 # Se leen en GitHub y, como respaldo, también desde casa (fallan a ratos en GitHub).
 # Madrid desde el 24/11/2026: desde el 22/11 su portal no responde a GitHub.
 # Pontevedra desde el 16/12/2026: desde el 14/12 por la noche boppo.depo.gal no
@@ -268,7 +274,7 @@ def manifest(docs):
     para mostrar las fuentes nuevas sin tener que instalar otra APK."""
     docs=Path(docs);rules=app_rules();active=[]
     for code,rule in sorted(rules.items()):
-        if (docs/Path(rule["feed"]).name).exists():active.append(code)
+        if code not in HIDDEN and (docs/Path(rule["feed"]).name).exists():active.append(code)
     out=docs/"fuentes_activas.json"
     out.write_text(json.dumps({"schemaVersion":1,
         "updatedUTC":datetime.now(timezone.utc).isoformat(timespec="seconds"),

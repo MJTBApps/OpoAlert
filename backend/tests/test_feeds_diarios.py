@@ -101,6 +101,13 @@ class AccumulatingTest(unittest.TestCase):
                 self.assertIsNone(fd.run("MA",Path(tmp)/"out",docs=tmp))
                 with self.assertRaises(fd.FeedError):fd.run("CU",Path(tmp)/"out",docs=tmp)
 
+    def test_manifest_leaves_out_hidden_sources_even_with_feed(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            for name in ("malaga_bop.json","cuenca_bop.json"):(Path(tmp)/name).write_text("{}",encoding="utf-8")
+            fd.manifest(tmp)
+            active=json.loads((Path(tmp)/"fuentes_activas.json").read_text(encoding="utf-8"))["active"]
+        self.assertEqual(active,["CU"])
+
     def test_health_check_ignores_missing_feed_while_accumulating(self):
         import salud_feeds
         with tempfile.TemporaryDirectory() as tmp:
