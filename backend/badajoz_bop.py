@@ -100,6 +100,11 @@ def archive(start,end):
             if (day.year,day.month)==(year,month) and start<=day<=end:
                 if a.get_text(" ",strip=True)!=str(day.day):invalid("Badajoz: enlace calendario inconsistente")
                 results.add(day)
+    # 29/12/2026: el calendario ya enlazaba el día de hoy, pero su página decía que no
+    # había boletín. Solo el de hoy puede faltar así; se lee hasta el anterior.
+    if end in results and no_issue(end):
+        results.discard(end)
+        print("BADAJOZ: el calendario enlaza el",end,"pero su boletín aún no está publicado",flush=True)
     result=sorted(results)
     if (len(result)<15
         or not gap_ok((result[0]-start).days,[start+timedelta(days=i) for i in range((result[0]-start).days)])

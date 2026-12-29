@@ -25,14 +25,15 @@ def window(end, closed):
 class BadajozSinBoletin(unittest.TestCase):
     CLOSED = {date(2026, 12, d) for d in (7, 8, 24, 25, 28)}
 
-    def archive(self, end, days, page=NONE):
+    def archive(self, end, days, page=NONE, unpublished=()):
         asked = []
 
         def get(url, pdf=False):
             value = url.rsplit("=", 1)[1]
             if len(value) == 8:
                 asked.append(value)
-                return page
+                linked = value in {f"{d:%Y%m%d}" for d in days if d not in unpublished}
+                return ISSUE if linked else page
             links = "".join(f'<a href="index.php?FechaSolicitada={d:%Y%m%d}">{d.day}</a>'
                             for d in days if f"{d:%Y%m}" == value)
             return f"<h4>{badajoz_bop.MONTHS[int(value[4:])]} {value[:4]}</h4>{links}"
@@ -45,6 +46,36 @@ class BadajozSinBoletin(unittest.TestCase):
         result, asked = self.archive(end, days)
         self.assertEqual(result, days)
         self.assertEqual(asked, ["20261228"])  # ni festivos ni el de hoy
+
+    def test_el_calendario_enlaza_hoy_sin_boletin(self):
+        end = date(2026, 12, 29)
+        days = window(end, self.CLOSED)
+        self.assertEqual(days[-1], end)
+        result, asked = self.archive(end, days, unpublished={end})
+        self.assertEqual(result, days[:-1])
+        self.assertEqual(asked, ["20261229", "20261228"])
+
+    def test_el_de_hoy_publicado_se_conserva(self):
+        end = date(2026, 12, 29)
+        days = window(end, self.CLOSED)
+        self.assertEqual(self.archive(end, days)[0][-1], end)
+
+    def test_hoy_con_pagina_rara_no_se_descarta(self):
+        end = date(2026, 12, 29)
+        days = window(end, self.CLOSED)
+        for page in ("<p>Error</p>", NONE + ISSUE):
+            with self.subTest(page=page), mock.patch.object(badajoz_bop, "gap_ok", return_value=True):
+                self.assertEqual(self.archive(end, days, page, {end})[0][-1], end)
+        with self.assertRaisesRegex(ProvincialCoverageError, "no corresponde"):
+            badajoz_bop.parse_day("<p>Error</p>", end)
+
+    def test_otro_dia_enlazado_sin_boletin_sigue_fallando(self):
+        end = date(2026, 12, 29)
+        day = date(2026, 12, 23)
+        days = window(end, self.CLOSED)
+        self.assertIn(day, self.archive(end, days, unpublished={day})[0])
+        with self.assertRaisesRegex(ProvincialCoverageError, "no corresponde"):
+            badajoz_bop.parse_day(NONE, day)
 
     def test_si_el_portal_no_lo_confirma_falla(self):
         end = date(2026, 12, 29)
