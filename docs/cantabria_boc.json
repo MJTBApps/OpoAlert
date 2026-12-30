@@ -2,22 +2,21 @@
   "schemaVersion": 1,
   "province": "Cantabria (BOC)",
   "source": "https://boc.cantabria.es/boces/",
-  "lastCheckedUTC": "2026-12-29T21:59:47.334903+00:00",
+  "lastCheckedUTC": "2026-12-30T13:19:49.778264+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "248",
-    "pagesVisited": 22,
-    "announcementsRead": 904,
-    "opportunities": 52,
+    "bulletin": "Ext. 38",
+    "pagesVisited": 23,
+    "announcementsRead": 926,
+    "opportunities": 53,
     "announcementsReadMeaning": "anuncios (CVE) del sumario de cada BOC, ordinarios y extraordinarios, contrastados con el XML oficial del boletín"
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-30",
-    "rangeEnd": "2026-12-29",
+    "rangeStart": "2026-12-01",
+    "rangeEnd": "2026-12-30",
     "bulletins": [
-      "230",
       "231",
       "232",
       "233",
@@ -38,10 +37,11 @@
       "245",
       "246",
       "247",
-      "248"
+      "248",
+      "249",
+      "Ext. 38"
     ],
     "publicationDates": [
-      "2026-11-30",
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
@@ -62,7 +62,9 @@
       "2026-12-23",
       "2026-12-24",
       "2026-12-28",
-      "2026-12-29"
+      "2026-12-29",
+      "2026-12-30",
+      "2026-12-30"
     ],
     "nonPublicationDates": [
       "2026-12-05",
@@ -77,11 +79,10 @@
       "2026-12-26",
       "2026-12-27"
     ],
-    "issuesRead": 22,
-    "announcementsRead": 904,
-    "opportunities": 52,
+    "issuesRead": 23,
+    "announcementsRead": 926,
+    "opportunities": 53,
     "regularBulletins": [
-      "230",
       "231",
       "232",
       "233",
@@ -99,15 +100,16 @@
       "245",
       "246",
       "247",
-      "248"
+      "248",
+      "249"
     ],
     "extraordinaryBulletins": [
       "Ext. 35",
       "Ext. 36",
-      "Ext. 37"
+      "Ext. 37",
+      "Ext. 38"
     ],
     "officialIssueIds": [
-      47786,
       47785,
       47805,
       47825,
@@ -128,10 +130,22 @@
       48067,
       48085,
       48066,
-      48126
+      48126,
+      48125,
+      48205
     ]
   },
   "notices": [
+    {
+      "id": "CN-2026-10393",
+      "province": "Cantabria (BOC)",
+      "title": "Bases reguladoras y convocatoria del proceso selectivo para la provisión con carácter de interinidad, mediante el sistema de concurso de méritos, por turno libre, de una plaza de funcionario Auxiliar Administrativo del Ayuntamiento de Soba.",
+      "entity": "Ayuntamiento de Soba",
+      "date": "30/12/2026",
+      "bulletin": "249",
+      "type": "Plaza / oposición",
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=445282"
+    },
     {
       "id": "CN-2026-10268",
       "province": "Cantabria (BOC)",

@@ -2,23 +2,22 @@
   "schemaVersion": 1,
   "province": "Jaén",
   "source": "https://bop.dipujaen.es/",
-  "lastCheckedUTC": "2026-12-29T22:03:03.996951+00:00",
+  "lastCheckedUTC": "2026-12-30T13:22:32.030308+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "249",
+    "bulletin": "250",
     "pagesVisited": 18,
-    "announcementsRead": 508,
+    "announcementsRead": 505,
     "opportunities": 26,
     "announcementsReadMeaning": "edictos del sumario de cada BOP (web y sumario PDF coinciden)",
     "pdfLinksVerified": 26
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-30",
-    "rangeEnd": "2026-12-29",
+    "rangeStart": "2026-12-01",
+    "rangeEnd": "2026-12-30",
     "bulletins": [
-      "232",
       "233",
       "234",
       "235",
@@ -35,10 +34,10 @@
       "246",
       "247",
       "248",
-      "249"
+      "249",
+      "250"
     ],
     "publicationDates": [
-      "2026-11-30",
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
@@ -55,7 +54,8 @@
       "2026-12-22",
       "2026-12-23",
       "2026-12-28",
-      "2026-12-29"
+      "2026-12-29",
+      "2026-12-30"
     ],
     "nonPublicationDates": [
       "2026-12-05",
@@ -72,15 +72,25 @@
       "2026-12-27"
     ],
     "issuesRead": 18,
-    "announcementsRead": 508,
+    "announcementsRead": 505,
     "opportunities": 26,
     "daysRequested": 30,
     "previousBulletin": {
-      "number": "231",
-      "date": "2026-11-27"
+      "number": "232",
+      "date": "2026-11-30"
     }
   },
   "notices": [
+    {
+      "id": "JA-2026-6122",
+      "province": "Jaén",
+      "title": "Resolución 2026/6883 del Tercer Teniente de Alcalde Delegado del Área de Recursos Humanos de fecha 25/12/2026 con la aprobación de las bases y convocatoria para la provisión en propiedad de una plaza de Técnico de Formación, vacante en la plantilla de funcionarios del Ayuntamiento de Jaén.",
+      "entity": "AYUNTAMIENTO DE JAÉN",
+      "date": "30/12/2026",
+      "bulletin": "250",
+      "type": "Plaza / oposición",
+      "url": "https://bop.dipujaen.es/descargarws.dip?fechaBoletin=2026-12-30&numeroEdicto=6122&boletinSuplemento=0&ejercicioBop=2026&tipo=bop&anioExpedienteEdicto=2026"
+    },
     {
       "id": "JA-2026-5854",
       "province": "Jaén",
@@ -330,16 +340,6 @@
       "bulletin": "235",
       "type": "Plaza / oposición",
       "url": "https://bop.dipujaen.es/descargarws.dip?fechaBoletin=2026-12-03&numeroEdicto=5444&boletinSuplemento=0&ejercicioBop=2026&tipo=bop&anioExpedienteEdicto=2026"
-    },
-    {
-      "id": "JA-2026-5387",
-      "province": "Jaén",
-      "title": "Aprobación de las Bases y convocatoria para la selección de un/a funcionario/a interino/a, perteneciente al Grupo C-2, Escala Administración General, Subescala Auxiliar Administrativo/a, por exceso o acumulación de tareas.",
-      "entity": "AYUNTAMIENTO DE FUENSANTA DE MARTOS (JAÉN)",
-      "date": "30/11/2026",
-      "bulletin": "232",
-      "type": "Plaza / oposición",
-      "url": "https://bop.dipujaen.es/descargarws.dip?fechaBoletin=2026-11-30&numeroEdicto=5387&boletinSuplemento=0&ejercicioBop=2026&tipo=bop&anioExpedienteEdicto=2026"
     }
   ]
 }

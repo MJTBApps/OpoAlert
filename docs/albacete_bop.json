@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Albacete",
   "source": "https://bop.dipualba.es/",
-  "lastCheckedUTC": "2026-12-29T21:56:37.314527+00:00",
+  "lastCheckedUTC": "2026-12-30T13:13:56.831012+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "150",
+    "bulletin": "151",
     "pagesVisited": 12,
-    "announcementsRead": 213,
+    "announcementsRead": 232,
     "opportunities": 19
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-30",
-    "rangeEnd": "2026-12-29",
+    "rangeStart": "2026-12-01",
+    "rangeEnd": "2026-12-30",
     "bulletins": [
-      "139",
       "140",
       "141",
       "142",
@@ -27,10 +26,10 @@
       "147",
       "148",
       "149",
-      "150"
+      "150",
+      "151"
     ],
     "publicationDates": [
-      "2026-11-30",
       "2026-12-02",
       "2026-12-04",
       "2026-12-07",
@@ -41,7 +40,8 @@
       "2026-12-18",
       "2026-12-21",
       "2026-12-23",
-      "2026-12-28"
+      "2026-12-28",
+      "2026-12-30"
     ],
     "nonPublicationDates": [
       "2026-12-01",
@@ -64,10 +64,20 @@
       "2026-12-29"
     ],
     "issuesRead": 12,
-    "announcementsRead": 213,
+    "announcementsRead": 232,
     "opportunities": 19
   },
   "notices": [
+    {
+      "id": "AB-2026-300574",
+      "province": "Albacete",
+      "title": "Bases y convocatoria para el procedimiento de provisión de puesto de Enfermero/a, por el sistema de concurso específico de méritos, en el Servicio de Educación, Escuelas Infantiles y Bibliotecas Públicas Municipales",
+      "entity": "Ayuntamiento de Albacete",
+      "date": "30/12/2026",
+      "bulletin": "151",
+      "type": "Plaza / oposición",
+      "url": "https://bop.dipualba.es/servicesajax/descargararchivopaginaBOP/300574"
+    },
     {
       "id": "AB-2026-300545",
       "province": "Albacete",
@@ -247,16 +257,6 @@
       "bulletin": "140",
       "type": "Plaza / oposición",
       "url": "https://bop.dipualba.es/servicesajax/descargararchivopaginaBOP/300111"
-    },
-    {
-      "id": "AB-2026-300072",
-      "province": "Albacete",
-      "title": "Bases de convocatoria del proceso selectivo por el sistema de oposición para conformar lista de espera para la provisión, con carácter interino, de puestos de trabajo reservados a personal funcionario de Administración Local con habilitación de carácter nacional, subescala de Secretaría-Intervención, en entidades locales de la provincia",
-      "entity": "Diputación de Albacete. Servicio de Recursos Humanos",
-      "date": "30/11/2026",
-      "bulletin": "139",
-      "type": "Plaza / oposición",
-      "url": "https://bop.dipualba.es/servicesajax/descargararchivopaginaBOP/300072"
     }
   ]
 }

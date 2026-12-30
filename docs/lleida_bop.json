@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Lleida (BOP)",
   "source": "https://ebop.diputaciolleida.cat/bop/",
-  "lastCheckedUTC": "2026-12-29T22:03:28.496849+00:00",
+  "lastCheckedUTC": "2026-12-30T13:24:02.920557+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "248",
+    "bulletin": "249",
     "pagesVisited": 21,
-    "announcementsRead": 1100,
-    "opportunities": 62
+    "announcementsRead": 1144,
+    "opportunities": 63
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-30",
-    "rangeEnd": "2026-12-29",
+    "rangeStart": "2026-12-01",
+    "rangeEnd": "2026-12-30",
     "bulletins": [
-      "229",
       "230",
       "231",
       "232",
@@ -35,10 +34,10 @@
       "245",
       "246",
       "247",
-      "248"
+      "248",
+      "249"
     ],
     "publicationDates": [
-      "2026-11-30",
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
@@ -57,7 +56,8 @@
       "2026-12-23",
       "2026-12-24",
       "2026-12-28",
-      "2026-12-29"
+      "2026-12-29",
+      "2026-12-30"
     ],
     "nonPublicationDates": [
       "2026-12-05",
@@ -72,10 +72,30 @@
       "2026-12-27"
     ],
     "issuesRead": 20,
-    "announcementsRead": 1100,
-    "opportunities": 62
+    "announcementsRead": 1144,
+    "opportunities": 63
   },
   "notices": [
+    {
+      "id": "LE-2026249011311",
+      "province": "Lleida (BOP)",
+      "title": "Anunci bases i convocatòria del procés per a la constitució d'una borsa de treball per cobrir necessitats de personal del lloc de treball de cap de la unitat d'esports de l'Ajuntament de Tàrrega, amb caràcter d'urgència",
+      "entity": "AJUNTAMENT DE TÀRREGA (TÀRREGA)",
+      "date": "30/12/2026",
+      "bulletin": "249",
+      "type": "Bolsa de trabajo",
+      "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/249/2026249011311.pdf"
+    },
+    {
+      "id": "LE-2026249011262",
+      "province": "Lleida (BOP)",
+      "title": "Anunci Bases 2 places d’operari/ària de neteja viària, 7 places d’operari/ària conductor/a de vehicles lleugers de neteja viària i 2 places de conductor/a de maquinària de neteja viària",
+      "entity": "AJUNTAMENT DE LA SEU D'URGELL (SEU D'URGELL, LA)",
+      "date": "30/12/2026",
+      "bulletin": "249",
+      "type": "Plaza / oposición",
+      "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/249/2026249011262.pdf"
+    },
     {
       "id": "LE-2026248011179",
       "province": "Lleida (BOP)",
@@ -685,16 +705,6 @@
       "bulletin": "230",
       "type": "Bolsa de trabajo",
       "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/230/2026230010043.pdf"
-    },
-    {
-      "id": "LE-2026229010117",
-      "province": "Lleida (BOP)",
-      "title": "Convocatòria del procés per proveir mitjançant nomenament provisional, comissió de serveis o acumulació el lloc de treball de tresoreria",
-      "entity": "AJUNTAMENT D'ALCARRÀS (ALCARRÀS)",
-      "date": "30/11/2026",
-      "bulletin": "229",
-      "type": "Plaza / oposición",
-      "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/229/2026229010117.pdf"
     }
   ]
 }

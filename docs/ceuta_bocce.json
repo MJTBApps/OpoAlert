@@ -2,24 +2,23 @@
   "schemaVersion": 1,
   "province": "Ceuta (BOCCE)",
   "source": "https://www.ceuta.es/ceuta/bocce",
-  "lastCheckedUTC": "2026-12-29T21:58:12.078349+00:00",
+  "lastCheckedUTC": "2026-12-30T13:18:14.747043+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "6682",
+    "bulletin": "EXTRA62",
     "pagesVisited": 12,
-    "announcementsRead": 95,
-    "opportunities": 17,
+    "announcementsRead": 97,
+    "opportunities": 18,
     "announcementsReadMeaning": "edictos del sumario de cada BOCCE (ordinarios y extraordinarios), todos localizados en el PDF completo",
     "originalFullPdfIssues": 12,
-    "pdfPagesRead": 409
+    "pdfPagesRead": 428
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-30",
-    "rangeEnd": "2026-12-29",
+    "rangeStart": "2026-12-01",
+    "rangeEnd": "2026-12-30",
     "bulletins": [
-      "EXTRA59",
       "6674",
       "6675",
       "6676",
@@ -30,10 +29,10 @@
       "EXTRA61",
       "6680",
       "6681",
-      "6682"
+      "6682",
+      "EXTRA62"
     ],
     "publicationDates": [
-      "2026-11-30",
       "2026-12-01",
       "2026-12-04",
       "2026-12-08",
@@ -44,7 +43,8 @@
       "2026-12-18",
       "2026-12-22",
       "2026-12-25",
-      "2026-12-29"
+      "2026-12-29",
+      "2026-12-30"
     ],
     "nonPublicationDates": [
       "2026-12-02",
@@ -68,8 +68,8 @@
       "2026-12-28"
     ],
     "issuesRead": 12,
-    "announcementsRead": 95,
-    "opportunities": 17,
+    "announcementsRead": 97,
+    "opportunities": 18,
     "regularBulletins": [
       "6674",
       "6675",
@@ -82,23 +82,11 @@
       "6682"
     ],
     "extraordinaryBulletins": [
-      "EXTRA59",
       "EXTRA60",
-      "EXTRA61"
+      "EXTRA61",
+      "EXTRA62"
     ],
     "pdfEvidence": [
-      {
-        "number": "EXTRA59",
-        "date": "2026-11-30",
-        "url": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1983-noviembre/23342-bocce-extra59-30-11-2026?Itemid=534",
-        "sha256": "549ecf9679c89e87042891ad8f93cbb5d711a8b86b6c03e51cdef00fe0778f7e",
-        "bytes": 3141284,
-        "pages": 3,
-        "edicts": [
-          118,
-          118
-        ]
-      },
       {
         "number": "6674",
         "date": "2026-12-01",
@@ -230,10 +218,33 @@
           880,
           888
         ]
+      },
+      {
+        "number": "EXTRA62",
+        "date": "2026-12-30",
+        "url": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1984-diciembre/23358-bocce-extra62-30-12-2026?Itemid=534",
+        "sha256": "db4e97123f21543d99740f2405bfc2522a31b17a6483bfd20c5211db17b02858",
+        "bytes": 1011197,
+        "pages": 22,
+        "edicts": [
+          121,
+          123
+        ]
       }
     ]
   },
   "notices": [
+    {
+      "id": "CE-2026-E123",
+      "province": "Ceuta (BOCCE)",
+      "title": "I.C.D.-Decreto del Presidente del Instituto Ceutí de Deportes, D. Nicola Cecchi Bisoni, por el que se aprueban las bases de la convocatoria para la provisión de 1 plaza de Técnico Deportivo, mediante el sistema de oposición libre.",
+      "entity": "Ciudad Autónoma de Ceuta",
+      "date": "30/12/2026",
+      "bulletin": "EXTRA62",
+      "type": "Plaza / oposición",
+      "url": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1984-diciembre/23358-bocce-extra62-30-12-2026?Itemid=534",
+      "publisherArticle": "123"
+    },
     {
       "id": "CE-2026-875",
       "province": "Ceuta (BOCCE)",
