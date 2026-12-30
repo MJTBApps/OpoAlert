@@ -1,25 +1,7 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-29T22:14:31+00:00",
+ "updatedUTC": "2026-12-30T14:24:12+00:00",
  "items": {
-  "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7917676": {
-   "days": 20,
-   "kind": "hábiles",
-   "text": "El plazo de presentación de las solicitudes de inscripción será de veinte días hábiles, contados a partir del día siguiente al de la publicación del anuncio de la convocatoria en el Boletín Oficial del Estado, prorrogándose hasta el primer día hábil siguiente si el plazo terminase en día inhábil.",
-   "page": 2
-  },
-  "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7917661": {
-   "days": 20,
-   "kind": "hábiles",
-   "text": "El plazo de presentación de solicitudes será de veinte días hábiles, a contar desde el día siguiente a la publicación de la convocatoria en el Boletín Oficial del Estado.",
-   "page": 3
-  },
-  "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7917660": {
-   "days": 20,
-   "kind": "hábiles",
-   "text": "El plazo de presentación de solicitudes será de veinte días hábiles, a contar desde el día siguiente a la publicación de la convocatoria en el Boletín Oficial del Estado.",
-   "page": 3
-  },
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7920204": {
    "days": 20,
    "kind": "hábiles",
@@ -146,7 +128,6 @@
   }
  },
  "none": [
-  "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7917665",
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7920195",
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7923219",
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7929422",
@@ -170,11 +151,11 @@
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7965474",
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7965475",
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7968347",
-  "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7968358"
+  "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7968358",
+  "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7970542"
  ],
  "tries": {},
  "sedes": {
-  "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7917660": "https://campodecriptana.sedelectronica.es/",
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7920204": "https://puebladedonrodrigo.sedelectronica.es/",
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7932218": "https://sedescr.dipucr.es/",
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7932223": "https://valdepenas.sedelectronica.es/",
@@ -194,9 +175,6 @@
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7968344": "https://sede.dipucr.es/"
  },
  "sedeRaw": {
-  "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7917660": [
-   "https://campodecriptana.sedelectronica.es/"
-  ],
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7920204": [
    "https://puebladedonrodrigo.sedelectronica.es/"
   ],
@@ -250,9 +228,6 @@
   ]
  },
  "sinSede": [
-  "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7917661",
-  "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7917665",
-  "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7917676",
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7920195",
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7923219",
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7929422",
@@ -279,6 +254,7 @@
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7965470",
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7965471",
   "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7968347",
-  "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7968358"
+  "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7968358",
+  "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7970542"
  ]
 }

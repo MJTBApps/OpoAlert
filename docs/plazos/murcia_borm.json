@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-29T22:14:31+00:00",
+ "updatedUTC": "2026-12-30T14:24:12+00:00",
  "items": {
   "https://www.borm.es/services/anuncio/846695/pdf": {
    "days": 10,
@@ -154,7 +154,8 @@
   "https://www.borm.es/services/anuncio/847246/pdf",
   "https://www.borm.es/services/anuncio/847247/pdf",
   "https://www.borm.es/services/anuncio/847272/pdf",
-  "https://www.borm.es/services/anuncio/847273/pdf"
+  "https://www.borm.es/services/anuncio/847273/pdf",
+  "https://www.borm.es/services/anuncio/847336/pdf"
  ],
  "tries": {},
  "sedes": {
@@ -170,7 +171,8 @@
   "https://www.borm.es/services/anuncio/847185/pdf": "https://santomera.sedelectronica.es/",
   "https://www.borm.es/services/anuncio/847196/pdf": "https://sede.carm.es/",
   "https://www.borm.es/services/anuncio/847273/pdf": "https://sede.institutofomentomurcia.es/",
-  "https://www.borm.es/services/anuncio/847290/pdf": "https://sede.mula.regiondemurcia.es/"
+  "https://www.borm.es/services/anuncio/847290/pdf": "https://sede.mula.regiondemurcia.es/",
+  "https://www.borm.es/services/anuncio/847336/pdf": "https://sede.bullas.regiondemurcia.es/"
  },
  "sedeRaw": {
   "https://www.borm.es/services/anuncio/846618/pdf": [
@@ -211,6 +213,9 @@
   ],
   "https://www.borm.es/services/anuncio/847290/pdf": [
    "https://sede.mula.regiondemurcia.es/"
+  ],
+  "https://www.borm.es/services/anuncio/847336/pdf": [
+   "https://sede.bullas.regiondemurcia.es/"
   ]
  },
  "sinSede": [

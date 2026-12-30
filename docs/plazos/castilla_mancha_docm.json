@@ -1,14 +1,7 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-29T22:14:31+00:00",
+ "updatedUTC": "2026-12-30T14:24:12+00:00",
  "items": {
-  "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2026/11/30/pdf/2026_8393.pdf&tipo=rutaDocm": {
-   "days": 10,
-   "kind": "hábiles",
-   "text": "El plazo de presentación de solicitudes será de diez días hábiles contados a partir del siguiente al de la publicación de esta Resolución en el Diario Oficial de Castilla-La Mancha.",
-   "page": 1,
-   "hasta": "2026-12-15"
-  },
   "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2026/12/01/pdf/2026_8513.pdf&tipo=rutaDocm": {
    "days": 15,
    "kind": "naturales",
@@ -225,16 +218,18 @@
   "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2026/12/21/pdf/2026_9064.pdf&tipo=rutaDocm",
   "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2026/12/21/pdf/2026_9071.pdf&tipo=rutaDocm",
   "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2026/12/23/pdf/2026_9062.pdf&tipo=rutaDocm",
-  "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2026/12/24/pdf/2026_9151.pdf&tipo=rutaDocm"
+  "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2026/12/24/pdf/2026_9151.pdf&tipo=rutaDocm",
+  "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2026/12/30/pdf/2026_9211.pdf&tipo=rutaDocm",
+  "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2026/12/30/pdf/2026_9264.pdf&tipo=rutaDocm",
+  "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2026/12/30/pdf/2026_9265.pdf&tipo=rutaDocm"
  ],
  "tries": {},
  "sedes": {
-  "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2026/12/21/pdf/2026_9061.pdf&tipo=rutaDocm": "https://noves.sedelectronica.es/"
+  "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2026/12/21/pdf/2026_9061.pdf&tipo=rutaDocm": "https://noves.sedelectronica.es/",
+  "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2026/12/30/pdf/2026_9264.pdf&tipo=rutaDocm": "https://aplico.apps.uclm.es/",
+  "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2026/12/30/pdf/2026_9265.pdf&tipo=rutaDocm": "https://aplico.apps.uclm.es/"
  },
  "sedeRaw": {
-  "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2026/11/30/pdf/2026_8393.pdf&tipo=rutaDocm": [
-   "https://www.jccm.es/"
-  ],
   "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2026/12/01/pdf/2026_8513.pdf&tipo=rutaDocm": [
    "https://www.jccm.es/"
   ],
@@ -279,6 +274,12 @@
   ],
   "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2026/12/23/pdf/2026_9113.pdf&tipo=rutaDocm": [
    "https://www.jccm.es/"
+  ],
+  "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2026/12/30/pdf/2026_9264.pdf&tipo=rutaDocm": [
+   "https://aplico.apps.uclm.es/"
+  ],
+  "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2026/12/30/pdf/2026_9265.pdf&tipo=rutaDocm": [
+   "https://aplico.apps.uclm.es/"
   ]
  },
  "sinSede": [
@@ -318,6 +319,7 @@
   "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2026/12/23/pdf/2026_9062.pdf&tipo=rutaDocm",
   "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2026/12/24/pdf/2026_9151.pdf&tipo=rutaDocm",
   "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2026/12/28/pdf/2026_9119.pdf&tipo=rutaDocm",
-  "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2026/12/29/pdf/2026_9070.pdf&tipo=rutaDocm"
+  "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2026/12/29/pdf/2026_9070.pdf&tipo=rutaDocm",
+  "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2026/12/30/pdf/2026_9211.pdf&tipo=rutaDocm"
  ]
 }

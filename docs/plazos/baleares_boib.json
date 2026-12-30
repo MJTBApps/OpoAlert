@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedUTC": "2026-12-29T22:14:31+00:00",
+ "updatedUTC": "2026-12-30T14:24:12+00:00",
  "items": {
   "https://www.caib.es/eboibfront/pdf/es/2026/154/1234319": {
    "days": 7,
@@ -341,6 +341,7 @@
   }
  },
  "none": [
+  "https://www.caib.es/eboibfront/eli/es-ib-01070414/pre/2026/12/17/(1)/dof/spa/pdf",
   "https://www.caib.es/eboibfront/eli/es-ib-01070504/odnz/2026/12/05/(2)/dof/spa/pdf",
   "https://www.caib.es/eboibfront/pdf/es/2026/154/1233600",
   "https://www.caib.es/eboibfront/pdf/es/2026/154/1233843",
@@ -425,7 +426,6 @@
   "https://www.caib.es/eboibfront/pdf/es/2026/161/1235439",
   "https://www.caib.es/eboibfront/pdf/es/2026/161/1235481",
   "https://www.caib.es/eboibfront/pdf/es/2026/161/1235483",
-  "https://www.caib.es/eboibfront/pdf/es/2026/161/1235512",
   "https://www.caib.es/eboibfront/pdf/es/2026/161/1235516",
   "https://www.caib.es/eboibfront/pdf/es/2026/161/1235545",
   "https://www.caib.es/eboibfront/pdf/es/2026/161/1235582",
@@ -503,6 +503,7 @@
  ],
  "tries": {},
  "sedes": {
+  "https://www.caib.es/eboibfront/eli/es-ib-01070414/pre/2026/12/17/(1)/dof/spa/pdf": "https://ajpetra.sedelectronica.es/",
   "https://www.caib.es/eboibfront/pdf/es/2026/154/1234238": "https://palma.sedipualba.es/",
   "https://www.caib.es/eboibfront/pdf/es/2026/155/1234471": "https://ajfelanitx.eadministracio.cat/",
   "https://www.caib.es/eboibfront/pdf/es/2026/155/1234532": "https://soller.sedelectronica.es/",
@@ -519,7 +520,6 @@
   "https://www.caib.es/eboibfront/pdf/es/2026/161/1235332": "https://oposicions.caib.es/",
   "https://www.caib.es/eboibfront/pdf/es/2026/161/1235347": "https://eivissa.sedelectronica.es/",
   "https://www.caib.es/eboibfront/pdf/es/2026/161/1235416": "https://palma.sedipualba.es/",
-  "https://www.caib.es/eboibfront/pdf/es/2026/161/1235512": "https://ajpetra.sedelectronica.es/",
   "https://www.caib.es/eboibfront/pdf/es/2026/161/1235582": "https://andratx.sedelectronica.es/",
   "https://www.caib.es/eboibfront/pdf/es/2026/161/1235583": "https://andratx.sedelectronica.es/",
   "https://www.caib.es/eboibfront/pdf/es/2026/161/1235588": "https://andratx.sedelectronica.es/",
@@ -536,6 +536,9 @@
   "https://www.caib.es/eboibfront/pdf/es/2026/166/1236564": "https://calvia.convoca.online/"
  },
  "sedeRaw": {
+  "https://www.caib.es/eboibfront/eli/es-ib-01070414/pre/2026/12/17/(1)/dof/spa/pdf": [
+   "https://ajpetra.sedelectronica.es/"
+  ],
   "https://www.caib.es/eboibfront/pdf/es/2026/154/1234238": [
    "https://palma.sedipualba.es/"
   ],
@@ -605,9 +608,6 @@
   ],
   "https://www.caib.es/eboibfront/pdf/es/2026/161/1235416": [
    "https://palma.sedipualba.es/"
-  ],
-  "https://www.caib.es/eboibfront/pdf/es/2026/161/1235512": [
-   "https://ajpetra.sedelectronica.es/"
   ],
   "https://www.caib.es/eboibfront/pdf/es/2026/161/1235582": [
    "https://andratx.sedelectronica.es/",
