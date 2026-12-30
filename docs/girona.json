@@ -2,20 +2,20 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Girona",
-  "lastCheckedUTC": "2026-12-29T19:12:45.781069+00:00",
+  "lastCheckedUTC": "2026-12-30T16:35:23.932539+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 66,
-    "opportunities": 66,
+    "announcementsRead": 71,
+    "opportunities": 71,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-11-30",
-    "rangeEnd": "2026-12-29",
+    "rangeStart": "2026-12-01",
+    "rangeEnd": "2026-12-30",
     "publicationDates": [
       "2026-12-01",
       "2026-12-03",
@@ -32,10 +32,10 @@
       "2026-12-23",
       "2026-12-24",
       "2026-12-28",
-      "2026-12-29"
+      "2026-12-29",
+      "2026-12-30"
     ],
     "nonPublicationDates": [
-      "2026-11-30",
       "2026-12-02",
       "2026-12-05",
       "2026-12-06",
@@ -52,10 +52,90 @@
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 66,
-    "opportunities": 66
+    "announcementsRead": 71,
+    "opportunities": 71
   },
   "notices": [
+    {
+      "id": "CIDO6-22735918",
+      "title": "Borsa de treball de places d'Oficial 1a d'enllumenat i lampisteria",
+      "entity": "Ajuntament de Girona",
+      "date": "30/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22735918"
+    },
+    {
+      "id": "CIDO6-22644252",
+      "title": "Borsa de treball de places de Tècnic del Servei d'Informació i Atenció a les Dones (SIAD)",
+      "entity": "Ajuntament de Sant Feliu de Guíxols",
+      "date": "30/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22644252"
+    },
+    {
+      "id": "CIDO6-22334988",
+      "title": "1 plaça d'Oficial polivalent",
+      "entity": "Ajuntament de Sant Jaume de Llierca",
+      "date": "30/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22334988"
+    },
+    {
+      "id": "CIDO6-22334981",
+      "title": "1 plaça de Tècnic mitjà de gestió",
+      "entity": "Ajuntament de Sant Jaume de Llierca",
+      "date": "30/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22334981"
+    },
+    {
+      "id": "CIDO6-22229757",
+      "title": "1 plaça de Tècnic coordinador",
+      "entity": "Ajuntament de Portbou",
+      "date": "30/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22229757"
+    },
+    {
+      "id": "CIDO6-22737681",
+      "title": "1 plaça de Conserge d'equipaments escolars",
+      "entity": "Ajuntament de Celrà",
+      "date": "29/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22737681"
+    },
+    {
+      "id": "CIDO6-22737668",
+      "title": "1 plaça de Tècnic de gestió",
+      "entity": "Ajuntament de Caldes de Malavella",
+      "date": "29/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22737668"
+    },
+    {
+      "id": "CIDO6-22737658",
+      "title": "2 places d'Operari polivalent",
+      "entity": "Ajuntament de Beuda",
+      "date": "29/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Plaza / oposición",
+      "url": "https://cido.diba.cat/oposicions/22737658"
+    },
     {
       "id": "CIDO6-22730263",
       "title": "1 plaça de Tècnic orientador de suport a l'ocupació juvenil",
@@ -85,6 +165,16 @@
       "province": "Girona",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/22484593"
+    },
+    {
+      "id": "CIDO6-18247071",
+      "title": "Borsa de treball de places d'Administratiu",
+      "entity": "Ajuntament de Sant Feliu de Guíxols",
+      "date": "29/12/2026",
+      "bulletin": "CIDO",
+      "province": "Girona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/18247071"
     },
     {
       "id": "CIDO6-22723054",
@@ -467,16 +557,6 @@
       "url": "https://cido.diba.cat/oposicions/22570577"
     },
     {
-      "id": "CIDO6-22229757",
-      "title": "1 plaça de Tècnic coordinador",
-      "entity": "Ajuntament de Portbou",
-      "date": "18/12/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22229757"
-    },
-    {
       "id": "CIDO6-21654492",
       "title": "2 places d'Integrador social",
       "entity": "Ajuntament de Castell d'Aro, Platja d'Aro i s'Agaró",
@@ -547,16 +627,6 @@
       "url": "https://cido.diba.cat/oposicions/22626692"
     },
     {
-      "id": "CIDO6-18247071",
-      "title": "Borsa de treball de places d'Administratiu",
-      "entity": "Ajuntament de Sant Feliu de Guíxols",
-      "date": "16/12/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/18247071"
-    },
-    {
       "id": "CIDO6-22627152",
       "title": "1 plaça d'Arquitecte",
       "entity": "Ajuntament de Figueres",
@@ -577,16 +647,6 @@
       "url": "https://cido.diba.cat/oposicions/21038940"
     },
     {
-      "id": "CIDO6-22644252",
-      "title": "Borsa de treball de places de Tècnic del Servei d'Informació i Atenció a les Dones (SIAD)",
-      "entity": "Ajuntament de Sant Feliu de Guíxols",
-      "date": "11/12/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22644252"
-    },
-    {
       "id": "CIDO6-22644101",
       "title": "Borsa de treball de places de Tècnic del Servei d'Atenció Integral (SAI)",
       "entity": "Ajuntament de Sant Feliu de Guíxols",
@@ -595,16 +655,6 @@
       "province": "Girona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22644101"
-    },
-    {
-      "id": "CIDO6-22589141",
-      "title": "Borsa de treball de places de Tècnic d'ocupació laboral",
-      "entity": "Ajuntament de Banyoles",
-      "date": "09/12/2026",
-      "bulletin": "CIDO",
-      "province": "Girona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22589141"
     },
     {
       "id": "CIDO6-22389617",
