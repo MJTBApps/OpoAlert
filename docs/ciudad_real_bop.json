@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Ciudad Real",
   "source": "https://bop.dipucr.es/",
-  "lastCheckedUTC": "2026-12-29T21:56:03.694718+00:00",
+  "lastCheckedUTC": "2026-12-30T13:01:57.441593+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "250",
+    "bulletin": "251",
     "pagesVisited": 20,
-    "announcementsRead": 357,
-    "opportunities": 48
+    "announcementsRead": 361,
+    "opportunities": 45
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-30",
-    "rangeEnd": "2026-12-29",
+    "rangeStart": "2026-12-01",
+    "rangeEnd": "2026-12-30",
     "bulletins": [
-      "231",
       "232",
       "233",
       "234",
@@ -35,10 +34,10 @@
       "247",
       "248",
       "249",
-      "250"
+      "250",
+      "251"
     ],
     "publicationDates": [
-      "2026-11-30",
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
@@ -57,7 +56,8 @@
       "2026-12-23",
       "2026-12-24",
       "2026-12-28",
-      "2026-12-29"
+      "2026-12-29",
+      "2026-12-30"
     ],
     "nonPublicationDates": [
       "2026-12-05",
@@ -72,10 +72,20 @@
       "2026-12-27"
     ],
     "issuesRead": 20,
-    "announcementsRead": 357,
-    "opportunities": 48
+    "announcementsRead": 361,
+    "opportunities": 45
   },
   "notices": [
+    {
+      "id": "CR-2026-4207",
+      "province": "Ciudad Real",
+      "title": "Aprobación inicial del presupuesto general, bases de ejecución y plantilla de personal, para el ejercicio 2027.",
+      "entity": "MONTIEL",
+      "date": "30/12/2026",
+      "bulletin": "251",
+      "type": "Plaza / oposición",
+      "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7970542"
+    },
     {
       "id": "CR-2026-4191",
       "province": "Ciudad Real",
@@ -515,46 +525,6 @@
       "bulletin": "232",
       "type": "Bolsa de trabajo",
       "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7920195"
-    },
-    {
-      "id": "CR-2026-3859",
-      "province": "Ciudad Real",
-      "title": "Convocatoria para cubrir en propiedad una plaza de Técnico de Redes de Agua Potable y Saneamiento.",
-      "entity": "MANCOMUNIDAD DE SERVICIOS GASSET - CIUDAD REAL",
-      "date": "30/11/2026",
-      "bulletin": "231",
-      "type": "Plaza / oposición",
-      "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7917676"
-    },
-    {
-      "id": "CR-2026-3848",
-      "province": "Ciudad Real",
-      "title": "Aprobación inicial del presupuesto general, bases de ejecución y plantilla de personal funcionario, laboral y eventual para el ejercicio económico 2027.",
-      "entity": "HERENCIA",
-      "date": "30/11/2026",
-      "bulletin": "231",
-      "type": "Plaza / oposición",
-      "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7917665"
-    },
-    {
-      "id": "CR-2026-3844",
-      "province": "Ciudad Real",
-      "title": "Bases del proceso selectivo para cubrir en propiedad cuatro plazas de Oficiales Jardineros como personal laboral fijo, mediante sistema de concurso-oposición por turno libre.",
-      "entity": "CAMPO DE CRIPTANA",
-      "date": "30/11/2026",
-      "bulletin": "231",
-      "type": "Plaza / oposición",
-      "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7917661"
-    },
-    {
-      "id": "CR-2026-3843",
-      "province": "Ciudad Real",
-      "title": "Bases del proceso selectivo para cubrir en propiedad una plaza de Director/a del C.A.D.I. como personal laboral fijo, mediante sistema de concurso-oposición por turno libre.",
-      "entity": "CAMPO DE CRIPTANA",
-      "date": "30/11/2026",
-      "bulletin": "231",
-      "type": "Plaza / oposición",
-      "url": "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7917660"
     }
   ]
 }

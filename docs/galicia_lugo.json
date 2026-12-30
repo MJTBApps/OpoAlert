@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Lugo",
   "source": "https://deputacionlugo.gal/gl/boletin-oficial-da-provincia-de-lugo/bop",
-  "lastCheckedUTC": "2026-12-29T21:59:18.945876+00:00",
+  "lastCheckedUTC": "2026-12-30T13:05:16.662007+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "298",
+    "bulletin": "299",
     "pagesVisited": 24,
-    "announcementsRead": 316,
-    "opportunities": 37
+    "announcementsRead": 320,
+    "opportunities": 36
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-30",
-    "rangeEnd": "2026-12-29",
+    "rangeStart": "2026-12-01",
+    "rangeEnd": "2026-12-30",
     "bulletins": [
-      "275",
       "276",
       "277",
       "278",
@@ -39,10 +38,10 @@
       "295",
       "296",
       "297",
-      "298"
+      "298",
+      "299"
     ],
     "publicationDates": [
-      "2026-11-30",
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
@@ -65,7 +64,8 @@
       "2026-12-24",
       "2026-12-26",
       "2026-12-28",
-      "2026-12-29"
+      "2026-12-29",
+      "2026-12-30"
     ],
     "nonPublicationDates": [
       "2026-12-06",
@@ -76,10 +76,20 @@
       "2026-12-27"
     ],
     "issuesRead": 24,
-    "announcementsRead": 316,
-    "opportunities": 37
+    "announcementsRead": 320,
+    "opportunities": 36
   },
   "notices": [
+    {
+      "id": "LU-2026-3631",
+      "province": "Lugo",
+      "title": "APROBACIÓN DA OFERTA DE EMPREGO PÚBLICO 2026",
+      "entity": "BURELA",
+      "date": "30/12/2026",
+      "bulletin": "299",
+      "type": "Plaza / oposición",
+      "url": "https://deputacionlugo.gal/sites/deputacionlugo.org/files/inline-files/30-12-2026.pdf"
+    },
     {
       "id": "LU-2026-3578",
       "province": "Lugo",
@@ -429,26 +439,6 @@
       "bulletin": "276",
       "type": "Plaza / oposición",
       "url": "https://deputacionlugo.gal/sites/deputacionlugo.org/files/inline-files/01-12-2026.pdf"
-    },
-    {
-      "id": "LU-2026-3256",
-      "province": "Lugo",
-      "title": "BASES E CONVOCATORIA DO PROCESO SELECTIVO PARA 1 PRAZA DE ADMINISTRATIVO/A COMO FUNCIONARIO/A DE CARREIRA",
-      "entity": "MURAS",
-      "date": "30/11/2026",
-      "bulletin": "275",
-      "type": "Plaza / oposición",
-      "url": "https://deputacionlugo.gal/sites/deputacionlugo.org/files/inline-files/30-11-2026.pdf"
-    },
-    {
-      "id": "LU-2026-3254",
-      "province": "Lugo",
-      "title": "BASES DA CONVOCATORIA PARA A SELECCIÓN DE 2 CONSERXES COMO PERSOAL FUNCIONARIO INTERINO. REFORZO DO EMPREGO 2026",
-      "entity": "BURELA",
-      "date": "30/11/2026",
-      "bulletin": "275",
-      "type": "Plaza / oposición",
-      "url": "https://deputacionlugo.gal/sites/deputacionlugo.org/files/inline-files/30-11-2026.pdf"
     }
   ]
 }

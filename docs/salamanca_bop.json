@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Salamanca",
   "source": "https://www.lasalina.es/documentacion/bop/",
-  "lastCheckedUTC": "2026-12-29T22:03:27.569792+00:00",
+  "lastCheckedUTC": "2026-12-30T13:09:14.088108+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "249",
+    "bulletin": "250",
     "pagesVisited": 19,
-    "announcementsRead": 345,
-    "opportunities": 12
+    "announcementsRead": 364,
+    "opportunities": 11
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-11-30",
-    "rangeEnd": "2026-12-29",
+    "rangeStart": "2026-12-01",
+    "rangeEnd": "2026-12-30",
     "bulletins": [
-      "231",
       "232",
       "233",
       "234",
@@ -34,10 +33,10 @@
       "246",
       "247",
       "248",
-      "249"
+      "249",
+      "250"
     ],
     "publicationDates": [
-      "2026-11-30",
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
@@ -55,7 +54,8 @@
       "2026-12-23",
       "2026-12-24",
       "2026-12-28",
-      "2026-12-29"
+      "2026-12-29",
+      "2026-12-30"
     ],
     "nonPublicationDates": [
       "2026-12-05",
@@ -71,10 +71,9 @@
       "2026-12-27"
     ],
     "issuesRead": 19,
-    "announcementsRead": 345,
-    "opportunities": 12,
+    "announcementsRead": 364,
+    "opportunities": 11,
     "summaryPDFs": [
-      "https://www.lasalina.es/documentacion/bop/2026/20261130/BOP-SA-20261130-000.pdf",
       "https://www.lasalina.es/documentacion/bop/2026/20261201/BOP-SA-20261201-000.pdf",
       "https://www.lasalina.es/documentacion/bop/2026/20261202/BOP-SA-20261202-000.pdf",
       "https://www.lasalina.es/documentacion/bop/2026/20261203/BOP-SA-20261203-000.pdf",
@@ -92,10 +91,10 @@
       "https://www.lasalina.es/documentacion/bop/2026/20261223/BOP-SA-20261223-000.pdf",
       "https://www.lasalina.es/documentacion/bop/2026/20261224/BOP-SA-20261224-000.pdf",
       "https://www.lasalina.es/documentacion/bop/2026/20261228/BOP-SA-20261228-000.pdf",
-      "https://www.lasalina.es/documentacion/bop/2026/20261229/BOP-SA-20261229-000.pdf"
+      "https://www.lasalina.es/documentacion/bop/2026/20261229/BOP-SA-20261229-000.pdf",
+      "https://www.lasalina.es/documentacion/bop/2026/20261230/BOP-SA-20261230-000.pdf"
     ],
     "CVECounts": [
-      18,
       12,
       9,
       10,
@@ -113,11 +112,32 @@
       20,
       39,
       3,
-      50
+      50,
+      37
     ],
-    "originalPDFsChecked": 345
+    "originalPDFsChecked": 364
   },
   "notices": [
+    {
+      "id": "SA-20261230-012",
+      "province": "Salamanca",
+      "title": "Guijuelo Anuncio. Convocatoria, bases y programa para la selección, mediante el sistema de concurso-oposición, por turno de movilidad, de una plaza de agente de la policía local, como funcionario de carrera del Ayuntamiento de Guijuelo",
+      "entity": "Ayuntamientos de Salamanca",
+      "date": "30/12/2026",
+      "bulletin": "250",
+      "type": "Plaza / oposición",
+      "url": "https://www.lasalina.es/documentacion/bop/2026/20261230/BOP-SA-20261230-012.pdf"
+    },
+    {
+      "id": "SA-20261230-008",
+      "province": "Salamanca",
+      "title": "Doñinos de Salamanca Anuncio. Aprobación de las bases reguladoras y convocatoria para la constitución de bolsas de empleo de personal de servicios para la contratación de personal laboral temporal",
+      "entity": "Ayuntamientos de Salamanca",
+      "date": "30/12/2026",
+      "bulletin": "250",
+      "type": "Bolsa de trabajo",
+      "url": "https://www.lasalina.es/documentacion/bop/2026/20261230/BOP-SA-20261230-008.pdf"
+    },
     {
       "id": "SA-20261224-030",
       "province": "Salamanca",
@@ -207,36 +227,6 @@
       "bulletin": "232",
       "type": "Plaza / oposición",
       "url": "https://www.lasalina.es/documentacion/bop/2026/20261201/BOP-SA-20261201-004.pdf"
-    },
-    {
-      "id": "SA-20261130-016",
-      "province": "Salamanca",
-      "title": "Edicto. Convocatoria de concurso específi co de méritos para la provisión de puestos de trabajo vacantes en el Organismo Autónomo de Recaudación y Gestión Tributaria (REGTSA)",
-      "entity": "Ayuntamiento de Organismo Autónomo Recaudación y Gestión Tributaria. REGTSA",
-      "date": "30/11/2026",
-      "bulletin": "231",
-      "type": "Plaza / oposición",
-      "url": "https://www.lasalina.es/documentacion/bop/2026/20261130/BOP-SA-20261130-016.pdf"
-    },
-    {
-      "id": "SA-20261130-004",
-      "province": "Salamanca",
-      "title": "Anuncio. Convocatoria y bases para la cobertura en propiedad, mediante concurso-oposición restringido de treinta y cuatro plazas de Administrativo/a por el turno de promoción interna para el Personal Funcionario del Ayuntamiento de Salamanca",
-      "entity": "Ayuntamiento de ÁREA DE RÉGIMEN INTERIOR. DEPARTAMENTO DE RECURSOS HUMANOS",
-      "date": "30/11/2026",
-      "bulletin": "231",
-      "type": "Plaza / oposición",
-      "url": "https://www.lasalina.es/documentacion/bop/2026/20261130/BOP-SA-20261130-004.pdf"
-    },
-    {
-      "id": "SA-20261130-003",
-      "province": "Salamanca",
-      "title": "Anuncio. Convocatoria y bases para la cobertura en propiedad, mediante concurso-oposición restringido de veinte plazas de Ofi cial por el turno de promoción interna para el Personal Funcionario del Ayuntamiento de Salamanca",
-      "entity": "Ayuntamiento de ÁREA DE RÉGIMEN INTERIOR. DEPARTAMENTO DE RECURSOS HUMANOS",
-      "date": "30/11/2026",
-      "bulletin": "231",
-      "type": "Plaza / oposición",
-      "url": "https://www.lasalina.es/documentacion/bop/2026/20261130/BOP-SA-20261130-003.pdf"
     }
   ]
 }
