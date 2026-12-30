@@ -3,7 +3,7 @@
 from __future__ import annotations
 from datetime import date,timedelta,datetime
 from pathlib import Path
-from huecos import tail_gap
+from huecos import closed,tail_gap
 from urllib.parse import urlsplit,urljoin
 from bs4 import BeautifulSoup
 from concurrent.futures import ThreadPoolExecutor
@@ -18,6 +18,7 @@ MONTHS={"enero":1,"xaneiro":1,"febrero":2,"febreiro":2,"marzo":3,"abril":4,"mayo
 "noviembre":11,"novembro":11,"diciembre":12,"decembro":12}
 S=threading.local()
 OTHER_YEAR="el portal sirve el boletín de otro año"
+OTHER_DAY="el portal sirve el boletín de otro día"
 def same_notice(folder,file):
  """El PDF se llama con el número del anuncio; desde el 13/11/2026 algunos
  llevan además un sufijo de 19 cifras (2026078647 -> 20260786471507798201515392787)."""
@@ -60,6 +61,11 @@ def read_day(day):
      print("PONTEVEDRA",day,"el portal sirve el boletín de otro año: sin boletín ese día",flush=True)
      return None
     time.sleep(2*(attempt+1));continue
+   if OTHER_DAY in str(ex) and day.weekday()<5:
+    # 30/12/2026: para el 24 y el 25/12 (sin boletín) sirve el del 2/1 o el del 28/12.
+    # No se da por bueno aquí: audit exige que la numeración demuestre que no falta ninguno.
+    if attempt==3:return {"day":day,"unproven":True}
+    time.sleep(2*(attempt+1));continue
    if "fecha impresa no coincide" not in str(ex):raise
    if attempt==3:
     # El BOPPO no sale en fin de semana: ese día el portal puede mostrar un boletín
@@ -94,6 +100,8 @@ def read_day_once(day):
   invalid(f"Pontevedra {day}: {OTHER_YEAR} ({date_match[3]})")
  if (not date_match or int(date_match[1])!=day.day or MONTHS.get(date_match[2].lower())!=day.month
      or int(date_match[3])!=day.year):
+  if date_match and date_match[2].lower() in MONTHS:
+   invalid(f"Pontevedra {day}: fecha impresa no coincide, {OTHER_DAY}: {sub[:130]}")
   invalid(f"Pontevedra {day}: fecha impresa no coincide: {sub[:130]}")
  items=soup.select("ul.listadoSumario > li")
  if not items:invalid("Pontevedra: edición sin anuncios")
@@ -121,10 +129,29 @@ def read_day_once(day):
       "date":day.strftime("%d/%m/%Y"),"bulletin":str(num),"type":kind,"url":pdf})
  print("PONTEVEDRA",day,num,len(items),"anuncios",len(notices),"candidatas",flush=True)
  return {"day":day,"number":str(num),"read":len(items),"notices":notices}
+def check_unproven(day,items,end):
+ """Día laborable en que el portal solo enseña la edición de otro día: vale como día
+ sin boletín si es festivo, si es hoy (aún sin publicar) o si las ediciones anterior
+ y posterior llevan números seguidos. En otro caso falta una edición: error."""
+ before=[x for x in items if x["day"]<day];after=[x for x in items if x["day"]>day]
+ if closed(day) or day==end:reason="festivo o boletín de hoy sin publicar"
+ else:
+  if after and not before:
+   # El día abre la ventana: la edición anterior queda fuera y hay que leerla.
+   for back in range(1,8):
+    previous=read_day(day-timedelta(days=back))
+    if previous and not previous.get("unproven"):before=[previous];break
+  if not before or not after or int(after[0]["number"])!=int(before[-1]["number"])+1:
+   invalid(f"Pontevedra {day}: {OTHER_DAY} y la numeración no acredita que no hubiera boletín")
+  reason=f"números {before[-1]['number']} y {after[0]['number']} seguidos"
+ print("PONTEVEDRA",day,OTHER_DAY+": sin boletín ese día,",reason,flush=True)
 def audit(today=None):
  end=today or date.today();start=end-timedelta(days=29)
  with ThreadPoolExecutor(max_workers=2) as pool:
   items=[x for x in pool.map(read_day,[start+timedelta(days=i) for i in range(30)]) if x]
+ unproven=[x["day"] for x in items if x.get("unproven")]
+ items=[x for x in items if not x.get("unproven")]
+ for day in unproven:check_unproven(day,items,end)
  seq=[int(x["number"]) for x in items]
  if not 16<=len(items)<=25 or not numbering_ok([(x["day"],n) for x,n in zip(items,seq)]):
   invalid(f"Pontevedra: número de boletines incompleto: {seq}")

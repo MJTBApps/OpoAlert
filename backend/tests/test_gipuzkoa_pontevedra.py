@@ -1,6 +1,6 @@
 import unittest,sys
 from pathlib import Path
-from datetime import date
+from datetime import date,timedelta
 from unittest import mock
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 import gipuzkoa_bog as gp
@@ -60,3 +60,69 @@ class PontevedraBoletinDeOtroAnoTest(unittest.TestCase):
         with mock.patch.object(po, "request", return_value=html):
             with self.assertRaises(ProvincialCoverageError):
                 po.read_day_once(date(2026, 12, 11))
+
+
+class PontevedraBoletinDeOtroDiaTest(unittest.TestCase):
+    """30/12/2026: para el 24 y el 25/12 el portal sirve el BOPPO 1 del 2/1 o el 248 del 28/12."""
+    page = PontevedraBoletinDeOtroAnoTest.page
+
+    def read(self, header, day):
+        with mock.patch.object(po, "request", return_value=self.page(header)), \
+             mock.patch.object(po.time, "sleep"):
+            return po.read_day(day)
+
+    def edition(self, day, number):
+        return {"day": day, "number": str(number)}
+
+    def test_otro_dia_queda_sin_acreditar(self):
+        for header in ("BOPPO número 1 venres, 2 de xaneiro de 2026",
+                       "BOPPO número 248 luns, 28 de decembro de 2026"):
+            self.assertEqual(self.read(header, date(2026, 12, 24)),
+                             {"day": date(2026, 12, 24), "unproven": True})
+
+    def test_cabecera_sin_fecha_sigue_fallando(self):
+        with self.assertRaises(ProvincialCoverageError):
+            self.read("BOPPO número 248 sen data", date(2026, 12, 24))
+
+    def test_festivo_y_hoy_valen(self):
+        items = [self.edition(date(2026, 12, 23), 247)]
+        po.check_unproven(date(2026, 12, 24), items, date(2026, 12, 30))
+        po.check_unproven(date(2026, 12, 30), items, date(2026, 12, 30))
+
+    def test_laborable_solo_con_numeros_seguidos(self):
+        day, end = date(2026, 11, 18), date(2026, 11, 30)
+        before = self.edition(date(2026, 11, 17), 220)
+        po.check_unproven(day, [before, self.edition(date(2026, 11, 19), 221)], end)
+        for items in ([before, self.edition(date(2026, 11, 19), 222)], [before]):
+            with self.assertRaises(ProvincialCoverageError):
+                po.check_unproven(day, items, end)
+
+    def test_primer_dia_de_la_ventana_lee_la_edicion_anterior(self):
+        day, end = date(2026, 11, 18), date(2026, 12, 17)
+        items = [self.edition(date(2026, 11, 19), 221)]
+        with mock.patch.object(po, "read_day", return_value=self.edition(date(2026, 11, 17), 220)):
+            po.check_unproven(day, items, end)
+        with mock.patch.object(po, "read_day", return_value=self.edition(date(2026, 11, 17), 219)):
+            with self.assertRaises(ProvincialCoverageError):
+                po.check_unproven(day, items, end)
+
+    def test_auditoria_falla_si_falta_un_boletin(self):
+        """Un festivo tampoco puede esconder un boletín: lo detecta la numeración."""
+        def fake(day, skip):
+            if day.weekday() >= 5: return None
+            if day in (date(2026, 12, 24), date(2026, 12, 25)): return {"day": day, "unproven": True}
+            fake.n += 1 + (skip and day == date(2026, 12, 28))
+            return self.edition(day, fake.n)
+        for skip in (False, True):
+            fake.n = 230
+            days = {}
+            for i in range(30):
+                d = date(2026, 12, 1) + timedelta(days=i)
+                days[d] = fake(d, skip)
+            with mock.patch.object(po, "read_day", side_effect=days.get), \
+                 mock.patch.object(po, "publish_audit", return_value="ok"):
+                if skip:
+                    with self.assertRaises(ProvincialCoverageError):
+                        po.audit(today=date(2026, 12, 30))
+                else:
+                    self.assertEqual(po.audit(today=date(2026, 12, 30)), "ok")
