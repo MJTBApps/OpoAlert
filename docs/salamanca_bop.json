@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Salamanca",
   "source": "https://www.lasalina.es/documentacion/bop/",
-  "lastCheckedUTC": "2026-12-30T21:42:35.220799+00:00",
+  "lastCheckedUTC": "2026-12-31T08:52:05.924109+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "250",
+    "bulletin": "251",
     "pagesVisited": 19,
-    "announcementsRead": 364,
+    "announcementsRead": 448,
     "opportunities": 11
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-12-01",
-    "rangeEnd": "2026-12-30",
+    "rangeStart": "2026-12-02",
+    "rangeEnd": "2026-12-31",
     "bulletins": [
-      "232",
       "233",
       "234",
       "235",
@@ -34,10 +33,10 @@
       "247",
       "248",
       "249",
-      "250"
+      "250",
+      "251"
     ],
     "publicationDates": [
-      "2026-12-01",
       "2026-12-02",
       "2026-12-03",
       "2026-12-04",
@@ -55,7 +54,8 @@
       "2026-12-24",
       "2026-12-28",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
     ],
     "nonPublicationDates": [
       "2026-12-05",
@@ -71,10 +71,9 @@
       "2026-12-27"
     ],
     "issuesRead": 19,
-    "announcementsRead": 364,
+    "announcementsRead": 448,
     "opportunities": 11,
     "summaryPDFs": [
-      "https://www.lasalina.es/documentacion/bop/2026/20261201/BOP-SA-20261201-000.pdf",
       "https://www.lasalina.es/documentacion/bop/2026/20261202/BOP-SA-20261202-000.pdf",
       "https://www.lasalina.es/documentacion/bop/2026/20261203/BOP-SA-20261203-000.pdf",
       "https://www.lasalina.es/documentacion/bop/2026/20261204/BOP-SA-20261204-000.pdf",
@@ -92,10 +91,10 @@
       "https://www.lasalina.es/documentacion/bop/2026/20261224/BOP-SA-20261224-000.pdf",
       "https://www.lasalina.es/documentacion/bop/2026/20261228/BOP-SA-20261228-000.pdf",
       "https://www.lasalina.es/documentacion/bop/2026/20261229/BOP-SA-20261229-000.pdf",
-      "https://www.lasalina.es/documentacion/bop/2026/20261230/BOP-SA-20261230-000.pdf"
+      "https://www.lasalina.es/documentacion/bop/2026/20261230/BOP-SA-20261230-000.pdf",
+      "https://www.lasalina.es/documentacion/bop/2026/20261231/BOP-SA-20261231-000.pdf"
     ],
     "CVECounts": [
-      12,
       9,
       10,
       11,
@@ -113,11 +112,22 @@
       39,
       3,
       50,
-      37
+      37,
+      96
     ],
-    "originalPDFsChecked": 364
+    "originalPDFsChecked": 448
   },
   "notices": [
+    {
+      "id": "SA-20261231-058",
+      "province": "Salamanca",
+      "title": "Anuncio. Rectifi cación errores de las bases del proceso de selección de cuatro plazas de Ofi cial de Policía Local por promoción interna",
+      "entity": "Ayuntamiento de Ciudad Rodrigo",
+      "date": "31/12/2026",
+      "bulletin": "251",
+      "type": "Plaza / oposición",
+      "url": "https://www.lasalina.es/documentacion/bop/2026/20261231/BOP-SA-20261231-058.pdf"
+    },
     {
       "id": "SA-20261230-012",
       "province": "Salamanca",
@@ -217,16 +227,6 @@
       "bulletin": "236",
       "type": "Plaza / oposición",
       "url": "https://www.lasalina.es/documentacion/bop/2026/20261209/BOP-SA-20261209-005.pdf"
-    },
-    {
-      "id": "SA-20261201-004",
-      "province": "Salamanca",
-      "title": "Resolución de Alcaldía del Ayuntamiento de Galindo y Perahuy (Salamanca), de fecha 24 de noviembre de 2026, por la que se aprueban las bases y convocatoria de una plaza de Auxiliar Administrativo, por el sistema de concurso-oposición y en régimen de personal funcionario",
-      "entity": "Ayuntamiento de Galindo y Perahuy",
-      "date": "01/12/2026",
-      "bulletin": "232",
-      "type": "Plaza / oposición",
-      "url": "https://www.lasalina.es/documentacion/bop/2026/20261201/BOP-SA-20261201-004.pdf"
     }
   ]
 }
