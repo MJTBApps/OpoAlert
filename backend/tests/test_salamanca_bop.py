@@ -20,6 +20,16 @@ class SalamancaTest(unittest.TestCase):
   text=("CVE: BOP-SA-20251218-000\nUno.\nCVE: BOP-SA-20251218-001\n"
         "Dos.\nCVE: BOP-SA-20251216-002\nTres.\nCVE: BOP-SA-20251218-0003\n")
   self.assertEqual(sa.extract_entry_info(text,day),[1,2,3])
+ def test_erratas_de_fecha_en_sumario_largo(self):
+  # BOP 251 del 31/12/2026: 4 de 96 CVE con una fecha de plantilla (20170809).
+  day=date(2026,12,31)
+  def toc(total,wrong):
+   return "".join(f"Anuncio.\nCVE: BOP-SA-{'20170809' if n in wrong else '20261231'}-{n:03}\n" for n in range(1,total+1))
+  text=toc(96,{34,35,39,76})
+  self.assertEqual(sa.extract_entry_info(text,day),list(range(1,97)))
+  self.assertEqual([r["index"] for r in sa.parse_titles(text,day) if r["misprintedCve"]],[34,35,39,76])
+  for total,wrong in ((20,{3,4,5,6}),(96,set(range(30,40)))):
+   with self.assertRaises(ProvincialCoverageError):sa.extract_entry_info(toc(total,wrong),day)
  def test_cabecera_con_errata_en_el_dia(self):
   # BOP 236 del 09/12/2026: «Miécoles» en la cabecera del PDF.
   for head,num in (("N.º 236 • Miécoles 9 de diciembre de 2026",236),("N.º 237 • Jueves 10 de diciembre de 2026",237)):

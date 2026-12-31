@@ -101,7 +101,9 @@ def extract_entry_info(text,day):
     # if its number fills its place in the sequence and, later, the original PDF
     # of this day with that number carries the correct CVE (issue_content).
     foreign={n for d,n in raw if d!=expected_day}
-    if 0 in foreign or len(foreign)>3:bad("Sumario mezcla fechas CVE de boletines")
+    # At most 3, or one in ten in long sumarios: BOP 251 of 31/12/2026 prints a
+    # template date (20170809) in 4 of its 96 entries.
+    if 0 in foreign or len(foreign)>max(3,len(raw)//10):bad("Sumario mezcla fechas CVE de boletines")
     if foreign&{n for d,n in raw if d==expected_day}:bad("Sumario con CVE repetido en dos fechas")
     nums=list(dict.fromkeys(n for d,n in raw if n>0))
     if not nums or nums!=list(range(1,max(nums)+1)):
