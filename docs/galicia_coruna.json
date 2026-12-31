@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "A Coruña",
   "source": "https://bop.dacoruna.gal/bopportal/ultimoBoletin",
-  "lastCheckedUTC": "2026-12-30T21:36:23.942745+00:00",
+  "lastCheckedUTC": "2026-12-31T07:07:40.968907+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "249",
+    "bulletin": "250",
     "pagesVisited": 20,
-    "announcementsRead": 567,
-    "opportunities": 60
+    "announcementsRead": 560,
+    "opportunities": 64
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-12-01",
-    "rangeEnd": "2026-12-30",
+    "rangeStart": "2026-12-02",
+    "rangeEnd": "2026-12-31",
     "bulletins": [
-      "230",
       "231",
       "232",
       "233",
@@ -35,10 +34,10 @@
       "246",
       "247",
       "248",
-      "249"
+      "249",
+      "250"
     ],
     "publicationDates": [
-      "2026-12-01",
       "2026-12-02",
       "2026-12-03",
       "2026-12-04",
@@ -57,7 +56,8 @@
       "2026-12-24",
       "2026-12-28",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
     ],
     "nonPublicationDates": [
       "2026-12-05",
@@ -72,10 +72,70 @@
       "2026-12-27"
     ],
     "issuesRead": 20,
-    "announcementsRead": 567,
-    "opportunities": 60
+    "announcementsRead": 560,
+    "opportunities": 64
   },
   "notices": [
+    {
+      "id": "AC-2026-8461",
+      "province": "A Coruña",
+      "title": "Aprobación da Oferta de Emprego Público 2026",
+      "entity": "Cambre",
+      "date": "31/12/2026",
+      "bulletin": "250",
+      "type": "Plaza / oposición",
+      "url": "https://bop.dacoruna.gal/bopportal/publicado/2026/12/31/2026_0000008461.pdf"
+    },
+    {
+      "id": "AC-2026-8433",
+      "province": "A Coruña",
+      "title": "Aprobación da Oferta de Emprego Público complementaria do ano 2026 e parcial do ano 2027",
+      "entity": "Secretaría",
+      "date": "31/12/2026",
+      "bulletin": "250",
+      "type": "Plaza / oposición",
+      "url": "https://bop.dacoruna.gal/bopportal/publicado/2026/12/31/2026_0000008433.pdf"
+    },
+    {
+      "id": "AC-2026-8426",
+      "province": "A Coruña",
+      "title": "Corrección erro material nas bases específicas e convocatoria dunha praza de técnico/a superior de administración xeral OEP 2026",
+      "entity": "Organización e RR.HH.",
+      "date": "31/12/2026",
+      "bulletin": "250",
+      "type": "Plaza / oposición",
+      "url": "https://bop.dacoruna.gal/bopportal/publicado/2026/12/31/2026_0000008426.pdf"
+    },
+    {
+      "id": "AC-2026-8412",
+      "province": "A Coruña",
+      "title": "Aprobación da Oferta de Emprego Público do exercicio 2026",
+      "entity": "Outes",
+      "date": "31/12/2026",
+      "bulletin": "250",
+      "type": "Plaza / oposición",
+      "url": "https://bop.dacoruna.gal/bopportal/publicado/2026/12/31/2026_0000008412.pdf"
+    },
+    {
+      "id": "AC-2026-8406",
+      "province": "A Coruña",
+      "title": "Desisitencia proceso selectivo axente protección civil",
+      "entity": "Cambre",
+      "date": "31/12/2026",
+      "bulletin": "250",
+      "type": "Plaza / oposición",
+      "url": "https://bop.dacoruna.gal/bopportal/publicado/2026/12/31/2026_0000008406.pdf"
+    },
+    {
+      "id": "AC-2026-8389",
+      "province": "A Coruña",
+      "title": "Aprobación das bases reguladoras do proceso selectivo para a cobertura, pola quenda de promoción interna, de 1 praza de oficial do corpo da policía local de Ordes (grupo C1), OPE 2025",
+      "entity": "Ordes",
+      "date": "31/12/2026",
+      "bulletin": "250",
+      "type": "Plaza / oposición",
+      "url": "https://bop.dacoruna.gal/bopportal/publicado/2026/12/31/2026_0000008389.pdf"
+    },
     {
       "id": "AC-2026-8390",
       "province": "A Coruña",
@@ -655,26 +715,6 @@
       "bulletin": "231",
       "type": "Plaza / oposición",
       "url": "https://bop.dacoruna.gal/bopportal/publicado/2026/12/02/2026_0000007836.pdf"
-    },
-    {
-      "id": "AC-2026-7819",
-      "province": "A Coruña",
-      "title": "Anuncio bases específicas praza traballador/a social OEP 2026",
-      "entity": "Monfero",
-      "date": "01/12/2026",
-      "bulletin": "230",
-      "type": "Plaza / oposición",
-      "url": "https://bop.dacoruna.gal/bopportal/publicado/2026/12/01/2026_0000007819.pdf"
-    },
-    {
-      "id": "AC-2026-7818",
-      "province": "A Coruña",
-      "title": "Anuncio bases xerais prazas OEP 2026 Concello de Monfero",
-      "entity": "Monfero",
-      "date": "01/12/2026",
-      "bulletin": "230",
-      "type": "Plaza / oposición",
-      "url": "https://bop.dacoruna.gal/bopportal/publicado/2026/12/01/2026_0000007818.pdf"
     }
   ]
 }

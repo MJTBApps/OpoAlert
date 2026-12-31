@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Región de Murcia (BORM)",
   "source": "https://transparencia.carm.es/rest-services/services/restFile/BORMIndice.json",
-  "lastCheckedUTC": "2026-12-30T21:42:18.538913+00:00",
+  "lastCheckedUTC": "2026-12-31T07:14:31.858679+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "300",
+    "bulletin": "301",
     "pagesVisited": 26,
-    "announcementsRead": 730,
-    "opportunities": 67
+    "announcementsRead": 735,
+    "opportunities": 65
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-12-01",
-    "rangeEnd": "2026-12-30",
+    "rangeStart": "2026-12-02",
+    "rangeEnd": "2026-12-31",
     "bulletins": [
-      "278",
       "279",
       "280",
       "281",
@@ -41,10 +40,10 @@
       "298",
       "12E",
       "299",
-      "300"
+      "300",
+      "301"
     ],
     "publicationDates": [
-      "2026-12-01",
       "2026-12-02",
       "2026-12-03",
       "2026-12-04",
@@ -69,7 +68,8 @@
       "2026-12-28",
       "2026-12-29",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
     ],
     "nonPublicationDates": [
       "2026-12-06",
@@ -81,10 +81,20 @@
       "2026-12-27"
     ],
     "issuesRead": 26,
-    "announcementsRead": 730,
-    "opportunities": 67
+    "announcementsRead": 735,
+    "opportunities": 65
   },
   "notices": [
+    {
+      "id": "MU-2026-6680",
+      "province": "Región de Murcia (BORM)",
+      "title": "Anuncio extracto bases concurso-oposición bolsa de empleo Arquitectos Técnicos (Ingenieros de la Edificación) funcionarios interinos.",
+      "entity": "Águilas",
+      "date": "31/12/2026",
+      "bulletin": "301",
+      "type": "Bolsa de trabajo",
+      "url": "https://www.borm.es/services/anuncio/847364/pdf"
+    },
     {
       "id": "MU-2026-6652",
       "province": "Región de Murcia (BORM)",
@@ -724,36 +734,6 @@
       "bulletin": "279",
       "type": "Plaza / oposición",
       "url": "https://www.borm.es/services/anuncio/846667/pdf"
-    },
-    {
-      "id": "MU-2026-5936",
-      "province": "Región de Murcia (BORM)",
-      "title": "Resolución de la Dirección Gerencial del Servicio Murciano de Salud por la que se convocan pruebas selectivas para cubrir 9 plazas de la categoría de Técnico Auxiliar Sanitario, opción Emergencias Sanitarias/Teleoperador, por los turnos de acceso libre y promoción interna.",
-      "entity": "Consejería de Salud - Servicio Murciano de Salud",
-      "date": "01/12/2026",
-      "bulletin": "278",
-      "type": "Plaza / oposición",
-      "url": "https://www.borm.es/services/anuncio/846618/pdf"
-    },
-    {
-      "id": "MU-2026-5934",
-      "province": "Región de Murcia (BORM)",
-      "title": "Anuncio de la Resolución del Rector de la Universidad de Murcia R-1581/2026 de 25 de noviembre, referente a la convocatoria para proveer una plaza de Técnico/a Especialista de la misma.",
-      "entity": "Consejería de Medio Ambiente, Industria, Universidades, Investigación y Mar Menor - Universidad de Murcia",
-      "date": "01/12/2026",
-      "bulletin": "278",
-      "type": "Plaza / oposición",
-      "url": "https://www.borm.es/services/anuncio/846616/pdf"
-    },
-    {
-      "id": "MU-2026-5933",
-      "province": "Región de Murcia (BORM)",
-      "title": "Anuncio de la Resolución del Rector de la Universidad de Murcia R-1580/2026 de 25 de noviembre, referente a la convocatoria para proveer una plaza de Investigador/a Licenciado/a de la misma.",
-      "entity": "Consejería de Medio Ambiente, Industria, Universidades, Investigación y Mar Menor - Universidad de Murcia",
-      "date": "01/12/2026",
-      "bulletin": "278",
-      "type": "Plaza / oposición",
-      "url": "https://www.borm.es/services/anuncio/846615/pdf"
     }
   ]
 }

@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Huelva",
   "source": "https://s2.diphuelva.es/servicios/bope_web/busquedaCalendario",
-  "lastCheckedUTC": "2026-12-30T21:39:44.362859+00:00",
+  "lastCheckedUTC": "2026-12-31T07:10:54.558124+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "249",
+    "bulletin": "250",
     "pagesVisited": 19,
-    "announcementsRead": 251,
-    "opportunities": 25
+    "announcementsRead": 255,
+    "opportunities": 26
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-12-01",
-    "rangeEnd": "2026-12-30",
+    "rangeStart": "2026-12-02",
+    "rangeEnd": "2026-12-31",
     "bulletins": [
-      "231",
       "232",
       "233",
       "234",
@@ -34,10 +33,10 @@
       "246",
       "247",
       "248",
-      "249"
+      "249",
+      "250"
     ],
     "publicationDates": [
-      "2026-12-01",
       "2026-12-02",
       "2026-12-03",
       "2026-12-04",
@@ -55,7 +54,8 @@
       "2026-12-24",
       "2026-12-28",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
     ],
     "nonPublicationDates": [
       "2026-12-05",
@@ -71,10 +71,9 @@
       "2026-12-27"
     ],
     "issuesRead": 19,
-    "announcementsRead": 251,
-    "opportunities": 25,
+    "announcementsRead": 255,
+    "opportunities": 26,
     "editionPDFs": [
-      "https://s2.diphuelva.es/portalweb/bope/anuncios/IndiceBOP_231_2026.pdf",
       "https://s2.diphuelva.es/portalweb/bope/anuncios/IndiceBOP_232_2026.pdf",
       "https://s2.diphuelva.es/portalweb/bope/anuncios/IndiceBOP_233_2026.pdf",
       "https://s2.diphuelva.es/portalweb/bope/anuncios/IndiceBOP_234_2026.pdf",
@@ -92,10 +91,31 @@
       "https://s2.diphuelva.es/portalweb/bope/anuncios/IndiceBOP_246_2026.pdf",
       "https://s2.diphuelva.es/portalweb/bope/anuncios/IndiceBOP_247_2026.pdf",
       "https://s2.diphuelva.es/portalweb/bope/anuncios/IndiceBOP_248_2026.pdf",
-      "https://s2.diphuelva.es/portalweb/bope/anuncios/IndiceBOP_249_2026.pdf"
+      "https://s2.diphuelva.es/portalweb/bope/anuncios/IndiceBOP_249_2026.pdf",
+      "https://s2.diphuelva.es/portalweb/bope/anuncios/IndiceBOP_250_2026.pdf"
     ]
   },
   "notices": [
+    {
+      "id": "HB-2026-391133",
+      "province": "Huelva",
+      "title": "Aprobación de las Bases específicas para la provisión en propiedad de una plaza de Administrativo de Recursos Humanos mediante el sistema de oposición en turno libre",
+      "entity": "Ayuntamiento de Villablanca",
+      "date": "31/12/2026",
+      "bulletin": "250",
+      "type": "Plaza / oposición",
+      "url": "https://s2.diphuelva.es/portalweb/bope/anuncios/Anuncio_391133_BOP-250_2026.pdf"
+    },
+    {
+      "id": "HB-2026-389949",
+      "province": "Huelva",
+      "title": "Corrección de error en la Resolución de la aprobación de Bases reguladoras para la provisión en régimen de interinidad de una plaza de Auxiliar Administrativo mediante concurso-oposición",
+      "entity": "Ayuntamiento de Beas",
+      "date": "31/12/2026",
+      "bulletin": "250",
+      "type": "Plaza / oposición",
+      "url": "https://s2.diphuelva.es/portalweb/bope/anuncios/Anuncio_389949_BOP-250_2026.pdf"
+    },
     {
       "id": "HB-2026-389443",
       "province": "Huelva",
@@ -335,16 +355,6 @@
       "bulletin": "232",
       "type": "Plaza / oposición",
       "url": "https://s2.diphuelva.es/portalweb/bope/anuncios/Anuncio_386672_BOP-232_2026.pdf"
-    },
-    {
-      "id": "HB-2026-386215",
-      "province": "Huelva",
-      "title": "Resolución de rectificación de las Bases generales y específicas que han de regir la convocatoria para cubrir mediante promoción interna los procesos selectivos de personal funcionario y laboral de la Oferta de Empleo Público de 2024",
-      "entity": "Ayuntamiento de Aljaraque",
-      "date": "01/12/2026",
-      "bulletin": "231",
-      "type": "Plaza / oposición",
-      "url": "https://s2.diphuelva.es/portalweb/bope/anuncios/Anuncio_386215_BOP-231_2026.pdf"
     }
   ]
 }

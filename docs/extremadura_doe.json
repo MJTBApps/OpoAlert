@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Extremadura (DOE)",
   "source": "https://doe.juntaex.es/",
-  "lastCheckedUTC": "2026-12-30T21:38:41.932138+00:00",
+  "lastCheckedUTC": "2026-12-31T07:10:04.557096+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "249O",
+    "bulletin": "250O",
     "pagesVisited": 19,
-    "announcementsRead": 520,
+    "announcementsRead": 527,
     "opportunities": 56
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-12-01",
-    "rangeEnd": "2026-12-30",
+    "rangeStart": "2026-12-02",
+    "rangeEnd": "2026-12-31",
     "bulletins": [
-      "231O",
       "232O",
       "233O",
       "234O",
@@ -34,10 +33,10 @@
       "246O",
       "247O",
       "248O",
-      "249O"
+      "249O",
+      "250O"
     ],
     "publicationDates": [
-      "2026-12-01",
       "2026-12-02",
       "2026-12-03",
       "2026-12-04",
@@ -55,7 +54,8 @@
       "2026-12-24",
       "2026-12-28",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
     ],
     "nonPublicationDates": [
       "2026-12-05",
@@ -71,10 +71,20 @@
       "2026-12-27"
     ],
     "issuesRead": 19,
-    "announcementsRead": 520,
+    "announcementsRead": 527,
     "opportunities": 56
   },
   "notices": [
+    {
+      "id": "EX-2026-26063408",
+      "province": "Extremadura (DOE)",
+      "title": "Procesos selectivos.- Resolución de 23 de diciembre de 2026, de la Dirección General del Consorcio FEVAL-Institución Ferial de Extremadura, por la que se convocan pruebas selectivas y se aprueban las bases para la cobertura de una plaza de Peón de Mantenimiento, por turno libre, mediante concurso-oposición.",
+      "entity": "INSTITUCIÓN FERIAL DE EXTREMADURA",
+      "date": "31/12/2026",
+      "bulletin": "250O",
+      "type": "Plaza / oposición",
+      "url": "https://doe.juntaex.es/pdfs/doe/2026/2500o/26063408.pdf"
+    },
     {
       "id": "EX-2026-26082218",
       "province": "Extremadura (DOE)",
@@ -624,16 +634,6 @@
       "bulletin": "233O",
       "type": "Plaza / oposición",
       "url": "https://doe.juntaex.es/pdfs/doe/2026/2330o/26063080.pdf"
-    },
-    {
-      "id": "EX-2026-26063061",
-      "province": "Extremadura (DOE)",
-      "title": "Procesos selectivos.- Resolución de 23 de noviembre de 2026, de la Dirección General del Consorcio FEVAL-Institución Ferial de Extremadura y de su sociedad participada FEVAL Gestión de Servicios, SLU, por la que se convoca y se aprueban las bases para la provisión de una plaza de personal laboral de Secretaría de Dirección por turno de ascenso, mediante concurso de méritos.",
-      "entity": "INSTITUCIÓN FERIAL DE EXTREMADURA",
-      "date": "01/12/2026",
-      "bulletin": "231O",
-      "type": "Plaza / oposición",
-      "url": "https://doe.juntaex.es/pdfs/doe/2026/2310o/26063061.pdf"
     }
   ]
 }
