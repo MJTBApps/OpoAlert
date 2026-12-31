@@ -2,24 +2,23 @@
   "schemaVersion": 1,
   "province": "Ceuta (BOCCE)",
   "source": "https://www.ceuta.es/ceuta/bocce",
-  "lastCheckedUTC": "2026-12-30T21:45:22.316448+00:00",
+  "lastCheckedUTC": "2026-12-31T08:48:19.127270+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
     "bulletin": "EXTRA62",
-    "pagesVisited": 12,
-    "announcementsRead": 97,
-    "opportunities": 18,
+    "pagesVisited": 11,
+    "announcementsRead": 91,
+    "opportunities": 17,
     "announcementsReadMeaning": "edictos del sumario de cada BOCCE (ordinarios y extraordinarios), todos localizados en el PDF completo",
-    "originalFullPdfIssues": 12,
-    "pdfPagesRead": 428
+    "originalFullPdfIssues": 11,
+    "pdfPagesRead": 415
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-12-01",
-    "rangeEnd": "2026-12-30",
+    "rangeStart": "2026-12-02",
+    "rangeEnd": "2026-12-31",
     "bulletins": [
-      "6674",
       "6675",
       "6676",
       "6677",
@@ -33,7 +32,6 @@
       "EXTRA62"
     ],
     "publicationDates": [
-      "2026-12-01",
       "2026-12-04",
       "2026-12-08",
       "2026-12-11",
@@ -65,13 +63,13 @@
       "2026-12-24",
       "2026-12-26",
       "2026-12-27",
-      "2026-12-28"
+      "2026-12-28",
+      "2026-12-31"
     ],
-    "issuesRead": 12,
-    "announcementsRead": 97,
-    "opportunities": 18,
+    "issuesRead": 11,
+    "announcementsRead": 91,
+    "opportunities": 17,
     "regularBulletins": [
-      "6674",
       "6675",
       "6676",
       "6677",
@@ -87,18 +85,6 @@
       "EXTRA62"
     ],
     "pdfEvidence": [
-      {
-        "number": "6674",
-        "date": "2026-12-01",
-        "url": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1984-diciembre/23341-bocce-6674-01-12-2026?Itemid=534",
-        "sha256": "80938d745cf579e42fd884cbb91e3270bb620b2bd7b441757c728fd8c76a6cb2",
-        "bytes": 4343830,
-        "pages": 13,
-        "edicts": [
-          797,
-          802
-        ]
-      },
       {
         "number": "6675",
         "date": "2026-12-04",
@@ -420,17 +406,6 @@
       "type": "Plaza / oposición",
       "url": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1984-diciembre/23345-bocce-6675-04-12-2026?Itemid=534",
       "publisherArticle": "803"
-    },
-    {
-      "id": "CE-2026-800",
-      "province": "Ceuta (BOCCE)",
-      "title": "Decreto del Consejero de Presidencia y Gobernación, D. Alberto Ramón Gaitán Rodríguez, por el que se aprueban las bases de la convocatoria para la provisión de 1 puesto de trabajo de Policía Local de la Ciudad Autónoma de Ceuta en la Unidad de Tráfico, mediante el procedimiento de Comisión de Servicios.",
-      "entity": "Ciudad Autónoma de Ceuta",
-      "date": "01/12/2026",
-      "bulletin": "6674",
-      "type": "Plaza / oposición",
-      "url": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1984-diciembre/23341-bocce-6674-01-12-2026?Itemid=534",
-      "publisherArticle": "800"
     }
   ]
 }

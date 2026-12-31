@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Lleida (BOP)",
   "source": "https://ebop.diputaciolleida.cat/bop/",
-  "lastCheckedUTC": "2026-12-30T21:53:57.138672+00:00",
+  "lastCheckedUTC": "2026-12-31T08:51:52.119183+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "249",
+    "bulletin": "250",
     "pagesVisited": 21,
-    "announcementsRead": 1144,
-    "opportunities": 63
+    "announcementsRead": 1202,
+    "opportunities": 64
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-12-01",
-    "rangeEnd": "2026-12-30",
+    "rangeStart": "2026-12-02",
+    "rangeEnd": "2026-12-31",
     "bulletins": [
-      "230",
       "231",
       "232",
       "233",
@@ -35,10 +34,10 @@
       "246",
       "247",
       "248",
-      "249"
+      "249",
+      "250"
     ],
     "publicationDates": [
-      "2026-12-01",
       "2026-12-02",
       "2026-12-03",
       "2026-12-04",
@@ -57,7 +56,8 @@
       "2026-12-24",
       "2026-12-28",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
     ],
     "nonPublicationDates": [
       "2026-12-05",
@@ -72,10 +72,40 @@
       "2026-12-27"
     ],
     "issuesRead": 20,
-    "announcementsRead": 1144,
-    "opportunities": 63
+    "announcementsRead": 1202,
+    "opportunities": 64
   },
   "notices": [
+    {
+      "id": "LE-2026250011394",
+      "province": "Lleida (BOP)",
+      "title": "ANUNCI D'APROVACIÓ DEFINITIVA DEL PRESSUPOST GENERAL, LES BASES D'EXECUCIÓ I LA PLANTILLA DE PERSONAL DE L'EXERCICI 2027",
+      "entity": "AJUNTAMENT DE LA GRANADELLA (GRANADELLA, LA)",
+      "date": "31/12/2026",
+      "bulletin": "250",
+      "type": "Plaza / oposición",
+      "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/250/2026250011394.pdf"
+    },
+    {
+      "id": "LE-2026250011361",
+      "province": "Lleida (BOP)",
+      "title": "Aprovació definitiva del pressupost general de l’Ajuntament de Solsona, les bases d'execució del mateix i la plantilla de personal per a l'exercici econòmic 2027.",
+      "entity": "AJUNTAMENT DE SOLSONA (SOLSONA)",
+      "date": "31/12/2026",
+      "bulletin": "250",
+      "type": "Plaza / oposición",
+      "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/250/2026250011361.pdf"
+    },
+    {
+      "id": "LE-2026250011336",
+      "province": "Lleida (BOP)",
+      "title": "Aprovació definitiva pressupost 2027, plantilla de personal i bases d'execució",
+      "entity": "AJUNTAMENT D'ALPICAT (ALPICAT)",
+      "date": "31/12/2026",
+      "bulletin": "250",
+      "type": "Plaza / oposición",
+      "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/250/2026250011336.pdf"
+    },
     {
       "id": "LE-2026249011311",
       "province": "Lleida (BOP)",
@@ -685,26 +715,6 @@
       "bulletin": "231",
       "type": "Plaza / oposición",
       "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/231/2026231010059.pdf"
-    },
-    {
-      "id": "LE-202623009993",
-      "province": "Lleida (BOP)",
-      "title": "Anunci d’aprovació de bases reguladores que han de regir el procés selectiu per concurs-oposició, torn lliure, per proveir dues places de personal tècnic mitjà de promoció econòmica, com a personal laboral fix del Consorci GAL Noguera-Segrià Nord i constitució d’una borsa de treball i convocatòria.",
-      "entity": "CONSORCI GAL NOGUERA/SEGRIÀ NORD",
-      "date": "01/12/2026",
-      "bulletin": "230",
-      "type": "Bolsa de trabajo",
-      "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/230/202623009993.pdf"
-    },
-    {
-      "id": "LE-2026230010043",
-      "province": "Lleida (BOP)",
-      "title": "Anunci de l'ordre de prelació definitiu i constitució de la borsa de treball d'operari de brigada",
-      "entity": "AJUNTAMENT DE BELLPUIG (BELLPUIG)",
-      "date": "01/12/2026",
-      "bulletin": "230",
-      "type": "Bolsa de trabajo",
-      "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/230/2026230010043.pdf"
     }
   ]
 }
