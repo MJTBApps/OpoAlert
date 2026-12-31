@@ -2,25 +2,24 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Lleida",
-  "lastCheckedUTC": "2026-12-30T16:35:23.932539+00:00",
+  "lastCheckedUTC": "2026-12-31T16:50:08.187170+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 67,
-    "opportunities": 67,
+    "announcementsRead": 65,
+    "opportunities": 65,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-12-01",
-    "rangeEnd": "2026-12-30",
+    "rangeStart": "2026-12-02",
+    "rangeEnd": "2026-12-31",
     "publicationDates": [
       "2026-12-02",
       "2026-12-04",
       "2026-12-09",
-      "2026-12-10",
       "2026-12-11",
       "2026-12-14",
       "2026-12-15",
@@ -32,15 +31,16 @@
       "2026-12-23",
       "2026-12-24",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
     ],
     "nonPublicationDates": [
-      "2026-12-01",
       "2026-12-03",
       "2026-12-05",
       "2026-12-06",
       "2026-12-07",
       "2026-12-08",
+      "2026-12-10",
       "2026-12-12",
       "2026-12-13",
       "2026-12-19",
@@ -52,10 +52,20 @@
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 67,
-    "opportunities": 67
+    "announcementsRead": 65,
+    "opportunities": 65
   },
   "notices": [
+    {
+      "id": "CIDO7-22706525",
+      "title": "1 plaça d'Arquitecte tècnic - inspecció urbanística, obres menors",
+      "entity": "Ajuntament de Vielha e Mijaran",
+      "date": "31/12/2026",
+      "bulletin": "CIDO",
+      "province": "Lleida",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22706525"
+    },
     {
       "id": "CIDO7-22737684",
       "title": "1 plaça de Tècnic d'educació infantil",
@@ -307,16 +317,6 @@
       "url": "https://cido.diba.cat/oposicions/22706627"
     },
     {
-      "id": "CIDO7-22706525",
-      "title": "1 plaça d'Arquitecte tècnic - inspecció urbanística, obres menors",
-      "entity": "Ajuntament de Vielha e Mijaran",
-      "date": "23/12/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22706525"
-    },
-    {
       "id": "CIDO7-22704640",
       "title": "1 plaça de Tècnic de turisme",
       "entity": "Ajuntament de la Pobla de Segur",
@@ -467,16 +467,6 @@
       "url": "https://cido.diba.cat/oposicions/22648803"
     },
     {
-      "id": "CIDO7-22657302",
-      "title": "1 plaça de Tècnic auxiliar de promoció local",
-      "entity": "Ajuntament de Tremp",
-      "date": "15/12/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Plaza / oposición",
-      "url": "https://cido.diba.cat/oposicions/22657302"
-    },
-    {
       "id": "CIDO7-22657241",
       "title": "1 plaça de Secretari Intervenció",
       "entity": "Ajuntament de Penelles",
@@ -535,16 +525,6 @@
       "province": "Lleida",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/21269404"
-    },
-    {
-      "id": "CIDO7-22613080",
-      "title": "1 plaça de Peó",
-      "entity": "Ajuntament de Tírvia -  Distribució Elèctrica de Tírvia, SL",
-      "date": "10/12/2026",
-      "bulletin": "CIDO",
-      "province": "Lleida",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22613080"
     },
     {
       "id": "CIDO7-22620760",

@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Tarragona",
-  "lastCheckedUTC": "2026-12-30T16:35:23.932539+00:00",
+  "lastCheckedUTC": "2026-12-31T16:50:08.187170+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
@@ -14,10 +14,9 @@
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-12-01",
-    "rangeEnd": "2026-12-30",
+    "rangeStart": "2026-12-02",
+    "rangeEnd": "2026-12-31",
     "publicationDates": [
-      "2026-12-01",
       "2026-12-02",
       "2026-12-04",
       "2026-12-07",
@@ -35,7 +34,8 @@
       "2026-12-25",
       "2026-12-28",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
     ],
     "nonPublicationDates": [
       "2026-12-03",
@@ -56,6 +56,76 @@
     "opportunities": 164
   },
   "notices": [
+    {
+      "id": "CIDO8-22741746",
+      "title": "Borsa de treball de places de peó de serveis especials",
+      "entity": "Ajuntament de Tarragona",
+      "date": "31/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22741746"
+    },
+    {
+      "id": "CIDO8-22570756",
+      "title": "1 plaça de Dinamitzador juvenil",
+      "entity": "Ajuntament de Montbrió del Camp",
+      "date": "31/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22570756"
+    },
+    {
+      "id": "CIDO8-22329601",
+      "title": "6 places d'Agent de la Policia Local",
+      "entity": "Ajuntament de l'Ametlla de Mar",
+      "date": "31/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/22329601"
+    },
+    {
+      "id": "CIDO8-21272084",
+      "title": "1 plaça d'Arquitecte",
+      "entity": "Ajuntament de la Nou de Gaià",
+      "date": "31/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/21272084"
+    },
+    {
+      "id": "CIDO8-17035490",
+      "title": "1 plaça d'Educador social",
+      "entity": "Ajuntament de Tarragona - Institut Municipal de Serveis Socials",
+      "date": "31/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/17035490"
+    },
+    {
+      "id": "CIDO8-17035473",
+      "title": "3 places de Treballador social",
+      "entity": "Ajuntament de Tarragona - Institut Municipal de Serveis Socials",
+      "date": "31/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/17035473"
+    },
+    {
+      "id": "CIDO8-16758560",
+      "title": "1 plaça de Tècnic de serveis econòmics",
+      "entity": "Ajuntament del Vendrell",
+      "date": "31/12/2026",
+      "bulletin": "CIDO",
+      "province": "Tarragona",
+      "type": "Bolsa de trabajo",
+      "url": "https://cido.diba.cat/oposicions/16758560"
+    },
     {
       "id": "CIDO8-22737732",
       "title": "1 plaça d'Auxiliar administratiu",
@@ -297,16 +367,6 @@
       "url": "https://cido.diba.cat/oposicions/22570850"
     },
     {
-      "id": "CIDO8-16758560",
-      "title": "1 plaça de Tècnic de serveis econòmics",
-      "entity": "Ajuntament del Vendrell",
-      "date": "29/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/16758560"
-    },
-    {
       "id": "CIDO8-22737724",
       "title": "1 plaça de Guàrdia municipal",
       "entity": "Ajuntament de Móra d'Ebre",
@@ -345,16 +405,6 @@
       "province": "Tarragona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22723247"
-    },
-    {
-      "id": "CIDO8-22329601",
-      "title": "6 places d'Agent de la Policia Local",
-      "entity": "Ajuntament de l'Ametlla de Mar",
-      "date": "28/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22329601"
     },
     {
       "id": "CIDO8-22085820",
@@ -435,16 +485,6 @@
       "province": "Tarragona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22716463"
-    },
-    {
-      "id": "CIDO8-21272084",
-      "title": "1 plaça d'Arquitecte",
-      "entity": "Ajuntament de la Nou de Gaià",
-      "date": "24/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/21272084"
     },
     {
       "id": "CIDO8-18684507",
@@ -697,26 +737,6 @@
       "url": "https://cido.diba.cat/oposicions/22421539"
     },
     {
-      "id": "CIDO8-17035490",
-      "title": "1 plaça d'Educador social",
-      "entity": "Ajuntament de Tarragona - Institut Municipal de Serveis Socials",
-      "date": "23/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/17035490"
-    },
-    {
-      "id": "CIDO8-17035473",
-      "title": "3 places de Treballador social",
-      "entity": "Ajuntament de Tarragona - Institut Municipal de Serveis Socials",
-      "date": "23/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/17035473"
-    },
-    {
       "id": "CIDO8-22698805",
       "title": "2 places d'Oficial de manteniment",
       "entity": "Ajuntament de Reus - Reus Mobilitat i Serveis, SA (AMERSAM)",
@@ -795,16 +815,6 @@
       "province": "Tarragona",
       "type": "Plaza / oposición",
       "url": "https://cido.diba.cat/oposicions/22673832"
-    },
-    {
-      "id": "CIDO8-22634919",
-      "title": "1 plaça de Tècnic mitjà de suport a les funcions de Tresoreria",
-      "entity": "Ajuntament de Vila-seca",
-      "date": "22/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22634919"
     },
     {
       "id": "CIDO8-22628837",
@@ -1685,16 +1695,6 @@
       "province": "Tarragona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22402371"
-    },
-    {
-      "id": "CIDO8-21030757",
-      "title": "1 plaça d'Auxiliar administratiu",
-      "entity": "Ajuntament de Tivenys",
-      "date": "01/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/21030757"
     }
   ]
 }
