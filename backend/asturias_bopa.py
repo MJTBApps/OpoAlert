@@ -64,6 +64,9 @@ MIN_ANNOUNCEMENTS = 250
 # Fin de semana largo: la última edición puede estar hasta 3 días dentro.
 MAX_LEAD_DAYS = 4
 WORKERS = 3
+# Tope de descarga de un PDF. La Ley de Presupuestos (n.º 251 de 31/12/2026, 677 páginas)
+# ocupa 26,3 MB y superaba el tope anterior de 25 MB.
+MAX_PDF_SIZE = 60_000_000
 PORTLET = "pa_sede_bopa_web_portlet_SedeBopaSummaryWeb"
 CODE_RE = re.compile(r"\[\s*C[oó]d\.\s*(\d{4}-\d{5})\s*\]")
 H1_RE = re.compile(r"Bolet[ií]n\s+N[º°o]\.?\s*(\d{1,4})\s+del\s+\w+\s+(\d{1,2})\s+de\s+(\w+)\s+de\s+(\d{4})$")
@@ -360,7 +363,7 @@ def first_page(data):
 def verify_pdf(task):
     """Comprueba que el PDF original es del boletín, día y código del sumario."""
     day, number, code, url = task
-    data = fetch(url, PDF_HOST, "/bopa/", pdf=True, max_size=25_000_000)
+    data = fetch(url, PDF_HOST, "/bopa/", pdf=True, max_size=MAX_PDF_SIZE)
     pages, text = first_page(data)
     top = fold(text[:1200])
     header = re.search(rf"num[.]\s*(\d{{1,4}})\s+de\s+0?{day.day}-{ROMAN[day.month]}-{day.year}\b", top)
@@ -378,7 +381,7 @@ TITLE_START = re.compile(r"(?im)^\s*(ley|decreto|resoluci[oó]n|acuerdo|orden|an
 
 def read_supplement(day, number, url):
     """Un suplemento = una edición con sus disposiciones (código y título de la primera página)."""
-    data = fetch(url, PDF_HOST, "/bopa/", pdf=True, max_size=60_000_000)
+    data = fetch(url, PDF_HOST, "/bopa/", pdf=True, max_size=MAX_PDF_SIZE)
     pages, text = first_page(data)
     top = fold(text[:600])
     if not re.search(rf"suplemento al num[.]\s*\S+\s+de\s+0?{day.day}-{ROMAN[day.month]}-{day.year}\b", top):

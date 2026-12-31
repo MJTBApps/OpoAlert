@@ -1,4 +1,5 @@
 import unittest,sys
+from unittest import mock
 from pathlib import Path
 from datetime import date,timedelta
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
@@ -116,6 +117,35 @@ class WalkTest(unittest.TestCase):
   eds=[(d,150+i) for i,d in enumerate(workdays(date(2026,9,1),date(2026,10,20)))]
   loader,latest=fake_portal(eds)
   with self.assertRaises(ProvincialCoverageError):A.walk(date(2026,10,30),latest,loader)
+
+class FakeResponse:
+ """PDF de `size` bytes servido a trozos."""
+ status_code=200
+ headers={"Content-Type":"application/pdf"}
+ def __init__(self,size):self.size=size
+ def __enter__(self):return self
+ def __exit__(self,*a):return False
+ def iter_content(self,_):
+  yield b"%PDF-"
+  left=self.size-5
+  while left>0:
+   n=min(left,1_000_000);left-=n
+   yield bytes(n)
+
+class PdfSizeTest(unittest.TestCase):
+ URL="https://www.asturias.es/bopa/2026/12/31/2026-10969.pdf"
+ def verify(self,size):
+  text="BOLETÍN OFICIAL DEL PRINCIPADO DE ASTURIAS núm. 251 de 31-xii-2026 1/677 Cód. 2026-10969"
+  client=mock.Mock();client.get.return_value=FakeResponse(size)
+  with mock.patch.object(A,"client",return_value=client),mock.patch.object(A,"first_page",return_value=(677,text)):
+   return A.verify_pdf((date(2026,12,31),251,"2026-10969",self.URL))
+
+ def test_budget_law_is_accepted(self):
+  # La Ley de Presupuestos del 31/12/2026 ocupa 26.327.003 bytes.
+  self.assertEqual(self.verify(26_327_003)["printedNumber"],251)
+
+ def test_oversized_pdf_still_fails(self):
+  with self.assertRaisesRegex(ProvincialCoverageError,"desmesurada"):self.verify(A.MAX_PDF_SIZE+1)
 
 class ClassifyTest(unittest.TestCase):
  def test_new_calls(self):
