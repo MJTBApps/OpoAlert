@@ -74,7 +74,7 @@ class FeedsDiariosTest(unittest.TestCase):
         empty["coverage"]["opportunities"]=empty["historyCoverage"]["opportunities"]=0
         with tempfile.TemporaryDirectory() as tmp:
             with self.assertRaises(fd.FeedError):fd.validate("MD",self.write(tmp,empty),today=date.today())
-        self.assertEqual(fd.ALLOW_NO_NOTICES,{"CE"})
+        self.assertEqual(fd.ALLOW_NO_NOTICES,{"CE","SR"})
         from clm_common import publish_audit
         from provincial_common import ProvincialCoverageError
         today=date.today()

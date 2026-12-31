@@ -79,8 +79,8 @@ SOURCES={
 # conexión española: se leen con el ejecutor propio de casa
 # (revisar-espana-casa.yml, ver EJECUTOR_CASA.md).
 # Fuentes pequeñas que pueden pasar 30 días sin ninguna convocatoria nueva: se acepta
-# el feed vacío si la lectura es completa (Ceuta, 08/11/2026).
-ALLOW_NO_NOTICES={"CE"}
+# el feed vacío si la lectura es completa (Ceuta, 08/11/2026; Soria, 31/12/2026).
+ALLOW_NO_NOTICES={"CE","SR"}
 HOME_ONLY={"NA","AS","CE","AB","CN","VD","BU","JA","LE","CU","MA"}
 # Fuentes que no tienen histórico público y se construyen acumulando cada día lo que
 # sí es público (Málaga: solo la portada con el sumario del día, desde el 28/11/2026).

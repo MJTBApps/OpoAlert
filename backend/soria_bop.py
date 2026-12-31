@@ -9,6 +9,7 @@ from bs4 import BeautifulSoup
 from huecos import tail_gap
 from urllib.parse import urljoin,urlsplit
 from clm_common import employment,invalid,numbering_ok
+from provincial_common import fold
 
 HOST="bop.dipsoria.es"
 SOURCE="https://bop.dipsoria.es/index.php/mod.boloficial/relmenu.149"
@@ -44,6 +45,36 @@ def fetch(url,pdf=False):
         if not r.content or len(r.content)>1_800_000:invalid("Soria: HTML de boletín vacío")
         return r.text
     except requests.RequestException as e:invalid("Soria: error de conexión con BOP: "+str(e)[:180])
+
+# Soria titula muchas convocatorias solo «Bases convocatoria <puesto>» («Informador/a
+# Turístico», 02/12/2026), igual que las de ayudas, premios o planes de obras. El título
+# no basta para distinguirlas: se confirma con el PDF oficial del propio anuncio.
+_BASES=re.compile(r"(?:^|\s-\s)bases\s+(?:de\s+(?:la\s+)?)?(?:convocatoria|contratacion)\b")
+
+def doubtful(text):
+    return employment(text) is None and bool(_BASES.search(" ".join(fold(text).split())))
+
+def confirms_job(text):
+    """True si el PDF habla de una selección de personal: aspirantes, plaza o puesto,
+    sistema selectivo y vínculo laboral o funcionarial. Tienen que estar los cuatro."""
+    t=" ".join(re.sub(r"-\s*\n\s*","",fold(text)).split())
+    return all(re.search(x,t) for x in (
+        r"\baspirantes?\b",r"\b(?:plazas?|puestos? de trabajo)\b",
+        r"\b(?:concurso-?\s?oposicion|oposicion|concurso de meritos|proceso selectivo|pruebas selectivas)\b",
+        r"\b(?:personal laboral|regimen laboral|contrato laboral|contrato de trabajo|funcionari[oa]s?)\b"))
+
+def pdf_text(url):
+    import pymupdf
+    fetch(url,pdf=True)
+    try:
+        r=client().get(url,timeout=(11,60))
+        if r.status_code!=200:invalid(f"Soria: PDF no disponible HTTP {r.status_code}, {url}")
+        with pymupdf.open(stream=r.content,filetype="pdf") as doc:
+            text="\n".join(page.get_text() for page in doc)
+    except (requests.RequestException,RuntimeError,ValueError) as e:
+        invalid(f"Soria: no se pudo leer el PDF {url}: {str(e)[:150]}")
+    if not text.strip():invalid(f"Soria: PDF sin texto, no se puede comprobar {url}")
+    return text
 
 def archive(html,start,end):
     h=BeautifulSoup(html,"html.parser")
@@ -86,7 +117,7 @@ def parse(html,day,num):
     if len(set(edition))!=1:invalid("Soria: el BOP completo carece de PDF original")
     ul=h.select_one("ul.lst")
     if ul is None:invalid("Soria: índice de anuncios ausente")
-    result=[];seen=set()
+    result=[];doubts=[];seen=set()
     current_entity="Boletín Oficial de la Provincia de Soria"
     total=0
     for li in ul.find_all("li",recursive=False):
@@ -109,12 +140,13 @@ def parse(html,day,num):
             if mm and mm[1].strip() not in ("SUMARIO","ADMINISTRACIÓN LOCAL"):
                 current_entity="Ayuntamiento de "+mm[1].strip().title()
         kind=employment(text)
-        if kind is not None:
-            result.append({"id":f"SR-{day.year}-{notice_number(marker)}","province":"Soria",
+        check=kind is None and doubtful(text)
+        if kind is not None or check:
+            (doubts if check else result).append({"id":f"SR-{day.year}-{notice_number(marker)}","province":"Soria",
                "title":text,"entity":current_entity,"date":day.strftime("%d/%m/%Y"),
-               "bulletin":str(num),"type":kind,"url":url})
+               "bulletin":str(num),"type":kind or "Plaza / oposición","url":url})
     if total==0:invalid("Soria: índice sin anuncios")
-    return {"day":day,"number":str(num),"read":total,"notices":result,"pdf":edition[0]}
+    return {"day":day,"number":str(num),"read":total,"notices":result,"doubts":doubts,"pdf":edition[0]}
 
 def notice_number(marker):
     """Número del identificador. Algunos anuncios llevan letra («2087a», «2087b»,
@@ -129,6 +161,10 @@ def one(row):
     x=parse(fetch(url),day,num)
     fetch(x["pdf"],pdf=True)
     for notice in x["notices"]:fetch(notice["url"],pdf=True)
+    for notice in x["doubts"]:
+        ok=confirms_job(pdf_text(notice["url"]))
+        print("SORIA",day,"comprobado en el PDF:",notice["title"],"→","convocatoria" if ok else "no es empleo",flush=True)
+        if ok:x["notices"].append(notice)
     print("SORIA",day,"BOP",num,"anuncios",x["read"],"candidatas",len(x["notices"]),flush=True)
     return x
 
@@ -138,8 +174,9 @@ def audit(today=None):
     with ThreadPoolExecutor(max_workers=4) as pool:
         rows=list(pool.map(one,cases))
     notices=[n for x in rows for n in x["notices"]]
-    if not notices or len({n["id"] for n in notices})!=len(notices):
-        invalid("Soria: sin candidatos o referencias duplicadas")
+    # Puede no haber ninguna convocatoria en 30 días (31/12/2026): con la lectura completa se acepta.
+    if len({n["id"] for n in notices})!=len(notices):
+        invalid("Soria: referencias duplicadas")
     dates=[x["day"].isoformat() for x in rows];nums=[x["number"] for x in rows]
     count=sum(x["read"] for x in rows)
     return {"schemaVersion":1,"province":"Soria","source":SOURCE,
