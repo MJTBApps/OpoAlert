@@ -2,22 +2,21 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Tarragona",
-  "lastCheckedUTC": "2026-12-31T21:34:21.326214+00:00",
+  "lastCheckedUTC": "2027-01-01T14:00:54.577325+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 164,
-    "opportunities": 164,
+    "announcementsRead": 162,
+    "opportunities": 162,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-12-02",
-    "rangeEnd": "2026-12-31",
+    "rangeStart": "2026-12-03",
+    "rangeEnd": "2027-01-01",
     "publicationDates": [
-      "2026-12-02",
       "2026-12-04",
       "2026-12-07",
       "2026-12-09",
@@ -48,12 +47,13 @@
       "2026-12-15",
       "2026-12-20",
       "2026-12-26",
-      "2026-12-27"
+      "2026-12-27",
+      "2027-01-01"
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 164,
-    "opportunities": 164
+    "announcementsRead": 162,
+    "opportunities": 162
   },
   "notices": [
     {
@@ -1675,26 +1675,6 @@
       "province": "Tarragona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/18513140"
-    },
-    {
-      "id": "CIDO8-22553811",
-      "title": "2 places d'Oficial 1a",
-      "entity": "Ajuntament de Prades",
-      "date": "02/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22553811"
-    },
-    {
-      "id": "CIDO8-22402371",
-      "title": "1 plaça d'Administratiu",
-      "entity": "Ajuntament de Colldejou",
-      "date": "02/12/2026",
-      "bulletin": "CIDO",
-      "province": "Tarragona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/22402371"
     }
   ]
 }
