@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Segovia",
   "source": "https://www.dipsegovia.es/bop",
-  "lastCheckedUTC": "2026-12-31T21:37:14.374073+00:00",
+  "lastCheckedUTC": "2027-01-01T13:59:30.296171+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "156",
+    "bulletin": "1",
     "pagesVisited": 13,
-    "announcementsRead": 328,
-    "opportunities": 10
+    "announcementsRead": 325,
+    "opportunities": 12
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-12-02",
-    "rangeEnd": "2026-12-31",
+    "rangeStart": "2026-12-03",
+    "rangeEnd": "2027-01-01",
     "bulletins": [
-      "144",
       "145",
       "146",
       "147",
@@ -28,10 +27,10 @@
       "153",
       "154",
       "155",
-      "156"
+      "156",
+      "1"
     ],
     "publicationDates": [
-      "2026-12-02",
       "2026-12-04",
       "2026-12-07",
       "2026-12-09",
@@ -43,7 +42,8 @@
       "2026-12-23",
       "2026-12-25",
       "2026-12-28",
-      "2026-12-30"
+      "2026-12-30",
+      "2027-01-01"
     ],
     "nonPublicationDates": [
       "2026-12-03",
@@ -65,10 +65,9 @@
       "2026-12-31"
     ],
     "issuesRead": 13,
-    "announcementsRead": 328,
-    "opportunities": 10,
+    "announcementsRead": 325,
+    "opportunities": 12,
     "editionPDFs": [
-      "https://www.dipsegovia.es/documents/39512/06521341-dbe8-16c0-37ac-1cdc57904b12",
       "https://www.dipsegovia.es/documents/39512/b408e091-4997-3e97-bd6f-f01397f47248",
       "https://www.dipsegovia.es/documents/39512/a429913d-00f4-60cc-1e2c-0d2882740fd9",
       "https://www.dipsegovia.es/documents/39512/c2ac02ab-141e-b6fb-c0bb-73b0dc9c4e19",
@@ -80,11 +79,11 @@
       "https://www.dipsegovia.es/documents/39512/39aebb5d-8734-1edb-0f24-e39d1dd54e88",
       "https://www.dipsegovia.es/documents/39512/d41e4351-cd2d-7304-fbea-cafba02a0ac8",
       "https://www.dipsegovia.es/documents/39512/27f9ab7b-6b0b-20ef-66bb-f69c913ae2ca",
-      "https://www.dipsegovia.es/documents/39512/d9c19585-b527-cbac-b304-298eb9b91b9e"
+      "https://www.dipsegovia.es/documents/39512/d9c19585-b527-cbac-b304-298eb9b91b9e",
+      "https://www.dipsegovia.es/documents/39512/f7e9b624-d9fc-faa4-d42d-1867b1910847"
     ],
-    "originalPdfPagesRead": 709,
+    "originalPdfPagesRead": 707,
     "editionArticleCounts": [
-      19,
       9,
       23,
       20,
@@ -96,10 +95,33 @@
       33,
       30,
       31,
-      37
+      37,
+      16
     ]
   },
   "notices": [
+    {
+      "id": "SG-2027-b2e914465fd8697a6b",
+      "province": "Segovia",
+      "title": "Bases de convocatoria para la provisión de una plaza de Operario de Servicios Múltiples-Capataz, mediante concurso-oposición, incluida en la Oferta de Empleo Público del ejercicio 2026",
+      "entity": "Ayuntamiento de Ayllón",
+      "date": "01/01/2027",
+      "bulletin": "1",
+      "type": "Plaza / oposición",
+      "url": "https://www.dipsegovia.es/documents/39512/f7e9b624-d9fc-faa4-d42d-1867b1910847",
+      "pageInPdf": 9
+    },
+    {
+      "id": "SG-2027-372bac81f7fd4163d0",
+      "province": "Segovia",
+      "title": "Bases de la convocatoria para la constitución de una bolsa de empleo de Técnico Jurídico de Urbanismo del Ayuntamiento, mediante el sistema de concurso-oposición libre",
+      "entity": "Ayuntamiento de Cuéllar",
+      "date": "01/01/2027",
+      "bulletin": "1",
+      "type": "Bolsa de trabajo",
+      "url": "https://www.dipsegovia.es/documents/39512/f7e9b624-d9fc-faa4-d42d-1867b1910847",
+      "pageInPdf": 22
+    },
     {
       "id": "SG-2026-9f5aa1a58e0210f136",
       "province": "Segovia",

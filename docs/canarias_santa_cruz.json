@@ -2,21 +2,20 @@
   "schemaVersion": 1,
   "province": "Santa Cruz de Tenerife (BOP)",
   "source": "https://www.bopsantacruzdetenerife.es/bopsc2/main1.php",
-  "lastCheckedUTC": "2026-12-31T21:38:14.346847+00:00",
+  "lastCheckedUTC": "2027-01-01T14:00:15.492230+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "159",
+    "bulletin": "1",
     "pagesVisited": 14,
-    "announcementsRead": 399,
+    "announcementsRead": 380,
     "opportunities": 54
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-12-02",
-    "rangeEnd": "2026-12-31",
+    "rangeStart": "2026-12-03",
+    "rangeEnd": "2027-01-01",
     "bulletins": [
-      "146",
       "147",
       "148",
       "149",
@@ -29,10 +28,10 @@
       "156",
       "157",
       "158",
-      "159"
+      "159",
+      "1"
     ],
     "publicationDates": [
-      "2026-12-02",
       "2026-12-04",
       "2026-12-07",
       "2026-12-09",
@@ -45,7 +44,8 @@
       "2026-12-25",
       "2026-12-28",
       "2026-12-30",
-      "2026-12-31"
+      "2026-12-31",
+      "2027-01-01"
     ],
     "nonPublicationDates": [
       "2026-12-03",
@@ -66,10 +66,50 @@
       "2026-12-29"
     ],
     "issuesRead": 14,
-    "announcementsRead": 399,
+    "announcementsRead": 380,
     "opportunities": 54
   },
   "notices": [
+    {
+      "id": "TF-20270101-007",
+      "province": "Santa Cruz de Tenerife (BOP)",
+      "title": "Anuncio relativo a la aprobación definitiva del Presupuesto General, Bases de Ejecución, y la plantilla de personal funcionario, laboral y eventual para el ejercicio económico 2027",
+      "entity": "AYUNTAMIENTO DE SANTA ÚRSULA",
+      "date": "01/01/2027",
+      "bulletin": "1",
+      "type": "Plaza / oposición",
+      "url": "https://www.bopsantacruzdetenerife.es/boletines/2027/1-1-27/1-1-27.pdf"
+    },
+    {
+      "id": "TF-20270101-006",
+      "province": "Santa Cruz de Tenerife (BOP)",
+      "title": "Anuncio relativo a las Bases que regirán la Convocatoria Pública para la cobertura de una plaza vacante de Oficial del Cuerpo de la Policía Local en la plantilla del personal funcionario del Ayuntamiento de Santa Cruz de La Palma, por el sistema de concurso-oposición, por promoción interna, para los miembros del Cuerpo de la Policía Local de Santa Cruz de La Palma",
+      "entity": "AYUNTAMIENTO DE SANTA CRUZ DE LA PALMA",
+      "date": "01/01/2027",
+      "bulletin": "1",
+      "type": "Plaza / oposición",
+      "url": "https://www.bopsantacruzdetenerife.es/boletines/2027/1-1-27/1-1-27.pdf"
+    },
+    {
+      "id": "TF-20270101-005",
+      "province": "Santa Cruz de Tenerife (BOP)",
+      "title": "Anuncio relativo a Expediente 2026/2804 de la aprobación de Bases y convocatoria de una plaza de Administrativo en el Ayuntamiento de El Pinar de El Hierro",
+      "entity": "AYUNTAMIENTO DE EL PINAR DE EL HIERRO",
+      "date": "01/01/2027",
+      "bulletin": "1",
+      "type": "Plaza / oposición",
+      "url": "https://www.bopsantacruzdetenerife.es/boletines/2027/1-1-27/1-1-27.pdf"
+    },
+    {
+      "id": "TF-20270101-004",
+      "province": "Santa Cruz de Tenerife (BOP)",
+      "title": "Anuncio relativo a la aprobación de la convocatoria tramitada mediante Expediente 4174/2026 y las Bases que rigen la provisión temporal, por el sistema de comisión de servicios voluntaria, de cuatro puestos de Policía Local vacantes en la Relación de Puestos de Trabajo, así como la constitución de lista de reserva",
+      "entity": "AYUNTAMIENTO DE ICOD DE LOS VINOS",
+      "date": "01/01/2027",
+      "bulletin": "1",
+      "type": "Plaza / oposición",
+      "url": "https://www.bopsantacruzdetenerife.es/boletines/2027/1-1-27/1-1-27.pdf"
+    },
     {
       "id": "TF-20261231-013",
       "province": "Santa Cruz de Tenerife (BOP)",
@@ -569,46 +609,6 @@
       "bulletin": "147",
       "type": "Plaza / oposición",
       "url": "https://www.bopsantacruzdetenerife.es/boletines/2026/4-12-26/4-12-26.pdf"
-    },
-    {
-      "id": "TF-20261202-026",
-      "province": "Santa Cruz de Tenerife (BOP)",
-      "title": "Anuncio relativo a la rectificación de la convocatoria para la provisión con funcionario de carrera, a través del sistema de promoción interna, de una plaza vacante de Subinspector/a de la Policía Local",
-      "entity": "AYUNTAMIENTO DE VILLA DE LOS REALEJOS",
-      "date": "02/12/2026",
-      "bulletin": "146",
-      "type": "Plaza / oposición",
-      "url": "https://www.bopsantacruzdetenerife.es/boletines/2026/2-12-26/2-12-26.pdf"
-    },
-    {
-      "id": "TF-20261202-015",
-      "province": "Santa Cruz de Tenerife (BOP)",
-      "title": "Anuncio relativo a la convocatoria y sus correspondientes Bases para la cobertura por turno de acceso libre, de tres (3) plazas de Ingeniero/a Técnico Industrial, Grupo A, Subgrupo A2, funcionario/a de carrera, sistema de concurso-oposición, acceso libre, correspondiente al puesto de la RPT-URB-F-72, URB-F-73 y CTR-F-27 y la configuración de una lista de reserva, provenientes de la Oferta Pública de Empleo del ejercicio 2023",
-      "entity": "AYUNTAMIENTO DE GRANADILLA DE ABONA",
-      "date": "02/12/2026",
-      "bulletin": "146",
-      "type": "Plaza / oposición",
-      "url": "https://www.bopsantacruzdetenerife.es/boletines/2026/2-12-26/2-12-26.pdf"
-    },
-    {
-      "id": "TF-20261202-014",
-      "province": "Santa Cruz de Tenerife (BOP)",
-      "title": "Anuncio relativo a la convocatoria y sus correspondientes Bases para la cobertura por turno de acceso libre, de una (1) plaza de Ingeniero/a Técnico de Obras Públicas, Grupo A, Subgrupo A2, funcionario/a de carrera, sistema de concurso-oposición, acceso libre, correspondiente al puesto de la RPT-CTR-F-26 y la configuración de una lista de reserva, proveniente de la Oferta Pública de Empleo del ejercicio 2023",
-      "entity": "AYUNTAMIENTO DE GRANADILLA DE ABONA",
-      "date": "02/12/2026",
-      "bulletin": "146",
-      "type": "Plaza / oposición",
-      "url": "https://www.bopsantacruzdetenerife.es/boletines/2026/2-12-26/2-12-26.pdf"
-    },
-    {
-      "id": "TF-20261202-004",
-      "province": "Santa Cruz de Tenerife (BOP)",
-      "title": "Anuncio relativo a la rectificación de la relación definitiva de la convocatoria pública para la cobertura, como personal funcionario/a de carrera, por el turno de acceso libre, mediante el sistema de concurso oposición, de cuatro (4) plazas de Ordenanza, en ejecución de las Ofertas de Empleo Público de la Corporación Insular de 2025",
-      "entity": "CABILDO INSULAR DE TENERIFE",
-      "date": "02/12/2026",
-      "bulletin": "146",
-      "type": "Plaza / oposición",
-      "url": "https://www.bopsantacruzdetenerife.es/boletines/2026/2-12-26/2-12-26.pdf"
     }
   ]
 }
