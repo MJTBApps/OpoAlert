@@ -128,6 +128,14 @@ class MurciaTest(unittest.TestCase):
         with self.assertRaises(ProvincialCoverageError):
             self.audit(broken)
 
+    def test_una_redireccion_del_portal_detiene_la_lectura_sin_insistir(self):
+        client = mock.Mock()
+        client.get.return_value = mock.Mock(status_code=302, headers={"Location": "https://otra.example/x"})
+        with mock.patch.object(borm, "session", return_value=client), mock.patch.object(borm.time, "sleep"):
+            with self.assertRaisesRegex(ProvincialCoverageError, "a otra.example"):
+                borm.portal("boletin/fechas")
+        self.assertEqual(client.get.call_count, 1)
+
     def test_indice_vacio_fuera_del_primer_trimestre_es_error(self):
         response = mock.Mock(status_code=200, url=borm.SOURCE, content=b"[]",
                              headers={"Content-Type": "application/json"}, json=lambda: [])

@@ -12,6 +12,7 @@ from urllib.parse import urlsplit
 from pathlib import Path
 import argparse,json,re,requests,time,threading
 from clm_common import employment,publish_audit,write_output,invalid,numbering_ok
+from provincial_common import ProvincialCoverageError
 
 SOURCE="https://transparencia.carm.es/rest-services/services/restFile/BORMIndice.json"
 ORIGINAL="https://www.borm.es/"
@@ -21,6 +22,12 @@ ID_RE=re.compile(r"^[0-9]{1,8}$")
 NPE_RE=re.compile(r"^A-(\d{2})(\d{2})(\d{2})-(\d{1,8})$")
 PDF_RE=re.compile(r"^/services/anuncio/([0-9]{5,9})/pdf$")
 TLS=threading.local()
+# Pausa entre consultas a www.borm.es: el 1/1/2027, tras un centenar seguidas desde
+# GitHub, el portal dejó de servir y contestó con redirecciones 302.
+PAUSE=1.0
+def redirect_host(r):
+    """Sede a la que redirige una respuesta 3xx, para el registro (nunca se sigue)."""
+    return urlsplit(r.headers.get("Location","")).hostname or "la misma sede"
 def session():
     if not hasattr(TLS,"client"):
         s=requests.Session()
@@ -50,11 +57,15 @@ def get_index(today=None):
 def portal(path):
     """JSON de los servicios públicos de www.borm.es."""
     url=PORTAL+path;error=None
+    time.sleep(PAUSE)
     for attempt in range(3):
         try:
             r=session().get(url,timeout=(12,60),allow_redirects=False,headers={"Accept":"application/json"})
             if r.status_code==200 and "json" in r.headers.get("Content-Type","").lower():return r.json()
+            if 300<=r.status_code<400:
+                invalid(f"Murcia: el portal del BORM redirige {url} a {redirect_host(r)} (HTTP {r.status_code}); no se insiste")
             error=f"HTTP {r.status_code}"
+        except ProvincialCoverageError:raise
         except (requests.RequestException,ValueError) as ex:error=str(ex)[:150]
         time.sleep(2*(attempt+1))
     invalid(f"Murcia: servicio oficial del BORM no disponible {url}: {error}")
@@ -88,7 +99,8 @@ def previous_year_rows(start,end):
     con los 735 anuncios de diciembre de 2026).
     """
     zone=ZoneInfo("Europe/Madrid")
-    try:days=sorted({datetime.fromtimestamp(int(x)/1000,zone).date() for x in portal("boletin/fechas")})
+    stamps=portal("boletin/fechas")
+    try:days=sorted({datetime.fromtimestamp(int(x)/1000,zone).date() for x in stamps})
     except (TypeError,ValueError):invalid("Murcia: calendario oficial del BORM ilegible")
     rows=[]
     for day in days:
@@ -100,7 +112,6 @@ def previous_year_rows(start,end):
         if not isinstance(extras,list):invalid(f"Murcia {day}: lista de suplementos ilegible")
         for extra in extras:
             rows+=portal_rows(portal(f"suplemento/{stamp}/{extra.get('numero')}/sumario"),day,extra.get("numero"))
-        time.sleep(.1)
     print(f"MURCIA: {len(rows)} anuncios de {start.year} leídos del portal oficial del BORM",flush=True)
     return rows
 
@@ -224,6 +235,8 @@ def assert_pdf(url):
     try:
         r=session().get(url,timeout=(10,24),stream=True,allow_redirects=False,
                         headers={"Range":"bytes=0-128"})
+        if 300<=r.status_code<400:
+            invalid(f"Murcia: el portal del BORM redirige {url} a {redirect_host(r)} (HTTP {r.status_code})")
         if r.status_code not in (200,206) or not r.headers.get("Content-Type","").lower().startswith("application/pdf"):
             invalid(f"Murcia: PDF original no accesible ({r.status_code}): {url}")
         prefix=b""
@@ -246,7 +259,7 @@ def audit(today=None,verify_pdf=True):
             if verify_pdf:
                 assert_pdf(note["url"])
                 # Avoid overloading BORM public services while verifying original documents.
-                time.sleep(0.12)
+                time.sleep(PAUSE)
         print(f"MURCIA BORM {issue['day']} n.º {issue['number']}: "
               f"{issue['read']} anuncios, {len(issue['notices'])} candidatas (edición {i}/{len(issues)})",flush=True)
     start=index_start(records,end)
