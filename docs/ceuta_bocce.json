@@ -2,22 +2,22 @@
   "schemaVersion": 1,
   "province": "Ceuta (BOCCE)",
   "source": "https://www.ceuta.es/ceuta/bocce",
-  "lastCheckedUTC": "2026-12-31T21:35:38.757432+00:00",
+  "lastCheckedUTC": "2027-01-01T14:01:54.116673+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "EXTRA62",
-    "pagesVisited": 11,
-    "announcementsRead": 91,
-    "opportunities": 17,
+    "bulletin": "6683",
+    "pagesVisited": 12,
+    "announcementsRead": 96,
+    "opportunities": 20,
     "announcementsReadMeaning": "edictos del sumario de cada BOCCE (ordinarios y extraordinarios), todos localizados en el PDF completo",
-    "originalFullPdfIssues": 11,
-    "pdfPagesRead": 415
+    "originalFullPdfIssues": 12,
+    "pdfPagesRead": 427
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-12-02",
-    "rangeEnd": "2026-12-31",
+    "rangeStart": "2026-12-03",
+    "rangeEnd": "2027-01-01",
     "bulletins": [
       "6675",
       "6676",
@@ -29,7 +29,8 @@
       "6680",
       "6681",
       "6682",
-      "EXTRA62"
+      "EXTRA62",
+      "6683"
     ],
     "publicationDates": [
       "2026-12-04",
@@ -42,10 +43,10 @@
       "2026-12-22",
       "2026-12-25",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2027-01-01"
     ],
     "nonPublicationDates": [
-      "2026-12-02",
       "2026-12-03",
       "2026-12-05",
       "2026-12-06",
@@ -66,9 +67,9 @@
       "2026-12-28",
       "2026-12-31"
     ],
-    "issuesRead": 11,
-    "announcementsRead": 91,
-    "opportunities": 17,
+    "issuesRead": 12,
+    "announcementsRead": 96,
+    "opportunities": 20,
     "regularBulletins": [
       "6675",
       "6676",
@@ -77,7 +78,8 @@
       "6679",
       "6680",
       "6681",
-      "6682"
+      "6682",
+      "6683"
     ],
     "extraordinaryBulletins": [
       "EXTRA60",
@@ -216,10 +218,55 @@
           121,
           123
         ]
+      },
+      {
+        "number": "6683",
+        "date": "2027-01-01",
+        "url": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1986-enero/23359-bocce-6683-01-01-2027?Itemid=534",
+        "sha256": "34d844072c6b66e59c75e8416a73624af1e069816a5f1ad79c06ffbcc97cb65c",
+        "bytes": 4191577,
+        "pages": 12,
+        "edicts": [
+          1,
+          5
+        ]
       }
     ]
   },
   "notices": [
+    {
+      "id": "CE-2027-004",
+      "province": "Ceuta (BOCCE)",
+      "title": "Información pública sobre la oferta de empleo que la Ciudad Autónoma de Ceuta remitirá a la Oficina del SEPE, con el objeto de solicitar 2 candidatos/as al puesto de Delineantes para la creación de una bolsa de trabajo.",
+      "entity": "Ciudad Autónoma de Ceuta",
+      "date": "01/01/2027",
+      "bulletin": "6683",
+      "type": "Bolsa de trabajo",
+      "url": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1986-enero/23359-bocce-6683-01-01-2027?Itemid=534",
+      "publisherArticle": "4"
+    },
+    {
+      "id": "CE-2027-003",
+      "province": "Ceuta (BOCCE)",
+      "title": "Información pública sobre la oferta de empleo que la Ciudad Autónoma de Ceuta remitirá a la Oficina del SEPE, con el objeto de solicitar 3 candidatos al puesto de Arquitecto/a Técnico/a para la creación de una bolsa de trabajo.",
+      "entity": "Ciudad Autónoma de Ceuta",
+      "date": "01/01/2027",
+      "bulletin": "6683",
+      "type": "Bolsa de trabajo",
+      "url": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1986-enero/23359-bocce-6683-01-01-2027?Itemid=534",
+      "publisherArticle": "3"
+    },
+    {
+      "id": "CE-2027-002",
+      "province": "Ceuta (BOCCE)",
+      "title": "Información pública sobre la oferta de empleo que la Ciudad Autónoma de Ceuta remitirá a la Oficina del SEPE, con el objeto de solicitar 2 candidatos/as al puesto de Arquitecto/a para la creación de una bolsa de trabajo.",
+      "entity": "Ciudad Autónoma de Ceuta",
+      "date": "01/01/2027",
+      "bulletin": "6683",
+      "type": "Bolsa de trabajo",
+      "url": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1986-enero/23359-bocce-6683-01-01-2027?Itemid=534",
+      "publisherArticle": "2"
+    },
     {
       "id": "CE-2026-E123",
       "province": "Ceuta (BOCCE)",
