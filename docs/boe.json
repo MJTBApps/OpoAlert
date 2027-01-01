@@ -1,19 +1,18 @@
 {
   "source": "https://www.boe.es/datosabiertos/api/boe/sumario/",
   "province": "España (BOE)",
-  "lastCheckedUTC": "2026-12-31T22:01:56Z",
+  "lastCheckedUTC": "2027-01-01T15:17:18Z",
   "coverage": {
     "complete": true,
-    "bulletin": "324",
-    "announcementsRead": 826,
-    "opportunities": 759
+    "bulletin": "1",
+    "announcementsRead": 804,
+    "opportunities": 737
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-12-02",
-    "rangeEnd": "2026-12-31",
+    "rangeStart": "2026-12-03",
+    "rangeEnd": "2027-01-01",
     "publicationDates": [
-      "2026-12-02",
       "2026-12-03",
       "2026-12-04",
       "2026-12-05",
@@ -38,7 +37,8 @@
       "2026-12-28",
       "2026-12-29",
       "2026-12-30",
-      "2026-12-31"
+      "2026-12-31",
+      "2027-01-01"
     ],
     "nonPublicationDates": [
       "2026-12-06",
@@ -47,7 +47,6 @@
       "2026-12-27"
     ],
     "bulletins": [
-      "299",
       "300",
       "301",
       "302",
@@ -72,13 +71,74 @@
       "321",
       "322",
       "323",
-      "324"
+      "324",
+      "1"
     ],
     "issuesRead": 26,
-    "announcementsRead": 826,
-    "opportunities": 759
+    "announcementsRead": 804,
+    "opportunities": 737
   },
   "notices": [
+    {
+      "id": "BOE-A-2027-28",
+      "title": "Resolución de 23 de diciembre de 2026, de la Universidad de Granada, por la que se convoca concurso de acceso a plaza de cuerpos docentes universitarios.",
+      "entity": "Universidad de Granada",
+      "date": "01/01/2027",
+      "bulletin": "1",
+      "province": "España (BOE)",
+      "type": "Plaza / oposición",
+      "url": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-28.pdf"
+    },
+    {
+      "id": "BOE-A-2027-26",
+      "title": "Resolución de 23 de diciembre de 2026, del Ayuntamiento de Mijas (Málaga), referente a la convocatoria para proveer puesto de trabajo por el sistema de libre designación.",
+      "entity": "Ayuntamiento de Mijas (Málaga)",
+      "date": "01/01/2027",
+      "bulletin": "1",
+      "province": "España (BOE)",
+      "type": "Plaza / oposición",
+      "url": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-26.pdf"
+    },
+    {
+      "id": "BOE-A-2027-25",
+      "title": "Resolución de 23 de diciembre de 2026, del Ayuntamiento de Barakaldo (Bizkaia), referente a la convocatoria para proveer puestos de trabajo por el sistema de libre designación.",
+      "entity": "Ayuntamiento de Barakaldo (Bizkaia)",
+      "date": "01/01/2027",
+      "bulletin": "1",
+      "province": "España (BOE)",
+      "type": "Plaza / oposición",
+      "url": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-25.pdf"
+    },
+    {
+      "id": "BOE-A-2027-24",
+      "title": "Resolución de 22 de diciembre de 2026, del Ayuntamiento de Palencia, referente a la convocatoria para proveer puesto de trabajo por el sistema de libre designación.",
+      "entity": "Ayuntamiento de Palencia",
+      "date": "01/01/2027",
+      "bulletin": "1",
+      "province": "España (BOE)",
+      "type": "Plaza / oposición",
+      "url": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-24.pdf"
+    },
+    {
+      "id": "BOE-A-2027-23",
+      "title": "Resolución de 15 de diciembre de 2026, del Ayuntamiento de Rivas-Vaciamadrid (Madrid), referente a la convocatoria para proveer puestos de trabajo por el sistema de libre designación.",
+      "entity": "Ayuntamiento de Rivas-Vaciamadrid (Madrid)",
+      "date": "01/01/2027",
+      "bulletin": "1",
+      "province": "España (BOE)",
+      "type": "Plaza / oposición",
+      "url": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-23.pdf"
+    },
+    {
+      "id": "BOE-A-2027-22",
+      "title": "Resolución de 15 de diciembre de 2026, del Ayuntamiento de Pozuelo de Alarcón (Madrid), referente a la convocatoria para proveer puesto de trabajo por el sistema de libre designación.",
+      "entity": "Ayuntamiento de Pozuelo de Alarcón (Madrid)",
+      "date": "01/01/2027",
+      "bulletin": "1",
+      "province": "España (BOE)",
+      "type": "Plaza / oposición",
+      "url": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-22.pdf"
+    },
     {
       "id": "BOE-A-2026-27652",
       "title": "Resolución de 3 de diciembre de 2026, de la Universitat Politècnica de València, por la que se convocan pruebas selectivas de acceso, por el sistema general de acceso libre, de la Escala de Arquitecto.",
@@ -7388,286 +7448,6 @@
       "province": "España (BOE)",
       "type": "Plaza / oposición",
       "url": "https://www.boe.es/boe/dias/2026/12/03/pdfs/BOE-A-2026-25401.pdf"
-    },
-    {
-      "id": "BOE-A-2026-25330",
-      "title": "Resolución de 2 de noviembre de 2026, de la Universitat de València, por la que se convocan pruebas selectivas para la provisión, por el sistema general de acceso libre, de plaza de personal personal laboral fijo de la categoría de Técnico/a Medio/a de Conservación de Estructuras Anatómicas Humanas.",
-      "entity": "UNIVERSIDADES",
-      "date": "02/12/2026",
-      "bulletin": "299",
-      "province": "España (BOE)",
-      "type": "Plaza / oposición",
-      "url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-A-2026-25330.pdf"
-    },
-    {
-      "id": "BOE-A-2026-25329",
-      "title": "Resolución de 26 de noviembre de 2026, del Ayuntamiento de Mijas (Málaga), referente a la convocatoria para proveer una plaza.",
-      "entity": "Ayuntamiento de Mijas (Málaga)",
-      "date": "02/12/2026",
-      "bulletin": "299",
-      "province": "España (BOE)",
-      "type": "Plaza / oposición",
-      "url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-A-2026-25329.pdf"
-    },
-    {
-      "id": "BOE-A-2026-25328",
-      "title": "Resolución de 26 de noviembre de 2026, del Ayuntamiento de Ferrol (A Coruña), referente a la convocatoria para proveer varias plazas.",
-      "entity": "Ayuntamiento de Ferrol (A Coruña)",
-      "date": "02/12/2026",
-      "bulletin": "299",
-      "province": "España (BOE)",
-      "type": "Plaza / oposición",
-      "url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-A-2026-25328.pdf"
-    },
-    {
-      "id": "BOE-A-2026-25327",
-      "title": "Resolución de 26 de noviembre de 2026, del Ayuntamiento de Santa Cruz de La Palma (Santa Cruz de Tenerife), referente a la convocatoria para proveer una plaza.",
-      "entity": "Ayuntamiento de Santa Cruz de La Palma (Santa Cruz de Tenerife)",
-      "date": "02/12/2026",
-      "bulletin": "299",
-      "province": "España (BOE)",
-      "type": "Plaza / oposición",
-      "url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-A-2026-25327.pdf"
-    },
-    {
-      "id": "BOE-A-2026-25326",
-      "title": "Resolución de 26 de noviembre de 2026, del Ayuntamiento de Valle de Trápaga-Trapagaran (Bizkaia), referente a la convocatoria para proveer una plaza.",
-      "entity": "Ayuntamiento de Valle de Trápaga-Trapagaran (Bizkaia)",
-      "date": "02/12/2026",
-      "bulletin": "299",
-      "province": "España (BOE)",
-      "type": "Plaza / oposición",
-      "url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-A-2026-25326.pdf"
-    },
-    {
-      "id": "BOE-A-2026-25325",
-      "title": "Resolución de 26 de noviembre de 2026, del Ayuntamiento de Sant Esteve Sesrovires (Barcelona), referente a la convocatoria para proveer varias plazas.",
-      "entity": "Ayuntamiento de Sant Esteve Sesrovires (Barcelona)",
-      "date": "02/12/2026",
-      "bulletin": "299",
-      "province": "España (BOE)",
-      "type": "Plaza / oposición",
-      "url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-A-2026-25325.pdf"
-    },
-    {
-      "id": "BOE-A-2026-25324",
-      "title": "Resolución de 26 de noviembre de 2026, del Ayuntamiento de Llinars del Vallès (Barcelona), referente a la convocatoria para proveer una plaza.",
-      "entity": "Ayuntamiento de Llinars del Vallès (Barcelona)",
-      "date": "02/12/2026",
-      "bulletin": "299",
-      "province": "España (BOE)",
-      "type": "Plaza / oposición",
-      "url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-A-2026-25324.pdf"
-    },
-    {
-      "id": "BOE-A-2026-25323",
-      "title": "Resolución de 26 de noviembre de 2026, de la Diputación Foral de Bizkaia, referente a la convocatoria para proveer varias plazas.",
-      "entity": "Diputación Foral de Bizkaia",
-      "date": "02/12/2026",
-      "bulletin": "299",
-      "province": "España (BOE)",
-      "type": "Plaza / oposición",
-      "url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-A-2026-25323.pdf"
-    },
-    {
-      "id": "BOE-A-2026-25322",
-      "title": "Resolución de 26 de noviembre de 2026, del Ayuntamiento de Santoña (Cantabria), referente a la convocatoria para proveer una plaza.",
-      "entity": "Ayuntamiento de Santoña (Cantabria)",
-      "date": "02/12/2026",
-      "bulletin": "299",
-      "province": "España (BOE)",
-      "type": "Plaza / oposición",
-      "url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-A-2026-25322.pdf"
-    },
-    {
-      "id": "BOE-A-2026-25321",
-      "title": "Resolución de 26 de noviembre de 2026, del Ayuntamiento de Vall d'Alba (Castellón/Castelló), referente a la convocatoria para proveer una plaza.",
-      "entity": "Ayuntamiento de Vall d'Alba (Castellón/Castelló)",
-      "date": "02/12/2026",
-      "bulletin": "299",
-      "province": "España (BOE)",
-      "type": "Plaza / oposición",
-      "url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-A-2026-25321.pdf"
-    },
-    {
-      "id": "BOE-A-2026-25320",
-      "title": "Resolución de 26 de noviembre de 2026, del Ayuntamiento de Benissa (Alicante/Alacant), referente a la convocatoria para proveer una plaza.",
-      "entity": "Ayuntamiento de Benissa (Alicante/Alacant)",
-      "date": "02/12/2026",
-      "bulletin": "299",
-      "province": "España (BOE)",
-      "type": "Plaza / oposición",
-      "url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-A-2026-25320.pdf"
-    },
-    {
-      "id": "BOE-A-2026-25319",
-      "title": "Resolución de 26 de noviembre de 2026, del Ayuntamiento de Carballo (A Coruña), referente a la convocatoria para proveer una plaza.",
-      "entity": "Ayuntamiento de Carballo (A Coruña)",
-      "date": "02/12/2026",
-      "bulletin": "299",
-      "province": "España (BOE)",
-      "type": "Plaza / oposición",
-      "url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-A-2026-25319.pdf"
-    },
-    {
-      "id": "BOE-A-2026-25318",
-      "title": "Resolución de 26 de noviembre de 2026, del Ayuntamiento de Alcolea de Calatrava (Ciudad Real), referente a la convocatoria para proveer una plaza.",
-      "entity": "Ayuntamiento de Alcolea de Calatrava (Ciudad Real)",
-      "date": "02/12/2026",
-      "bulletin": "299",
-      "province": "España (BOE)",
-      "type": "Plaza / oposición",
-      "url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-A-2026-25318.pdf"
-    },
-    {
-      "id": "BOE-A-2026-25317",
-      "title": "Resolución de 26 de noviembre de 2026, del Ayuntamiento de Balanegra (Almería), referente a la convocatoria para proveer varias plazas.",
-      "entity": "Ayuntamiento de Balanegra (Almería)",
-      "date": "02/12/2026",
-      "bulletin": "299",
-      "province": "España (BOE)",
-      "type": "Plaza / oposición",
-      "url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-A-2026-25317.pdf"
-    },
-    {
-      "id": "BOE-A-2026-25316",
-      "title": "Resolución de 26 de noviembre de 2026, del Ayuntamiento de Barakaldo (Bizkaia), referente a la convocatoria para proveer una plaza.",
-      "entity": "Ayuntamiento de Barakaldo (Bizkaia)",
-      "date": "02/12/2026",
-      "bulletin": "299",
-      "province": "España (BOE)",
-      "type": "Plaza / oposición",
-      "url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-A-2026-25316.pdf"
-    },
-    {
-      "id": "BOE-A-2026-25315",
-      "title": "Resolución de 25 de noviembre de 2026, del Ayuntamiento de Santa Pola (Alicante/Alacant), referente a la convocatoria para proveer varias plazas.",
-      "entity": "Ayuntamiento de Santa Pola (Alicante/Alacant)",
-      "date": "02/12/2026",
-      "bulletin": "299",
-      "province": "España (BOE)",
-      "type": "Plaza / oposición",
-      "url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-A-2026-25315.pdf"
-    },
-    {
-      "id": "BOE-A-2026-25314",
-      "title": "Resolución de 25 de noviembre de 2026, del Ayuntamiento de Navalmoral de la Mata (Cáceres), referente a la convocatoria para proveer una plaza.",
-      "entity": "Ayuntamiento de Navalmoral de la Mata (Cáceres)",
-      "date": "02/12/2026",
-      "bulletin": "299",
-      "province": "España (BOE)",
-      "type": "Plaza / oposición",
-      "url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-A-2026-25314.pdf"
-    },
-    {
-      "id": "BOE-A-2026-25313",
-      "title": "Resolución de 25 de noviembre de 2026, del Ayuntamiento de Velilla de San Antonio (Madrid), referente a la convocatoria para proveer una plaza.",
-      "entity": "Ayuntamiento de Velilla de San Antonio (Madrid)",
-      "date": "02/12/2026",
-      "bulletin": "299",
-      "province": "España (BOE)",
-      "type": "Plaza / oposición",
-      "url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-A-2026-25313.pdf"
-    },
-    {
-      "id": "BOE-A-2026-25312",
-      "title": "Resolución de 25 de noviembre de 2026, del Ayuntamiento de Loja (Granada), referente a la convocatoria para proveer una plaza.",
-      "entity": "Ayuntamiento de Loja (Granada)",
-      "date": "02/12/2026",
-      "bulletin": "299",
-      "province": "España (BOE)",
-      "type": "Plaza / oposición",
-      "url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-A-2026-25312.pdf"
-    },
-    {
-      "id": "BOE-A-2026-25311",
-      "title": "Resolución de 25 de noviembre de 2026, del Cabildo Insular de Gran Canaria (Las Palmas), referente a la convocatoria para proveer varias plazas.",
-      "entity": "Cabildo Insular de Gran Canaria (Las Palmas)",
-      "date": "02/12/2026",
-      "bulletin": "299",
-      "province": "España (BOE)",
-      "type": "Plaza / oposición",
-      "url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-A-2026-25311.pdf"
-    },
-    {
-      "id": "BOE-A-2026-25310",
-      "title": "Resolución de 25 de noviembre de 2026, del Ayuntamiento de Cabezón de Liébana (Cantabria), referente a la convocatoria para proveer una plaza.",
-      "entity": "Ayuntamiento de Cabezón de Liébana (Cantabria)",
-      "date": "02/12/2026",
-      "bulletin": "299",
-      "province": "España (BOE)",
-      "type": "Plaza / oposición",
-      "url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-A-2026-25310.pdf"
-    },
-    {
-      "id": "BOE-A-2026-25309",
-      "title": "Resolución de 24 de noviembre de 2026, del Consejo Comarcal Alt Camp (Tarragona), referente a la convocatoria para proveer una plaza.",
-      "entity": "Consejo Comarcal Alt Camp (Tarragona)",
-      "date": "02/12/2026",
-      "bulletin": "299",
-      "province": "España (BOE)",
-      "type": "Plaza / oposición",
-      "url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-A-2026-25309.pdf"
-    },
-    {
-      "id": "BOE-A-2026-25308",
-      "title": "Resolución de 22 de noviembre de 2026, del Ayuntamiento de Navalmoral de la Mata (Cáceres), referente a la convocatoria para proveer varias plazas.",
-      "entity": "Ayuntamiento de Navalmoral de la Mata (Cáceres)",
-      "date": "02/12/2026",
-      "bulletin": "299",
-      "province": "España (BOE)",
-      "type": "Plaza / oposición",
-      "url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-A-2026-25308.pdf"
-    },
-    {
-      "id": "BOE-A-2026-25307",
-      "title": "Resolución de 20 de noviembre de 2026, de la Comarca del Bajo Aragón (Teruel), referente a la convocatoria para proveer varias plazas.",
-      "entity": "Comarca del Bajo Aragón (Teruel)",
-      "date": "02/12/2026",
-      "bulletin": "299",
-      "province": "España (BOE)",
-      "type": "Plaza / oposición",
-      "url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-A-2026-25307.pdf"
-    },
-    {
-      "id": "BOE-A-2026-25306",
-      "title": "Resolución de 20 de noviembre de 2026, de la Comarca del Bajo Aragón (Teruel), referente a la convocatoria para proveer una plaza.",
-      "entity": "Comarca del Bajo Aragón (Teruel)",
-      "date": "02/12/2026",
-      "bulletin": "299",
-      "province": "España (BOE)",
-      "type": "Plaza / oposición",
-      "url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-A-2026-25306.pdf"
-    },
-    {
-      "id": "BOE-A-2026-25305",
-      "title": "Resolución de 26 de noviembre de 2026, del Ayuntamiento de Ferrol (A Coruña), referente a la convocatoria para proveer puesto de trabajo por el sistema de concurso.",
-      "entity": "Ayuntamiento de Ferrol (A Coruña)",
-      "date": "02/12/2026",
-      "bulletin": "299",
-      "province": "España (BOE)",
-      "type": "Plaza / oposición",
-      "url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-A-2026-25305.pdf"
-    },
-    {
-      "id": "BOE-A-2026-25304",
-      "title": "Resolución de 25 de noviembre de 2026, del Ayuntamiento de Alcorcón (Madrid), referente a la convocatoria para proveer puestos de trabajo por el sistema de concurso.",
-      "entity": "Ayuntamiento de Alcorcón (Madrid)",
-      "date": "02/12/2026",
-      "bulletin": "299",
-      "province": "España (BOE)",
-      "type": "Plaza / oposición",
-      "url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-A-2026-25304.pdf"
-    },
-    {
-      "id": "BOE-A-2026-25303",
-      "title": "Resolución de 22 de noviembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en el Cuerpo de Astrónomos.",
-      "entity": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
-      "date": "02/12/2026",
-      "bulletin": "299",
-      "province": "España (BOE)",
-      "type": "Plaza / oposición",
-      "url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-A-2026-25303.pdf"
     }
   ]
 }
