@@ -133,8 +133,12 @@ def issue(item):
  edition_pdf=f"https://{HOST}/bome/descargar/{target_label}.pdf"
  summary_pdf=f"https://{HOST}/bome/descargar/BOME-{'SX' if extra else 'S'}-{year}-{num}.pdf"
  links={urljoin(url,a["href"]) for a in h.select("a[href]")}
- if edition_pdf not in links or summary_pdf not in links:
-  invalid("falta PDF original o sumario original de "+target_label)
+ if edition_pdf not in links:
+  invalid("falta PDF original de "+target_label)
+ # El 1/1/2027 la ficha del BOME 6445 no enlazaba el sumario ni los PDF de sus
+ # artículos, aunque ya estaban en su ruta oficial. Se admite el enlace ausente:
+ # get(..., pdf=True) exige que cada uno exista ahí y sea un PDF.
+ if summary_pdf not in links:print(f"MELILLA {target_label}: la ficha no enlaza el sumario; se comprueba en su ruta oficial",flush=True)
  get(edition_pdf,pdf=True);get(summary_pdf,pdf=True)
  heads=h.select("h5")
  if not 1<=len(heads)<=200:invalid(f"BOME {num}: disposiciones ausentes o truncadas")
@@ -157,7 +161,9 @@ def issue(item):
   if not 12<len(title)<2800 or not 3<len(entity)<500:
    invalid(f"BOME {num}: título o organismo ausente en {ident}")
   doc_pdf=f"https://{HOST}/bome/descargar/BOME-{prefix}-{cve_year}-{article}.pdf"
-  if not li or not any(urljoin(url,a.get("href",""))==doc_pdf for a in li.select("a[href]")):
+  # Sin enlace al PDF, el artículo debe enlazar al menos su propia ficha oficial.
+  targets={urljoin(url,a.get("href","")) for a in li.select("a[href]")} if li else set()
+  if not targets&{doc_pdf,f"{url}/articulo/{article}"}:
    invalid(f"BOME {num}: falta PDF original CVE {ident}")
   all_pdfs.append(doc_pdf)
   kind=employment(title)

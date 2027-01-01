@@ -11,6 +11,7 @@ import re
 from urllib.parse import urljoin,urlsplit,parse_qs
 import requests
 from bs4 import BeautifulSoup
+from huecos import tail_gap
 from provincial_common import ProvincialCoverageError,classify
 
 HOME="https://www.bopcadiz.es/"
@@ -135,7 +136,8 @@ def check_pdf(session:requests.Session,url:str)->None:
     except requests.RequestException as ex:
         raise ProvincialCoverageError(f"Cadiz: fallo PDF original {url}: {ex}") from ex
 
-def available_issues(html:str)->tuple[int,dict[int,str]]:
+def available_issues(html:str,today:date|None=None)->tuple[int,dict[int,str]]:
+    today=today or date.today()
     soup=BeautifulSoup(html,"html.parser")
     heading=soup.find("h2",string=TITLE_RE)
     if not heading:
@@ -143,7 +145,9 @@ def available_issues(html:str)->tuple[int,dict[int,str]]:
     m=TITLE_RE.fullmatch(heading.get_text(" ",strip=True))
     if m is None:raise ProvincialCoverageError("Cadiz: boletin de portada invalido")
     year=int(m.group(2))
-    if year!=date.today().year:
+    # Hasta que sale el primer BOP del año, la portada sigue en el último del anterior
+    # (1/1/2027: BOP 250 de 2026). audit comprueba que no falte ninguno reciente.
+    if year!=today.year and not (today.month==1 and year==today.year-1):
         raise ProvincialCoverageError("Cadiz: portada no corresponde al ejercicio vigente")
     active=int(m.group(1))
     found={}
@@ -273,12 +277,14 @@ def audit(days:int=30,today:date|None=None,scanner=scan_issue,session_factory=of
     s=session_factory()
     try:
         homepage=get(s,HOME).text
-        latest,all_issues=available_issues(homepage)
+        latest,all_issues=available_issues(homepage,end)
         published=calendar_dates(homepage)
     finally:s.close()
-    year=end.year
     if set(published)!=set(all_issues):
         raise ProvincialCoverageError("Cadiz: calendario y enlaces de ediciones no corresponden")
+    year=published[latest].year
+    if year!=end.year and tail_gap(published[latest],end)>4:
+        raise ProvincialCoverageError(f"Cadiz: portada sin boletines desde {published[latest]}")
     # La portada solo muestra el año en curso: en enero la ventana empieza el
     # 1 de enero y el límite inferior lo prueba el BOP número 1.
     year_start=start.year<end.year and not any(d.year<end.year for d in published.values())

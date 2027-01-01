@@ -7,6 +7,7 @@ Región de Murcia. Never publish or bundle partial or outdated official data.
 from __future__ import annotations
 from collections import defaultdict
 from datetime import date,datetime,timedelta
+from zoneinfo import ZoneInfo
 from urllib.parse import urlsplit
 from pathlib import Path
 import argparse,json,re,requests,time,threading
@@ -14,6 +15,7 @@ from clm_common import employment,publish_audit,write_output,invalid,numbering_o
 
 SOURCE="https://transparencia.carm.es/rest-services/services/restFile/BORMIndice.json"
 ORIGINAL="https://www.borm.es/"
+PORTAL="https://www.borm.es/services/"   # servicios públicos que usa la propia web del BORM
 PROVINCE="Región de Murcia (BORM)"
 ID_RE=re.compile(r"^[0-9]{1,8}$")
 NPE_RE=re.compile(r"^A-(\d{2})(\d{2})(\d{2})-(\d{1,8})$")
@@ -27,18 +29,80 @@ def session():
         TLS.client=s
     return TLS.client
 
-def get_index():
+def get_index(today=None):
+    # El índice abierto solo trae el año en curso y el 1 de enero está vacío («[]»):
+    # en el primer trimestre no vale el mínimo de registros de un año avanzado. La
+    # cobertura de los 30 días la comprueba siempre parse_index.
+    new_year=(today or date.today()).month<=3
+    min_bytes,min_rows=(2,0) if new_year else (100_000,1000)
     try:
         r=session().get(SOURCE,timeout=(12,90),allow_redirects=False)
-        if (r.status_code!=200 or r.url!=SOURCE or len(r.content)<100_000
+        if (r.status_code!=200 or r.url!=SOURCE or len(r.content)<min_bytes
             or len(r.content)>45_000_000 or "json" not in r.headers.get("Content-Type","").lower()):
             invalid(f"Murcia: índice BORM oficial inaccesible, HTTP {r.status_code} o contenido incorrecto")
         obj=r.json()
-        if not isinstance(obj,list) or len(obj)<1000 or any(not isinstance(x,list) or len(x)!=21 for x in obj):
+        if not isinstance(obj,list) or len(obj)<min_rows or any(not isinstance(x,list) or len(x)!=21 for x in obj):
             invalid("Murcia: índice oficial incompleto o columnas modificadas")
         return obj
     except (requests.RequestException,ValueError) as ex:
         invalid("Murcia: no pudo leerse el índice oficial "+str(ex)[:180])
+
+def portal(path):
+    """JSON de los servicios públicos de www.borm.es."""
+    url=PORTAL+path;error=None
+    for attempt in range(3):
+        try:
+            r=session().get(url,timeout=(12,60),allow_redirects=False,headers={"Accept":"application/json"})
+            if r.status_code==200 and "json" in r.headers.get("Content-Type","").lower():return r.json()
+            error=f"HTTP {r.status_code}"
+        except (requests.RequestException,ValueError) as ex:error=str(ex)[:150]
+        time.sleep(2*(attempt+1))
+    invalid(f"Murcia: servicio oficial del BORM no disponible {url}: {error}")
+
+def portal_rows(summary,day,number):
+    """Anuncios de un sumario del portal con las columnas del índice abierto."""
+    stamp=day.strftime("%d-%m-%Y")
+    items=summary.get("anunciosBoletin") if isinstance(summary,dict) else None
+    if (not isinstance(items,list) or not items or summary.get("fechaPublicacion")!=stamp
+        or summary.get("ano")!=day.year or summary.get("numero")!=number):
+        invalid(f"Murcia {day}: sumario oficial incoherente")
+    rows=[]
+    for a in items:
+        if a.get("ano")!=day.year or a.get("fechaPublicacion")!=stamp or a.get("numeroBoletin")!=number:
+            invalid(f"Murcia {day}: anuncio de otro boletín en el sumario {a.get('numero')}")
+        entity=" - ".join(x for x in (str(a.get("anunciante") or "").strip(),str(a.get("subAnunciante") or "").strip()) if x)
+        row=[None]*21
+        row[:10]=["BOLETIN",a.get("numero"),a.get("id"),number,day.strftime("%Y-%m-%d 00:00:00"),
+                  a.get("sumario"),None,None,None,entity]
+        row[16]=f"A-{day.strftime('%d%m%y')}-{a.get('numero')}"
+        row[17]=f"https://www.borm.es/#/home/anuncio/{stamp}/{a.get('numero')}"
+        row[18]=f"https://www.borm.es/services/anuncio/{a.get('id')}/pdf"
+        rows.append(row)
+    return rows
+
+def previous_year_rows(start,end):
+    """Boletines y suplementos del año anterior dentro de la ventana (solo en enero).
+
+    El índice abierto los retira el 1 de enero; el calendario y los sumarios del
+    portal oficial traen los mismos anuncios, números y PDF (comprobado el 1/1/2027
+    con los 735 anuncios de diciembre de 2026).
+    """
+    zone=ZoneInfo("Europe/Madrid")
+    try:days=sorted({datetime.fromtimestamp(int(x)/1000,zone).date() for x in portal("boletin/fechas")})
+    except (TypeError,ValueError):invalid("Murcia: calendario oficial del BORM ilegible")
+    rows=[]
+    for day in days:
+        if not start<=day<=end or day.year!=start.year:continue
+        stamp=day.strftime("%d-%m-%Y")
+        summary=portal(f"boletin/fecha/{stamp}/sumario")
+        rows+=portal_rows(summary,day,summary.get("numero") if isinstance(summary,dict) else None)
+        extras=portal(f"suplemento/fecha/{stamp}")
+        if not isinstance(extras,list):invalid(f"Murcia {day}: lista de suplementos ilegible")
+        for extra in extras:
+            rows+=portal_rows(portal(f"suplemento/{stamp}/{extra.get('numero')}/sumario"),day,extra.get("numero"))
+        time.sleep(.1)
+    print(f"MURCIA: {len(rows)} anuncios de {start.year} leídos del portal oficial del BORM",flush=True)
+    return rows
 
 def opening_kind(title):
     """Keep new hiring opportunities; discard resolutions about past phases."""
@@ -144,7 +208,9 @@ def parse_index(records,today):
         notices=[x for x in all_items if x is not None]
         read=sum(x is None for x in all_items)
         if read==0 or len(notices)>read:invalid("Murcia: sumario desajustado")
-        issues.append({"day":day,"number":str(number)+("E" if (day,number) in extra_issues else ""),
+        label=str(number)+("E" if (day,number) in extra_issues else "")
+        for notice in notices:notice["bulletin"]=label
+        issues.append({"day":day,"number":label,
             "read":read,"notices":notices})
     if issues[0]["day"]>start+timedelta(days=3) or (today-issues[-1]["day"]).days>3:
         invalid("Murcia: faltan los primeros o últimos BORM de los 30 días")
@@ -170,7 +236,10 @@ def assert_pdf(url):
 
 def audit(today=None,verify_pdf=True):
     end=today or date.today()
-    records=get_index()
+    records=get_index(end)
+    first=end-timedelta(days=29)
+    if first.year<end.year and not any(isinstance(r[4],str) and r[4][:4]==str(first.year) for r in records):
+        records=previous_year_rows(first,end)+records
     issues=parse_index(records,end)
     for i,issue in enumerate(issues,1):
         for note in issue["notices"]:

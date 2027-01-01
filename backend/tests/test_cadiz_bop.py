@@ -97,11 +97,11 @@ class CadizTests(unittest.TestCase):
     def test_root_index_contiguous(self):
         root="<h2>Boletín número 208 del año 2026</h2>"
         root+="".join(f"<a href='/boletin/Boletin-numero-{n}-del-ano-2026/'>BOP</a>" for n in range(169,209))
-        latest,values=available_issues(root)
+        latest,values=available_issues(root,date(2026,10,28))
         self.assertEqual(latest,208)
         self.assertEqual(len(values),40)
         with self.assertRaises(ProvincialCoverageError):
-            available_issues(root.replace("numero-201-","numero-2018-"))
+            available_issues(root.replace("numero-201-","numero-2018-"),date(2026,10,28))
     def test_audit_requires_30_dates_and_consistent_numbering(self):
         latest=208
         root="<h2>Boletín número 208 del año 2026</h2>"

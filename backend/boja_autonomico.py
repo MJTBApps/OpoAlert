@@ -66,6 +66,24 @@ def http(url,pdf=False):
  invalid(f"BOJA: sin acceso a {url} ({last})")
 
 # --- Calendario -------------------------------------------------------------
+def missing(url):
+ """True solo si la sede oficial responde 404: la página aún no existe."""
+ for attempt in range(3):
+  try:
+   r=session().get(url,timeout=(10,38),allow_redirects=False)
+   if r.status_code==429 or r.status_code>=500:time.sleep(2+3*attempt);continue
+   return r.status_code==404
+  except requests.RequestException:time.sleep(2+3*attempt)
+ return False
+def year_not_started(year,end):
+ """El 1 de enero el calendario del año nuevo da 404 hasta su primer boletín.
+
+ Solo se admite en enero y si tampoco existe el boletín número 1. Que no falten
+ días lo sigue comprobando publish_audit (último boletín cercano a hoy)."""
+ if year!=end.year or end.month!=1:return False
+ if not (missing(f"https://{HOST}/eboja/{year}.html") and missing(f"https://{HOST}/eboja/{year}/1/")):return False
+ print(f"BOJA: {year} aún sin calendario ni boletín número 1; se lee hasta el último de {year-1}",flush=True)
+ return True
 def label(ed):
  kind,year,num,comp=ed
  return {"O":str(num),"C":f"{num}-C{comp}","E":f"E{num-EXTRA_BASE}"}[kind]
@@ -188,7 +206,9 @@ def audit(today=None):
  end=today or date.today()
  start=end-timedelta(days=29)
  days={}
- for year in range(start.year,end.year+1):days.update(calendar(year))
+ for year in range(start.year,end.year+1):
+  if start.year<year and year_not_started(year,end):continue
+  days.update(calendar(year))
  window=sorted((d,u) for d,u in days.items() if start<=d<=end)
  if not window:invalid(f"BOJA: el calendario no tiene boletines entre {start} y {end}")
  with ThreadPoolExecutor(max_workers=WORKERS) as pool:

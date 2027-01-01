@@ -94,6 +94,24 @@ def year_issues(year):
  days=[d[n] for n in sorted(d)]
  if days!=sorted(days):invalid(f"archivo {year}: números y fechas desordenados")
  return d
+def missing(url):
+ """True solo si la sede oficial responde 404: la página aún no existe."""
+ for attempt in range(3):
+  try:
+   r=client().get(url,timeout=(10,40),allow_redirects=False)
+   if r.status_code==429 or r.status_code>=500:time.sleep(2*(attempt+1));continue
+   return r.status_code==404
+  except requests.RequestException:time.sleep(2*(attempt+1))
+ return False
+def year_not_started(year,years,end):
+ """En los primeros días de enero el archivo aún no ofrece el año nuevo.
+
+ Solo se admite si el último año ofrecido es el anterior y el boletín número 1
+ no existe. Que no falten días lo sigue comprobando publish_audit."""
+ if year!=end.year or end.month!=1 or not years or max(years)!=year-1:return False
+ if not missing(f"https://{HOST}/boc/{year}/001/index.html"):return False
+ print(f"BOC: {year} aún sin archivo ni boletín número 1; se lee hasta el último de {year-1}",flush=True)
+ return True
 def calendar(start,end):
  root=fetch(SOURCE)
  years=set()
@@ -103,6 +121,7 @@ def calendar(start,end):
   if m and u.hostname==HOST and not u.query:years.add(int(m[1]))
  rows=[]
  for year in range(start.year,end.year+1):
+  if year not in years and start.year<year and year_not_started(year,years,end):continue
   if year not in years:invalid(f"el archivo oficial no ofrece el año {year}")
   d=year_issues(year)
   if year<end.year and max(d.values())<date(year,12,27):
