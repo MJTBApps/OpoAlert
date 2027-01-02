@@ -2,25 +2,24 @@
   "schemaVersion": 1,
   "source": "https://www.bocm.es/listado-de-boletines",
   "province": "Madrid",
-  "lastCheckedUTC": "2027-01-01T22:04:11.085403+00:00",
+  "lastCheckedUTC": "2027-01-02T12:37:15.847701+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
-    "bulletin": "313",
+    "bulletin": "1",
     "pagesVisited": 24,
-    "announcementsRead": 1717,
-    "opportunities": 244
+    "announcementsRead": 1646,
+    "opportunities": 228
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-12-03",
-    "rangeEnd": "2027-01-01",
+    "rangeStart": "2026-12-04",
+    "rangeEnd": "2027-01-02",
     "issuesRead": 24,
     "pagesVisited": 24,
-    "announcementsRead": 1717,
-    "opportunities": 244,
+    "announcementsRead": 1646,
+    "opportunities": 228,
     "bulletins": [
-      "290",
       "291",
       "292",
       "293",
@@ -43,10 +42,10 @@
       "310",
       "311",
       "312",
-      "313"
+      "313",
+      "1"
     ],
     "publicationDates": [
-      "2026-12-03",
       "2026-12-04",
       "2026-12-05",
       "2026-12-07",
@@ -69,7 +68,8 @@
       "2026-12-28",
       "2026-12-29",
       "2026-12-30",
-      "2026-12-31"
+      "2026-12-31",
+      "2027-01-02"
     ],
     "nonPublicationDates": [
       "2026-12-06",
@@ -80,7 +80,6 @@
       "2027-01-01"
     ],
     "editionPDFs": [
-      "https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/12/03/29000.PDF",
       "https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/12/04/29100.PDF",
       "https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/12/05/29200.PDF",
       "https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/12/07/29300.PDF",
@@ -103,7 +102,8 @@
       "https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/12/28/31000.PDF",
       "https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/12/29/31100.PDF",
       "https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/12/30/31200.PDF",
-      "https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/12/31/31300.PDF"
+      "https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/12/31/31300.PDF",
+      "https://www.bocm.es/boletin/CM_Boletin_BOCM/2027/01/02/00100.PDF"
     ],
     "parseMethods": [
       "xml",
@@ -2411,166 +2411,6 @@
       "date": "04/12/2026",
       "bulletin": "291",
       "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/04/BOCM-20261204-2.PDF",
-      "type": "Plaza / oposición"
-    },
-    {
-      "id": "MD-20261203-78",
-      "province": "Madrid",
-      "title": "– Villalbilla. Ofertas de empleo. Proceso selectivo",
-      "entity": "VILLALBILLA",
-      "date": "03/12/2026",
-      "bulletin": "290",
-      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/03/BOCM-20261203-78.PDF",
-      "type": "Plaza / oposición"
-    },
-    {
-      "id": "MD-20261203-76",
-      "province": "Madrid",
-      "title": "– Torrelaguna. Ofertas de empleo. Proceso selectivo",
-      "entity": "TORRELAGUNA",
-      "date": "03/12/2026",
-      "bulletin": "290",
-      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/03/BOCM-20261203-76.PDF",
-      "type": "Plaza / oposición"
-    },
-    {
-      "id": "MD-20261203-75",
-      "province": "Madrid",
-      "title": "– Torrelaguna. Ofertas de empleo. Proceso selectivo",
-      "entity": "TORRELAGUNA",
-      "date": "03/12/2026",
-      "bulletin": "290",
-      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/03/BOCM-20261203-75.PDF",
-      "type": "Plaza / oposición"
-    },
-    {
-      "id": "MD-20261203-74",
-      "province": "Madrid",
-      "title": "– Torrelaguna. Ofertas de empleo. Proceso selectivo",
-      "entity": "TORRELAGUNA",
-      "date": "03/12/2026",
-      "bulletin": "290",
-      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/03/BOCM-20261203-74.PDF",
-      "type": "Plaza / oposición"
-    },
-    {
-      "id": "MD-20261203-73",
-      "province": "Madrid",
-      "title": "– Torrelaguna. Ofertas de empleo. Proceso selectivo",
-      "entity": "TORRELAGUNA",
-      "date": "03/12/2026",
-      "bulletin": "290",
-      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/03/BOCM-20261203-73.PDF",
-      "type": "Plaza / oposición"
-    },
-    {
-      "id": "MD-20261203-68",
-      "province": "Madrid",
-      "title": "– San Sebastián de los Reyes. Ofertas de empleo. Proceso selectivo",
-      "entity": "SAN SEBASTIÁN DE LOS REYES",
-      "date": "03/12/2026",
-      "bulletin": "290",
-      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/03/BOCM-20261203-68.PDF",
-      "type": "Plaza / oposición"
-    },
-    {
-      "id": "MD-20261203-67",
-      "province": "Madrid",
-      "title": "– San Fernando de Henares. Ofertas de empleo. Proceso selectivo",
-      "entity": "SAN FERNANDO DE HENARES",
-      "date": "03/12/2026",
-      "bulletin": "290",
-      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/03/BOCM-20261203-67.PDF",
-      "type": "Plaza / oposición"
-    },
-    {
-      "id": "MD-20261203-53",
-      "province": "Madrid",
-      "title": "– Alcobendas. Ofertas de empleo. Proceso selectivo",
-      "entity": "ALCOBENDAS",
-      "date": "03/12/2026",
-      "bulletin": "290",
-      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/03/BOCM-20261203-53.PDF",
-      "type": "Plaza / oposición"
-    },
-    {
-      "id": "MD-20261203-14",
-      "province": "Madrid",
-      "title": "Convocatoria puestos – Resolución de 26 de noviembre de 2026, de la Universidad Autónoma de Madrid, por la que se convocan plazas de Profesor Permanente Laboral",
-      "entity": "UNIVERSIDAD AUTÓNOMA DE MADRID",
-      "date": "03/12/2026",
-      "bulletin": "290",
-      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/03/BOCM-20261203-14.PDF",
-      "type": "Plaza / oposición"
-    },
-    {
-      "id": "MD-20261203-13",
-      "province": "Madrid",
-      "title": "Aspirantes proceso selectivo – Resolución de 19 de noviembre de 2026, de la Dirección General de Recursos Humanos y Relaciones Laborales del Servicio Madrileño de Salud, por la que se procede a declarar la pérdida de derechos de varias aspirantes en el Concurso de Traslados Voluntario a plazas de personal estatutario de la categoría de Técnico Superior Especialista en Imagen para el Diagnóstico y Medicina Nuclear del Servicio Madrileño de Salud, por incumplimiento de requisitos",
-      "entity": "CONSEJERÍA DE SANIDAD",
-      "date": "03/12/2026",
-      "bulletin": "290",
-      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/03/BOCM-20261203-13.PDF",
-      "type": "Plaza / oposición"
-    },
-    {
-      "id": "MD-20261203-10",
-      "province": "Madrid",
-      "title": "Puesto libre designación – Resolución de 26 de noviembre de 2026, del Director Gerente del O. A. Consorcio Regional de Transportes Públicos Regulares de Madrid, por la que se aprueba convocatoria pública para la provisión de un puesto de trabajo vacante en dicho Organismo, por el procedimiento de Libre Designación",
-      "entity": "CONSEJERÍA DE VIVIENDA, TRANSPORTES  E INFRAESTRUCTURAS",
-      "date": "03/12/2026",
-      "bulletin": "290",
-      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/03/BOCM-20261203-10.PDF",
-      "type": "Plaza / oposición"
-    },
-    {
-      "id": "MD-20261203-8",
-      "province": "Madrid",
-      "title": "Puesto libre designación – Orden de 25 de noviembre de 2026, de la Consejería de Digitalización, por la que se aprueba convocatoria pública para la provisión de un puesto de trabajo vacante en dicha Consejería, por el procedimiento de Libre Designación",
-      "entity": "CONSEJERÍA DE DIGITALIZACIÓN",
-      "date": "03/12/2026",
-      "bulletin": "290",
-      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/03/BOCM-20261203-8.PDF",
-      "type": "Plaza / oposición"
-    },
-    {
-      "id": "MD-20261203-5",
-      "province": "Madrid",
-      "title": "Concurso de méritos – Orden de 25 de noviembre de 2026, de la Consejera de Economía, Hacienda y Empleo, por la que se aprueba convocatoria pública para la provisión de varios puestos de trabajo vacantes en la Consejería de Economía, Hacienda y Empleo por el procedimiento de Concurso de Méritos",
-      "entity": "CONSEJERÍA DE ECONOMÍA, HACIENDA Y EMPLEO",
-      "date": "03/12/2026",
-      "bulletin": "290",
-      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/03/BOCM-20261203-5.PDF",
-      "type": "Plaza / oposición"
-    },
-    {
-      "id": "MD-20261203-3",
-      "province": "Madrid",
-      "title": "Puesto libre designación – Orden de 25 de noviembre de 2026, de la Consejera de Economía, Hacienda y Empleo por la que se aprueba convocatoria pública para la provisión de un puesto de trabajo vacante en la Consejería de Economía, Hacienda y Empleo por el procedimiento de Libre Designación",
-      "entity": "CONSEJERÍA DE ECONOMÍA, HACIENDA Y EMPLEO",
-      "date": "03/12/2026",
-      "bulletin": "290",
-      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/03/BOCM-20261203-3.PDF",
-      "type": "Plaza / oposición"
-    },
-    {
-      "id": "MD-20261203-2",
-      "province": "Madrid",
-      "title": "Puesto libre designación – Orden de 24 de noviembre de 2026, de la Consejera de Economía, Hacienda y Empleo, por la que se aprueba convocatoria pública para la provisión de varios puestos de trabajo vacantes en la Consejería de Economía, Hacienda y Empleo, por el procedimiento de Libre Designación",
-      "entity": "CONSEJERÍA DE ECONOMÍA, HACIENDA Y EMPLEO",
-      "date": "03/12/2026",
-      "bulletin": "290",
-      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/03/BOCM-20261203-2.PDF",
-      "type": "Plaza / oposición"
-    },
-    {
-      "id": "MD-20261203-1",
-      "province": "Madrid",
-      "title": "Concurso de méritos – Orden de 25 de noviembre de 2026, del Consejero de Presidencia, Justicia y Administración Local, por la que se aprueba convocatoria pública para la provisión de varios puestos de trabajo vacantes en la Consejería de Presidencia, Justicia y Administración Local por el procedimiento de Concurso de Méritos",
-      "entity": "CONSEJERÍA DE PRESIDENCIA, JUSTICIA  Y ADMINISTRACIÓN LOCAL",
-      "date": "03/12/2026",
-      "bulletin": "290",
-      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/03/BOCM-20261203-1.PDF",
       "type": "Plaza / oposición"
     }
   ]
