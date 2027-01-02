@@ -2,22 +2,21 @@
   "schemaVersion": 1,
   "province": "Cantabria (BOC)",
   "source": "https://boc.cantabria.es/boces/",
-  "lastCheckedUTC": "2027-01-01T21:58:29.871729+00:00",
+  "lastCheckedUTC": "2027-01-02T12:44:12.533266+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
     "bulletin": "250",
-    "pagesVisited": 22,
-    "announcementsRead": 860,
-    "opportunities": 53,
+    "pagesVisited": 21,
+    "announcementsRead": 791,
+    "opportunities": 52,
     "announcementsReadMeaning": "anuncios (CVE) del sumario de cada BOC, ordinarios y extraordinarios, contrastados con el XML oficial del boletín"
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-12-03",
-    "rangeEnd": "2027-01-01",
+    "rangeStart": "2026-12-04",
+    "rangeEnd": "2027-01-02",
     "bulletins": [
-      "233",
       "234",
       "Ext. 35",
       "235",
@@ -41,7 +40,6 @@
       "250"
     ],
     "publicationDates": [
-      "2026-12-03",
       "2026-12-04",
       "2026-12-04",
       "2026-12-09",
@@ -76,13 +74,13 @@
       "2026-12-25",
       "2026-12-26",
       "2026-12-27",
-      "2027-01-01"
+      "2027-01-01",
+      "2027-01-02"
     ],
-    "issuesRead": 22,
-    "announcementsRead": 860,
-    "opportunities": 53,
+    "issuesRead": 21,
+    "announcementsRead": 791,
+    "opportunities": 52,
     "regularBulletins": [
-      "233",
       "234",
       "235",
       "236",
@@ -108,7 +106,6 @@
       "Ext. 38"
     ],
     "officialIssueIds": [
-      47825,
       47865,
       47945,
       47885,
@@ -652,16 +649,6 @@
       "bulletin": "234",
       "type": "Bolsa de trabajo",
       "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=444084"
-    },
-    {
-      "id": "CN-2026-9484",
-      "province": "Cantabria (BOC)",
-      "title": "Bases reguladoras y convocatoria, mediante oposición libre, de una (1) plaza de Administrativo/a, de Administración General, Subgrupo C1, mediante promoción interna, correspondiente a la Oferta de Empleo Público de 2026. Expediente 2026/809.",
-      "entity": "Ayuntamiento de Santoña",
-      "date": "03/12/2026",
-      "bulletin": "233",
-      "type": "Plaza / oposición",
-      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=444024"
     }
   ]
 }

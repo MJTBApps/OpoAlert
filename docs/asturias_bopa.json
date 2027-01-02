@@ -2,22 +2,20 @@
   "schemaVersion": 1,
   "province": "Asturias (BOPA)",
   "source": "https://miprincipado.asturias.es/ast/bopa-sumario",
-  "lastCheckedUTC": "2027-01-01T21:50:57.557005+00:00",
+  "lastCheckedUTC": "2027-01-02T12:41:05.783914+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
     "bulletin": "251",
-    "pagesVisited": 19,
-    "announcementsRead": 920,
-    "opportunities": 86
+    "pagesVisited": 17,
+    "announcementsRead": 874,
+    "opportunities": 82
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-12-03",
-    "rangeEnd": "2027-01-01",
+    "rangeStart": "2026-12-04",
+    "rangeEnd": "2027-01-02",
     "bulletins": [
-      "234",
-      "234S1",
       "235",
       "236",
       "237",
@@ -37,8 +35,6 @@
       "251"
     ],
     "publicationDates": [
-      "2026-12-03",
-      "2026-12-03",
       "2026-12-04",
       "2026-12-09",
       "2026-12-10",
@@ -69,11 +65,12 @@
       "2026-12-25",
       "2026-12-26",
       "2026-12-27",
-      "2027-01-01"
+      "2027-01-01",
+      "2027-01-02"
     ],
-    "issuesRead": 19,
-    "announcementsRead": 920,
-    "opportunities": 86
+    "issuesRead": 17,
+    "announcementsRead": 874,
+    "opportunities": 82
   },
   "notices": [
     {
@@ -895,46 +892,6 @@
       "bulletin": "235",
       "type": "Plaza / oposición",
       "url": "https://www.asturias.es/bopa/2026/12/04/2026-09846.pdf"
-    },
-    {
-      "id": "AS-2026-09866",
-      "province": "Asturias (BOPA)",
-      "title": "Extracto de la Resolución de 26 de noviembre de 2026, de la Vicerrectora de Investigación de la Universidad de Oviedo, por la que se convoca concurso público para la contratación de personal investigador y personal técnico de apoyo a la investigación para la realización de actividades científico-técnicas, regulado en el artículo 23.bis de la Ley 14/2011, de la Ciencia, la Tecnología y la Innovación (convocatoria noviembre extra 10-2026).",
-      "entity": "Universidad de Oviedo",
-      "date": "03/12/2026",
-      "bulletin": "234",
-      "type": "Plaza / oposición",
-      "url": "https://www.asturias.es/bopa/2026/12/03/2026-09866.pdf"
-    },
-    {
-      "id": "AS-2026-09847",
-      "province": "Asturias (BOPA)",
-      "title": "Resolución de 24 de noviembre de 2026, de la Gerencia del Área de Salud II Centro-Suroccidente del Servicio de Salud del Principado de Asturias, por la que, en ejecución de sentencia, se efectúa convocatoria pública para la cobertura de un puesto de Jefe/a de Sección no Sanitaria: Reclamaciones y Asuntos Jurídicos.",
-      "entity": "Servicio de Salud del Principado de Asturias (SESPA)",
-      "date": "03/12/2026",
-      "bulletin": "234",
-      "type": "Plaza / oposición",
-      "url": "https://www.asturias.es/bopa/2026/12/03/2026-09847.pdf"
-    },
-    {
-      "id": "AS-2026-09812",
-      "province": "Asturias (BOPA)",
-      "title": "Resolución de 24 de noviembre de 2026, de la Gerencia del Área de Salud II Centro-Suroccidente del Servicio de Salud del Principado de Asturias, por la que se efectúa convocatoria pública para la cobertura de un puesto de Supervisor/a de Unidad: Atención Ambulatoria.",
-      "entity": "Servicio de Salud del Principado de Asturias (SESPA)",
-      "date": "03/12/2026",
-      "bulletin": "234",
-      "type": "Plaza / oposición",
-      "url": "https://www.asturias.es/bopa/2026/12/03/2026-09812.pdf"
-    },
-    {
-      "id": "AS-2026-09809",
-      "province": "Asturias (BOPA)",
-      "title": "Resolución de 24 de noviembre de 2026, de la Gerencia del Área de Salud II Centro-Suroccidente del Servicio de Salud del Principado de Asturias, por la que se efectúa convocatoria pública para la cobertura de un puesto de Supervisor/a de Unidad: Hospitalización de Adultos.",
-      "entity": "Servicio de Salud del Principado de Asturias (SESPA)",
-      "date": "03/12/2026",
-      "bulletin": "234",
-      "type": "Plaza / oposición",
-      "url": "https://www.asturias.es/bopa/2026/12/03/2026-09809.pdf"
     }
   ]
 }

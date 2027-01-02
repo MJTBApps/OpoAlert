@@ -2,23 +2,22 @@
   "schemaVersion": 1,
   "province": "Jaén",
   "source": "https://bop.dipujaen.es/",
-  "lastCheckedUTC": "2027-01-01T22:01:13.952679+00:00",
+  "lastCheckedUTC": "2027-01-02T12:46:41.048419+00:00",
   "coverage": {
     "complete": true,
     "status": "complete",
     "bulletin": "250",
-    "pagesVisited": 16,
-    "announcementsRead": 456,
-    "opportunities": 26,
+    "pagesVisited": 15,
+    "announcementsRead": 436,
+    "opportunities": 24,
     "announcementsReadMeaning": "edictos del sumario de cada BOP (web y sumario PDF coinciden)",
-    "pdfLinksVerified": 26
+    "pdfLinksVerified": 24
   },
   "historyCoverage": {
     "complete": true,
-    "rangeStart": "2026-12-03",
-    "rangeEnd": "2027-01-01",
+    "rangeStart": "2026-12-04",
+    "rangeEnd": "2027-01-02",
     "bulletins": [
-      "235",
       "236",
       "237",
       "238",
@@ -36,7 +35,6 @@
       "250"
     ],
     "publicationDates": [
-      "2026-12-03",
       "2026-12-04",
       "2026-12-09",
       "2026-12-10",
@@ -67,15 +65,16 @@
       "2026-12-26",
       "2026-12-27",
       "2026-12-31",
-      "2027-01-01"
+      "2027-01-01",
+      "2027-01-02"
     ],
-    "issuesRead": 16,
-    "announcementsRead": 456,
-    "opportunities": 26,
+    "issuesRead": 15,
+    "announcementsRead": 436,
+    "opportunities": 24,
     "daysRequested": 30,
     "previousBulletin": {
-      "number": "234",
-      "date": "2026-12-02"
+      "number": "235",
+      "date": "2026-12-03"
     }
   },
   "notices": [
@@ -318,26 +317,6 @@
       "bulletin": "237",
       "type": "Plaza / oposición",
       "url": "https://bop.dipujaen.es/descargarws.dip?fechaBoletin=2026-12-09&numeroEdicto=5705&boletinSuplemento=0&ejercicioBop=2026&tipo=bop&anioExpedienteEdicto=2026"
-    },
-    {
-      "id": "JA-2026-5447",
-      "province": "Jaén",
-      "title": "Aprobación de las bases para la provisión de una plaza de Policía Local por turno libre.",
-      "entity": "AYUNTAMIENTO DE HUELMA (JAÉN)",
-      "date": "03/12/2026",
-      "bulletin": "235",
-      "type": "Plaza / oposición",
-      "url": "https://bop.dipujaen.es/descargarws.dip?fechaBoletin=2026-12-03&numeroEdicto=5447&boletinSuplemento=0&ejercicioBop=2026&tipo=bop&anioExpedienteEdicto=2026"
-    },
-    {
-      "id": "JA-2026-5444",
-      "province": "Jaén",
-      "title": "Aprobación de las bases para la provisión de una plaza de Administrativo de Administración General, de la Plantilla de personal funcionario de carrera, mediante el sistema de oposición.",
-      "entity": "AYUNTAMIENTO DE HUELMA (JAÉN)",
-      "date": "03/12/2026",
-      "bulletin": "235",
-      "type": "Plaza / oposición",
-      "url": "https://bop.dipujaen.es/descargarws.dip?fechaBoletin=2026-12-03&numeroEdicto=5444&boletinSuplemento=0&ejercicioBop=2026&tipo=bop&anioExpedienteEdicto=2026"
     }
   ]
 }
