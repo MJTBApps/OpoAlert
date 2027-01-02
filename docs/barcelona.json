@@ -2,22 +2,21 @@
   "schemaVersion": 2,
   "source": "https://api.diba.cat/dadesobertes/cido/v1/oposicions",
   "province": "Barcelona",
-  "lastCheckedUTC": "2027-01-01T19:18:39.282935+00:00",
+  "lastCheckedUTC": "2027-01-02T12:47:19.122715+00:00",
   "scope": "CIDO: processos selectius municipals; no equivale a BOP provincial completo",
   "coverage": {
     "complete": true,
     "bulletin": "CIDO",
-    "announcementsRead": 254,
-    "opportunities": 254,
+    "announcementsRead": 252,
+    "opportunities": 252,
     "status": "api_filtered_full_pagination"
   },
   "historyCoverage": {
     "complete": true,
     "basis": "CIDO_API_LAST_DOCUMENT_30_DAYS",
-    "rangeStart": "2026-12-03",
-    "rangeEnd": "2027-01-01",
+    "rangeStart": "2026-12-04",
+    "rangeEnd": "2027-01-02",
     "publicationDates": [
-      "2026-12-03",
       "2026-12-04",
       "2026-12-07",
       "2026-12-08",
@@ -48,12 +47,13 @@
       "2026-12-20",
       "2026-12-26",
       "2026-12-27",
-      "2027-01-01"
+      "2027-01-01",
+      "2027-01-02"
     ],
     "bulletins": [],
     "issuesRead": 0,
-    "announcementsRead": 254,
-    "opportunities": 254
+    "announcementsRead": 252,
+    "opportunities": 252
   },
   "notices": [
     {
@@ -2575,26 +2575,6 @@
       "province": "Barcelona",
       "type": "Bolsa de trabajo",
       "url": "https://cido.diba.cat/oposicions/22561140"
-    },
-    {
-      "id": "CIDO5-21485846",
-      "title": "2 places d'Administratiu - Serveis territorials",
-      "entity": "Ajuntament de Vallirana",
-      "date": "03/12/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/21485846"
-    },
-    {
-      "id": "CIDO5-18658128",
-      "title": "4 places de Tècnic mitjà de gestió",
-      "entity": "Ajuntament de Sabadell",
-      "date": "03/12/2026",
-      "bulletin": "CIDO",
-      "province": "Barcelona",
-      "type": "Bolsa de trabajo",
-      "url": "https://cido.diba.cat/oposicions/18658128"
     }
   ]
 }
